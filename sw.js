@@ -1,18 +1,23 @@
 /* ADR-003: verified immutable release shell. Bump RELEASE and regenerate exact SHA-256 digests together. */
-const RELEASE='v3.4.1-stability-1',CACHE='vocab990-release-'+RELEASE;
-const ASSET_HASHES={"index.html":"d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952","data-safety.js":"dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89","manifest.webmanifest":"24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8"};
+const RELEASE='v3.5.0-ui-1',CACHE='vocab990-release-'+RELEASE;
+const ASSET_HASHES={"index.html":"c224d82d032f82916263044e0b072c2432d6c083d3a893fe9b2306d7b4929d43","data-safety.js":"d4001149a417db2ef741a59b0493b8989cbcbb087174f477c28f0f046855a7dd","manifest.webmanifest":"12dde5d670e0b3d9f4de8eadd49f85a54123cd3fb2150003d2f003d17ce5e145","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"};
 const SCOPE=new URL(self.registration.scope),url=p=>new URL(p,SCOPE).href;
 const ASSETS=[
  {file:'index.html',url:url('./'),type:'text/html; charset=utf-8'},
  {file:'data-safety.js',url:url('data-safety.js?release='+RELEASE),type:'application/javascript; charset=utf-8'},
  {file:'manifest.webmanifest',url:url('manifest.webmanifest'),type:'application/manifest+json; charset=utf-8'},
- {file:'icon.svg',url:url('icon.svg'),type:'image/svg+xml; charset=utf-8'}
+ {file:'icon.svg',url:url('icon.svg'),type:'image/svg+xml; charset=utf-8'},
+ {file:'engram-xv-icon-512.png',url:url('engram-xv-icon-512.png'),type:'image/png',size:512},
+ {file:'engram-xv-icon-192.png',url:url('engram-xv-icon-192.png'),type:'image/png',size:192},
+ {file:'engram-xv-apple-touch-icon-180.png',url:url('engram-xv-apple-touch-icon-180.png'),type:'image/png',size:180},
+ {file:'engram-xv-icon-maskable-512.png',url:url('engram-xv-icon-maskable-512.png'),type:'image/png',size:512}
 ];
 const scopedClient=c=>{const u=new URL(c.url);return u.origin===SCOPE.origin&&u.pathname.startsWith(SCOPE.pathname)};
 const sha=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
 const response=(a,bytes)=>new Response(bytes,{status:200,headers:{'Content-Type':a.type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 async function validated(a,bytes){
  if(await sha(bytes)!==ASSET_HASHES[a.file])throw Error('Release asset digest mismatch: '+a.file);
+ if(a.size){const u=new Uint8Array(bytes),d=new DataView(bytes);if(u.length<33||![137,80,78,71,13,10,26,10].every((v,i)=>u[i]===v)||d.getUint32(8)!==13||d.getUint32(12)!==0x49484452||d.getUint32(16)!==a.size||d.getUint32(20)!==a.size||u[24]!==8||u[25]!==2)throw Error('Invalid PNG: '+a.file);return bytes}
  const body=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
  if(a.file==='index.html'&&(!body.includes('data-vocab-release="'+RELEASE+'"')||!body.includes('data-safety.js?release='+RELEASE)))throw Error('HTML release identity mismatch');
  if(a.file==='data-safety.js'&&!body.includes("RELEASE='"+RELEASE+"'"))throw Error('Module release identity mismatch');
@@ -29,6 +34,7 @@ async function download(t,assets){
  try{for(const a of assets){
   guard(t);globalThis.__installPhase='fetch:'+a.file;
   const r=await fetch(new Request(a.url,{cache:'reload',credentials:'same-origin',redirect:'error',signal:controller.signal}));guard(t);
+  if(a.size&&r.headers.get('Content-Type')?.split(';')[0].trim().toLowerCase()!=='image/png')throw Error('Invalid PNG MIME: '+a.file);
   if(r.status!==200||r.redirected||r.url!==a.url)throw Error('Incomplete or redirected asset: '+a.file);
   globalThis.__installPhase='read:'+a.file;
   const bytes=await r.arrayBuffer();guard(t);out.set(a.file,await validated(a,bytes));guard(t)
@@ -36,7 +42,7 @@ async function download(t,assets){
 }
 async function cached(t,cache){
  const result=new Map();
- for(const a of ASSETS){guard(t);const r=await cache.match(a.url);guard(t);if(!r)continue;try{const bytes=await r.arrayBuffer();guard(t);result.set(a.file,await validated(a,bytes));guard(t)}catch(e){guard(t);console.warn('VOCAB cached asset invalid: '+a.file)}}
+ for(const a of ASSETS){guard(t);const r=await cache.match(a.url);guard(t);if(!r)continue;try{if(a.size&&r.headers.get('Content-Type')?.split(';')[0].trim().toLowerCase()!=='image/png')throw Error('Invalid cached PNG MIME');const bytes=await r.arrayBuffer();guard(t);result.set(a.file,await validated(a,bytes));guard(t)}catch(e){guard(t);console.warn('VOCAB cached asset invalid: '+a.file)}}
  return result
 }
 async function installRelease(t){
