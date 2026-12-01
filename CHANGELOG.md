@@ -64,3 +64,7 @@
 ## Unreleased — UX-02 SIGNATURE EXPANSION concept IV (2026-12-01)
 - Added: `cinematic/VOCAB990_signature_v4.py` ([6cb6cf9](https://github.com/sowhatareyoudoing/vocab990/commit/6cb6cf9bf6269bc9fc9656fbc1e0f83188c5530f)). 4초 타임라인, 정방향 카메라, 3개 UV 마스크 광막의 마지막 확장, 42프레임 핵심 시안 기본 모드 및 4K 원본 설정. 기존 01~03 보존.
 - Tests: 소스/정적 계약 11개 및 main 실행 파일 4개 blob 동일 확인 PASS. Python/Blender 실행/시각 승인/4K/iPhone NOT RUN. 앱 변경·통합·배포 없음. ADR-003의 P0 게이트 유지.
+
+
+## UX-02 시안 04/05 검토 (2026-12-01)
+- 04 실제 렌더 성공, 시각 승인 실패. 05 PRISM 로컬 영상 프리비주얼 제작: 4초 720×1280 H.264, 원근 확대 중심. Python 문법/렌더/영상 규격 확인, 시각 승인 대기. 소스와 MP4는 채팅 산출물로 제공하고 GitHub에는 관리 기록만 갱신. 앱 변경·통합·배포 없음.
