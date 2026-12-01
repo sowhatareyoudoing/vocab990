@@ -1,0 +1,1063 @@
+{
+  "format": "VOCAB990_TOEIC_SENSE_PILOT",
+  "version": "sense-pilot-v0.1.0",
+  "baseCatalogVersion": "candidate100-v0.2.0",
+  "baseCatalogBlob": "aa90b47452df03b44c861e0221971715cec45bc8",
+  "reviewDate": "2026-12-02",
+  "status": "staging-proposals-only",
+  "proposals": [
+    {
+      "proposalId": "pilot-001",
+      "headword": "refund",
+      "existingWordId": "v000039",
+      "existingSenseIds": [
+        "v000039:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "환불하다",
+      "ipaUS": "/rɪˈfʌnd/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "refund the purchase price",
+        "ko": "구매 대금을 환불하다"
+      },
+      "example": {
+        "en": "The retailer refunded the delivery fee after the parcel arrived late.",
+        "ko": "소포가 늦게 도착하자 소매업체는 배송료를 환불했다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "return the money",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "transitive: refund + amount/fee; noun has separate stress",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=refund",
+          "publisher": "American Heritage Dictionary",
+          "locator": "v.tr. entry",
+          "kind": "dictionary",
+          "note": "금전을 반환하는 동사 및 발음 변이",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=refund",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.7, Q73(B)",
+          "kind": "official-sample",
+          "note": "환불 동사; 선택지",
+          "role": "choice",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        }
+      ],
+      "grade": "T",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-002",
+      "headword": "operate",
+      "existingWordId": "v000084",
+      "existingSenseIds": [
+        "v000084:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "사업을 운영하다; 영업하다",
+      "ipaUS": "/ˈɑpəreɪt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "operate a store",
+        "ko": "매장을 운영하다"
+      },
+      "example": {
+        "en": "Our company operates three stores near the station.",
+        "ko": "우리 회사는 역 근처에 매장 세 곳을 운영한다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "run a store",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "business operation; distinguish machine sense; intransitive business use also observed",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=operate",
+          "publisher": "American Heritage Dictionary",
+          "locator": "v.tr. 2",
+          "kind": "dictionary",
+          "note": "사업 관리 의미",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=operate",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.13, Q151(D)",
+          "kind": "official-sample",
+          "note": "사업체가 여러 국가에서 운영된다는 선택지; 자동사 문맥",
+          "role": "choice",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        }
+      ],
+      "grade": "T",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": "Existing meaning overlaps 운용하다; split/expand only after review."
+    },
+    {
+      "proposalId": "pilot-003",
+      "headword": "promotion",
+      "existingWordId": "v000058",
+      "existingSenseIds": [
+        "v000058:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "noun",
+      "meaningKo": "판촉; 판매 촉진",
+      "ipaUS": "/prəˈmoʊʃən/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "a sales promotion",
+        "ko": "판매 촉진 행사"
+      },
+      "example": {
+        "en": "A weekend promotion will introduce the new coffee machines.",
+        "ko": "주말 판촉 행사를 통해 새 커피 머신을 소개할 예정이다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "a promotional campaign",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "countable event or uncountable activity; distinguish career advancement",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=promotion",
+          "publisher": "American Heritage Dictionary",
+          "locator": "n. 3",
+          "kind": "dictionary",
+          "note": "광고·판매 관심 증대 용법",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=promotion",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://guides.loc.gov/small-business-hub/marketing/promotion",
+          "publisher": "Library of Congress",
+          "locator": "Tips / Suggested strategies",
+          "kind": "workplace",
+          "note": "소기업 마케팅에서 판매 촉진 용법",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://guides.loc.gov/small-business-hub/marketing/promotion",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "W1",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-004",
+      "headword": "available",
+      "existingWordId": "v000004",
+      "existingSenseIds": [
+        "v000004:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "adjective",
+      "meaningKo": "시간이 되는; 응대할 수 있는",
+      "ipaUS": "/əˈveɪləbəl/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "available for a call",
+        "ko": "통화할 시간이 되는"
+      },
+      "example": {
+        "en": "Are you available for a brief call after lunch?",
+        "ko": "점심 식사 후 잠깐 통화할 시간이 되시나요?",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "free to talk",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "person + be available for/to; distinguish availability of things",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=available",
+          "publisher": "American Heritage Dictionary",
+          "locator": "adj. 3",
+          "kind": "dictionary",
+          "note": "사람이 응대하거나 도움을 제공할 수 있는 상태",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=available",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "D",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-005",
+      "headword": "contract",
+      "existingWordId": "v000045",
+      "existingSenseIds": [
+        "v000045:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "계약을 맺다",
+      "ipaUS": "/kənˈtrækt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "contract with a supplier",
+        "ko": "공급업체와 계약을 맺다"
+      },
+      "example": {
+        "en": "We contracted with a local firm to maintain the elevators.",
+        "ko": "우리는 엘리베이터 유지보수를 위해 현지 업체와 계약을 맺었다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "enter into an agreement",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "contract with + party; contract for + service; stress may vary",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=contract",
+          "publisher": "American Heritage Dictionary",
+          "locator": "v.tr. 1 / v.intr. 1",
+          "kind": "dictionary",
+          "note": "계약 체결 동사; 복수 발음 표기",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=contract",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "D",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-006",
+      "headword": "receipt",
+      "existingWordId": "v000005",
+      "existingSenseIds": [
+        "v000005:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "noun",
+      "meaningKo": "수령; 접수",
+      "ipaUS": "/rɪˈsiːt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "upon receipt of the documents",
+        "ko": "서류를 받는 즉시"
+      },
+      "example": {
+        "en": "Upon receipt of the signed form, we will reserve your seat.",
+        "ko": "서명된 양식을 받는 즉시 좌석을 예약해 드리겠습니다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "after receiving the documents",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "uncountable act of receiving; distinguish countable proof of payment",
+      "evidence": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/receipt",
+          "publisher": "Collins",
+          "locator": "COBUILD 3",
+          "kind": "dictionary",
+          "note": "수령 행위, 불가산",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.collinsdictionary.com/dictionary/english/receipt",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
+          "publisher": "Virginia General Assembly",
+          "locator": "§55.1-2241 A",
+          "kind": "workplace",
+          "note": "등록 신청 접수 문맥",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "W1",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-007",
+      "headword": "estimate",
+      "existingWordId": "v000065",
+      "existingSenseIds": [
+        "v000065:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "추산하다; 어림잡다",
+      "ipaUS": "/ˈestəmeɪt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "estimate the repair cost",
+        "ko": "수리비를 추산하다"
+      },
+      "example": {
+        "en": "The technician estimated the repair cost before ordering the parts.",
+        "ko": "기술자는 부품을 주문하기 전에 수리비를 추산했다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "calculate approximately",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "estimate + noun / that clause; noun ends in /mət/",
+      "evidence": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/estimate",
+          "publisher": "Collins",
+          "locator": "COBUILD pronunciation note and 1",
+          "kind": "dictionary",
+          "note": "동사 뜻과 명사/동사 발음 차이",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.collinsdictionary.com/dictionary/english/estimate",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+          "publisher": "CFPB",
+          "locator": "§1026.7(b)(12)(ii), repayment example",
+          "kind": "workplace",
+          "note": "카드 발급자가 상환 예상 시점을 추정하는 문맥",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "W1",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-008",
+      "headword": "benefit",
+      "existingWordId": "v000060",
+      "existingSenseIds": [
+        "v000060:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "혜택을 받다; 이익을 얻다",
+      "ipaUS": "/ˈbenəfɪt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "benefit from training",
+        "ko": "교육에서 도움을 얻다"
+      },
+      "example": {
+        "en": "New employees will benefit from the mentoring program.",
+        "ko": "신입 직원들은 멘토링 프로그램에서 도움을 얻을 것이다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "gain from training",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "intransitive benefit from; transitive benefit someone separate frame",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=benefit",
+          "publisher": "American Heritage Dictionary",
+          "locator": "v.intr.",
+          "kind": "dictionary",
+          "note": "이익을 얻는 자동사, from 문형",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=benefit",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "D",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-009",
+      "headword": "provision",
+      "existingWordId": "v000096",
+      "existingSenseIds": [
+        "v000096:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "noun",
+      "meaningKo": "제공; 공급",
+      "ipaUS": "/prəˈvɪʒən/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "provision of technical support",
+        "ko": "기술 지원 제공"
+      },
+      "example": {
+        "en": "The fee includes the provision of technical support for six months.",
+        "ko": "요금에는 6개월간의 기술 지원 제공이 포함된다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "supply of support",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "uncountable provision of + service; distinguish contractual clause",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=provision",
+          "publisher": "American Heritage Dictionary",
+          "locator": "n. 1a",
+          "kind": "dictionary",
+          "note": "공급 또는 제공 행위",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=provision",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "D",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-010",
+      "headword": "balance",
+      "existingWordId": "v000068",
+      "existingSenseIds": [
+        "v000068:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "균형을 맞추다",
+      "ipaUS": "/ˈbæləns/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "balance work and family commitments",
+        "ko": "일과 가족 관련 책임 사이의 균형을 맞추다"
+      },
+      "example": {
+        "en": "Flexible hours help employees balance work and family commitments.",
+        "ko": "유연한 근무 시간은 직원들이 일과 가족 관련 책임의 균형을 맞추는 데 도움이 된다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "maintain a balance between",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "transitive; not financial balance noun",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=balance",
+          "publisher": "American Heritage Dictionary",
+          "locator": "n. 2 and 5 only observed in retrieved excerpt",
+          "kind": "dictionary-partial",
+          "note": "균형 명사 뜻 확인; 해당 동사 정의 직접 확인은 미완료",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=balance",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-011",
+      "headword": "discount",
+      "existingWordId": "v000038",
+      "existingSenseIds": [
+        "v000038:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "adjective",
+      "meaningKo": "할인 판매의; 저가의",
+      "ipaUS": "/ˈdɪskaʊnt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "a discount retailer",
+        "ko": "할인 판매 소매업체"
+      },
+      "example": {
+        "en": "A discount retailer will open next to the bus terminal.",
+        "ko": "버스 터미널 옆에 할인 판매 소매업체가 문을 열 예정이다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "a low-price retailer",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "attributive adjective; not discount noun or verb",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=discount",
+          "publisher": "American Heritage Dictionary",
+          "locator": "adj. 1–2",
+          "kind": "dictionary",
+          "note": "가격 할인 상품 및 판매업체 수식",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=discount",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "D",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-012",
+      "headword": "request",
+      "existingWordId": "v000034",
+      "existingSenseIds": [
+        "v000034:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "요청하다",
+      "ipaUS": "/rɪˈkwest/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "request additional information",
+        "ko": "추가 정보를 요청하다"
+      },
+      "example": {
+        "en": "Visitors may request a printed map at the reception desk.",
+        "ko": "방문객은 안내 데스크에서 인쇄된 지도를 요청할 수 있다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "ask for information",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "request + noun; request that + clause",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=request",
+          "publisher": "American Heritage Dictionary",
+          "locator": "tr.v. 1–2",
+          "kind": "dictionary",
+          "note": "요청 동사 문형",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=request",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.17, Q179 stem",
+          "kind": "official-sample",
+          "note": "서비스를 요청하는 동사",
+          "role": "question",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        }
+      ],
+      "grade": "T",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-013",
+      "headword": "schedule",
+      "existingWordId": "v000025",
+      "existingSenseIds": [
+        "v000025:s01"
+      ],
+      "action": "propose-sense-or-context-expansion",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "일정을 잡다",
+      "ipaUS": "/ˈskedʒuːl/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "schedule an inspection",
+        "ko": "점검 일정을 잡다"
+      },
+      "example": {
+        "en": "The manager scheduled an inspection for next Tuesday.",
+        "ko": "관리자는 다음 주 화요일로 점검 일정을 잡았다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "arrange a time for",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "schedule + event + for date; be scheduled to + verb",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=schedule",
+          "publisher": "American Heritage Dictionary",
+          "locator": "tr.v. 3",
+          "kind": "dictionary",
+          "note": "일정 지정 동사",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=schedule",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "D",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-014",
+      "headword": "issue",
+      "existingWordId": null,
+      "existingSenseIds": [],
+      "action": "new-headword-candidate",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "지급하다; 환불 처리하다",
+      "ipaUS": "/ˈɪʃuː/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "issue a refund",
+        "ko": "환불해 주다"
+      },
+      "example": {
+        "en": "The hotel will issue a refund if the room is unavailable.",
+        "ko": "객실을 이용할 수 없다면 호텔은 환불해 줄 것이다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "provide a refund",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "transitive issue + refund; do not translate as 발행 in this phrase",
+      "evidence": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.5, Q34(D)",
+          "kind": "official-sample",
+          "note": "환불 처리 용법 선택지",
+          "role": "choice",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        }
+      ],
+      "grade": "T",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-015",
+      "headword": "issue",
+      "existingWordId": null,
+      "existingSenseIds": [],
+      "action": "new-headword-candidate",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "발행하다; 발급하다",
+      "ipaUS": "/ˈɪʃuː/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "issue a certificate",
+        "ko": "증명서를 발급하다"
+      },
+      "example": {
+        "en": "The office will issue a certificate after the inspection.",
+        "ko": "사무실은 점검 후 증명서를 발급할 예정이다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "officially provide a certificate",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "transitive issue + document; distinguish problem noun",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=issue",
+          "publisher": "American Heritage Dictionary",
+          "locator": "v.tr. 1–2",
+          "kind": "dictionary",
+          "note": "공식 배포 및 출판 동사",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=issue",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
+          "publisher": "Virginia General Assembly",
+          "locator": "§55.1-2241 A",
+          "kind": "workplace",
+          "note": "등록 신청에 대한 통지서 발행",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "W1",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    },
+    {
+      "proposalId": "pilot-016",
+      "headword": "meet",
+      "existingWordId": null,
+      "existingSenseIds": [],
+      "action": "new-headword-candidate",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "충족하다; 기한을 지키다",
+      "ipaUS": "/miːt/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "meet the deadline",
+        "ko": "마감 기한을 지키다"
+      },
+      "example": {
+        "en": "We added a second shift to meet the delivery deadline.",
+        "ko": "배송 기한을 지키기 위해 추가 근무조를 편성했다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "finish by the deadline",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "transitive; meet a requirement = satisfy it; meeting people is separate",
+      "evidence": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.8, Q77(A)",
+          "kind": "official-sample",
+          "note": "기한 준수 선택지",
+          "role": "choice",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        },
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.15, Q161–164 passage, paragraph 2",
+          "kind": "official-sample",
+          "note": "요구 조건 충족 용법",
+          "role": "passage",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        }
+      ],
+      "grade": "T",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": "Two uses grouped for pilot; assess whether to split."
+    },
+    {
+      "proposalId": "pilot-017",
+      "headword": "cover",
+      "existingWordId": null,
+      "existingSenseIds": [],
+      "action": "new-headword-candidate",
+      "assignedSenseId": null,
+      "pos": "verb",
+      "meaningKo": "보장하다; 비용을 부담하다",
+      "ipaUS": "/ˈkʌvər/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "cover the repair cost",
+        "ko": "수리비를 부담하다"
+      },
+      "example": {
+        "en": "The extended warranty covers the cost of replacing the motor.",
+        "ko": "연장 보증은 모터 교체 비용을 보장한다.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "pay for the repair",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "coverage of repairs or costs; exact meaning depends on object",
+      "evidence": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "publisher": "ETS",
+          "locator": "Form ST-05, printed p.7, Q71(D)",
+          "kind": "official-sample",
+          "note": "보증 적용 용법 선택지",
+          "role": "choice",
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "2016 copyright; Form ST-05",
+          "visualCheck": true
+        }
+      ],
+      "grade": "T",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": "ETS supports warranty context, not every cost-bearing usage; refine sense boundary."
+    },
+    {
+      "proposalId": "pilot-018",
+      "headword": "outstanding",
+      "existingWordId": null,
+      "existingSenseIds": [],
+      "action": "new-headword-candidate",
+      "assignedSenseId": null,
+      "pos": "adjective",
+      "meaningKo": "미결제의; 미지불된",
+      "ipaUS": "/aʊtˈstændɪŋ/",
+      "ipaStatus": "editorial transcription; independent IPA review pending",
+      "collocation": {
+        "en": "outstanding balance",
+        "ko": "미결제 잔액"
+      },
+      "example": {
+        "en": "Please settle your outstanding balance before your membership expires.",
+        "ko": "회원 자격이 만료되기 전에 미결제 잔액을 납부해 주세요.",
+        "rights": "original"
+      },
+      "paraphrase": {
+        "en": "unpaid balance",
+        "scope": "context-specific; editorial"
+      },
+      "pattern": "financial noun; distinguish excellent and unresolved senses",
+      "evidence": [
+        {
+          "url": "https://www.ahdictionary.com/word/search.html?q=outstanding",
+          "publisher": "American Heritage Dictionary",
+          "locator": "adj. 3",
+          "kind": "dictionary",
+          "note": "결제·해결되지 않은 상태",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.ahdictionary.com/word/search.html?q=outstanding",
+          "rights": "reference-only; no copied sentences"
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+          "publisher": "CFPB",
+          "locator": "§1026.7(b)(12)(v) interpretation 1",
+          "kind": "workplace",
+          "note": "신용카드 미상환 잔액 문맥",
+          "role": null,
+          "accessStatus": "full-body",
+          "accessed": "2026-12-02",
+          "documentGroup": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+          "rights": "reference-only; no copied sentences"
+        }
+      ],
+      "grade": "W1",
+      "priority": "pending",
+      "qc": "review-needed",
+      "trueToeicFrequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "privateReference": "not-run",
+      "notes": null
+    }
+  ],
+  "sourceStatus": {
+    "ngsl": {
+      "version": "1.2",
+      "url": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv",
+      "page": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "license": "CC BY-SA 4.0 per official page",
+      "fileStatus": "not retrieved; web CSV unsupported; local network DNS failure",
+      "sha256": null
+    },
+    "tsl": {
+      "version": "1.2",
+      "url": "https://www.newgeneralservicelist.com/s/TSL_12_stats.csv",
+      "page": "https://www.newgeneralservicelist.com/toeic-service-list",
+      "license": "CC BY-SA 4.0 per official page",
+      "fileStatus": "not retrieved; web CSV unsupported; local network DNS failure",
+      "sha256": null
+    },
+    "ets": {
+      "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+      "form": "ST-05",
+      "printedPagesChecked": [
+        5,
+        7,
+        8,
+        13,
+        15,
+        17
+      ],
+      "status": "selected pages visually checked; not exhaustive; choices not proof of answer",
+      "copyright": "2016 ETS; no text reproduction"
+    },
+    "privateReference": "encrypted file; decryption dependency unavailable; not-run",
+    "corpus": "not-run"
+  },
+  "limits": [
+    "Single ETS sample, not actual frequency.",
+    "No corpus denominators.",
+    "No independent human QC.",
+    "No new permanent IDs.",
+    "No production modifications."
+  ]
+}
