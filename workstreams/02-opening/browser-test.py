@@ -1,0 +1,70 @@
+from pathlib import Path
+from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
+from threading import Thread
+from functools import partial
+from playwright.sync_api import sync_playwright
+import json,time,os
+root=Path(__file__).resolve().parent
+class Handler(SimpleHTTPRequestHandler):
+ def log_message(self,*a): pass
+server=ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(root)))
+Thread(target=server.serve_forever,daemon=True).start();url=f'http://127.0.0.1:{server.server_port}/mock.html'
+results=[]
+def test(name,fn):
+ try: results.append(dict(name=name,status='PASS',detail=fn()))
+ except Exception as e: results.append(dict(name=name,status='FAIL',detail=str(e)))
+ print(json.dumps(results[-1],ensure_ascii=False),flush=True)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);ctx=b.new_context(viewport={'width':390,'height':844});errors=[]
+ def page(query=''):
+  q=ctx.new_page();q.on('pageerror',lambda e:errors.append(str(e)));q.goto(url+query);q.wait_for_function('!!window.gate');return q
+ def finish(q,reason=None):
+  q.wait_for_function('!!window.openingResult',timeout=6500);r=q.evaluate('openingResult');f=r['events'][-1];assert r['finishCount']==1,r;assert q.locator('#overlay').is_hidden();assert f['elapsed']<=5050,f
+  if reason:assert f['reason']==reason,f
+  return dict(asset=r['chosen'],**f)
+ def ready(q,**opts):assert q.evaluate('(o)=>prep(o)',opts)
+ def play4k():
+  q=page('?first');ready(q,network=True);assert q.evaluate('gate.report().chosen')=='4K';q.click('#launch');f=finish(q,'ended');assert q.locator('#route').inner_text()=='최초 온보딩';q.close();return f
+ test('4K actual full playback',play4k)
+ def playfhd():
+  q=page('?resume');ready(q,network=True,allow4K=False);q.check('#sound');q.click('#launch');f=finish(q,'ended');assert f['asset']=='FHD' and not f['muted'];assert q.locator('#route').inner_text()=='기존 세션 복귀';q.close();return f
+ test('FHD actual full playback sound state',playfhd)
+ def fallback():
+  q=page();q.evaluate('async()=>{await caches.delete(media.CACHE)}');q.route('**/*_4K.mp4*',lambda r:r.fulfill(status=404));ready(q,network=True);assert q.evaluate('gate.report().chosen')=='FHD';q.click('#launch');q.click('#skip');f=finish(q,'skip');q.close();return f
+ test('4K 404 then FHD before playback / skip',fallback)
+ def cold():
+  q=page();q.evaluate('window.prep({network:true});gate.launch()');f=finish(q,'not-ready');q.wait_for_timeout(250);assert q.evaluate('gate.report().finishCount')==1;q.close();return f
+ test('slow or pending preparation no extra wait',cold)
+ def reduced():
+  q=page();q.emulate_media(reduced_motion='reduce');q.evaluate('gate.launch()');f=finish(q,'reduced-motion');q.close();return f
+ test('reduced motion',reduced)
+ def reject(both):
+  q=page();ready(q,network=True,allow4K=False);q.evaluate('both=>{const v=document.querySelector("video"),orig=v.play.bind(v);v.play=()=>both||!v.muted?Promise.reject(new DOMException("blocked","NotAllowedError")):orig()}',both);q.evaluate('gate.launch({sound:true})');f=finish(q,'play-rejected' if both else 'ended');assert f['muted'];q.close();return f
+ test('injected audible denial -> muted playback',lambda:reject(False));test('injected audible and muted denial',lambda:reject(True))
+ def failure():
+  q=page();ready(q,network=True,allow4K=False);q.evaluate('gate.launch();document.querySelector("video").dispatchEvent(new Event("error"));gate.launch()');f=finish(q,'media-error');q.close();return f
+ test('injected media error / duplicate launch',failure)
+ def stalled():
+  q=page();ready(q,network=True,allow4K=False);q.evaluate('document.querySelector("video").play=()=>new Promise(()=>{});gate.launch()');f=finish(q,'deadline');q.close();return f
+ test('injected stalled play deadline',stalled)
+ def background():
+  q=page();ready(q,network=True,allow4K=False);q.evaluate('gate.launch();Object.defineProperty(document,"hidden",{configurable:true,value:true});document.dispatchEvent(new Event("visibilitychange"));gate.launch()');f=finish(q,'background');q.close();return f
+ test('injected background / no replay',background)
+ def offline(kind):
+  q=page();awaited=q.evaluate('''async kind=>{const c=await caches.open(media.CACHE);if(kind==='missing'){for(const a of media.ASSETS)await c.delete(media.assetURL(a));}else if(kind==='corrupt'){const a=media.ASSETS[0];await c.put(media.assetURL(a),new Response(new Uint8Array(a.bytes)));await c.delete(media.assetURL(media.ASSETS[1]));}else{await media.readOptional(media.ASSETS[1],{network:true});await new Promise(r=>setTimeout(r,100));await c.delete(media.assetURL(media.ASSETS[0]));}}''',kind);ctx.set_offline(True)
+  try:
+   result=q.evaluate('prep({network:false})');assert result==(kind=='cached');q.evaluate('gate.launch()');f=finish(q,'ended' if kind=='cached' else 'not-ready');return f
+  finally:ctx.set_offline(False);q.close()
+ test('offline optional cached FHD actual playback',lambda:offline('cached'));test('offline missing',lambda:offline('missing'));test('offline corrupt hash',lambda:offline('corrupt'))
+ def ranges():
+  q=page();r=q.evaluate('''async()=>{const a=media.ASSETS[0],b=await media.readOptional(a,{network:true});const cases=[null,'bytes=0-1','bytes=-2','bytes=10-','bytes=999999999-','bytes=5-2','bytes=0-1,3-4'];return Promise.all(cases.map(async x=>{const r=media.rangeResponse(b,x);return [x,r.status,(await r.arrayBuffer()).byteLength,r.headers.get('Content-Range')]}))}''');assert [v[1] for v in r]==[200,206,206,206,416,416,416];assert r[1][2]==r[2][2]==2;q.close();return r
+ test('range helper actual verified bytes',ranges)
+ def layout():
+  q=page();ready(q,network=True,allow4K=False);q.evaluate('gate.launch()');r=[]
+  for w in [320,375,390,430]:
+   q.set_viewport_size({'width':w,'height':844});x=q.locator('#skip').bounding_box();assert x['x']>=0 and x['x']+x['width']<=w and x['height']>=44;x['viewport']=w;r.append(x)
+  q.click('#skip');finish(q,'skip');q.close();return r
+ test('320–430px skip layout',layout)
+ test('page errors',lambda: (errors if not errors else (_ for _ in ()).throw(AssertionError(errors))))
+ b.close()
+(root/'browser-results.json').write_text(json.dumps({'engine':'system Chromium','results':results},ensure_ascii=False,indent=2));server.shutdown()
