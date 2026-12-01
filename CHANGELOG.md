@@ -60,3 +60,9 @@
 
 후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.
 
+
+## Unreleased — V3.4.0 ADR-003 (release v3.4.0-data-safety-5)
+- Diagnosed: Chromium 설치 fetching 정체, 실제 waiting null/DOM 미생성, async wait predicate 오류. 네트워크 내부 원인 미확정.
+- Fixed: 순차 full-body fetch, 실제 waiting assertion, SHA-256 release asset 검증/온라인 동일 릴리스 복구, canonical root 및 혼합 모듈 차단, 별도 이관/업데이트 동의, 학습 중 적용 차단, 활성화 전 cache/client 재확인.
+- Data: 이전 동일 3.4.x stable patch/schema2 읽기·백업 지원; future/unsupported 버전 거부. 저장 키/ID/학습 스케줄러 불변.
+- Tests: 46617129594 SUCCESS; 46618156421 SUCCESS(기존 Node 13, 신규 37, 기존 browser 2, 신규 8, HTTPS PWA 4). 실제 hidden→visible/물리 비행기 모드 및 iPhone NOT RUN. CI package HOLD 생성. main/운영 배포 변경 없음.

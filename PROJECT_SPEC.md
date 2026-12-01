@@ -33,3 +33,6 @@ main은 안정 버전 우선. 기능 브랜치 → 변경 범위 검사 → TEST
 
 ## ADR-002 개발 후보 (main의 현행 구현 설명과 분리)
 feature/data-safety에서 V3.4.0 구현: 별도 data-safety.js 검증/저장 모듈과 기존 UI index.html, 영구 ID, v2 schema, backup/restore/recovery, Web Locks 및 revision, 원본 SHA-256, 논리 세션 저장. SW release-specific 완전 자산 cache 및 동의 기반 전환 후보. 실제 iPhone 및 PWA HTTPS gate 미충족; CI 이력은 TEST_CHECKLIST 참조. 기존 V3.3.9 main 및 Pages 변경 금지. 상세 계약 DATA_SAFETY_SPEC.
+
+## ADR-003 PWA 후보 추가 안정화
+순차 verified full-body fetch, 정확한 SHA-256 pin 4자산 및 canonical root, cache repair same release only, 다른 release 모듈 차단, 명시 consent 및 활성화 전 검증. 앱 patch/schema 호환 분리. CI 46618156421 SUCCESS, iPhone/Cloudflare deployment 미수행. 운영 V3.3.9 유지.

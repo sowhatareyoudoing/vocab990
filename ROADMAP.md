@@ -43,3 +43,6 @@ DATA-01/02: 개발 구현, 44a59236 및 9e88faf 기준 일반 자동화 PASS; �
 
 후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.
 
+
+## ADR-003 자동화 게이트 결과
+Chromium 설치 정체 진단 및 순차 본문 읽기 수정 CI 46617129594 SUCCESS. 정확한 릴리스 복구 및 patch 호환 추가 16d3f80 / CI 46618156421 전체 SUCCESS(신규 Node 37, 일반 browser 8, HTTPS PWA 4). 실제 hidden→visible, 물리 offline 및 iPhone NOT RUN. 시험 ZIP 생성(HOLD), 별도 Cloudflare origin 및 실기기 검증은 00 승인 후. P0 최종 완료/PR merge/정식 배포 금지. 세부 PROJECT_STATUS ADR-003 및 IPHONE_QA_PLAN.

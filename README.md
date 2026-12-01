@@ -37,3 +37,6 @@ Node 22.16.0: `npm test` (VM baseline + KNOWN 재현), `npm run check:syntax` (�
 
 ## ADR-002 V3.4.0 개발 후보 QA
 Node 22.16.0, git history c78e5ab 필요. `npm ci`, `npm run check:syntax`, `npm run test:baseline`(기존 13, 5개 역사적 결함 재현), `npm test`(신규 안전성+catalog), `npx playwright install chromium webkit`, `npm run test:baseline:browser`, `npm run test:browser`, `npm run test:pwa`(별도 self-signed HTTPS loopback, openssl 필요). 최신 결과 TEST_CHECKLIST. 실제 iPhone/서비스 별도 origin은 별도 승인. 릴리스 후보 수정 후 배포 시 index.html/data-safety.js/sw.js의 release marker 동시 증가. main은 V3.3.9 유지. Draft PR #1 merge 금지.
+
+## ADR-003 QA package / release integrity
+CI 46618156421 전체 SUCCESS(실제 iPhone 미검증). `npm test` includes appVersion compatibility and pinned asset SHA-256 verification. `npm run test:pwa` isolated HTTPS includes actual waiting, migration/update consent, mixed module, old writer, cache repair and failed release. CI creates HOLD artifact with baseline/candidate ZIP + SHA256-MANIFEST.json; no deploy. See IPHONE_QA_PLAN.md. Recompute exact 4 asset hashes and bump release marker in index/module/SW together for future runtime change; never disable hash or bypass validation. 00 approval required before upload. P0 pending actual device.

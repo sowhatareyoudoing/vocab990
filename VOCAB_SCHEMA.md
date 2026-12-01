@@ -43,3 +43,6 @@ key: vocab990-v3, JSON 객체. 기본 goal=10,target=990,exam='',r={},days={},se
 
 ## ADR-002 구현 후보 계약
 feature/data-safety의 data-safety.js가 기계 검증 규칙의 기준. schemaVersion=2, datasetVersion=legacy24-v1, vocab990-state-v2 authoritative, vocab990-state-v2-prev snapshot, 기존 vocab990-v3 원본 불변. 실제 데이터 rows 마지막에 고정 ID, Map 참조. 백업 format VOCAB990_BACKUP, 외부 revision 및 무검증 integrity 거부. 사용자가 입력한 legacy 원본은 UTF-8 SHA-256 및 raw 동일성 검증. 상세 DATA_SAFETY_SPEC §8–9. main 실행 계약은 V3.3.9 유지.
+
+## ADR-003 앱 버전과 스키마 호환
+Schema 2 / legacy24-v1은 유지. appVersion은 stable 3.4.x 중 현재 writer patch 이하만 허용하며 schema/dataset 및 전체 data validation 필수. open에서 raw 수정하지 않음, 다음 명시 write만 current writer stamp. 미래/다른 minor/prerelease/malformed 거부. 가상 3.4.1 reader의 3.4.0 state/backup 및 commit, 구 writer future 거부 시험 PASS(46618156421). 데이터 키/ID 변경 없음.
