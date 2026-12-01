@@ -65,3 +65,9 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 - 차기 안정 목표 V3.4.0(확정 배포 아님): P0 데이터/QA 안정화. Blender 포함 필수 아님. main V3.3.9 유지. IndexedDB 전환과 ARCH-01 대규모 분리는 성능 검토 및 P0 이후. FSRS 및 실제 4,000개 확장은 P0 통과 이후.
 - 배포 게이트: 데이터/ID/설정/세션/복습 기록 보존, 잘못된 백업 거부, 저장 실패 안전, 이전 버전 업데이트·오프라인, 자동 및 실제 iPhone Safari/홈 화면 PWA 검증. 미수행 항목은 통과 아님. 실제 기기 검증 방법은 별도 시험 배포 후 결정.
 다음 보고: DATA_SAFETY_SPEC.md, 구버전 ID 매핑 조사 근거, 테스트 구조 및 기준/실패 재현 결과, 작업 SHA/변경 목록, 미해결 의사결정, 구현 승인 요청. 이 승인 기록 자체는 앱 실행 코드 변경이나 테스트 실행이 아니다.
+
+## 06번 ADR-001 후속 — 상세 설계 및 QA 기반 (2026-12-01)
+기준 main 5b46944812e70c44e47ddd668f1c4fb5f1616eb5, 실행 기준 c78e5ab. feature/data-safety 전용. DATA_SAFETY_SPEC.md(최신 명세 커밋 6db15cb63ab76b9ccd358cdda792a053ba4ddc06), tests/baseline.test.cjs(0322d037), package.json, tests/browser.test.cjs, tests/check-syntax.cjs, .github/workflows/qa.yml, .gitignore 추가. README/VOCAB_SCHEMA/TEST_CHECKLIST/ROADMAP/CHANGELOG/본 문서 갱신. 앱 실행 파일·데이터 키·버전·오프닝 무변경, main 병합 없음. 실제 사용자 기록 사용 없음.
+ID 조사: 최초 preview 8b6726a~c78e5ab 17개 커밋의 24개 표제어 순서/배열 ID/저장 키 동일. 최초 a521fd8의 index.html 404; 미확인 외부 백업 자동 이관 금지. 일부 버전 설정 기본값 차이 확인, 명세에 반영.
+검증: Node 22.16.0, 고정 시간/TZ=Asia/Seoul, 실제 코드 두 발췌 checksum 일치 후 VM 테스트; 정상 PASS 8/8, 기존 KNOWN 결함 재현 5/5(안전성 FAIL 5), 예상 외 실패 0. GitHub 테스트 blob b52fcb86566f2266edbaf383c6a3f6c74eee7570과 로컬 일치. 전체 JS/SW/manifest 및 Playwright/CI/실제 iPhone/PWA update NOT RUN. DNS 제한으로 npm 의존 설치/lockfile 생성 미수행; workflow push 실행 결과 미확인. NODE/Playwright 직접 버전 고정 및 CI read-only 권한; npm ci 전환/CI 결과 확인 필수.
+다음 승인 요청: DATA_SAFETY_SPEC 상세 신규 키/스키마/legacy 기본값 및 출처 불명 백업 정책, Web Locks 미지원 읽기 전용 제안, revision·snapshot·구버전 쓰기 탐지·롤백 및 해시 규격. 승인 후 DATA-01/02 동시 구현, 5개 결함 재현을 안전성 assertion으로 전환, 전이/실패/다중 실행 검증, QA-02, iPhone 실제 시험. V3.4.0은 목표로 유지. DATA/QA P0 미완료, 릴리스 금지. 변경 최종 SHA는 브랜치 이력에서 확인(문서 자신의 커밋 SHA 자기 참조 불가).
