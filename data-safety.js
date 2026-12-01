@@ -1,7 +1,7 @@
 /* ADR-002: independent validation and storage contract. No DOM or implicit writes. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VocabSafety=api})(globalThis,function(){
 'use strict';
-const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.0',RELEASE='v3.4.0-data-safety-1',MAX=10*1024*1024;
+const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.0',RELEASE='v3.4.0-data-safety-2',MAX=10*1024*1024;
 const WORDS=Object.freeze('confirm attend purchase available receipt deliver eligible complimentary mandatory inventory reimburse renovate allocate waive expedite adhere prospective discrepancy contingent stipulate commensurate rectify mitigate prerequisite'.split(' '));
 const IDS=Object.freeze(WORDS.map((_,i)=>'v'+String(i+1).padStart(6,'0'))),known=new Set(IDS);
 function buildCatalog(rows){
@@ -92,7 +92,7 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
  }
  async function open(repairs={}){
   blocked=true;loaded=false;current=null;
-  const x=read();raw=x.raw;legacy=x.legacy;
+  const x=read();if(own(repairs,'expectedRaw'))check(x.raw===repairs.expectedRaw&&x.legacy===repairs.expectedLegacy&&x.prev===repairs.expectedPrev,'확인 이후 저장소 변경');raw=x.raw;legacy=x.legacy;
   if(raw!==null){current=state(raw);check(current.migration.sourceDigest===await hash(legacy),'legacy 원본 변경');verify(raw,legacy);loaded=true;if(!locks||typeof locks.request!=='function')return clone(current);blocked=false;return clone(current)}
   check(x.prev===null,'신규 상태가 없지만 직전 스냅샷이 존재합니다. 명시적 복구 필요');
   check(locks&&typeof locks.request==='function','Web Locks 미지원: 읽기 전용');
@@ -105,6 +105,7 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
  }
  function recoverableRaw(raw){
   if(raw===null)return null;
+  check(typeof raw==='string'&&raw.length<=MAX&&bytes(raw)<=MAX,'복구 원본 입력 크기 초과');
   let parsed;try{parsed=parse(raw)}catch(e){ // only syntactically broken JSON is eligible; a parse-policy failure may conceal an unsupported version
    try{JSON.parse(raw)}catch(_){return null}
    throw e

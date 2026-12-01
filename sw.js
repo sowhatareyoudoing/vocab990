@@ -1,5 +1,5 @@
 /* QA-02: immutable app shell. Bump RELEASE in all three files for any deployed asset change. */
-const RELEASE='v3.4.0-data-safety-1',CACHE='vocab990-release-'+RELEASE;
+const RELEASE='v3.4.0-data-safety-2',CACHE='vocab990-release-'+RELEASE;
 const SCOPE=new URL(self.registration.scope),url=p=>new URL(p,SCOPE).href;
 const ASSETS=[url('index.html'),url('data-safety.js?release='+RELEASE),url('manifest.webmanifest'),url('icon.svg')];
 const scopedClient=c=>{const u=new URL(c.url);return u.origin===SCOPE.origin&&u.pathname.startsWith(SCOPE.pathname)};

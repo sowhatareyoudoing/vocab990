@@ -23,14 +23,14 @@ async function fixture(engine,name,fn){
   await context.addInitScript(({k,raw})=>{if(localStorage.getItem(k)===null)localStorage.setItem(k,raw)},{k:A.LEGACY,raw:legacy});
   await fn({context,url:'https://127.0.0.1:'+server.address().port,mode:m=>mode=m,badHits:()=>badHits});
   await context.close();
- }finally{if(browser)await browser.close();if(server)await new Promise(resolve=>server.close(resolve));fs.rmSync(dir,{recursive:true,force:true})}
+ }finally{if(browser)await browser.close();if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}fs.rmSync(dir,{recursive:true,force:true})}
 }
 const ready=p=>p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!busy&&!store.blocked());
 const raw=(p,key)=>p.evaluate(k=>localStorage.getItem(k),key);
 const keys=p=>p.evaluate(()=>caches.keys());
 for(const [name,engine] of Object.entries({chromium,webkit})){
  test(name+' isolated HTTPS: V3.3.9 to V3.4.0, consent, offline and failed update',{timeout:150000},()=>fixture(engine,name,async f=>{
-  const {context,url}=f,p=await context.newPage();p.on('dialog',d=>d.accept());
+  const {context,url}=f,p=await context.newPage();p.setDefaultTimeout(20000);p.setDefaultNavigationTimeout(20000);p.on('dialog',d=>d.accept());
   await p.goto(url);await p.getByText('V3.3.9',{exact:true}).first().waitFor();
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
   assert.equal(await raw(p,A.LEGACY),legacy);

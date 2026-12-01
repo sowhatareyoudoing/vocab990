@@ -47,3 +47,5 @@ test('future authoritative envelope cannot be replaced by snapshot',async()=>{co
 test('explicit backup recovery from malformed v2, no snapshot',async()=>{const f=fixture(null,{[A.KEY]:'{broken'}),s=f.store();await reject(()=>s.open());const x=s.read(),d=A.defaults();d.r[a]={star:true};const v=await s.recoverBackup(d,x.raw,x.legacy,x.prev);eq(v.data.r[a].star,true);eq(v.revision,0)});
 test('synthetic larger catalog validation retains existing ID and retired reference',()=>{const catalog=new Set([...A.IDS].reverse().concat('v000025'));const d=A.defaults();d.r[a]={star:true};d.r.v000025={star:true};eq(A.validate(d,catalog).r[a].star,true);throws(()=>A.validate(d),/ID/)}); 
 test('native SHA-256 UTF-8 known vector',async()=>{eq(await digest('abc'),'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad')});
+
+test('confirmed migration refuses changed raw after user decision',async()=>{const f=fixture(legacy()),s=f.store(),x=s.read();f.map.set(A.LEGACY,legacy({goal:7}));await reject(()=>s.open({expectedRaw:x.raw,expectedLegacy:x.legacy,expectedPrev:x.prev}),/확인 이후/);eq(f.writes,[]);eq(f.map.has(A.KEY),false)});
