@@ -103,6 +103,38 @@ main V3.3.9 유지, 실행 구현은 feature/data-safety만. main 직접 실행 
 - 실제 iPhone Safari 및 홈 화면 PWA를 각각 시험할 계획 승인. 실제 서비스 대신 시험 origin, 합성 기록, 백업 다운로드/복원·세션/ID·설정/복습 일정·Web Locks·복수 탭·비행기 모드·재연결·실패 업데이트·quota·UI/오프닝을 검증. Safari와 PWA 저장 공유 여부는 가정하지 말고 각각 기준 버전에서 기록 생성 및 업데이트. 실기기 용량 스트레스는 시험 origin에서만. 주 사용 기기에서 쓰기 불가/기록 손상/필수 오프라인 실패는 출시 차단.
 - 다음 보고: Chromium 근본 원인 또는 재현/미확정 증거, 수정 diff와 최종 CI 링크/로그, 두 엔진 PWA 전체 결과, 추가 호환/복구 검증, 시험 배포 패키지 및 주소 계획. 실제 서비스 배포 및 P0 최종 승인은 별도. 문서만 main 갱신.
 
+## ADR-004 — 전체 자동화 검증 통과 및 독립 iPhone 시험 승인 (2026-12-01)
+검토 기준 main c3d8af78edc381c9e6b880bc8fbfe83c9658613e, feature/data-safety 95634d8e58e20a1a84c85544ec3154fc5949930d (52 ahead, 0 behind, 25 files), 실행 구현 기준 16d3f808148d1397a81e193229fed980250a5e99, release v3.4.0-data-safety-5. Draft PR #1 open/draft/unmerged. UX-02 c2029c85 무변경.
+- 총괄 직접 확인: [CI 46618835960](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46618835960) 정확한 head completed/success. 두 job 및 원본 로그 조회: V3.3.9 Node 13/13(역사적 결함 재현 5 포함), 신규 Node 37/37, 기준 browser 2/2, 신규 browser 8/8, HTTPS PWA 4/4, 합계 64/64, fail/cancel/skip 0. 문법, npm ci, Playwright, 시험 ZIP build/upload 성공. 실패 전용 trace upload 조건부 skip은 시험 skip 아님. 두 headless 엔진의 foreground 로그 background=visible이므로 실제 hidden→visible 미검증. 실제 iPhone/호스팅/물리 오프라인/quota NOT RUN.
+- ADR-003의 Chromium 설치 정체 대응 및 추가 안전성 검증 인정. 보고/소스 근거: 순차 본문 완독 다운로드 및 실제 비동기 waiting 조건, SHA-256 기반 정확한 릴리스 자산/캐시 복구, 혼합 코드 차단, 구형 실제 writer 검출, 동일 스키마 이전 patch 호환. Chromium 내부 네트워크의 근본 원인은 미확정. 총괄은 소스 일부와 CI 원본 로그 확인, 전체 테스트 독립 재실행 아님. P0 자동화 게이트 통과, 최종 완료 및 main/정식 배포 미승인.
+- [IPHONE_QA_PLAN.md 기준본](https://github.com/sowhatareyoudoing/vocab990/blob/95634d8e58e20a1a84c85544ec3154fc5949930d/IPHONE_QA_PLAN.md), [artifact 15471736951](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46618835960/artifacts/15471736951) 존재/미만료 확인. 2026-12-08 18:40 KST경 만료. 해당 run의 SHA256-MANIFEST.json 및 두 내부 ZIP만 사용. CI 로그상 baseline ZIP SHA256 d4c81d11f50b4725e40429240f5602f9a8ac3ef726d80d2e0c57b1c17a4877c8, candidate 6e08bb5b6754a860c03d1f4343fef4902d1ac21170f34c90dd3bad9268c62d39. 총괄이 ZIP을 직접 내려받아 해시 재계산한 것은 아님.
+### 시험 승인
+- ADR-003 HOLD를 위 정확한 패키지의 독립 시험용 수동 업로드에 한해 해제. 사용자가 Cloudflare 계정/비용/권한에 동의한 후 직접 고정 QA 전용 Pages Direct Upload 프로젝트 생성 및 업로드 가능. 계정 생성/연결, 비용 발생을 대신 승인하지 않음. 같은 고정 pages.dev hostname으로 baseline 먼저, Safari/PWA 각각 가상 기록 및 백업 확보 후 candidate 업로드. 다른 preview URL, 운영 origin, 실제 데이터 금지. 운영 GitHub Pages 설정 변경 금지. 파일 바이트/HTTPS 응답/주소 및 SHA 기록, 실제 호스팅의 자산 변형/리디렉션 등 실패시 원인 진단. 시험 주소는 아직 없음. 패키지 만료 시 정확한 SHA에서 재생성 및 무결성 검증.
+- 06번은 사용자에게 Windows 다운로드/해시 대조/시험 프로젝트 업로드 절차를 단계별 안내하고 IPHONE_QA_PLAN을 실제 기기 기록표로 운용. 시험용 baseline 확인 이전에 candidate 업로드 금지. 실제 iPhone Safari 및 홈 화면 PWA 각각 baseline→candidate; 저장 공유 가정 금지. 데이터/ID/일정/북마크/설정/세션, 마이그레이션·SW 동의, Web Locks, 복수 탭, 물리 비행기 모드/재접속, 백업/복원, 실제 hidden→visible, 실패 업데이트/캐시 복구, quota, 기존 시각/학습 기능 검증. 수행 불가 항목 NOT RUN. 기기에서 cache/quota 등의 직접 조작이 불가하면 대체 검증 방안을 00번에 보고하고 임의 PASS 처리 금지. 필수 시험 실패/미검증 또는 쓰기 불가 시 정식 배포 차단.
+- 06은 시험 발견 결함에 한해 수정 제안/검증, 새 runtime SHA/release/자산 digest/전체 CI 및 시험 패키지 재승인 필수. 현 후보를 임의 변경하지 않는다. main 실행 코드/PR 병합/정식 배포/02번 시각 변경/FSRS/대량 단어/IndexedDB/ARCH-01 대규모 작업 금지. 다음 보고: 시험 URL, SHA와 hash, 모델/iOS, 각 환경별 PASS/FAIL/NOT RUN, 합성 기록 비교 및 남은 위험. P0 최종 완료와 배포는 별도 승인.
+
+## ADR-005 — 실기기 결과 인정, 최종 통합 및 출시 게이트 조정 (2026-12-01)
+검토 기준 main 6b4c2db2b85ea93d20f92b93e73a5fe9823732da, feature/data-safety 95634d8e58e20a1a84c85544ec3154fc5949930d (52 ahead/3 behind, 25 files), release v3.4.0-data-safety-5. CI 46618835960 exact-head completed/success 재확인. Draft PR #1 open/draft/unmerged, REST mergeable=false, mergeable_state=dirty; main 추가 3개 커밋은 PROJECT_STATUS/ROADMAP/CHANGELOG 문서 변경뿐임을 비교 확인. PR 통합 충돌 해결 필요. 총괄은 이번에 실제 iPhone 시험을 독립 재수행하거나 서버 응답 해시를 직접 재계산하지 않았음.
+### A. 시험 결과 인정 및 범위 조정
+- 06번 ADR-004 실기기 보고를 근거로 QA origin https://vocab990-qa.pages.dev/ 에서 기준 4/4, 후보 5/5 응답 해시 일치, Safari/PWA 마이그레이션·기록/ID/북마크/복습 일정/설정/세션·실제 비행기 모드/저장/재실행/재연결 PASS 인정. Safari 기존 기록 19/19, PWA 6/6, PWA 세션 IDs 24/24, PWA 백업 8→5→8 및 손상 JSON/미래 스키마 거부. 시험 범위 내 손실/오연결 0. 기기 모델/iOS 미기록, SW 내부 상태 미계측, 실제 청구 미확인. Safari/PWA 저장 영역 독립은 해당 기기의 관찰로만 기록. 정식 앱에서 신규 백업 선택 후 구버전 거부 사례는 보고 근거이며 운영 데이터 전체 보존 증명 아님.
+- DATA-01/02 및 QA-01은 기능/자동화/핵심 실기기 범위 합격 인정. QA-02 핵심 실기기 합격 인정하되 최종 통합 및 배포 경로 검증 대기. P0 전체 완료 및 main 병합은 아래 게이트 확인 후 별도 승인. ADR-004의 모든 수동 시험 반복 요구를 위험 기반으로 조정한다.
+- 기존 자동화 시험으로 실제 quota 고갈(오류 주입임), cache 삭제/손상, 잘못된 서버 자산/실패 업데이트, 구버전 writer, 스냅샷 복구, unknown ID, Web Locks 미지원, 학습 중 업데이트 지연, Safari 비정상 백업 등 중복/파괴적 수동 검증을 대체하는 출시 판단을 승인한다. 실제 기기 NOT RUN 표기는 그대로 유지, 자동화로 실기기 PASS라고 표시 금지. 실제 iPhone 정상 쓰기 경로는 코드상 lock이 필수인 점과 성공 기록을 간접 근거로 인정, 직접 API 계측/모든 경쟁 조건 보장 아님. 접근성/발음/정량 성능은 후속 UX/ARCH 검증 과제로 기록, 현재 기준의 핵심 기능 장애 발견 시 출시 차단.
+### B. 최종 최소 실기기 확인
+- QA origin에서만, 모델/iOS 한 번 기록. Safari에서 같은 QA 주소 두 탭으로 복수 실행 후 한 탭에서 북마크 변경, 다른 탭은 복귀/재시도 시 최신 기록 반영 또는 안전 차단을 확인; 덮어쓰기/손실 없어야 함. 홈 화면 PWA는 학습 저장 후 다른 앱 이동 또는 화면 잠금→복귀→기록 및 세션 확인. 필요하면 안전한 재조회. 두 환경의 모든 기존 시험 반복, quota 채우기, 캐시 삭제, 개발자 도구 설치는 요구하지 않음. 미수행 시 사유와 대안 제출, 임의 PASS 금지.
+- 정식 서비스는 배포 전 V3.3.9 Safari/홈 화면 앱 중 실제 사용하며 기록이 있는 각 환경에서 외부 JSON 백업을 기기/파일에 저장하고 파일 열림/기록 존재 확인. 사용자 실데이터를 공개 GitHub/QA/채팅에 업로드하지 않는다. 정식 앱 복원 시험/저장소 삭제 금지. 구버전 앱 및 탭 닫기 안내. 기존 신규 백업 선택 사건의 실제 운영 데이터 무변경은 확인되지 않았으므로 현재 기록만 확인하고 임의 초기화 금지.
+### C. 통합 및 배포 조건
+- feature/data-safety에서 main 최신 ADR-004/005 및 이전 기록을 보존하며 관리 문서 충돌 해결 승인. 강제 push/운영 파일 수정/병합 금지. 검증된 후보의 5개 실행 파일 index.html, data-safety.js, sw.js, manifest.webmanifest, icon.svg 바이트/Git blob SHA 동일성 유지. UI 변경 포함 runtime freeze. 원래 시험한 후보와 통합 후보의 runtime 동일성을 증명.
+- 추가 자동화: 현재 HTTPS fixture는 root('/')에 한정됨. 운영 /vocab990/와 동일한 하위 경로/상대 manifest start_url·scope·SW registration scope·자산 URL 및 canonical URL 처리, V3.3.9→V3.4.0, 데이터 보존/오프라인을 Chromium·WebKit 양쪽에서 시험. 동일 origin 내 다른 path/캐시/저장소에 관한 한계를 확인, 시험은 격리 origin/합성 데이터. 운영 환경 자체를 사용하지 않음. 실행 파일 변경 필요 시 중단하고 새 release marker, 4자산 digest, SHA, 전체 CI 및 필요한 실기기 회귀 범위 재승인 요청.
+- 최신 main 동기화 후 PR mergeable 확인, 통합 head와 가능한 PR merge 결과의 CI 전체 success, 시험 목록/실패 0, 동일 runtime 확인, 기기 최소 시험/백업 준비 보고. CI 기록과 배포 후보 파일 목록 확보. 실제 운영 병합/배포는 00 별도 명시 승인 후에만. 병합 직후 실제 서버 응답 5파일 SHA-256 및 운영 URL/리디렉션 확인, 사용자 백업 보유 상태에서 신규 버전 정상 전환/기록 보존·오프라인 핵심 smoke 확인 계획을 제출. 오류 시 배포 중단/호환 수정 우선, 자동 V3.3.9 코드 revert 및 데이터 삭제 금지. GitHub Pages 배포 특성상 main 병합이 운영 배포를 유발할 수 있음. 지금 merge 금지.
+### D. 후속 작업
+- BUG-UI-001 시험일 입력창 카드 경계 초과(기준에서도 관찰), BUG-UI-002 복원 확인 문자열 literal \\n(기능 통과, 가독성 문제)는 현재 보고 범위에서 비차단으로 평가, V3.4.1 최소 UI 패치 후보에 등록. 사용자 요청 없이 학습 알고리즘/저장 구조 변경 금지. 확인 내용이 읽기 어렵거나 조작이 불가능한 추가 증거가 있으면 재분류. runtime freeze 유지, 별도 브랜치에서 재현/검증 및 승인 후 수정.
+- UX-01 하위 UX-01-MOTION 전역 모션 개선 등록(P2, 01번 담당, 오프닝 제외). 탭/화면/카드/정답·평가/북마크·버튼/진행률/분석 화면 전환. reduced motion, 빠른 입력/중복 답변·저장, 접근성, 성능, 애니메이션 실패 시 내용 표시 기준. 01번은 설계/목업부터 시작 가능, 앱 실행 코드 반영은 P0 및 안정 버전 이후 별도 승인. 02번 UX-02 독립 유지. 후속 우선순위: V3.4.0 통합→UI 패치 및 ARCH-01/LEARN-01 데이터 계약→FSRS 및 검수 어휘 확대, UX 별도 병행; 실제 개발 승인 단계별. IndexedDB 등 미승인 유지.
+- 다음 06 보고: 최신 동기화 SHA/동일 runtime 5개 확인, PR mergeable 및 전체 CI, subpath 양 엔진 시험, 최소 실기기 결과/모델·iOS, 운영 백업 준비 여부(개인 파일 제출 불필요), 배포/실패 대응 계획. 총괄은 사용자 수동 작업을 최소화하는 방향으로 위험 수용 기준을 조정했으며 P0 최종 완료 및 정식 배포는 미확정. 이번 main 변경은 관리 문서만.
+
+---
+
+## 06번 개발 브랜치의 이전 시험 이력 (역사적 기록)
+아래 기록은 당시의 상태이며 최신 승인 및 검증 상태는 위 ADR-004/005 및 후속 시험 보고를 우선한다.
 
 ## 06번 ADR-001 후속 — 상세 설계 및 QA 기반 (2026-12-01)
 기준 main 5b46944812e70c44e47ddd668f1c4fb5f1616eb5, 실행 기준 c78e5ab. feature/data-safety 전용. DATA_SAFETY_SPEC.md(최신 명세 커밋 6db15cb63ab76b9ccd358cdda792a053ba4ddc06), tests/baseline.test.cjs(0322d037), package.json, tests/browser.test.cjs, tests/check-syntax.cjs, .github/workflows/qa.yml, .gitignore 추가. README/VOCAB_SCHEMA/TEST_CHECKLIST/ROADMAP/CHANGELOG/본 문서 갱신. 앱 실행 파일·데이터 키·버전·오프닝 무변경, main 병합 없음. 실제 사용자 기록 사용 없음.

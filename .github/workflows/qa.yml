@@ -22,6 +22,14 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22.16.0'
+      - name: ADR-005 freeze - compare all five runtime files to approved candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in index.html data-safety.js sw.js manifest.webmanifest icon.svg; do
+            git show 95634d8e58e20a1a84c85544ec3154fc5949930d:"$file" | cmp - "$file"
+            echo "Frozen runtime verified: $file $(git hash-object "$file")"
+          done
       - run: npm run check:syntax
       - run: npm run test:baseline
       - run: npm test

@@ -14,6 +14,10 @@
 
 - ADR-003: 후보 127973a 구현 결과 검토, CI 46613890624의 Chromium PWA FAIL/WebKit PASS 확인, 원인 진단·수정 및 조건부 격리 HTTPS 실기기 시험 계획 승인. 정식 배포/병합 미승인, main 실행 코드 변경 없음.
 
+- ADR-004: 정확한 후보 95634d8 CI 46618835960 64/64 PASS 직접 로그 확인, 독립 HTTPS 시험용 패키지 및 사용자 수동 시험 승인. 실제 iPhone 및 P0 최종 완료 미검증, main 병합/정식 배포 미승인. 이번 main 변경은 문서 전용.
+
+- ADR-005: 06번 실제 iPhone 핵심 시험 결과 인정, 잔여 파괴적/중복 수동 시험의 자동화 대체 승인(실기기 NOT RUN 유지), 최종 통합·운영 경로 검증 및 최소 실기기 확인 지정. UI 두 결함 V3.4.1 후보, UX-01-MOTION 등록. main 실행 파일 무변경, 정식 배포/PR 병합 미승인.
+
 ## V3.3.9 — c78e5ab
 - 절제된 light-traced 로고, 액체 효과 제거, 두꺼운 완료 체크 복원.
 ## V3.3.8 — 8dd2b2d
@@ -43,6 +47,10 @@
 
 향후 형식: 버전/날짜, Added/Changed/Fixed/Data migration/Tests/Known issues, 커밋 또는 PR. 문서만 변경 시 런타임 버전 유지.
 
+---
+
+## 06번 개발 브랜치의 이전 시험 이력 (역사적 기록)
+아래 기록은 당시의 상태이며 최신 승인 및 검증 상태는 위 ADR-004/005 및 후속 시험 보고를 우선한다.
 
 ## Unreleased — feature/data-safety (V3.4.0 목표, 2026-12-01)
 - Added: DATA_SAFETY_SPEC.md, Node VM 기준/결함 재현 테스트, Playwright Chromium/WebKit smoke, syntax 검사, GitHub Actions QA, 개발용 package 및 ignore 설정.
