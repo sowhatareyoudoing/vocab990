@@ -1,0 +1,713 @@
+{
+  "format": "VOCAB990_CANDIDATE_MANIFEST",
+  "kind": "real-candidate",
+  "catalogVersion": "candidate100-v0.2.0",
+  "count": 100,
+  "legacySourceBlob": "e72f7be1d3acfdf1163c021bc44a5e16b69880bc",
+  "ledger": {
+    "v000001": {
+      "headword": "confirm",
+      "legacyId": 0,
+      "senses": [
+        "v000001:s01"
+      ]
+    },
+    "v000002": {
+      "headword": "attend",
+      "legacyId": 1,
+      "senses": [
+        "v000002:s01"
+      ]
+    },
+    "v000003": {
+      "headword": "purchase",
+      "legacyId": 2,
+      "senses": [
+        "v000003:s01",
+        "v000003:s02"
+      ]
+    },
+    "v000004": {
+      "headword": "available",
+      "legacyId": 3,
+      "senses": [
+        "v000004:s01"
+      ]
+    },
+    "v000005": {
+      "headword": "receipt",
+      "legacyId": 4,
+      "senses": [
+        "v000005:s01"
+      ]
+    },
+    "v000006": {
+      "headword": "deliver",
+      "legacyId": 5,
+      "senses": [
+        "v000006:s01"
+      ]
+    },
+    "v000007": {
+      "headword": "eligible",
+      "legacyId": 6,
+      "senses": [
+        "v000007:s01"
+      ]
+    },
+    "v000008": {
+      "headword": "complimentary",
+      "legacyId": 7,
+      "senses": [
+        "v000008:s01"
+      ]
+    },
+    "v000009": {
+      "headword": "mandatory",
+      "legacyId": 8,
+      "senses": [
+        "v000009:s01"
+      ]
+    },
+    "v000010": {
+      "headword": "inventory",
+      "legacyId": 9,
+      "senses": [
+        "v000010:s01",
+        "v000010:s02"
+      ]
+    },
+    "v000011": {
+      "headword": "reimburse",
+      "legacyId": 10,
+      "senses": [
+        "v000011:s01"
+      ]
+    },
+    "v000012": {
+      "headword": "renovate",
+      "legacyId": 11,
+      "senses": [
+        "v000012:s01"
+      ]
+    },
+    "v000013": {
+      "headword": "allocate",
+      "legacyId": 12,
+      "senses": [
+        "v000013:s01"
+      ]
+    },
+    "v000014": {
+      "headword": "waive",
+      "legacyId": 13,
+      "senses": [
+        "v000014:s01",
+        "v000014:s02"
+      ]
+    },
+    "v000015": {
+      "headword": "expedite",
+      "legacyId": 14,
+      "senses": [
+        "v000015:s01"
+      ]
+    },
+    "v000016": {
+      "headword": "adhere",
+      "legacyId": 15,
+      "senses": [
+        "v000016:s01",
+        "v000016:s02"
+      ]
+    },
+    "v000017": {
+      "headword": "prospective",
+      "legacyId": 16,
+      "senses": [
+        "v000017:s01"
+      ]
+    },
+    "v000018": {
+      "headword": "discrepancy",
+      "legacyId": 17,
+      "senses": [
+        "v000018:s01"
+      ]
+    },
+    "v000019": {
+      "headword": "contingent",
+      "legacyId": 18,
+      "senses": [
+        "v000019:s01"
+      ]
+    },
+    "v000020": {
+      "headword": "stipulate",
+      "legacyId": 19,
+      "senses": [
+        "v000020:s01"
+      ]
+    },
+    "v000021": {
+      "headword": "commensurate",
+      "legacyId": 20,
+      "senses": [
+        "v000021:s01"
+      ]
+    },
+    "v000022": {
+      "headword": "rectify",
+      "legacyId": 21,
+      "senses": [
+        "v000022:s01"
+      ]
+    },
+    "v000023": {
+      "headword": "mitigate",
+      "legacyId": 22,
+      "senses": [
+        "v000023:s01"
+      ]
+    },
+    "v000024": {
+      "headword": "prerequisite",
+      "legacyId": 23,
+      "senses": [
+        "v000024:s01"
+      ]
+    },
+    "v000025": {
+      "headword": "schedule",
+      "legacyId": null,
+      "senses": [
+        "v000025:s01"
+      ]
+    },
+    "v000026": {
+      "headword": "appointment",
+      "legacyId": null,
+      "senses": [
+        "v000026:s01"
+      ]
+    },
+    "v000027": {
+      "headword": "reservation",
+      "legacyId": null,
+      "senses": [
+        "v000027:s01"
+      ]
+    },
+    "v000028": {
+      "headword": "customer",
+      "legacyId": null,
+      "senses": [
+        "v000028:s01"
+      ]
+    },
+    "v000029": {
+      "headword": "employee",
+      "legacyId": null,
+      "senses": [
+        "v000029:s01"
+      ]
+    },
+    "v000030": {
+      "headword": "manager",
+      "legacyId": null,
+      "senses": [
+        "v000030:s01"
+      ]
+    },
+    "v000031": {
+      "headword": "meeting",
+      "legacyId": null,
+      "senses": [
+        "v000031:s01"
+      ]
+    },
+    "v000032": {
+      "headword": "notice",
+      "legacyId": null,
+      "senses": [
+        "v000032:s01"
+      ]
+    },
+    "v000033": {
+      "headword": "submit",
+      "legacyId": null,
+      "senses": [
+        "v000033:s01"
+      ]
+    },
+    "v000034": {
+      "headword": "request",
+      "legacyId": null,
+      "senses": [
+        "v000034:s01"
+      ]
+    },
+    "v000035": {
+      "headword": "approve",
+      "legacyId": null,
+      "senses": [
+        "v000035:s01"
+      ]
+    },
+    "v000036": {
+      "headword": "cancel",
+      "legacyId": null,
+      "senses": [
+        "v000036:s01"
+      ]
+    },
+    "v000037": {
+      "headword": "delay",
+      "legacyId": null,
+      "senses": [
+        "v000037:s01"
+      ]
+    },
+    "v000038": {
+      "headword": "discount",
+      "legacyId": null,
+      "senses": [
+        "v000038:s01"
+      ]
+    },
+    "v000039": {
+      "headword": "refund",
+      "legacyId": null,
+      "senses": [
+        "v000039:s01"
+      ]
+    },
+    "v000040": {
+      "headword": "invoice",
+      "legacyId": null,
+      "senses": [
+        "v000040:s01"
+      ]
+    },
+    "v000041": {
+      "headword": "supplier",
+      "legacyId": null,
+      "senses": [
+        "v000041:s01"
+      ]
+    },
+    "v000042": {
+      "headword": "shipment",
+      "legacyId": null,
+      "senses": [
+        "v000042:s01"
+      ]
+    },
+    "v000043": {
+      "headword": "warehouse",
+      "legacyId": null,
+      "senses": [
+        "v000043:s01"
+      ]
+    },
+    "v000044": {
+      "headword": "deadline",
+      "legacyId": null,
+      "senses": [
+        "v000044:s01"
+      ]
+    },
+    "v000045": {
+      "headword": "contract",
+      "legacyId": null,
+      "senses": [
+        "v000045:s01"
+      ]
+    },
+    "v000046": {
+      "headword": "agreement",
+      "legacyId": null,
+      "senses": [
+        "v000046:s01"
+      ]
+    },
+    "v000047": {
+      "headword": "policy",
+      "legacyId": null,
+      "senses": [
+        "v000047:s01"
+      ]
+    },
+    "v000048": {
+      "headword": "procedure",
+      "legacyId": null,
+      "senses": [
+        "v000048:s01"
+      ]
+    },
+    "v000049": {
+      "headword": "requirement",
+      "legacyId": null,
+      "senses": [
+        "v000049:s01"
+      ]
+    },
+    "v000050": {
+      "headword": "qualify",
+      "legacyId": null,
+      "senses": [
+        "v000050:s01"
+      ]
+    },
+    "v000051": {
+      "headword": "application",
+      "legacyId": null,
+      "senses": [
+        "v000051:s01"
+      ]
+    },
+    "v000052": {
+      "headword": "candidate",
+      "legacyId": null,
+      "senses": [
+        "v000052:s01"
+      ]
+    },
+    "v000053": {
+      "headword": "vacancy",
+      "legacyId": null,
+      "senses": [
+        "v000053:s01"
+      ]
+    },
+    "v000054": {
+      "headword": "recruit",
+      "legacyId": null,
+      "senses": [
+        "v000054:s01"
+      ]
+    },
+    "v000055": {
+      "headword": "orientation",
+      "legacyId": null,
+      "senses": [
+        "v000055:s01"
+      ]
+    },
+    "v000056": {
+      "headword": "training",
+      "legacyId": null,
+      "senses": [
+        "v000056:s01"
+      ]
+    },
+    "v000057": {
+      "headword": "performance",
+      "legacyId": null,
+      "senses": [
+        "v000057:s01"
+      ]
+    },
+    "v000058": {
+      "headword": "promotion",
+      "legacyId": null,
+      "senses": [
+        "v000058:s01"
+      ]
+    },
+    "v000059": {
+      "headword": "salary",
+      "legacyId": null,
+      "senses": [
+        "v000059:s01"
+      ]
+    },
+    "v000060": {
+      "headword": "benefit",
+      "legacyId": null,
+      "senses": [
+        "v000060:s01"
+      ]
+    },
+    "v000061": {
+      "headword": "expense",
+      "legacyId": null,
+      "senses": [
+        "v000061:s01"
+      ]
+    },
+    "v000062": {
+      "headword": "budget",
+      "legacyId": null,
+      "senses": [
+        "v000062:s01"
+      ]
+    },
+    "v000063": {
+      "headword": "revenue",
+      "legacyId": null,
+      "senses": [
+        "v000063:s01"
+      ]
+    },
+    "v000064": {
+      "headword": "profit",
+      "legacyId": null,
+      "senses": [
+        "v000064:s01"
+      ]
+    },
+    "v000065": {
+      "headword": "estimate",
+      "legacyId": null,
+      "senses": [
+        "v000065:s01"
+      ]
+    },
+    "v000066": {
+      "headword": "quotation",
+      "legacyId": null,
+      "senses": [
+        "v000066:s01"
+      ]
+    },
+    "v000067": {
+      "headword": "payment",
+      "legacyId": null,
+      "senses": [
+        "v000067:s01"
+      ]
+    },
+    "v000068": {
+      "headword": "balance",
+      "legacyId": null,
+      "senses": [
+        "v000068:s01"
+      ]
+    },
+    "v000069": {
+      "headword": "deposit",
+      "legacyId": null,
+      "senses": [
+        "v000069:s01"
+      ]
+    },
+    "v000070": {
+      "headword": "transaction",
+      "legacyId": null,
+      "senses": [
+        "v000070:s01"
+      ]
+    },
+    "v000071": {
+      "headword": "audit",
+      "legacyId": null,
+      "senses": [
+        "v000071:s01"
+      ]
+    },
+    "v000072": {
+      "headword": "expenditure",
+      "legacyId": null,
+      "senses": [
+        "v000072:s01"
+      ]
+    },
+    "v000073": {
+      "headword": "forecast",
+      "legacyId": null,
+      "senses": [
+        "v000073:s01"
+      ]
+    },
+    "v000074": {
+      "headword": "merger",
+      "legacyId": null,
+      "senses": [
+        "v000074:s01"
+      ]
+    },
+    "v000075": {
+      "headword": "acquisition",
+      "legacyId": null,
+      "senses": [
+        "v000075:s01"
+      ]
+    },
+    "v000076": {
+      "headword": "facility",
+      "legacyId": null,
+      "senses": [
+        "v000076:s01"
+      ]
+    },
+    "v000077": {
+      "headword": "maintenance",
+      "legacyId": null,
+      "senses": [
+        "v000077:s01"
+      ]
+    },
+    "v000078": {
+      "headword": "equipment",
+      "legacyId": null,
+      "senses": [
+        "v000078:s01"
+      ]
+    },
+    "v000079": {
+      "headword": "inspection",
+      "legacyId": null,
+      "senses": [
+        "v000079:s01"
+      ]
+    },
+    "v000080": {
+      "headword": "defect",
+      "legacyId": null,
+      "senses": [
+        "v000080:s01"
+      ]
+    },
+    "v000081": {
+      "headword": "warranty",
+      "legacyId": null,
+      "senses": [
+        "v000081:s01"
+      ]
+    },
+    "v000082": {
+      "headword": "replacement",
+      "legacyId": null,
+      "senses": [
+        "v000082:s01"
+      ]
+    },
+    "v000083": {
+      "headword": "installation",
+      "legacyId": null,
+      "senses": [
+        "v000083:s01"
+      ]
+    },
+    "v000084": {
+      "headword": "operate",
+      "legacyId": null,
+      "senses": [
+        "v000084:s01"
+      ]
+    },
+    "v000085": {
+      "headword": "efficient",
+      "legacyId": null,
+      "senses": [
+        "v000085:s01"
+      ]
+    },
+    "v000086": {
+      "headword": "implement",
+      "legacyId": null,
+      "senses": [
+        "v000086:s01"
+      ]
+    },
+    "v000087": {
+      "headword": "comply",
+      "legacyId": null,
+      "senses": [
+        "v000087:s01"
+      ]
+    },
+    "v000088": {
+      "headword": "regulation",
+      "legacyId": null,
+      "senses": [
+        "v000088:s01"
+      ]
+    },
+    "v000089": {
+      "headword": "authorize",
+      "legacyId": null,
+      "senses": [
+        "v000089:s01"
+      ]
+    },
+    "v000090": {
+      "headword": "confidential",
+      "legacyId": null,
+      "senses": [
+        "v000090:s01"
+      ]
+    },
+    "v000091": {
+      "headword": "disclose",
+      "legacyId": null,
+      "senses": [
+        "v000091:s01"
+      ]
+    },
+    "v000092": {
+      "headword": "negotiate",
+      "legacyId": null,
+      "senses": [
+        "v000092:s01"
+      ]
+    },
+    "v000093": {
+      "headword": "renew",
+      "legacyId": null,
+      "senses": [
+        "v000093:s01"
+      ]
+    },
+    "v000094": {
+      "headword": "terminate",
+      "legacyId": null,
+      "senses": [
+        "v000094:s01"
+      ]
+    },
+    "v000095": {
+      "headword": "amend",
+      "legacyId": null,
+      "senses": [
+        "v000095:s01"
+      ]
+    },
+    "v000096": {
+      "headword": "provision",
+      "legacyId": null,
+      "senses": [
+        "v000096:s01"
+      ]
+    },
+    "v000097": {
+      "headword": "obligation",
+      "legacyId": null,
+      "senses": [
+        "v000097:s01"
+      ]
+    },
+    "v000098": {
+      "headword": "exempt",
+      "legacyId": null,
+      "senses": [
+        "v000098:s01"
+      ]
+    },
+    "v000099": {
+      "headword": "feasible",
+      "legacyId": null,
+      "senses": [
+        "v000099:s01"
+      ]
+    },
+    "v000100": {
+      "headword": "substantial",
+      "legacyId": null,
+      "senses": [
+        "v000100:s01"
+      ]
+    }
+  }
+}
