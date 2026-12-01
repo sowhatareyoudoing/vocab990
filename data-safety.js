@@ -1,7 +1,7 @@
 /* ADR-002: independent validation and storage contract. No DOM or implicit writes. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VocabSafety=api})(globalThis,function(){
 'use strict';
-const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.0',MAX=10*1024*1024;
+const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.0',RELEASE='v3.4.0-data-safety-1',MAX=10*1024*1024;
 const WORDS=Object.freeze('confirm attend purchase available receipt deliver eligible complimentary mandatory inventory reimburse renovate allocate waive expedite adhere prospective discrepancy contingent stipulate commensurate rectify mitigate prerequisite'.split(' '));
 const IDS=Object.freeze(WORDS.map((_,i)=>'v'+String(i+1).padStart(6,'0'))),known=new Set(IDS);
 function buildCatalog(rows){
@@ -126,5 +126,5 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
  async function verifyCurrent(){try{check(loaded&&current,'상태 미확인');verify(raw,legacy);check(current.migration.sourceDigest===await hash(legacy),'legacy digest 변경');verify(raw,legacy);return true}catch(e){blocked=true;throw e}}
  return {open,commit,recover,recoverBackup,verifyCurrent,read,original:()=>({raw,legacy}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
 }
-return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,MAX,WORDS,IDS,buildCatalog,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
+return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,RELEASE,MAX,WORDS,IDS,buildCatalog,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
 });
