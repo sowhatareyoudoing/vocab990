@@ -73,19 +73,20 @@ self.addEventListener('activate',event=>{
 let activationTask=null;
 self.addEventListener('message',event=>{
  if(event.data?.type!=='VOCAB990_ACTIVATE_UPDATE'||!event.source)return;
- const denied=()=>event.source.postMessage({type:'VOCAB990_UPDATE_BLOCKED',reason:'업데이트 준비를 확인하지 못했습니다. 다른 앱과 탭을 닫고 다시 시도하세요.'});
+ const denied=()=>event.source.postMessage({type:'VOCAB990_UPDATE_BLOCKED',reason:'업데이트 준비를 확인하지 못했습니다. 다른 VOCAB 990 탭 또는 앱을 닫고 다시 시도하세요.'});
+ const otherClient=()=>event.source.postMessage({type:'VOCAB990_UPDATE_BLOCKED',reason:'다른 VOCAB 990 탭 또는 앱을 닫고 다시 시도하세요.'});
  if(activationTask){denied();return}
  const t={cancelled:false};activationTask=t;
  const actual=(async()=>{
   const all=(await self.clients.matchAll({type:'window',includeUncontrolled:true})).filter(scopedClient);guard(t);
-  if(all.length!==1||all[0].id!==event.source.id){denied();return}
+  if(all.length!==1||all[0].id!==event.source.id){otherClient();return}
   await ensureShell();guard(t);
   const latest=(await self.clients.matchAll({type:'window',includeUncontrolled:true})).filter(scopedClient);guard(t);
-  if(latest.length!==1||latest[0].id!==event.source.id){denied();return}
+  if(latest.length!==1||latest[0].id!==event.source.id){otherClient();return}
   guard(t);event.source.postMessage({type:'VOCAB990_UPDATE_ACCEPTED',release:RELEASE});await self.skipWaiting()
  })();
  actual.then(()=>{if(activationTask===t)activationTask=null},()=>{if(activationTask===t)activationTask=null});
- event.waitUntil(deadline(t,actual).catch(denied))
+ event.waitUntil(deadline(t,actual).catch(()=>denied()))
 });
 function unavailable(navigation){
  const body=navigation?'<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VOCAB 990 복구</title><main><h1>VOCAB 990 리소스 복구 필요</h1><p>현재 릴리스의 필수 파일을 확인할 수 없습니다. 학습 기록은 변경하지 않았습니다. 인터넷에 연결한 뒤 다시 시도하세요. 계속 실패하면 다른 VOCAB 990 탭과 앱을 닫고 재실행하세요. 저장소를 삭제하거나 구버전으로 되돌리지 마세요.</p><button onclick="location.reload()">다시 시도</button></main></html>':'VOCAB 990 release asset unavailable; reconnect and retry.';

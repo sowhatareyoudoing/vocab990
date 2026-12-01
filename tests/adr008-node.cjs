@@ -26,7 +26,7 @@ test('cancel at KEY boundary cannot undo already-written bytes; explicit read-on
 test('snapshot change while commit digest pending rejects without writes',async()=>{const f=fixture();await f.store.open();const g=gate(),before=f.map.get(A.KEY),n=f.writes.length;f.hash(()=>g.promise);const p=f.store.commit(A.defaults()),rejection=assert.rejects(p,/변경/);await tick();f.map.set(A.PREV,'external');g.resolve(await digest(legacy));await rejection;assert.equal(f.writes.length,n);assert.equal(f.map.get(A.KEY),before);assert.equal(f.map.get(A.PREV),'external')});
 function worker(caches,fetch,extra={}){
  const events={},self={registration:{scope:'https://qa.invalid/vocab990/'},addEventListener:(n,fn)=>events[n]=fn,clients:{matchAll:async()=>[],claim:async()=>{}},skipWaiting:async()=>{}};
- const ctx=vm.createContext({self,caches,fetch,crypto:webcrypto,TextDecoder,Request,Response,URL,AbortController,setTimeout:(fn,ms)=>setTimeout(fn,ms===18000?20:ms),clearTimeout,console:{warn(){},error(){}},...extra});
+ const ctx=vm.createContext({self,caches,fetch,crypto:webcrypto,TextDecoder,Request,Response,URL,AbortController,setTimeout:(fn,ms)=>setTimeout(fn,ms===18000?100:ms),clearTimeout,console:{warn(){},error(){}},...extra});
  vm.runInContext(fs.readFileSync('sw.js','utf8'),ctx);return {ctx,events,self};
 }
 test('worker timeout returns 503; pending cache read stays single-flight and late result cannot write',async()=>{
@@ -39,4 +39,39 @@ test('late worker activation client enumeration cannot call skipWaiting',async()
  const g=gate(),{self,events}=worker({},()=>{});let skips=0,acks=0,blocked=0;self.clients.matchAll=()=>g.promise;self.skipWaiting=async()=>skips++;
  let pending;events.message({data:{type:'VOCAB990_ACTIVATE_UPDATE'},source:{id:'a',postMessage:m=>{if(m.type==='VOCAB990_UPDATE_ACCEPTED')acks++;else blocked++}},waitUntil:p=>pending=p});
  await pending;assert.equal(blocked,1);g.resolve([{id:'a',url:'https://qa.invalid/vocab990/'}]);await tick();assert.equal(skips,0);assert.equal(acks,0)
+});
+
+const bytesFor=req=>{const p=new URL(typeof req==='string'?req:req.url).pathname.split('/').pop()||'index.html';return fs.readFileSync(p)};
+const fetchValid=async req=>{const r=new Response(bytesFor(req),{status:200});Object.defineProperty(r,'url',{value:req.url});return r};
+const cacheValid=()=>({match:async url=>new Response(bytesFor(url))});
+function navigate(events){let p;events.fetch({request:{method:'GET',mode:'navigate',url:'https://qa.invalid/vocab990/'},respondWith:v=>p=v});return p}
+for(const stage of ['match','body','hash']){
+ test('worker late '+stage+' cannot write or publish verified shell',async()=>{
+  const g=gate();let puts=0,fetches=0;
+  const cache={...cacheValid(),put:async()=>puts++};
+  const extra={};if(stage==='match')cache.match=()=>g.promise;
+  if(stage==='body')cache.match=async()=>({arrayBuffer:()=>g.promise});
+  if(stage==='hash')extra.crypto={subtle:{digest:()=>g.promise}};
+  const {events,ctx}=worker({open:async()=>cache},async req=>{fetches++;return fetchValid(req)},extra);
+  assert.equal((await navigate(events)).status,503);
+  if(stage==='match')g.resolve(new Response(fs.readFileSync('index.html')));
+  else if(stage==='body')g.resolve(fs.readFileSync('index.html'));
+  else g.resolve(Buffer.from(createHash('sha256').update(fs.readFileSync('index.html')).digest()));
+  await tick();assert.equal(puts,0);assert.equal(fetches,0);assert.equal(vm.runInContext('repairTask',ctx),null)
+ })
+}
+test('worker rejected cache read returns protection response, no write',async()=>{let puts=0;const {events}=worker({open:async()=>({match:async()=>{throw Error('injected match error')},put:async()=>puts++})},fetchValid);assert.equal((await navigate(events)).status,503);assert.equal(puts,0)});
+test('worker timeout during already-issued cache put cannot undo it but prevents remaining writes',async()=>{
+ const g=gate();let puts=0;const cache={match:async()=>null,put:async()=>{puts++;await g.promise}};
+ const {events,ctx}=worker({open:async()=>cache},fetchValid);
+ const p=navigate(events);await new Promise(r=>setTimeout(r,130));assert.equal((await p).status,503);assert.equal(puts,1);
+ g.resolve();await tick();assert.equal(puts,1);assert.equal(vm.runInContext('repairTask',ctx),null)
+});
+test('install deadline before cache creation cannot install or write later',async()=>{
+ const g=gate();let opens=0;const {events}=worker({keys:()=>g.promise,open:async()=>{opens++;return cacheValid()}},fetchValid);
+ let p;events.install({waitUntil:v=>p=v});await assert.rejects(p,/timeout/);g.resolve([]);await tick();assert.equal(opens,0)
+});
+test('activate deadline at old-cache enumeration cannot delete or claim later',async()=>{
+ const g=gate();let deletes=0,claims=0;const {events,self}=worker({open:async()=>cacheValid(),keys:()=>g.promise,delete:async()=>deletes++},fetchValid);self.clients.claim=async()=>claims++;
+ let p;events.activate({waitUntil:v=>p=v});await assert.rejects(p,/timeout/);g.resolve(['vocab990-v3-1']);await tick();assert.equal(deletes,0);assert.equal(claims,0)
 });
