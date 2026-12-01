@@ -156,3 +156,7 @@
 
 ## UX-02 ENGRAM XV / APOTHEOSIS — FINAL DESIGN (2026-12-01)
 - 사용자 최종 디자인 승인. 기존 4.9초 영상 및 독립 합성 사운드 무변경 동결. 영상/음원/제작 소스/manifest ZIP 보존, SHA256 재확인 완료. 통합 및 공개 배포 미승인; 운영 코드 변경 없음.
+
+
+## UX-02 ADR-009 독립 통합 준비 (2026-12-01)
+- 4K 우선 정책과 동결 원본 무결성 재검증. 독립 gate, optional-media, mock, tests, logs, OPENING_INTEGRATION.md, REPORT.md 추가. Node 18/18; actual Chromium standalone 2/4(4K 및 muted retry deadline FAIL). HTTP admin block, WebKit 미설치. 5초 watchdog 해결 미완료, 실제 iPhone/PWA 및 공개 배포 HOLD. 운영 코드 변경 없음.
