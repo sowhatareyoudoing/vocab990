@@ -51,7 +51,7 @@ function migration(raw,{repairGoal=false,closeSession=false}={}){
  const id=n=>{check(integer(n,0,23),'legacy ID');return IDS[n]};
  for(const [k,r] of Object.entries(x.r)){check(/^(?:0|[1-9]\d*)$/.test(k),'legacy ID');d.r[id(Number(k))]=r}
  d.days=x.days;
- if(x.session!==null&&!closeSession){fields(x.session,['mode','ids','i','picked','goal']);check(Array.isArray(x.session.ids)&&Array.isArray(x.session.picked),'legacy 세션 배열');d.session={...x.session,ids:x.session.ids.map(id),picked:x.session.picked.map(id)}}
+ if(x.session!==null){fields(x.session,['mode','ids','i','picked','goal']);check(Array.isArray(x.session.ids)&&Array.isArray(x.session.picked),'legacy 세션 배열');const mapped={...x.session,ids:x.session.ids.map(id),picked:x.session.picked.map(id)};if(!closeSession)d.session=mapped;else check(['skim','learn','review'].includes(mapped.mode),'legacy 세션 mode')}
  return clone(validate(d))
 }
 function envelope(data,revision,digest,now){validate(data);check(integer(revision),'revision');const v={format:'VOCAB990_STATE',schemaVersion:VERSION,datasetVersion:DATASET,appVersion:APP,revision,updatedAt:now,migration:{sourceKey:LEGACY,sourceDigest:digest},data:clone(data)};return state(JSON.stringify(v))}
