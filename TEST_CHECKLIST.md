@@ -279,3 +279,11 @@
 | 영상 보존/규격/디코딩 | PASS | 각각 원본 XV SHA256 일치, 294프레임/60fps/4.900초, 전체 decode |
 | 최종 음량 | PASS | -14.3 LUFS/-7.7 dBTP, 48kHz stereo |
 | 청감/법적 검토/실기기/통합 | NOT RUN | 사용자/총괄 승인 및 권리 검토 필요 |
+
+
+## UX-02 XV Grand Resonance 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 기존 영상 stream 보존/전체 decode | PASS | 4K/모바일 각각 SHA256 동일, 294프레임/60fps/4.900초 |
+| 음향 기술 규격 | PASS | 48kHz stereo, -12.5 LUFS/-5.6 dBTP |
+| 실제 청감/법적 검토/iPhone/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
