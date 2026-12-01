@@ -287,3 +287,12 @@
 | 기존 영상 stream 보존/전체 decode | PASS | 4K/모바일 각각 SHA256 동일, 294프레임/60fps/4.900초 |
 | 음향 기술 규격 | PASS | 48kHz stereo, -12.5 LUFS/-5.6 dBTP |
 | 실제 청감/법적 검토/iPhone/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
+
+
+## UX-02 XV Continuum 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 영상 보존/디코딩 | PASS | 양쪽 기존 H.264 stream SHA256 동일, 294프레임/4.900초 전체 decode |
+| 도입부/연결 구간 | PASS (수치) | WAV 0–0.1초 RMS -21.9dBFS, 3.0–3.2초 -10.6dBFS, 첫 음 0.39초 중첩 설계 |
+| 음향 기술 규격 | PASS | 48kHz stereo, -11.2 LUFS/-5.2 dBTP |
+| 실제 청감/법적 검토/실기기/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
