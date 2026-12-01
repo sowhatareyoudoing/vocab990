@@ -1,0 +1,10 @@
+const fs=require('node:fs');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const html=fs.readFileSync('index.html','utf8');
+const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)];
+assert.ok(scripts.length,'inline scripts found');
+for(const [,script] of scripts)new vm.Script(script,{filename:'index.html'});
+new vm.Script(fs.readFileSync('sw.js','utf8'),{filename:'sw.js'});
+JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));
+console.log('Inline JavaScript, SW syntax and manifest JSON parsed.');
