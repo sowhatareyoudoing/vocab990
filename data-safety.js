@@ -4,6 +4,11 @@
 const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.0',MAX=10*1024*1024;
 const WORDS=Object.freeze('confirm attend purchase available receipt deliver eligible complimentary mandatory inventory reimburse renovate allocate waive expedite adhere prospective discrepancy contingent stipulate commensurate rectify mitigate prerequisite'.split(' '));
 const IDS=Object.freeze(WORDS.map((_,i)=>'v'+String(i+1).padStart(6,'0'))),known=new Set(IDS);
+function buildCatalog(rows){
+ const all=rows.map(r=>({id:r[9],w:r[0],ipa:r[1],pos:r[2],ko:r[3],coll:r[4],en:r[5],tr:r[6],art:r[7],pack:r[8],retired:r[10]===true}));
+ const byId=new Map(all.map(w=>[w.id,w]));check(byId.size===all.length&&all.every(w=>typeof w.id==='string'&&/^v\d{6}$/.test(w.id)&&w.id!=='v000000'),'catalog ID duplicate/invalid');
+ check(IDS.every((id,i)=>byId.get(id)?.w===WORDS[i]),'catalog legacy ID mismatch');return {all,byId,active:all.filter(w=>!w.retired)}
+}
 const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k), clone=o=>JSON.parse(JSON.stringify(o));
 function check(ok,msg){if(!ok)throw new Error(msg)}
 function bytes(s){let n=0;for(const c of s){const cp=c.codePointAt(0);n+=cp<128?1:cp<2048?2:cp<65536?3:4;if(n>MAX)return n}return n}
@@ -121,5 +126,5 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
  async function verifyCurrent(){try{check(loaded&&current,'상태 미확인');verify(raw,legacy);check(current.migration.sourceDigest===await hash(legacy),'legacy digest 변경');verify(raw,legacy);return true}catch(e){blocked=true;throw e}}
  return {open,commit,recover,recoverBackup,verifyCurrent,read,original:()=>({raw,legacy}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
 }
-return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,MAX,WORDS,IDS,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
+return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,MAX,WORDS,IDS,buildCatalog,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
 });
