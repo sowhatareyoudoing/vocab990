@@ -37,3 +37,5 @@ DATA-01/02와 QA-01/02를 먼저 설계하고 함께 검증 → ARCH-01 → VOC-
 
 ## ADR-002 구현 검증 결과
 DATA-01/02: 개발 구현, 44a59236 및 9e88faf 기준 일반 자동화 PASS; 후속 수정 재검증 및 실제 기기 gate 대기. QA-01: lockfile/npm ci, 33 신규 Node + 8 신규 browser PASS, legacy baseline 유지. QA-02: 구현 후보 있음, CI 46612073063 HTTPS PWA 0/2 PASS(Chromium timeout/cancel, WebKit reload FAIL); origin outage 진단 시험 추가, 최신 결과 미확정. 실제 iPhone 및 별도 HTTPS 시험 배포 미수행. P0 전체 완료/병합/정식 배포 금지.
+
+후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.

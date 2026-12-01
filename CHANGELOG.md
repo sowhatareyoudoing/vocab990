@@ -55,3 +55,5 @@
 - QA-01: V3.3.9 기준 SHA 별도 실행, 신규 Node 33/브라우저 8 PASS, 커밋된 lockfile npm ci PASS. 후속 raw 확인 race assertion 추가.
 - QA-02: 버전 고정 cache/동의/복수 탭 차단, HTTPS PWA CI 46612073063 FAIL(1 실패+1 취소); 네트워크 단절 진단 시험 추가. 실제 iPhone 미검증.
 - main V3.3.9 유지. Draft PR #1은 검토 전용. 배포 및 P0 완료 미승인.
+
+후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.
