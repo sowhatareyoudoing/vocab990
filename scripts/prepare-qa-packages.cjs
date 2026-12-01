@@ -6,7 +6,7 @@ if(!/^[0-9a-f]{40}$/.test(sha))throw Error('exact candidate SHA required');
 const root=path.resolve('qa-packages'),common=['index.html','sw.js','manifest.webmanifest','icon.svg'],digest=b=>createHash('sha256').update(b).digest('hex');
 fs.mkdirSync(root);
 const report={status:'HOLD: do not deploy until exact-head full CI SUCCESS and 00 approval',candidateSha:sha,legacySha:legacy,packages:[]};
-for(const [name,ref,files] of [['V3.3.9-baseline',legacy,common],['V3.4.0-candidate',sha,[...common,'data-safety.js']]]){
+for(const [name,ref,files] of [['V3.3.9-baseline',legacy,common],['V3.4.0-baseline','2c8696b82f05e8f38ba540ffcfce0a44ec52019b',[...common,'data-safety.js']],['V3.4.1-candidate',sha,[...common,'data-safety.js']]]){
  const dir=path.join(root,name);fs.mkdirSync(dir);const hashes={};let release=null;
  for(const file of files){const bytes=execFileSync('git',['show',ref+':'+file],{maxBuffer:8*1024*1024});if(ref===sha&&!bytes.equals(fs.readFileSync(file)))throw Error('tested checkout differs from candidate '+file);fs.writeFileSync(path.join(dir,file),bytes);hashes[file]=digest(bytes);if(file==='data-safety.js')release=bytes.toString('utf8').match(/RELEASE='([^']+)'/)?.[1]}
  const archive=path.join(root,name+'.zip');execFileSync('zip',['-q','-X','-j',archive,...files.map(f=>path.join(dir,f))]);

@@ -141,15 +141,15 @@ button:active:not(:disabled){transform:scale(.965);opacity:.82}
 .readyCheck{stroke-width:8.2}
 .readyCheckGlow{stroke-width:12;opacity:.25}
 .readyRing{stroke:#789c22;stroke-width:1.5}
-#bootStatus[hidden],#app[hidden],#bootRetry[hidden],#updateNotice[hidden]{display:none!important}
+#bootStatus[hidden],#app[hidden],#bootRetry[hidden],#bootExports[hidden],#updateNotice[hidden]{display:none!important}
 .settingsExamInput{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;text-align:left}.settingsExamInput::-webkit-date-and-time-value{text-align:left;min-width:0}
-</style></head><body><section id="bootStatus" role="status" aria-live="polite" style="max-width:520px;margin:auto;padding:calc(24px + env(safe-area-inset-top,0px)) 20px;color:#17191c;background:#f5f5f7"><h1>VOCAB 990</h1><p id="bootMessage">앱과 학습 기록을 확인하고 있습니다.</p><p id="bootDetail"></p><button id="bootRetry" type="button" hidden>저장 상태 다시 확인</button><noscript><p>JavaScript가 필요합니다. 앱이나 학습 기록을 삭제하지 말고 JavaScript를 사용할 수 있는 환경에서 다시 실행하세요.</p></noscript></section><main id="app"></main><nav class="nav" id="nav" style="display:none"></nav><script>
+</style></head><body><section id="bootStatus" role="status" aria-live="polite" style="max-width:520px;margin:auto;padding:calc(24px + env(safe-area-inset-top,0px)) 20px;color:#17191c;background:#f5f5f7"><h1>VOCAB 990</h1><p id="bootMessage">앱과 학습 기록을 확인하고 있습니다.</p><p id="bootDetail"></p><button id="bootRetry" type="button" hidden>저장 상태 다시 확인</button><div id="bootExports" hidden><p>미검증 원본 및 저장 후보 (필요 시 외부 보관)</p><button type="button" data-raw="raw">현재 원본</button> <button type="button" data-raw="legacy">V3 원본</button> <button type="button" data-raw="prev">직전 스냅샷</button> <button type="button" data-raw="candidate">저장 후보</button> <button type="button" data-raw="original">저장 전 원본</button></div><noscript><p>JavaScript가 필요합니다. 앱이나 학습 기록을 삭제하지 말고 JavaScript를 사용할 수 있는 환경에서 다시 실행하세요.</p></noscript></section><main id="app"></main><nav class="nav" id="nav" style="display:none"></nav><script>
 (function(){
  const el=id=>document.getElementById(id),start=Date.now(),release='v3.4.1-stability-1';
  let phase='MODULE_LOAD',code='',seq=0,active=null,slow=null,deadline=null,failed=false,adapter=null,consent=false;
  function clear(){clearTimeout(slow);clearTimeout(deadline)}
  function show(message){const b=el('bootStatus');b.hidden=false;el('app').hidden=true;el('nav').style.display='none';const n=el('updateNotice');if(n)n.hidden=true;el('bootMessage').textContent=message;el('bootDetail').textContent=release+' · '+phase+(code?' · '+code:'')+' · '+Math.max(0,Math.round((Date.now()-start)/1000))+'초';document.documentElement.style.backgroundColor='#f5f5f7';document.body.style.backgroundColor='#f5f5f7';for(const x of document.querySelectorAll('.sceneCurtain'))x.remove()}
- function button(){const b=el('bootRetry');b.hidden=!failed;b.disabled=!!active||!!adapter?.pending();b.textContent=adapter?'저장 상태 다시 확인':'다시 실행';}
+ function button(){const b=el('bootRetry');b.hidden=!failed;b.disabled=!!active||!!adapter?.pending();b.textContent=adapter?'저장 상태 다시 확인':'다시 실행';el('bootExports').hidden=!failed||!adapter;}
  function fail(c){if(failed)return;failed=true;code=c;phase='PROTECTED';clear();seq++;if(adapter)adapter.stop();else active=null;show(c==='MODULE_LOAD'?'데이터 보호 모듈을 불러오지 못했습니다. 저장하지 않았습니다. 온라인에서 다시 실행하세요.':'앱 실행 또는 기록 확인을 완료하지 못했습니다. 추가 저장을 중지했습니다. 기록을 삭제하지 마세요.');button()}
  function checkTime(){if(consent||!active||failed)return;const ms=Date.now()-active.since;if(ms>=18000)fail('TIMEOUT');else if(ms>=2000&&active.startup)show('확인 시간이 길어지고 있습니다. 기록을 확인하는 중입니다.')}
  function timers(){clear();slow=setTimeout(checkTime,2000);deadline=setTimeout(checkTime,18000)}
@@ -160,12 +160,13 @@ button:active:not(:disabled){transform:scale(.965);opacity:.82}
  function rendered(){if(failed)return;const a=el('app');if(!a.childNodes.length)throw Error('empty render');el('bootStatus').hidden=true;a.hidden=false;phase='RENDERED';button()}
  function diagnostic(){let sw='unavailable';try{sw=navigator.serviceWorker?.controller?.state||'none'}catch(_){}return {release,phase,code,elapsedMs:Math.max(0,Date.now()-start),visibility:document.visibilityState,standalone:!!navigator.standalone||matchMedia('(display-mode: standalone)').matches,sw}}
  el('bootRetry').onclick=()=>{if(active||adapter?.pending())return;if(adapter)adapter.retry();else location.reload()};
+ el('bootExports').addEventListener('click',e=>{const k=e.target?.dataset?.raw;if(k&&adapter)adapter.exportRaw(k)});
  window.addEventListener('error',e=>{if(e.target?.id==='safetyModule'||e instanceof ErrorEvent)fail(e.target?.id==='safetyModule'?'MODULE_LOAD':'SCRIPT_ERROR')},true);
  window.addEventListener('unhandledrejection',()=>fail('PROMISE_REJECTION'));
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkTime()});
  // Module delay uses the same watchdog; release when the application is ready to initialize.
  const loading=begin('MODULE_LOAD',true);
- window.VocabBoot={begin,valid,end,fail,rendered,confirmUser,diagnostic,failed:()=>failed,bind:a=>{adapter=a;end(loading)},phase:p=>{if(!failed)phase=p}};
+ window.VocabBoot={begin,valid,end,fail,rendered,confirmUser,diagnostic,failed:()=>failed,bind:a=>{adapter=a;end(loading);button()},phase:p=>{if(!failed)phase=p}};
 })();
 </script><script id="safetyModule" src="./data-safety.js?release=v3.4.1-stability-1" data-vocab-release="v3.4.1-stability-1"></script><script>
 const data=[
@@ -398,5 +399,5 @@ async function setupUpdates(){
 async function checkExternal(){if(!allowed())return;const t=beginRun('VERIFY');if(!t)return;try{await store.verifyCurrent();checkRun(t)}catch(e){if(VocabBoot.valid(t))failure(e)}finally{endRun(t)}}
 window.addEventListener('storage',e=>{if(e.key===null||[safety.KEY,safety.LEGACY].includes(e.key))checkExternal()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkExternal()});
-if(document.addEventListener)document.addEventListener('click',e=>{let b=e.target&&e.target.closest?e.target.closest('button'):null;if(b&&!b.disabled&&typeof navigator.vibrate==='function'){try{navigator.vibrate(8)}catch(e){}}},true);if(document.addEventListener)document.addEventListener('visibilitychange',()=>{if(!document.hidden&&intro===0&&welcomeTimer!==null){showWelcomeAll($('app'))}});const bootWasFailed=VocabBoot.failed();VocabBoot.bind({pending:()=>store.pending()||busy,stop:()=>{store.stop();ready=false;last=null},retry:()=>retryOpen()});if(!bootWasFailed)retryOpen({},undefined,true);setupUpdates();
+if(document.addEventListener)document.addEventListener('click',e=>{let b=e.target&&e.target.closest?e.target.closest('button'):null;if(b&&!b.disabled&&typeof navigator.vibrate==='function'){try{navigator.vibrate(8)}catch(e){}}},true);if(document.addEventListener)document.addEventListener('visibilitychange',()=>{if(!document.hidden&&intro===0&&welcomeTimer!==null){showWelcomeAll($('app'))}});const bootWasFailed=VocabBoot.failed();VocabBoot.bind({pending:()=>store.pending()||busy,stop:()=>{store.stop();ready=false;last=null},retry:()=>retryOpen(),exportRaw:k=>rawExport(k)});if(!bootWasFailed)retryOpen({},undefined,true);setupUpdates();
 </script></body></html>

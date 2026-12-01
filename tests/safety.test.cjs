@@ -51,14 +51,14 @@ test('native SHA-256 UTF-8 known vector',async()=>{eq(await digest('abc'),'ba781
 test('confirmed migration refuses changed raw after user decision',async()=>{const f=fixture(legacy()),s=f.store(),x=s.read();f.map.set(A.LEGACY,legacy({goal:7}));await reject(()=>s.open({expectedRaw:x.raw,expectedLegacy:x.legacy,expectedPrev:x.prev}),/확인 이후/);eq(f.writes,[]);eq(f.map.has(A.KEY),false)});
 
 test('same schema previous patch reads state and backup without rewriting, next commit stamps writer',async()=>{
- const source=require('node:fs').readFileSync('data-safety.js','utf8'),m={exports:{}};
- ok(source.includes("APP='3.4.0'"));new Function('module',source.replace("APP='3.4.0'","APP='3.4.1'"))(m);
- const next=m.exports,f=fixture(legacy({r:{0:{star:true}}})),old=f.store();await old.open();const before=f.map.get(A.KEY);
- const upgraded=next.store({storage:f.storage,locks:f.locks,digest,now:()=>now});const opened=await upgraded.open();eq(opened.appVersion,'3.4.0');eq(f.map.get(A.KEY),before);eq(next.imported(A.backup(opened.data,now)),opened.data);
+ const source=require('node:child_process').execFileSync('git',['show','2c8696b82f05e8f38ba540ffcfce0a44ec52019b:data-safety.js'],{encoding:'utf8'}),m={exports:{}};
+ new Function('module',source)(m);const oldApi=m.exports,next=A;
+ const f=fixture(legacy({r:{0:{star:true}}})),old=oldApi.store({storage:f.storage,locks:f.locks,digest,now:()=>now});await old.open();const before=f.map.get(A.KEY);
+ const upgraded=next.store({storage:f.storage,locks:f.locks,digest,now:()=>now});const opened=await upgraded.open();eq(opened.appVersion,'3.4.0');eq(f.map.get(A.KEY),before);eq(next.imported(oldApi.backup(opened.data,now)),opened.data);
  const d=next.clone(opened.data);d.r[b]={star:true};const v=await upgraded.commit(d);eq(v.appVersion,'3.4.1');eq(v.revision,1);eq(f.map.get(A.PREV),before);eq(f.map.get(A.LEGACY),legacy({r:{0:{star:true}}}));
- throws(()=>A.state(f.map.get(A.KEY)),/버전/);throws(()=>A.imported(next.backup(d,now)),/버전/);
+ throws(()=>oldApi.state(f.map.get(A.KEY)),/버전/);throws(()=>oldApi.imported(next.backup(d,now)),/버전/);
 });
 test('app version compatibility never bypasses schema, dataset, field or future version validation',()=>{
- const original=JSON.parse(A.backup(A.defaults(),now));for(const version of ['3.4.1','3.5.0','3.3.9','3.4.00','3.4.0-rc.1',null,340]){const x=A.clone(original);x.appVersion=version;throws(()=>A.imported(JSON.stringify(x)),/버전/)}
+ const original=JSON.parse(A.backup(A.defaults(),now));for(const version of ['3.4.2','3.5.0','3.3.9','3.4.00','3.4.0-rc.1',null,340]){const x=A.clone(original);x.appVersion=version;throws(()=>A.imported(JSON.stringify(x)),/버전/)}
  for(const change of [x=>x.schemaVersion=3,x=>x.datasetVersion='future',x=>x.data.settings.extra=true]){const x=A.clone(original);change(x);throws(()=>A.imported(JSON.stringify(x)))}
 });
