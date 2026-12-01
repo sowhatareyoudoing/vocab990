@@ -91,3 +91,14 @@ ADR-001의 후속 구현 범위 승인으로 이전의 실행 코드 변경 금�
 
 ### D. 제한
 main V3.3.9 유지, 실행 구현은 feature/data-safety만. main 직접 실행 수정/병합·정식 배포 금지. FSRS/4,000개 실제 확장/IndexedDB/대규모 구조 분리 보류. 02번 시각 디자인 무변경, 사용자 실데이터 사용/커밋 금지. 필요 시 draft PR은 총괄 검토용으로만 생성 가능. V3.4.0은 목표이며 모든 P0 미완료. 본 기록은 관리 문서 변경 및 CI 결과 조회에 한정.
+
+## ADR-003 — 구현 검토 및 PWA 재검증 / 실제 기기 시험 계획 (2026-12-01)
+총괄 검토 기준 main 9da0b85, feature/data-safety 127973a5d0def1bbbf5abbbc6acf0515d2e49f97: 46 commits ahead / 0 behind, 23 files. Draft PR #1 open/draft/unmerged. main V3.3.9 유지. 02번 branch c9096f45는 변경하지 않음.
+[CI run 46613890624](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46613890624) 완료 FAILURE. baseline 성공(문법/기존 및 신규 Node), browser job에서 npm ci/Playwright/기준 browser 2/2 및 신규 일반 browser 8/8 성공. PWA 1/2: WebKit PASS, Chromium FAIL. job 142525814194 로그 직접 확인: legacy online → new online/migration → wait for complete candidate; waiting worker 확인 이후 '업데이트 적용' 버튼 visible 20000ms timeout. 앞선 수정에도 동일 증상 재현. 원인은 미확정. 06 보고의 신규 Node 34/34, 결함 5개 안전성 PASS는 해당 자동화 범위만 인정; 실제 iPhone은 NOT RUN. DATA-01/02/QA-01 구현 결과 인정, P0 최종 완료 보류. QA-02 미통과. 정식 배포/PR 병합 금지.
+### 다음 승인 범위
+- feature/data-safety에서 QA-02 수정·회귀, 필요한 데이터 보호 결함 수정과 추가 검증만 승인. 새 기능/FSRS/실제 단어 확장/IndexedDB/ARCH 대규모 변경 금지. 02 디자인 무변경. CI 전 과정 성공 및 정확한 head SHA의 결과 제출.
+- Chromium 실패 원인 진단: registration scope 및 active/installing/waiting 상태, page visibility, ready/busy/study/intro/blocked, #updateNotice 존재·hidden·computed style, 콘솔/네트워크 및 타임라인/trace를 수집(개인 기록 없이). 단순 timeout 증가, locator 우회, 테스트 skip/조건 완화, 강제 skipWaiting 금지. waiting 표시 및 실제 사용자 동의/다중 탭 차단/오프라인/실패 설치 복구를 Chromium과 WebKit 모두 검증. 화면 복귀 및 학습 중 안내 지연/정상 복귀 시나리오 포함. 원인 확정 전 가설로만 기록.
+- 추가 코드 검토: 현재 legacy SW의 network-first 특성상 신규 HTML 및 v2 이관이 신규 SW 활성화 동의 전에 발생함(시험도 이 순서). 이관 확인과 SW 전환 동의를 구분하고 과도기 혼합 자산/구버전 쓰기/오프라인 실패/재시작을 검증. 신규 SW의 캐시 누락 시 온라인 복구 경로 확인(현재 503 분기); 자동 구버전 복귀 금지. state/backup validator의 appVersion===3.4.0 고정이 후속 패치 호환을 차단할 수 있으므로 스키마/앱 버전 호환 정책 명시 및 안전한 동일 스키마 이전 버전 읽기 시험. 실제 미발생 장애로 단정하지 않는다. 신규 키+prev 동시 소실은 완전 감지 불가, 기존 raw 자동 재이관 경고와 외부 백업 정책 유지.
+- 시험 배포 계획 조건부 승인: 전체 CI green 및 총괄 확인 후 Cloudflare Pages Direct Upload의 전용 고정 HTTPS hostname을 우선 후보로 사용(계정/비용/권한 확인 필요; 실제 주소 미생성). V3.3.9와 후보를 같은 시험 origin에 순차 수동 배포, 운영 sowhatareyoudoing.github.io와 hostname 분리. 같은 호스트 다른 경로/매번 다른 preview URL 사용 금지. 시험 빌드에 필요한 정적 자산만, 토큰/개인 기록 업로드 금지, 운영 브랜치 및 GitHub Pages 설정 변경 금지. 사용자 계정 생성/연결/비용은 별도 사용자 동의. 시험 배포 시 고정 주소·두 SHA·파일 해시/목록·릴리스 식별자·수동 절차 제출; CI 실패 상태에서는 배포 금지.
+- 실제 iPhone Safari 및 홈 화면 PWA를 각각 시험할 계획 승인. 실제 서비스 대신 시험 origin, 합성 기록, 백업 다운로드/복원·세션/ID·설정/복습 일정·Web Locks·복수 탭·비행기 모드·재연결·실패 업데이트·quota·UI/오프닝을 검증. Safari와 PWA 저장 공유 여부는 가정하지 말고 각각 기준 버전에서 기록 생성 및 업데이트. 실기기 용량 스트레스는 시험 origin에서만. 주 사용 기기에서 쓰기 불가/기록 손상/필수 오프라인 실패는 출시 차단.
+- 다음 보고: Chromium 근본 원인 또는 재현/미확정 증거, 수정 diff와 최종 CI 링크/로그, 두 엔진 PWA 전체 결과, 추가 호환/복구 검증, 시험 배포 패키지 및 주소 계획. 실제 서비스 배포 및 P0 최종 승인은 별도. 문서만 main 갱신.
