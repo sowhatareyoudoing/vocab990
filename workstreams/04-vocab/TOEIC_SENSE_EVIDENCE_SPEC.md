@@ -1,4 +1,4 @@
-# TOEIC sense evidence protocol v0.1 — 설계 및 시범 근거
+# TOEIC sense evidence protocol v0.2 — 설계 및 시범 근거
 2026-12-02 KST / staging-only / 총괄 통합 승인 전 운영 변경 금지
 기준: REVIEW_TASK.md, candidate100-v0.2.0 (blob aa90b47452df03b44c861e0221971715cec45bc8).
 목표는 약 4,000개 표제어, 각 표제어의 TOEIC 관련 의미·품사·연어·문맥상 패러프레이즈 학습. 단어 수/의미 수와 시험 점수 보장 금지.
@@ -39,3 +39,17 @@ priority는 근거 등급과 별개. T/W2 중 ETS 범위 적합한 의미 core �
 - receipt 수령: 기존 v000005:s01 영수증 유지, 별도 sense 후보. Collins https://www.collinsdictionary.com/dictionary/english/receipt (검색 발췌); 위 Virginia Code §55.1-2241 A 본문 확인, 신청서 접수. 독자 예문: We will contact you within two days of receipt of your application. 신청서를 받은 날부터 이틀 이내에 연락드리겠습니다.
 - promotion 판매 촉진: 기존 v000058:s01 승진 유지, 별도 sense 후보. Collins https://www.collinsdictionary.com/english-language-learning/promotion (검색 발췌); LOC https://guides.loc.gov/small-business-hub/marketing/promotion Tips 본문 확인. 독자 예문: The store is planning a sales promotion for its new range of printers. 매장은 새 프린터 제품군의 판매 촉진 행사를 계획하고 있다.
 모든 시범 확인일 2026-12-02, actual TOEIC frequency null, part observation not-run, priority pending, review-needed. ETS 공개 샘플 및 corpus 수치 미측정. 기존 catalog 변경 없음. 이 문서는 설계와 근거 시범만이며 검증기 확장/100개 전수 작업 완료 아님.
+
+
+## 7. 비공개 보조 단어장 활용 규칙 — v0.2 (2026-12-02)
+사용자 승인: 사용자가 제공한 암호화된 개인 참고 단어장을 보조 자료로 채택한다. 출처·재배포 권한은 미확인. 공개 저장소에는 원본, 암호, 복호화본, 전체 또는 상당 부분의 단어/뜻 목록, 원본 배열/주제 체계 재현을 등록하지 않는다. 비공개 작업 환경에서만 필요한 범위로 대조한다. 원본의 개별 항목을 확인할 수 없으면 상태를 not-run으로 두고 이전 요약만으로 검수 완료 처리하지 않는다.
+- 역할: 기존 후보에서 빠진 업무상 의미, 문형, 구동사, 연어 및 혼동 후보 발견. 참고 단어장의 수록 여부는 TOEIC 출제 빈도, 사전 검증, 독립 용례 근거가 아니다. T/W2/W1/D 등급의 독립 증거로 산입하지 않는다. 수록 순서나 Day별 개수도 우선순위 기준으로 사용하지 않는다.
+- 기존 후보와의 대조: 표제어 정규화는 검색 매칭에만 사용하고 품사·발음·동형이의어·구동사 구분을 유지한다. 원본에서 발견한 누락 후보는 독립 사전 본문/공식 문서/허가된 코퍼스로 검증한다. 한국어 설명과 예문·해석은 독자 작성한다. 기존 sense ID 재사용/의미 덮어쓰기 금지. 출처 권한 미확인인 자료의 식별자·행 위치 및 원문은 공개 Git에 저장하지 않고 비공개 검수 기록으로만 관리한다.
+- 이번 변경은 정책과 계획의 등록이다. 암호화 원본 파일 존재는 확인했으나 현 작업 환경에 복호화 라이브러리가 없어 본문 재대조를 실행하지 않았다. 이전 보고된 통계·오류 수치를 이번에 재검증했다고 주장하지 않으며, 공개 명세의 판단 근거로 전재하지 않는다.
+
+## 8. 차기 작업 및 승인 경계
+P0 (이번): 위 보조 자료 정책과 로드맵 기록. 후보 v0.2.0 및 운영 파일 보존.
+P1 (다음 우선 작업): 기존 100개/104 senses의 누락 후보 점검. 먼저 10~20개 표제어(기존 receipt, promotion, available, contract, estimate, balance, operate 등; outstanding/issue는 별도 신규 후보로만 분석)를 대상으로 독립 근거 수집, 의미·품사·연어·패러프레이즈·문형·발음 검수 기록 설계. 첨부 자료 접근/권한 미확인 부분은 pending. 공식 NGSL/TSL 파일 버전/해시/집계 단위/라이선스 확인과 ETS 공개 자료 문맥 관찰, 합법적 코퍼스 접근 검토를 병행. 실제 빈도는 분자·분모·코퍼스 버전 없이 산출 금지. 결과에 따라 근거 등급을 부여하되 AI 편집과 인간 검수 구분.
+P2: pilot 규칙을 기존 100개 전체에 적용. 후보 의미 추가는 별도 staging revision 및 기존 sense ID와의 매핑으로 제안; 승인되지 않은 학습 의미 변경 금지. 근거·우선순위·발음 변이·문형·연어·패러프레이징의 신규 필드 검증기 설계/구현, JSON/CSV 정합성과 기존 회귀 시험 및 신규 시험, 4,000개 합성 규모 재시험. 03번과 의미/카드 ID 및 학습 이력 마이그레이션 계약 협의, 05번 참조 유지. 실제 실행한 시험만 보고.
+P3: 총괄에 100개 개정 후보/검수 보고 제출. 독립 검수 및 권리·출처 검토가 남으면 release HOLD 유지. 500개 단계는 별도 총괄 승인 후 신규 400개를 100개 배치로 제작. 이후 승인된 단계별 1,000→2,000→3,000→약 4,000개로 확대. 선정 및 의미 수량은 근거에 따라 조정. 모든 단계에서 자동 검증과 언어 검수를 분리한다.
+산출물 계획: 후보 누락 점검표(공개본에는 독립 검증 자료만), 근거 파일 및 변경 이력, 신규 staging JSON/CSV, manifest, validator/tests, 시험 로그, REVIEW_REPORT 후속 보고. 작업 순서와 파일명은 설계 제안이며 이번에 생성한 산출물은 본 명세 개정뿐이다. 운영 변경, main 병합, 배포 및 500개 단계 착수 금지.
