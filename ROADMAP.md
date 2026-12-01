@@ -1,16 +1,19 @@
 # ROADMAP — 개발 순서 및 완료 기준
 
-문서 기준: 2026-12-01 (KST) · 소스 V3.3.9 · 기준 커밋 [c78e5ab](https://github.com/sowhatareyoudoing/vocab990/commit/c78e5ab793cd662f53f86f695c99f23fd3e4c7fe)
+문서 기준: 2026-12-01 (KST) · 운영 V3.4.0 · 출시 커밋 2c8696b82f05e8f38ba540ffcfce0a44ec52019b
+
+ADR-006 기준 출시 전 P0 완료. 운영 배포 및 재시동 후 핵심 smoke 확인. 최초 실행 장애 원인 미확인, 후속 위험 검토 필요. 아래 이전 ADR은 역사적 기록.
 
 이 순서는 제안이며 확정 일정/완료율이 아니다. 데이터 손실 예방(P0)을 신규 기능보다 우선한다. P0=안전/릴리스 차단, P1=핵심 학습, P2=개선, P3=선택 실험. 상태: 완료(검증 범위 명시), 예정, 진행, 차단.
 
 | ID | 우선순위 | 작업 | 상태 | 완료 조건 |
 |---|---|---|---|---|
 | M0 | P0 | 관리 문서 9종 | 완료(문서 반영 확인) | 소스 기준 기록, 문서만 변경 확인 |
-| DATA-01 | P0 | 영구 ID 및 legacy 매핑 설계 | 자동화·핵심 실기기 합격, 통합 대기 | 0~23 매핑 고정, 재정렬·추가 후 동일 단어 기록 유지 |
-| DATA-02 | P0 | 백업 스키마/마이그레이션 | 자동화·핵심 실기기 합격, 통합 대기 | 손상/구버전/미래버전 안전 처리, 원본 보존 및 복원 시험 |
-| QA-01 | P0 | 테스트 기반 | 전체 CI PASS·통합 재검증 대기 | 시간 고정 스케줄/저장/세션/경계값 테스트 + 브라우저 smoke |
-| QA-02 | P0 | PWA 캐시/업데이트 | 핵심 실기기 PASS·운영 경로/통합 대기 | 이전 버전→신규→오프라인→재실행 시 데이터 유지 |
+| DATA-01 | P0 | 영구 ID 및 legacy 매핑 설계 | 완료(ADR-006) | 0~23 매핑 고정, 재정렬·추가 후 동일 단어 기록 유지 |
+| DATA-02 | P0 | 백업 스키마/마이그레이션 | 완료(ADR-006) | 손상/구버전/미래버전 안전 처리, 원본 보존 및 복원 시험 |
+| QA-01 | P0 | 테스트 기반 | 완료(68/68 PASS) | 시간 고정 스케줄/저장/세션/경계값 테스트 + 브라우저 smoke |
+| QA-02 | P0 | PWA 캐시/업데이트 | 출시 전 완료; 운영 최초 실행 장애 추적 | 이전 버전→신규→오프라인→재실행 시 데이터 유지 |
+| BUG-PWA-001 (제안) | 총괄 결정 대기 | 정식 PWA 첫 실행 검은 화면 | 재시동 후 해소, 원인 미확인 | 비파괴 재현/원인 분석 및 별도 수정 승인 |
 | ARCH-01 | P1 | 데이터/스케줄러/저장/UI 분리 | 예정 | 기존 결과 동등, 회귀 테스트 통과 |
 | LEARN-01 | P1 | 회상 이벤트 로그 및 지표 정의 | 예정 | 중복 없는 이벤트, 신규/복습 구분, 기존 집계 보존 |
 | LEARN-02 | P1 | FSRS 평가/도입 | 예정 | 버전 고정, 라이선스, 기준 비교/마이그레이션/롤백, 일정 재현성 |
@@ -59,3 +62,16 @@ DATA-01/02: 개발 구현, 44a59236 및 9e88faf 기준 일반 자동화 PASS; �
 
 ## ADR-003 자동화 게이트 결과
 Chromium 설치 정체 진단 및 순차 본문 읽기 수정 CI 46617129594 SUCCESS. 정확한 릴리스 복구 및 patch 호환 추가 16d3f80 / CI 46618156421 전체 SUCCESS(신규 Node 37, 일반 browser 8, HTTPS PWA 4). 실제 hidden→visible, 물리 offline 및 iPhone NOT RUN. 시험 ZIP 생성(HOLD), 별도 Cloudflare origin 및 실기기 검증은 00 승인 후. P0 최종 완료/PR merge/정식 배포 금지. 세부 PROJECT_STATUS ADR-003 및 IPHONE_QA_PLAN.
+
+
+## ADR-006 — V3.4.0 정식 출시 및 운영 검증 (2026-12-01 KST)
+
+- 00번 총괄 [승인 의견](https://github.com/sowhatareyoudoing/vocab990/pull/1#issuecomment-7311376886): DATA-01/02, QA-01/02 및 P0 출시 전 검증 완료 인정, 조건부 정식 출시 승인.
+- 승인 main 9e886351855bb21935c4b4239e55735afd1d0bd8, 후보 9831b68118c0b61b600df239cc26ccdf98afa5bd, 가상 병합 605e77418f7f4b2dc65c5ef1abcd20a63426e554. [CI 46644492395](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46644492395) 68/68 PASS(13+37+2+8+8), fail/cancel/skip 0. 하위 경로 HTTPS Chromium/WebKit 4/4. 실제 iPhone QA 다중 탭 및 PWA 복귀 사용자 시험 PASS.
+- 사용자가 실제 사용 환경별 외부 백업 보유 및 구버전 앱/탭 종료 확인. 개인 백업 파일은 저장소에 등록하지 않음. PR #1 draft 해제 및 merge commit 2c8696b82f05e8f38ba540ffcfce0a44ec52019b; 승인 후보 대비 파일 diff 0. 실행 파일 5개 동일, release v3.4.0-data-safety-5, schema 2 / legacy24-v1.
+- [Pages 46648418483](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46648418483) build/deploy/report SUCCESS; 운영 https://sowhatareyoudoing.github.io/vocab990/. 설정 API 접근 제한, 기존 build/deploy 로그로 main/root 소스 확인.
+- [운영 응답 검증 46648832234](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46648832234) SUCCESS: HTTP 200 및 5/5 SHA-256 동일, slashless/index.html alias 2/2. 최초 46648601925는 5개 파일 일치했으나 QA 스크립트의 dot-segment URL 오류로 FAIL, 수정 후 성공. 검증 전용 qa/adr006-production-hash 브랜치는 main 미반영.
+- 운영 iPhone 14 Pro Max / iOS 27.0.1(사용자 제공): 첫 실행 및 강제 종료 후 재실행에서 검은 화면(21:46~21:47) FAIL. [장애 기록](https://github.com/sowhatareyoudoing/vocab990/pull/1#issuecomment-7311653558). 기기 재시동 후 실행 성공, V3.4.0 및 기존 홈 화면 집계/일일 목표/시험일/재개 버튼 보존을 화면 및 출시 전 백업 화면과 비교 확인. 이후 북마크 유지, 비행기 모드 학습 1건 및 종료·재실행 후 기록 유지, 재연결 완료를 사용자 확인으로 PASS 기록. 실제 개인 JSON 전체 비교, 내부 SW/visibility 계측 및 운영 Safari 독립 smoke는 NOT RUN. 개인 기록 수치와 원본은 저장소에 기재하지 않음.
+- 운영 배포 및 재시동 후 핵심 smoke 완료. 최초 실행 장애는 **BUG-PWA-001(신규 추적 ID 제안, 원인 미확인/재발 위험)** 으로 유지. 수정 완료나 무조건 정상 실행으로 해석 금지. 최초 FAIL 기록을 후속 PASS로 삭제하지 않음. 출시 전 P0 완료 인정 유지, 운영 장애 위험 수용/후속 우선순위는 00번 검토 요청.
+- 추가 실행 코드 배포, V3.3.9 자동 롤백, 앱/저장소 삭제 금지. 재발 시 추가 쓰기 중단, 외부 백업 보존, 비파괴 진단, 총괄 보고 후 호환 수정 검토. V3.4.1 UI-001/002 및 UX-01-MOTION/UX-02는 분리 유지. 이번 문서 갱신은 runtime 무변경이며 Pages 문서-only 재빌드가 발생할 수 있음.
+

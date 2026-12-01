@@ -1,10 +1,17 @@
 # CHANGELOG
 
-문서 기준: 2026-12-01 (KST) · 소스 V3.3.9 · 기준 커밋 [c78e5ab](https://github.com/sowhatareyoudoing/vocab990/commit/c78e5ab793cd662f53f86f695c99f23fd3e4c7fe)
+문서 기준: 2026-12-01 (KST) · 운영 V3.4.0 · 출시 커밋 2c8696b82f05e8f38ba540ffcfce0a44ec52019b
 
 기준 저장소 커밋 메시지에서 정리한 이력. 과거 버전별 동작을 재실행 검증한 것은 아님. 실제 날짜가 확인되지 않은 과거 항목에는 날짜를 추정하지 않는다.
 
-## Unreleased — 문서 관리 체계 (2026-12-01)
+## V3.4.0 — 정식 출시 (2026-12-01)
+- Added: 영구 ID, 스키마 2, legacy 원본 보존 이관, 검증된 백업/복원, revision 및 Web Locks 기반 저장 보호, 릴리스 자산 무결성 및 캐시 복구.
+- Tests: 68/68 자동화 PASS, QA iPhone 핵심 시험 PASS, 운영 5/5 SHA-256 및 URL alias 2/2 PASS.
+- Released: PR #1 merge 2c8696b82f05e8f38ba540ffcfce0a44ec52019b, Pages 46648418483 SUCCESS.
+- Known issue: 운영 PWA 최초 실행/강제 종료 후 검은 화면 FAIL; iPhone 재시동 후 V3.4.0 실행 및 핵심 smoke 사용자 확인 PASS. 근본 원인 미확인, BUG-PWA-001 추적 제안. 운영 JSON 전체 비교/내부 SW 계측/운영 Safari 별도 smoke NOT RUN.
+- UI 두 결함 및 신규 기능은 이번 출시 제외. 자세한 승인 및 증거는 PROJECT_STATUS의 ADR-006 참조.
+
+## V3.3.9 — 문서 관리 체계 (역사적 기록, 2026-12-01)
 - README 보강 및 명세, 디자인, 로드맵, 이력, 학습과학, 데이터 스키마, 테스트, 현황 문서 추가.
 - 앱 실행 파일, SW, manifest, 아이콘, 단어 ID 및 저장 키 변경 없음. 런타임 버전 V3.3.9 유지.
 

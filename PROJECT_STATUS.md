@@ -1,15 +1,28 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
-문서 기준: 2026-12-01 (KST) · 소스 V3.3.9 · 기준 커밋 [c78e5ab](https://github.com/sowhatareyoudoing/vocab990/commit/c78e5ab793cd662f53f86f695c99f23fd3e4c7fe)
+문서 기준: 2026-12-01 (KST) · 운영 V3.4.0 · 출시 커밋 [2c8696b](https://github.com/sowhatareyoudoing/vocab990/commit/2c8696b82f05e8f38ba540ffcfce0a44ec52019b)
 
-## 현재 상태
+현재 상태: 정식 배포 완료, 재시동 후 운영 핵심 smoke PASS(사용자 확인 포함), 초기 검은 화면 원인 미확인. 아래 ADR-006을 최신 상태로 우선한다.
+
+## ADR-006 — V3.4.0 정식 출시 및 운영 검증 (2026-12-01 KST)
+
+- 00번 총괄 [승인 의견](https://github.com/sowhatareyoudoing/vocab990/pull/1#issuecomment-7311376886): DATA-01/02, QA-01/02 및 P0 출시 전 검증 완료 인정, 조건부 정식 출시 승인.
+- 승인 main 9e886351855bb21935c4b4239e55735afd1d0bd8, 후보 9831b68118c0b61b600df239cc26ccdf98afa5bd, 가상 병합 605e77418f7f4b2dc65c5ef1abcd20a63426e554. [CI 46644492395](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46644492395) 68/68 PASS(13+37+2+8+8), fail/cancel/skip 0. 하위 경로 HTTPS Chromium/WebKit 4/4. 실제 iPhone QA 다중 탭 및 PWA 복귀 사용자 시험 PASS.
+- 사용자가 실제 사용 환경별 외부 백업 보유 및 구버전 앱/탭 종료 확인. 개인 백업 파일은 저장소에 등록하지 않음. PR #1 draft 해제 및 merge commit 2c8696b82f05e8f38ba540ffcfce0a44ec52019b; 승인 후보 대비 파일 diff 0. 실행 파일 5개 동일, release v3.4.0-data-safety-5, schema 2 / legacy24-v1.
+- [Pages 46648418483](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46648418483) build/deploy/report SUCCESS; 운영 https://sowhatareyoudoing.github.io/vocab990/. 설정 API 접근 제한, 기존 build/deploy 로그로 main/root 소스 확인.
+- [운영 응답 검증 46648832234](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46648832234) SUCCESS: HTTP 200 및 5/5 SHA-256 동일, slashless/index.html alias 2/2. 최초 46648601925는 5개 파일 일치했으나 QA 스크립트의 dot-segment URL 오류로 FAIL, 수정 후 성공. 검증 전용 qa/adr006-production-hash 브랜치는 main 미반영.
+- 운영 iPhone 14 Pro Max / iOS 27.0.1(사용자 제공): 첫 실행 및 강제 종료 후 재실행에서 검은 화면(21:46~21:47) FAIL. [장애 기록](https://github.com/sowhatareyoudoing/vocab990/pull/1#issuecomment-7311653558). 기기 재시동 후 실행 성공, V3.4.0 및 기존 홈 화면 집계/일일 목표/시험일/재개 버튼 보존을 화면 및 출시 전 백업 화면과 비교 확인. 이후 북마크 유지, 비행기 모드 학습 1건 및 종료·재실행 후 기록 유지, 재연결 완료를 사용자 확인으로 PASS 기록. 실제 개인 JSON 전체 비교, 내부 SW/visibility 계측 및 운영 Safari 독립 smoke는 NOT RUN. 개인 기록 수치와 원본은 저장소에 기재하지 않음.
+- 운영 배포 및 재시동 후 핵심 smoke 완료. 최초 실행 장애는 **BUG-PWA-001(신규 추적 ID 제안, 원인 미확인/재발 위험)** 으로 유지. 수정 완료나 무조건 정상 실행으로 해석 금지. 최초 FAIL 기록을 후속 PASS로 삭제하지 않음. 출시 전 P0 완료 인정 유지, 운영 장애 위험 수용/후속 우선순위는 00번 검토 요청.
+- 추가 실행 코드 배포, V3.3.9 자동 롤백, 앱/저장소 삭제 금지. 재발 시 추가 쓰기 중단, 외부 백업 보존, 비파괴 진단, 총괄 보고 후 호환 수정 검토. V3.4.1 UI-001/002 및 UX-01-MOTION/UX-02는 분리 유지. 이번 문서 갱신은 runtime 무변경이며 Pages 문서-only 재빌드가 발생할 수 있음.
+
+## V3.3.9 기준 상태 (역사적 기록)
 앱 V3.3.9, main, 24개 샘플, 정적 PWA 기능형 프로토타입. 기준 HEAD 메시지: V3.3.9 refined light-traced logo, remove liquid effect and restore bold completion check.
 확인한 파일: README, index.html, manifest.webmanifest, sw.js, icon.svg. 별도 테스트/패키지/데이터 파일 없음. 저장소 읽기/쓰기 권한 확인. 현행 구현은 PROJECT_SPEC/VOCAB_SCHEMA 참조.
 구현: 4단계 온보딩, 목표 및 날짜 설정, SVG 오프닝/완료, 4팩, 스키밍/연상/회상, 단순 간격 반복, 검색·북마크·오답 필터, 발음, 재개, 집계, JSON 백업/복원, SW.
 미구현: FSRS, 영구 ID, 데이터 스키마 버전/마이그레이션, 정교한 회상 로그/기억 모델, 검증된 대규모 DB, 동기화, 자동 테스트, Blender 영상.
 검증 수준: 소스 정적 열람 및 Git 커밋 기록 확인. 배포 실제 버전·브라우저·iPhone 실행/성능·오프라인·데이터 복구는 이번 검토 미수행. 코드 존재는 테스트 통과 아님.
 
-## 기술 리스크 / 미해결
+## V3.3.9 기준 기술 리스크 (역사적 기록)
 | ID | 우선순위 | 근거 및 문제 |
 |---|---|---|
 | DATA-01 | P0 | W.id=배열 인덱스, artwork/collKo/concepts도 위치 참조. 순서 변경 시 기록 오연결 가능 |
@@ -25,7 +38,7 @@
 ## 이번 변경 범위
 관리 문서 9종만 작성/갱신. 실행 파일 4종(index.html, sw.js, manifest.webmanifest, icon.svg)은 변경하지 않는 범위로 정의. 앱 버전/학습 키 유지. 실제 커밋/파일 동일성은 커밋 diff 및 tree로 확인할 것(이 문서 내에서 아직 수행된 미래 검증으로 주장하지 않음).
 
-## 다음 작업 (권장)
+## V3.3.9 시점 다음 작업 제안 (역사적 기록)
 DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매핑 고정, 상태/세션 백업 fixtures 구축 후 이관 구현. UX-02는 분리 실험 가능. 자세한 순서 ROADMAP.
 
 ## 채팅/작업 인수인계 규칙
