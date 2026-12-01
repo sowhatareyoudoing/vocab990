@@ -34,3 +34,6 @@ GitHub Pages의 HTTPS 주소를 Safari에서 열고 공유 메뉴에서 홈 화�
 
 ## 개발용 QA (feature/data-safety)
 Node 22.16.0: `npm test` (VM baseline + KNOWN 재현), `npm run check:syntax` (전체 script/SW/manifest), `npm install --ignore-scripts`, `npx playwright install chromium webkit`, `npm run test:browser` (격리 loopback/가상 상태). 패키지 lockfile 생성 후 npm ci로 전환 예정. 실제 iPhone 및 HTTPS SW 테스트는 별도. KNOWN PASS는 안전성 FAIL이며 수정 완료가 아니다. 상세 [DATA_SAFETY_SPEC.md](DATA_SAFETY_SPEC.md), [TEST_CHECKLIST.md](TEST_CHECKLIST.md). 실제 백업을 저장소에 넣지 않는다.
+
+## ADR-002 V3.4.0 개발 후보 QA
+Node 22.16.0, git history c78e5ab 필요. `npm ci`, `npm run check:syntax`, `npm run test:baseline`(기존 13, 5개 역사적 결함 재현), `npm test`(신규 안전성+catalog), `npx playwright install chromium webkit`, `npm run test:baseline:browser`, `npm run test:browser`, `npm run test:pwa`(별도 self-signed HTTPS loopback, openssl 필요). 최신 결과 TEST_CHECKLIST. 실제 iPhone/서비스 별도 origin은 별도 승인. 릴리스 후보 수정 후 배포 시 index.html/data-safety.js/sw.js의 release marker 동시 증가. main은 V3.3.9 유지. Draft PR #1 merge 금지.

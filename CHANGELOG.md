@@ -48,3 +48,10 @@
 - Tests: Node 22.16.0 발췌 VM 정상 8 PASS, 기존 결함 5 재현(안전성 FAIL), 예상 외 0. 전체 JS/SW/manifest 검사, CI, Playwright, iPhone/PWA NOT RUN. DNS 제한으로 lockfile/브라우저 설치 미완료.
 - Runtime/Data migration: 없음. V3.3.9 유지, main 병합하지 않음. 실제 구현 승인 대기.
 
+
+## Unreleased — V3.4.0 개발 후보 (ADR-002)
+- DATA-01: 고정 문자열 ID, Map 조회, 자산 ID 이관. 기존 24개 내용 보존.
+- DATA-02: v2 schema/legacy SHA-256/검증/복구/backup, Web Locks+revision+raw 비교, 단일 논리 action 저장. 기존 5개 결함 안전 assertion 통과(44a59236, 9e88faf).
+- QA-01: V3.3.9 기준 SHA 별도 실행, 신규 Node 33/브라우저 8 PASS, 커밋된 lockfile npm ci PASS. 후속 raw 확인 race assertion 추가.
+- QA-02: 버전 고정 cache/동의/복수 탭 차단, HTTPS PWA CI 46612073063 FAIL(1 실패+1 취소); 네트워크 단절 진단 시험 추가. 실제 iPhone 미검증.
+- main V3.3.9 유지. Draft PR #1은 검토 전용. 배포 및 P0 완료 미승인.
