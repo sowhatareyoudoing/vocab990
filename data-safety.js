@@ -89,21 +89,37 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
   blocked=true;loaded=false;current=null;
   const x=read();raw=x.raw;legacy=x.legacy;
   if(raw!==null){current=state(raw);check(current.migration.sourceDigest===await hash(legacy),'legacy 원본 변경');verify(raw,legacy);loaded=true;if(!locks||typeof locks.request!=='function')return clone(current);blocked=false;return clone(current)}
+  check(x.prev===null,'신규 상태가 없지만 직전 스냅샷이 존재합니다. 명시적 복구 필요');
   check(locks&&typeof locks.request==='function','Web Locks 미지원: 읽기 전용');
-  return lock(async()=>{verify(raw,legacy);const data=legacy===null?defaults():migration(legacy,repairs);const d=await hash(legacy);verify(raw,legacy);return write(data,0,d,raw,legacy,null)})
+  return lock(async()=>{check(verify(raw,legacy).prev===null,'복구 스냅샷 변경');const data=legacy===null?defaults():migration(legacy,repairs);const d=await hash(legacy);verify(raw,legacy);return write(data,0,d,raw,legacy,null)})
  }
  async function commit(data){
   check(loaded&&!blocked&&current,'저장 불가: 재조회 필요');const expected=raw,expectedLegacy=legacy,rev=current.revision,d=current.migration.sourceDigest;
   blocked=true;
   try{return await lock(async()=>{verify(expected,expectedLegacy);check(state(expected).revision===rev,'revision 충돌');check(d===await hash(expectedLegacy),'legacy digest 불일치');return write(data,rev+1,d,expected,expectedLegacy,expected)})}catch(e){blocked=true;throw e}
  }
+ function recoverableRaw(raw){
+  if(raw===null)return null;
+  let parsed;try{parsed=parse(raw)}catch(e){ // only syntactically broken JSON is eligible; a parse-policy failure may conceal an unsupported version
+   try{JSON.parse(raw)}catch(_){return null}
+   throw e
+  }
+  version(parsed,'VOCAB990_STATE'); // never replace a valid JSON envelope of unknown version
+  try{return state(raw)}catch(_){return null}
+ }
  async function recover(expected,expectedLegacy,expectedPrev){
   blocked=true;
-  return lock(async()=>{const x=verify(expected,expectedLegacy);check(x.prev!==null&&x.prev===expectedPrev,'복구본 변경');const p=state(x.prev),d=await hash(x.legacy);check(p.migration.sourceDigest===d,'legacy 원본 변경');let rev=p.revision;let snap=null;try{if(x.raw!==null){const v=state(x.raw);check(v.migration.sourceDigest===d,'legacy 원본 변경');rev=Math.max(rev,v.revision);snap=x.raw}}catch(e){if(x.raw!==null){let valid=false;try{state(x.raw);valid=true}catch(_){}if(valid)throw e}}
+  return lock(async()=>{const x=verify(expected,expectedLegacy);check(x.prev!==null&&x.prev===expectedPrev,'복구본 변경');const p=state(x.prev),d=await hash(x.legacy);check(p.migration.sourceDigest===d,'legacy 원본 변경');let rev=p.revision;let snap=null;const v=recoverableRaw(x.raw);if(v){check(v.migration.sourceDigest===d,'legacy 원본 변경');rev=Math.max(rev,v.revision);snap=x.raw}
    return write(p.data,rev+1,d,expected,expectedLegacy,snap)})
  }
+ async function recoverBackup(data,expected,expectedLegacy,expectedPrev){
+  validate(data);blocked=true;
+  return lock(async()=>{const x=verify(expected,expectedLegacy);check(x.prev===expectedPrev,'복구 스냅샷 변경');check(!recoverableRaw(x.raw),'정상 상태는 재조회 후 일반 복원을 사용하세요');
+   const d=await hash(x.legacy);let rev=0;if(x.prev!==null){const p=state(x.prev);check(p.migration.sourceDigest===d,'legacy 원본 변경');rev=p.revision+1}
+   return write(data,rev,d,expected,expectedLegacy,null)})
+ }
  async function verifyCurrent(){try{check(loaded&&current,'상태 미확인');verify(raw,legacy);check(current.migration.sourceDigest===await hash(legacy),'legacy digest 변경');verify(raw,legacy);return true}catch(e){blocked=true;throw e}}
- return {open,commit,recover,verifyCurrent,read,original:()=>({raw,legacy}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
+ return {open,commit,recover,recoverBackup,verifyCurrent,read,original:()=>({raw,legacy}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
 }
 return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,MAX,WORDS,IDS,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
 });
