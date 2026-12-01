@@ -326,3 +326,20 @@
 | 최초 실행 5초 watchdog | OPEN | 기존 XV 4.713초 종료 사례 |
 | 실제 iPhone/PWA/통합/법적 검토 | NOT RUN | 총괄 승인 및 후속 시험 필요 |
 | 운영 main/배포 | 변경 없음 | feature 관리 문서만 갱신 |
+
+
+## UX-02 ADR-009 독립 통합 시험 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| ZIP SHA256/CRC/manifest/5개 파일 | PASS | verify.log, 원본 일치 |
+| MP4 2종 ffprobe/전체 decode | PASS | verify.log/decode.log |
+| Node 상태/오류/캐시 mock/Range helper | PASS 18/18 | node-test.log |
+| Chromium 실제 4K 완주 | FAIL | media clock 4.9, deadline 5001.4ms, 294/3 dropped |
+| Chromium 실제 FHD 완주 | PASS | ended 4982.7ms, 294/4 dropped |
+| Chromium 유음 거부 주입 후 무음 완주 | FAIL | muted retry 성공, deadline 5001.3ms, 294/11 dropped |
+| Chromium skip/layout | PASS | 320/375/390/430 CSS px |
+| Chromium HTTP/실제 cache offline | BLOCKED | ERR_BLOCKED_BY_ADMINISTRATOR; 진입 실패 15건 |
+| WebKit | NOT RUN | binary 미설치 |
+| iPhone/PWA/실제 SW Range/메모리/운영 회귀/권리 | NOT RUN | 별도 승인 및 실기기 필요 |
+| 코드·로그 GitHub 원문 일치 | PASS | 16개 fetch, Git blob SHA1 일치 |
+| 공개 바이너리/main/운영 코드/06 변경 | 없음 | 독립 workstream 및 관리 문서만 변경 |
