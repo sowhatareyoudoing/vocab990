@@ -1,0 +1,12 @@
+{
+  "name": "vocab990-qa",
+  "private": true,
+  "version": "0.0.0",
+  "engines": { "node": "22.16.0" },
+  "scripts": {
+    "test": "node --test tests/baseline.test.cjs",
+    "test:browser": "node --test tests/browser.test.cjs",
+    "check:syntax": "node tests/check-syntax.cjs"
+  },
+  "devDependencies": { "playwright": "1.56.1" }
+}
