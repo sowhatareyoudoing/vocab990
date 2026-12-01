@@ -227,3 +227,12 @@
 | 독립 최초 완전 재생 | FAIL | 5초 watchdog, 영상 4.713초에서 종료된 사례 |
 | 독립 화면 연결/기존 유음/skip/reduced motion | PASS | Chromium ended 및 목적지, pageerror 0 |
 | 실제 기기/청감/미감/통합 | NOT RUN | 승인 및 후속 테스트 필요 |
+
+
+## UX-02 XV two-tone 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 영상 보존 | PASS | 기존/신규 H.264 스트림 SHA256 일치(각 해상도) |
+| 두 음/규격 | PASS | FFT 기본음 약 175/117Hz; 48kHz stereo, -15.4 LUFS/-3.5 dBTP |
+| 전체 재생 기술 규격 | PASS | 4.900초/294프레임/60fps, 양쪽 전체 decode |
+| 실제 청감/실기기/앱 통합 | NOT RUN | 기존 5초 watchdog 별도 해결 필요 |
