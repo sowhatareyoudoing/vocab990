@@ -59,3 +59,8 @@
 
 ## UX-02 시안 03 검토 결과 (2026-12-01)
 - 실제 렌더 및 영상 규격 확인 PASS; 샘플 프레임에서 로고 방향 정상. 사용자 시각 품질 승인 FAIL. 4K 및 앱 통합 보류. 다음 시안은 아트디렉션/정지 프레임 승인 선행 권고.
+
+
+## Unreleased — UX-02 SIGNATURE EXPANSION concept IV (2026-12-01)
+- Added: `cinematic/VOCAB990_signature_v4.py` ([6cb6cf9](https://github.com/sowhatareyoudoing/vocab990/commit/6cb6cf9bf6269bc9fc9656fbc1e0f83188c5530f)). 4초 타임라인, 정방향 카메라, 3개 UV 마스크 광막의 마지막 확장, 42프레임 핵심 시안 기본 모드 및 4K 원본 설정. 기존 01~03 보존.
+- Tests: 소스/정적 계약 11개 및 main 실행 파일 4개 blob 동일 확인 PASS. Python/Blender 실행/시각 승인/4K/iPhone NOT RUN. 앱 변경·통합·배포 없음. ADR-003의 P0 게이트 유지.
