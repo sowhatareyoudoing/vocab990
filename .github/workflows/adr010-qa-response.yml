@@ -31,6 +31,7 @@ jobs:
           matches=[v for v,h in hashes.items() if actual['index.html']==h['index.html']]
           assert len(matches)==1,'Unknown QA baseline or candidate; STOP'
           version=matches[0]
+          assert version=='V3.4.1','Candidate not deployed; STOP'
           for f in ('data-safety.js','sw.js','manifest.webmanifest','icon.svg'):
               actual[f]=read(f+('?release='+releases[version] if f=='data-safety.js' else ''))
           assert actual==hashes[version],'QA asset mismatch; STOP'
