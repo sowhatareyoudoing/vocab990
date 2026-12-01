@@ -55,3 +55,7 @@
 - 시안 02 사용자 렌더 성공(540×960, 30fps, 135프레임), 시각 품질 및 로고 방향 FAIL.
 - Added: `cinematic/VOCAB990_celestial_v3.py` ([389819e](https://github.com/sowhatareyoudoing/vocab990/commit/389819e81af50ee8d5e47d6dcfbe11e8ac385bef)). 정방향 카메라, 투영 가드, 노이즈 볼륨, 다층 에너지 흐름, 720p 세로 미리보기 및 세로 4K master preset. 5.5초, 기존 시안 보존.
 - Tests: 정적 계약 12개 PASS; Python 문법, 실제 투영 가드/Blender 렌더/4K/품질/iPhone NOT RUN. 앱 실행 파일 미변경, 미배포. V3.4.0 데이터 보호 우선(ADR-001), UX-02 릴리스 번호 미확정.
+
+
+## UX-02 시안 03 검토 결과 (2026-12-01)
+- 실제 렌더 및 영상 규격 확인 PASS; 샘플 프레임에서 로고 방향 정상. 사용자 시각 품질 승인 FAIL. 4K 및 앱 통합 보류. 다음 시안은 아트디렉션/정지 프레임 승인 선행 권고.
