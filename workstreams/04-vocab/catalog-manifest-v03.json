@@ -842,30 +842,26 @@
   "stats": {
     "words": 100,
     "senses": 104,
-    "directContextWords": 95,
-    "directAnyWords": 97,
-    "unobserved": [
-      "receipt",
-      "deposit",
-      "operate"
-    ],
-    "directRemaining87": 86,
+    "directContextWords": 98,
+    "directAnyWords": 100,
+    "unobserved": [],
+    "directRemaining87": 87,
     "proposalCount": 25,
     "proposalExisting": 19,
     "proposalNew": 6,
     "proposalGrades": {
       "T": 12,
       "W2": 0,
-      "W1": 3,
+      "W1": 4,
       "D": 0,
-      "U": 10
+      "U": 9
     },
     "existingGrades": {
       "T": 29,
       "W2": 0,
-      "W1": 4,
+      "W1": 7,
       "D": 2,
-      "U": 69
+      "U": 66
     }
   }
 }
