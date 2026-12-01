@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: qa-${{ github.ref }}
+  group: qa-${{ github.ref }}${{ github.ref == 'refs/heads/integration/v3.5.0-ui' && github.sha || '' }}
   cancel-in-progress: true
 jobs:
   historical:
@@ -102,9 +102,6 @@ jobs:
       - run: npm run test:baseline:browser
       - run: npm run test:browser
       - run: npm run test:pwa
-      - name: Integrated UI and asset regression
-        if: github.ref == 'refs/heads/integration/v3.5.0-ui'
-        run: node --test tests/adr012-browser.cjs
       - name: Candidate startup and UI fault injection
         if: success() || failure()
         run: node --test tests/adr008-browser.cjs
@@ -116,13 +113,6 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        if: always() && github.ref == 'refs/heads/integration/v3.5.0-ui'
-        with:
-          name: v350-screenshots-HOLD
-          path: test-results/v350-*.png
-          if-no-files-found: warn
-          retention-days: 7
   stable341:
     if: github.ref == 'refs/heads/integration/v3.5.0-ui'
     runs-on: ubuntu-24.04
@@ -145,3 +135,23 @@ jobs:
       - run: npm run test:browser
       - run: npm run test:pwa
       - run: node --test tests/adr008-browser.cjs
+
+  integrated-ui:
+    if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: node --test tests/adr012-browser.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: v350-screenshots-HOLD
+          path: test-results/v350-*.png
+          if-no-files-found: warn
+          retention-days: 7

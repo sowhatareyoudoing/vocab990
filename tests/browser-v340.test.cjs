@@ -24,12 +24,12 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
   await p.goto(url);await wait(p);
   const v=await state(p);assert.equal(v.migration.sourceDigest,createHash('sha256').update(legacy,'utf8').digest('hex'));assert.equal(v.data.r.v000010.star,true);assert.equal(v.data.days['2026-11-30'],4);assert.equal(await p.evaluate(k=>localStorage.getItem(k),A.LEGACY),legacy);
   await p.getByRole('button',{name:'스키밍 시작',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await wait(p);
-  await p.getByRole('button',{name:'알고 있어요',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
-  await p.waitForTimeout(300);await p.getByRole('button',{name:'↶',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await wait(p);
   await p.waitForTimeout(300);await p.getByRole('button',{name:'알고 있어요',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
-  await p.getByRole('button',{name:'←',exact:true}).click();await p.reload();await wait(p);await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
+  await p.waitForTimeout(300);await p.getByRole('button',{name:'평가 취소',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await wait(p);
+  await p.waitForTimeout(300);await p.getByRole('button',{name:'알고 있어요',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
+  await p.getByRole('button',{name:'학습 일시 정지',exact:true}).click();await p.reload();await wait(p);await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
   assert.equal((await state(p)).data.r.v000001.state,'known');assert.equal((await state(p)).data.session.i,1);
-  await p.getByRole('button',{name:'←',exact:true}).click();await p.getByRole('button',{name:'설정',exact:true}).click();
+  await p.getByRole('button',{name:'학습 일시 정지',exact:true}).click();await p.getByRole('button',{name:'설정',exact:true}).click();
   await p.evaluate(()=>introGoal(7));await wait(p);assert.equal((await state(p)).data.settings.goal,7);
   const before=await state(p);const invalid=JSON.parse(A.backup(before.data,new Date().toISOString()));invalid.schemaVersion=999;
   await p.evaluate(async raw=>{const file=new File([raw],'invalid.json',{type:'application/json'});await restore({files:[file],value:''})},JSON.stringify(invalid));assert.deepEqual(await state(p),before);

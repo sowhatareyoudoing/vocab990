@@ -62,7 +62,7 @@ for(const [name,engine] of Object.entries({chromium,webkit})) for(const base of 
   await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await ready(p);await p.getByText('confirm',{exact:true}).waitFor();
   await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor({state:'hidden'});assert.equal((await inspect()).study,true);
   await p.evaluate(()=>requestUpdate());assert.equal((await inspect()).updateRequested,false);await waiting(p);
-  await p.getByRole('button',{name:'←',exact:true}).click();await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();assert.equal(await raw(p,A.KEY),migrated);
+  await p.getByRole('button',{name:'학습 일시 정지',exact:true}).click();await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();assert.equal(await raw(p,A.KEY),migrated);
   stage('declined worker consent leaves data and waiting worker unchanged');declineUpdate=true;await p.getByRole('button',{name:'업데이트 적용',exact:true}).click();await waiting(p);assert.equal(await raw(p,A.KEY),migrated);assert.equal((await inspect()).updateRequested,false);
   // Other controlled clients must prevent immediate activation.
   stage('second tab blocks activation');const q=await context.newPage();q.setDefaultTimeout(20000);q.setDefaultNavigationTimeout(20000);q.on('dialog',d=>d.accept());await q.goto(url);await ready(q);await q.bringToFront();const background=await p.evaluate(()=>document.visibilityState);await p.bringToFront();await eventually(p,()=>document.visibilityState==='visible',null,'foreground visibility');console.log('[foreground '+name+'] background='+background+' foreground=visible');await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();
@@ -73,20 +73,20 @@ for(const [name,engine] of Object.entries({chromium,webkit})) for(const base of 
   await Promise.all([p.waitForNavigation({waitUntil:'load'}),p.getByRole('button',{name:'업데이트 적용',exact:true}).click()]);
   await ready(p);assert.equal(await raw(p,A.KEY),migrated);assert.equal(await raw(p,A.LEGACY),legacy);
   await activeCache(p);
-  const expectedAssets=['./','data-safety.js?release='+A.RELEASE,'manifest.webmanifest','icon.svg',...pngs].map(x=>new URL(x,url).href).sort();
+  const expectedAssets=['./','data-safety.js?release='+A.RELEASE,'manifest.webmanifest','icon.svg',...pngs.map(x=>x+'?v=1')].map(x=>new URL(x,url).href).sort();
   assert.deepEqual(await p.evaluate(async c=>(await (await caches.open(c)).keys()).map(r=>r.url).sort(),CACHE),expectedAssets);
   assert.equal(await p.evaluate(async()=> (await navigator.serviceWorker.getRegistration()).scope),url);
   assert.equal(await p.evaluate(()=>navigator.serviceWorker.controller.scriptURL),new URL('sw.js',url).href);
   const manifest=await p.evaluate(async()=>{const u=new URL(document.querySelector('link[rel=manifest]').href),r=await fetch(u),m=await r.json();return {url:u.href,start:new URL(m.start_url,u).href,scope:new URL(m.scope,u).href,icons:m.icons.map(i=>new URL(i.src,u).href)}});
-  assert.deepEqual(manifest,{url:new URL('manifest.webmanifest',url).href,start:url,scope:url,icons:['engram-xv-icon-192.png','engram-xv-icon-512.png','engram-xv-icon-maskable-512.png'].map(x=>new URL(x,url).href)});
+  assert.deepEqual(manifest,{url:new URL('manifest.webmanifest',url).href,start:url,scope:url,icons:['engram-xv-icon-192.png','engram-xv-icon-512.png','engram-xv-icon-maskable-512.png'].map(x=>new URL(x+'?v=1',url).href)});
   if(base!=='/'){const outside=await context.newPage();await outside.goto(new URL('/outside/',url).href);assert.equal(await outside.evaluate(()=>navigator.serviceWorker.controller),null);assert.equal(await outside.evaluate(async()=>!!await navigator.serviceWorker.getRegistration()),false);assert.equal(await raw(outside,A.KEY),migrated,'localStorage is origin-wide, not scope-wide');assert.equal(await outside.evaluate(async()=>await (await (await caches.open('qa-unrelated-cache')).match(new URL('/outside/',location.href))).text()),'sentinel');await outside.close();const alias=await p.goto(new URL('index.html',url).href,{waitUntil:'domcontentloaded'});assert.equal(alias.status(),200);await ready(p);assert.equal(await raw(p,A.KEY),migrated);assert.equal(await p.evaluate(()=>navigator.serviceWorker.controller.scriptURL),new URL('sw.js',url).href);assert.ok(f.requests().every(x=>new URL(x.path,url).pathname.startsWith(base)||['/outside/',base.slice(0,-1)].includes(new URL(x.path,url).pathname)),'no app assets requested at origin root');console.log('[subpath '+name+'] manifest, scope, canonical assets, index alias, outside-scope controller and shared origin storage verified')}
   stage('origin network disconnected; cached navigation');f.mode('outage');await p.goto(url+'?outage=1',{waitUntil:'domcontentloaded'});await ready(p);
   assert.equal(await raw(p,A.KEY),migrated);assert.equal(await raw(p,A.LEGACY),legacy);
   await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await ready(p);
-  await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.waitForTimeout(300);await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
+  await p.waitForTimeout(300);await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.waitForTimeout(300);await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
   const learned=await raw(p,A.KEY),after=A.state(learned);assert.equal(after.data.session,null);assert.equal(after.data.r.v000001.interval,4);assert.equal(after.data.r.v000001.correct,4);assert.equal(await raw(p,A.LEGACY),legacy);assert.equal(await raw(p,A.PREV),migrated);
   stage('each missing required asset repairs online from exact release');
-  f.mode('new');const required=['./','data-safety.js?release='+A.RELEASE,'manifest.webmanifest','icon.svg',...pngs];
+  f.mode('new');const required=['./','data-safety.js?release='+A.RELEASE,'manifest.webmanifest','icon.svg',...pngs.map(x=>x+'?v=1')];
   for(const asset of required){
    const u=new URL(asset,url).href;assert.equal(await p.evaluate(async ({c,u})=>(await caches.open(c)).delete(u),{c:CACHE,u}),true);
    const count=f.requests().length;await p.goto(url+'?repair='+encodeURIComponent(asset),{waitUntil:'domcontentloaded'});await ready(p);
@@ -99,7 +99,7 @@ for(const [name,engine] of Object.entries({chromium,webkit})) for(const base of 
   const repairCount=f.requests().length;await p.goto(url+'?corrupt-cache=1',{waitUntil:'domcontentloaded'});await ready(p);
   assert.ok(f.requests().slice(repairCount).some(x=>x.mode==='new'&&new URL(x.path,url).href===corrupted));assert.equal(await raw(p,A.KEY),learned);
   stage('binary icon missing, wrong bytes and wrong MIME fail closed');
-  const pngURL=new URL(pngs[0],url).href;await p.evaluate(async ({c,u})=>(await caches.open(c)).delete(u),{c:CACHE,u:pngURL});
+  const pngURL=new URL(pngs[0]+'?v=1',url).href;await p.evaluate(async ({c,u})=>(await caches.open(c)).delete(u),{c:CACHE,u:pngURL});
   for(const mode of ['outage','bad-png','wrong-png-mime']){f.mode(mode);const badIcon=await p.goto(url+'?icon='+mode,{waitUntil:'domcontentloaded'});assert.equal(badIcon.status(),503);assert.equal(await raw(p,A.KEY),learned);assert.equal(await p.evaluate(async ({c,u})=>!!await (await caches.open(c)).match(u),{c:CACHE,u:pngURL}),false)}
   f.mode('new');await p.goto(url+'?icon=repair',{waitUntil:'domcontentloaded'});await ready(p);const image=await p.evaluate(async u=>{const r=await fetch(u);return [r.headers.get('content-type'),(await r.arrayBuffer()).byteLength]},pngURL);assert.equal(image[0],'image/png');assert.ok(image[1]>33);
   stage('missing module + outage fails closed; mismatched online bytes also rejected');
@@ -132,7 +132,7 @@ for(const [name,engine] of Object.entries({chromium,webkit})) for(const base of 
   await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();await Promise.all([p.waitForNavigation({waitUntil:'load'}),p.getByRole('button',{name:'업데이트 적용',exact:true}).click()]);
   await ready(p);await p.getByText('V3.5.0',{exact:true}).first().waitFor();assert.equal(await raw(p,A.KEY),before);assert.equal(await raw(p,A.LEGACY),legacyBefore);
   f.mode('outage');await p.goto(url+'?patch-offline=1',{waitUntil:'domcontentloaded'});await ready(p);
-  await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await ready(p);await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.waitForTimeout(300);await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
+  await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await ready(p);await p.waitForTimeout(300);await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.waitForTimeout(300);await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
   const after=await raw(p,A.KEY);assert.equal(A.state(after).appVersion,'3.5.0');assert.equal(await raw(p,A.PREV),before);assert.equal(await raw(p,A.LEGACY),legacyBefore)
  }));
  test(label+' V3.4.1 to V3.5.0 normal explicit activation and offline learning',{timeout:150000},()=>fixture(engine,name,base,async f=>{
@@ -142,7 +142,7 @@ for(const [name,engine] of Object.entries({chromium,webkit})) for(const base of 
   await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();await Promise.all([p.waitForNavigation({waitUntil:'load'}),p.getByRole('button',{name:'업데이트 적용',exact:true}).click()]);
   await ready(p);await p.getByText('V3.5.0',{exact:true}).first().waitFor();assert.equal(await raw(p,A.KEY),before);assert.equal(await raw(p,A.LEGACY),legacyBefore);
   f.mode('outage');await p.goto(url+'?patch-offline=1',{waitUntil:'domcontentloaded'});await ready(p);
-  await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await ready(p);await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.waitForTimeout(300);await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
+  await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await ready(p);await p.waitForTimeout(300);await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.waitForTimeout(300);await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
   const after=await raw(p,A.KEY);assert.equal(A.state(after).appVersion,'3.5.0');assert.equal(await raw(p,A.PREV),before);assert.equal(await raw(p,A.LEGACY),legacyBefore)
  }));
  test(label+' V3.4.0 missing cached old shell with waiting patch: no mixed bytes, close all clients for natural activation',{timeout:150000},()=>fixture(engine,name,base,async f=>{

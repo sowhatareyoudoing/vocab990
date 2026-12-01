@@ -16,3 +16,10 @@ test('all eight pinned release SHA-256 digests match exact checked-out asset byt
  for(const [file,digest] of Object.entries(hashes))assert.equal(require('node:crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex'),digest,file);
  assert.ok(sw.includes("RELEASE='"+A.RELEASE+"'"));assert.ok(html.includes('data-vocab-release="'+A.RELEASE+'"'));assert.ok(sw.includes("url('./')"));
 });
+
+test('approved icon bytes, PNG IHDR, versioned manifest and Apple touch link match',()=>{
+ const expected={"engram-xv-icon-512.png":{"size":512,"sha":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a"},"engram-xv-icon-192.png":{"size":192,"sha":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97"},"engram-xv-apple-touch-icon-180.png":{"size":180,"sha":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1"},"engram-xv-icon-maskable-512.png":{"size":512,"sha":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"},"workstreams/integration/engram-xv-icon-1024.png":{"size":1024,"sha":"43fa82789c6e45f5d74581ae66449ee4fc105470651de6d2e95e3e894708aab8"}};
+ for(const [file,x] of Object.entries(expected)){const b=fs.readFileSync(file);assert.equal(require('node:crypto').createHash('sha256').update(b).digest('hex'),x.sha);assert.equal(b.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(b.readUInt32BE(16),x.size);assert.equal(b.readUInt32BE(20),x.size);assert.equal(b[24],8);assert.equal(b[25],2)}
+ const manifest=JSON.parse(fs.readFileSync('manifest.webmanifest')),old=JSON.parse(execFileSync('git',['show','9fbe2a2f51086868a487c9c2c51f43db53cfbd63:manifest.webmanifest']));
+ const {icons,...identity}=manifest,{icons:oldIcons,...oldIdentity}=old;assert.deepEqual(identity,oldIdentity);assert.deepEqual(icons,[{src:'engram-xv-icon-192.png?v=1',sizes:'192x192',type:'image/png',purpose:'any'},{src:'engram-xv-icon-512.png?v=1',sizes:'512x512',type:'image/png',purpose:'any'},{src:'engram-xv-icon-maskable-512.png?v=1',sizes:'512x512',type:'image/png',purpose:'maskable'}]);assert.ok(html.includes('rel="apple-touch-icon" sizes="180x180" href="engram-xv-apple-touch-icon-180.png?v=1"'))
+});

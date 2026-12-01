@@ -1,16 +1,16 @@
 /* ADR-003: verified immutable release shell. Bump RELEASE and regenerate exact SHA-256 digests together. */
 const RELEASE='v3.5.0-ui-1',CACHE='vocab990-release-'+RELEASE;
-const ASSET_HASHES={"index.html":"c224d82d032f82916263044e0b072c2432d6c083d3a893fe9b2306d7b4929d43","data-safety.js":"d4001149a417db2ef741a59b0493b8989cbcbb087174f477c28f0f046855a7dd","manifest.webmanifest":"12dde5d670e0b3d9f4de8eadd49f85a54123cd3fb2150003d2f003d17ce5e145","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"};
+const ASSET_HASHES={"index.html":"087abd984bd91b1a8cae92febf3549349b07c98263bcdf28025463222027a4fb","data-safety.js":"d4001149a417db2ef741a59b0493b8989cbcbb087174f477c28f0f046855a7dd","manifest.webmanifest":"b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"};
 const SCOPE=new URL(self.registration.scope),url=p=>new URL(p,SCOPE).href;
 const ASSETS=[
  {file:'index.html',url:url('./'),type:'text/html; charset=utf-8'},
  {file:'data-safety.js',url:url('data-safety.js?release='+RELEASE),type:'application/javascript; charset=utf-8'},
  {file:'manifest.webmanifest',url:url('manifest.webmanifest'),type:'application/manifest+json; charset=utf-8'},
  {file:'icon.svg',url:url('icon.svg'),type:'image/svg+xml; charset=utf-8'},
- {file:'engram-xv-icon-512.png',url:url('engram-xv-icon-512.png'),type:'image/png',size:512},
- {file:'engram-xv-icon-192.png',url:url('engram-xv-icon-192.png'),type:'image/png',size:192},
- {file:'engram-xv-apple-touch-icon-180.png',url:url('engram-xv-apple-touch-icon-180.png'),type:'image/png',size:180},
- {file:'engram-xv-icon-maskable-512.png',url:url('engram-xv-icon-maskable-512.png'),type:'image/png',size:512}
+ {file:'engram-xv-icon-512.png',url:url('engram-xv-icon-512.png?v=1'),type:'image/png',size:512},
+ {file:'engram-xv-icon-192.png',url:url('engram-xv-icon-192.png?v=1'),type:'image/png',size:192},
+ {file:'engram-xv-apple-touch-icon-180.png',url:url('engram-xv-apple-touch-icon-180.png?v=1'),type:'image/png',size:180},
+ {file:'engram-xv-icon-maskable-512.png',url:url('engram-xv-icon-maskable-512.png?v=1'),type:'image/png',size:512}
 ];
 const scopedClient=c=>{const u=new URL(c.url);return u.origin===SCOPE.origin&&u.pathname.startsWith(SCOPE.pathname)};
 const sha=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
@@ -105,7 +105,7 @@ self.addEventListener('fetch',event=>{
  const a=navigation?ASSETS[0]:ASSETS.find(x=>x.url===u.href);
  if(!a){
   // Never deliver a module from a different release into an old/new mixed shell.
-  if(u.pathname===new URL(url('data-safety.js')).pathname)event.respondWith(Promise.resolve(unavailable(false)));
+  if(u.pathname===new URL(url('data-safety.js')).pathname||ASSETS.some(x=>x.size&&new URL(x.url).pathname===u.pathname))event.respondWith(Promise.resolve(unavailable(false)));
   return
  }
  event.respondWith((async()=>{try{const all=await ensureShell();return response(a,all.get(a.file))}catch(e){console.warn('VOCAB shell unavailable: '+e.message);return unavailable(navigation)}})())

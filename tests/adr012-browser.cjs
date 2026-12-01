@@ -18,3 +18,21 @@ for(const [name,engine] of Object.entries({chromium,webkit}))test(name+' integra
  await click(p,'이어서 학습');await ready(p);assert.equal(await p.locator('.studycopy h2').count(),0);await shot('recall');await click(p,'정답 확인');await shot('answer');await p.waitForTimeout(300);const b=p.getByRole('button',{name:'기억했어요',exact:true}),rect=await b.boundingBox();await p.touchscreen.tap(rect.x+rect.width/2,rect.y+rect.height/2);await p.touchscreen.tap(rect.x+rect.width/2,rect.y+rect.height/2);await ready(p);const after=A.state(await raw(p));assert.equal(after.revision,A.state(before).revision+1);assert.equal(after.data.session,null);assert.equal(after.data.r.v000001.correct,1);assert.equal(after.data.r.v000010.star,true);assert.equal(await p.locator('.ux-complete').count(),1);await shot('complete');assert.equal(await p.locator('.ux-complete path').evaluate(e=>getComputedStyle(e).animationName),'none');assert.deepEqual(errors,[]);await ctx.close()
  }finally{if(browser)await browser.close();server.closeAllConnections();await new Promise(r=>server.close(r))}
 });
+
+for(const [name,engine] of Object.entries({chromium,webkit}))test(name+' active motion, stale input and failed commit do not advance',{timeout:90000},async()=>{
+ const server=http.createServer((req,res)=>{const f=new URL(req.url,'http://localhost').pathname.slice(1)||'index.html';if(!files.includes(f)){res.writeHead(404).end();return}res.writeHead(200,{'Content-Type':f.endsWith('.png')?'image/png':f.endsWith('.js')?'application/javascript':f.endsWith('.html')?'text/html':f.endsWith('.svg')?'image/svg+xml':'application/manifest+json','Cache-Control':'no-store'}).end(fs.readFileSync(f))});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser;
+ try{browser=await engine.launch();const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block',reducedMotion:'no-preference'});
+ const d=JSON.parse(legacy);d.r[1]={state:'learn',due:0,interval:1};d.session.ids=[0,1];
+ await ctx.addInitScript(({key,legacy})=>{if(localStorage.getItem(key)===null)localStorage.setItem(key,legacy)},{key:A.LEGACY,legacy:JSON.stringify(d)});
+ const p=await ctx.newPage();p.on('dialog',d=>d.accept());await p.goto('http://127.0.0.1:'+server.address().port+'/');await ready(p);const before=await raw(p);
+ await click(p,'이어서 학습');await ready(p);await p.waitForTimeout(330);await click(p,'정답 확인');await p.waitForTimeout(330);
+ const answer=p.getByRole('button',{name:'기억했어요',exact:true});await answer.dispatchEvent('pointerdown',{pointerId:1,pointerType:'mouse'});await p.evaluate(()=>render());await answer.dispatchEvent('click',{detail:1});assert.equal(await raw(p),before);assert.equal(await p.locator('.word').innerText(),'confirm');
+ await p.waitForTimeout(330);await answer.click();await ready(p);const second=await raw(p);assert.equal(A.state(second).revision,A.state(before).revision+1);assert.equal(await p.locator('.word').innerText(),'attend');assert.equal(await p.locator('.studycopy h2').count(),0);
+ assert.equal(await p.locator('.bar').getAttribute('aria-valuenow'),'1');
+ await p.waitForTimeout(330);await click(p,'정답 확인');await p.waitForTimeout(330);
+ await p.evaluate(key=>{const set=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k===key)throw Error('QA authoritative write denied');return set.call(this,k,v)}},A.KEY);
+ await click(p,'기억했어요');await p.getByRole('heading',{name:'학습 기록 보호'}).waitFor();assert.equal(await raw(p),second);assert.equal(await p.locator('.ux-complete').count(),0);assert.equal(await p.evaluate(()=>store.blocked()),true);
+ await ctx.close()
+ }finally{if(browser)await browser.close();server.closeAllConnections();await new Promise(r=>server.close(r))}
+});

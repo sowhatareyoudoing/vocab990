@@ -42,8 +42,8 @@ test('late worker activation client enumeration cannot call skipWaiting',async()
 });
 
 const bytesFor=req=>{const p=new URL(typeof req==='string'?req:req.url).pathname.split('/').pop()||'index.html';return fs.readFileSync(p)};
-const fetchValid=async req=>{const r=new Response(bytesFor(req),{status:200,headers:{'Content-Type':req.url.endsWith('.png')?'image/png':'text/plain'}});Object.defineProperty(r,'url',{value:req.url});return r};
-const cacheValid=()=>({match:async url=>new Response(bytesFor(url),{headers:{'Content-Type':url.endsWith('.png')?'image/png':'text/plain'}})});
+const fetchValid=async req=>{const r=new Response(bytesFor(req),{status:200,headers:{'Content-Type':new URL(req.url).pathname.endsWith('.png')?'image/png':'text/plain'}});Object.defineProperty(r,'url',{value:req.url});return r};
+const cacheValid=()=>({match:async url=>new Response(bytesFor(url),{headers:{'Content-Type':new URL(url).pathname.endsWith('.png')?'image/png':'text/plain'}})});
 function navigate(events){let p;events.fetch({request:{method:'GET',mode:'navigate',url:'https://qa.invalid/vocab990/'},respondWith:v=>p=v});return p}
 for(const stage of ['match','body','hash']){
  test('worker late '+stage+' cannot write or publish verified shell',async()=>{
