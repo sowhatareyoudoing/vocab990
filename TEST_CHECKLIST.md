@@ -37,3 +37,14 @@
 ## 결과 기록
 날짜(KST) / 앱 버전 / SHA / 환경(OS·브라우저·기기) / 테스트 항목 / 예상 / 실제 / PASS·FAIL·NOT RUN / 증거 / 후속 이슈.
 릴리스 게이트: 데이터 손실/앱 실행 불가/세션 손상은 차단. 미수행 실제 기기 시험은 미검증으로 표시. 문서 전용 변경은 파일 diff 및 기존 실행 파일 blob 동일성 확인을 우선하며 런타임 시험 통과를 주장하지 않는다.
+
+## QA-01 기준 시험 결과 (2026-12-01)
+feature/data-safety · 실행 기준 c78e5ab · Node v22.16.0 · TZ=Asia/Seoul · 실제 코드 발췌 VM/가짜 storage. `VOCAB_SOURCE=excerpt.html node --test tests/baseline.test.cjs` (로컬 임시 발췌, GitHub에는 커밋하지 않음). 발췌 6087/226 UTF-16 code units FNV-1a 288dd2de/5f0e1f2c 일치. 로컬/원격 테스트 blob b52fcb86566f2266edbaf383c6a3f6c74eee7570 일치.
+| 구분 | 결과 |
+|---|---|
+| 정상 기준 (ID, defaults, skim/reload, 전이, 일정, undo/북마크, restore, 빈 큐) | PASS 8/8 |
+| KNOWN 기존 결함 (손상 raw 덮어쓰기, 미래/invalid backup, 경계 cursor, 저장 실패, 공유 저장소 stale writer) | 재현 5/5 = 안전성 FAIL 5 |
+| 예상 외 assertion 실패 | 0 (검증 범위 한정) |
+| 전체 script/SW/manifest 문법 및 Playwright Chromium/WebKit | NOT RUN |
+| CI 및 실제 iPhone Safari/PWA, 오프라인 업데이트 | NOT RUN |
+로컬 DNS 차단으로 npm/Playwright 설치 불가. package-lock.json 미생성; 네트워크 환경에서 생성·검토하고 npm ci 적용 필요. CI push 결과는 확인 불가(조회 도구 PR run 범위 제한). npm test는 저장소 루트의 실제 index.html을 읽도록 설계. KNOWN은 결함의 존재를 검증하는 시험이며 수정 이후 안전 assertion으로 전환. P0 릴리스 게이트 미충족.
