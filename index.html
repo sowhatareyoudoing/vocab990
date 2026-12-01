@@ -168,8 +168,8 @@ const data=[
 ['mitigate','/ˈmɪtɪɡeɪt/','동','완화하다','mitigate risk','The policy helps mitigate financial risk.','그 정책은 재정 위험을 완화한다.','🛡️',3,'v000023'],
 ['prerequisite','/ˌpriːˈrekwəzɪt/','명','필수 조건','a prerequisite for promotion','Training is a prerequisite for promotion.','교육은 승진의 필수 조건이다.','🔐',3,'v000024']];
 if(typeof VocabSafety==='undefined'){document.getElementById('app').textContent='데이터 보호 모듈을 불러오지 못했습니다. 저장하지 않았습니다. 온라인에서 다시 실행하세요.';throw Error('data safety module missing')}
-const W=data.map(r=>({id:r[9],w:r[0],ipa:r[1],pos:r[2],ko:r[3],coll:r[4],en:r[5],tr:r[6],art:r[7],pack:r[8]})), WById=new Map(W.map(w=>[w.id,w])),P=['기초','700+','800+','900+'];
-if(WById.size!==W.length||VocabSafety.IDS.some((id,i)=>WById.get(id)?.w!==VocabSafety.WORDS[i]))throw Error('catalog ID mismatch');
+const catalog=VocabSafety.buildCatalog(data),W=catalog.all,WById=catalog.byId,activeWords=catalog.active,P=['기초','700+','800+','900+'];
+if(W.length!==VocabSafety.IDS.length)throw Error('dataset version mismatch');
 const safety=VocabSafety,store=safety.store({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)},locks:navigator.locks,digest:async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),b=>b.toString(16).padStart(2,'0')).join('')});
 let S=safety.flat(safety.defaults()),tab='home',filter='all',query='',study=false,show=false,last=null,intro=-1,busy=false,blockedMessage='저장소 확인 중',ready=false;
 const $=x=>document.getElementById(x),r=i=>S.r[i]||{},date=()=>new Date().toLocaleDateString('sv-SE'),due=w=>r(w.id).state==='learn'&&r(w.id).due<=Date.now(),esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -188,7 +188,7 @@ async function recoverFile(el){if(busy||!el.files?.[0])return;busy=true;try{cons
 async function applyData(data,after){if(!allowed())return false;busy=true;try{const v=await store.commit(data);S=safety.flat(v.data);last=null;if(after)after(v);return true}catch(e){failure(e);return false}finally{busy=false}}
 async function changeState(mutator,after=render){if(!allowed())return false;let d=safety.clone(S);try{mutator(d);const data=safety.nested(d);return await applyData(data,after)}catch(e){alert('변경할 수 없습니다: '+e.message);render();return false}}
 function go(t){if(!allowed())return;study=false;tab=t;render()}
-function start(mode,p=-1){if(!allowed())return;if(S.session&&!confirm('기존 세션 대신 새 학습을 시작할까요?'))return;let ids=W.filter(w=>(p<0||w.pack===p)&&(mode==='skim'?!r(w.id).state:due(w))).map(w=>w.id);if(!ids.length){alert('대상 단어가 없습니다.');return}return changeState(d=>{d.session={mode,ids,i:0,picked:[],goal:d.goal}},()=>{study=true;show=false;render()})}
+function start(mode,p=-1){if(!allowed())return;if(S.session&&!confirm('기존 세션 대신 새 학습을 시작할까요?'))return;let ids=activeWords.filter(w=>(p<0||w.pack===p)&&(mode==='skim'?!r(w.id).state:due(w))).map(w=>w.id);if(!ids.length){alert('대상 단어가 없습니다.');return}return changeState(d=>{d.session={mode,ids,i:0,picked:[],goal:d.goal}},()=>{study=true;show=false;render()})}
 async function resume(){if(!allowed()||!S.session)return;busy=true;try{await store.verifyCurrent();study=true;show=false;last=null;render()}catch(e){failure(e)}finally{busy=false}}
 function pause(){if(!allowed())return;study=false;render()}
 function speak(i,e=false){if(!window.speechSynthesis){alert('음성 합성을 지원하지 않는 브라우저입니다.');return}const w=WById.get(i);if(!w)return;let u=new SpeechSynthesisUtterance(e?w.en:w.w);u.lang='en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}
