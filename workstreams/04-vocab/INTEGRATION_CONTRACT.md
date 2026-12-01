@@ -1,0 +1,5 @@
+# 독립 카탈로그 이관 계약 제안
+- catalogSchemaVersion=1은 staging 형식으로 운영 schemaVersion=2와 무관. candidate100-v0.1.0은 운영 legacy24-v1과 호환 선언하지 않는다. 후보 ID 25~100은 잠정 예약. 중앙 원장 승인 전 발급/운영 사용 금지.
+- 정규화 NFKC+trim+lowercase+공백 접기, 표제어 하나에 여러 안정 sense ID; POS별 IPA 필요 시 sense 단위 확장. 동형이의어/구동사 예외는 중앙 QC 승인. 기존 ID 의미 변경/재사용 금지. retired 상태 유지 및 참조 보존. 기존 ID의 뜻 추가 시 학습 단위 변경 여부를 03/00이 별도 판단.
+- JSON canonical source, CSV는 sense 단위 파생 검토용(전체 메타데이터 보존 형식 아님). 4,000개까지 도메인별 batch staging, 중앙 manifest/ID ledger, 각 배치 unique 및 전역 병합 검증, 출처/권리/검수자/검수일/변경 이력, deterministic build 및 SHA-256 release manifest 제안. 검증 스크립트의 이번 100개 고정 조건은 차후 manifest 기반으로 교체. 새 단어 시 기존 r/days/session/settings/북마크/due/FSRS 이벤트 불변, 신규 상태는 미분류, 단어 내용 버전과 상태 schema 버전 분리. 구 writer가 미래 catalog를 읽거나 쓰지 못하도록 명시 거부. 기존 24개 매핑, raw/prev/backup 보존, migration dry-run/원본 비교/실패 및 구 writer 시험 필요. 실제 runtime 및 운영 저장소 접근 금지.
+- 03: 학습 이벤트는 cardId와 catalogVersion을 포함하고 의미 변경 시 별도 sense/card 계약 검토. 05: 기존 24개 visual 참조 그대로; 신규 none. 00: 외부 사전 대조 및 권리/독립 QC 완료 후 승인. 실제 확장 성능 및 브라우저 시험 NOT RUN.
