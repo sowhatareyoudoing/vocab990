@@ -111,3 +111,9 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 ## UX-02 PRISM 시안 05 사용자 평가 — 2026-12-01
 - 사용자 평가: 이전보다 개선되었으나 여전히 수준 미달. 시각 승인 FAIL. 기존 로컬 MP4의 프레임 및 제작 소스를 재검토: 단순 주기적 표면 질감, 방사형 직선 중심의 워프, 확장 후 정적 로고 복귀의 이질감. 4초/720×1280/120프레임 규격은 재확인.
 - 현재 실행 환경에는 Blender/bpy 미설치 확인. 단순 절차적 영상 재렌더 또는 4K 확대만으로 목표 품질을 보장할 수 없음. 다음 후보: 실제 재질/반사/조명 기반 아트디렉션과 핵심 정지 장면 먼저 검토, 이후 모션/확장 검증. 05 미채택, 06 미제작, 4K 및 앱 통합 보류. 기존 학습 및 앱 실행 코드 변경 없음.
+
+
+## UX-02 시안 06 — APERTURE (2026-12-01)
+- 크리스털/세리프 아트디렉션 시안 미승인. 사용자 요구: 기존 글씨체·로고 원형, #CCFF00 및 검정 유지, 금속/금빛 장식 제거, 마지막 확장, 4초.
+- main index.html blob 28ef42c24a0cc85c1dcbdb11273db29b9e906684에서 정확한 SVG path/dot 및 시스템 폰트, font-weight 850, letter-spacing -0.9px, font-size clamp(25px,7vw,34px) 확인. 로컬 APERTURE 06은 원본 SVG raster mask의 광학적 확대와 연속 합성으로 실제 MP4 제작; Blender/Cycles 물리 기반 렌더 아님. 독립 HTML은 기존 wordmark CSS를 사용하며 영상 뒤에 표시, 실제 앱 레이아웃과 다른 중앙 정렬 시안. 미적 승인 대기.
+- 산출물: VOCAB990_aperture_v6.py SHA256 67b25e547f734e3943370676608fef3f27b7933e62fed1073820ab23eb581668, VOCAB990_aperture_v6.mp4 SHA256 7424f951f28be9f2839893994a209341b5f109eafe5967640462502eb299b6bd (304611 bytes), VOCAB990_aperture_preview.html (내장 MP4), aperture_review.png. 채팅으로 제공. 이번 GitHub 변경은 관리 기록만. 영상은 720×1280, H.264 yuv420p, 30fps, 120프레임, 4초. Python 구문/실제 렌더/ffprobe/표본 프레임 방향 확인 PASS. Chromium set_content 독립 HTML 재생·재재생·동작 줄이기 PASS, 콘솔 pageerror 없음. file:// 탐색은 환경 관리자 정책으로 차단; 해당 방식 및 iOS/PWA/4K NOT RUN. 영화급 시각 품질 미검증. 기존 앱 및 학습 데이터 변경 없음; 통합은 00 승인 전 보류.
