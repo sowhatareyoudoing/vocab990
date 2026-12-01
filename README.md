@@ -31,3 +31,6 @@ GitHub Pages의 HTTPS 주소를 Safari에서 열고 공유 메뉴에서 홈 화�
 4. 테스트 결과(정적/자동/브라우저/iPhone)를 구분하고 CHANGELOG 및 PROJECT_STATUS를 갱신; 요구사항이 바뀌면 관련 명세도 갱신.
 5. 커밋 SHA와 다음 작업을 인수인계. 미검증 기능을 완료로 표시하지 않는다.
 문서 변경만으로 앱 버전이나 캐시 버전을 올리지 않는다. 저장소는 공개이며 사용자 백업/토큰을 커밋하지 않는다. 별도 라이선스 파일은 기준 트리에 없으므로 임의의 재사용 허가를 가정하지 않는다.
+
+## 개발용 QA (feature/data-safety)
+Node 22.16.0: `npm test` (VM baseline + KNOWN 재현), `npm run check:syntax` (전체 script/SW/manifest), `npm install --ignore-scripts`, `npx playwright install chromium webkit`, `npm run test:browser` (격리 loopback/가상 상태). 패키지 lockfile 생성 후 npm ci로 전환 예정. 실제 iPhone 및 HTTPS SW 테스트는 별도. KNOWN PASS는 안전성 FAIL이며 수정 완료가 아니다. 상세 [DATA_SAFETY_SPEC.md](DATA_SAFETY_SPEC.md), [TEST_CHECKLIST.md](TEST_CHECKLIST.md). 실제 백업을 저장소에 넣지 않는다.
