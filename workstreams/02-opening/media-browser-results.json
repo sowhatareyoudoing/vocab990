@@ -1,0 +1,271 @@
+[
+  {
+    "name": "4K",
+    "status": "FAIL",
+    "detail": {
+      "phase": "done",
+      "chosen": "4K",
+      "finishCount": 1,
+      "events": [
+        {
+          "type": "ready",
+          "at": 1522.4000000003725,
+          "asset": "4K"
+        },
+        {
+          "type": "launch",
+          "at": 1586.2000000011176
+        },
+        {
+          "type": "play-request",
+          "at": 1586.4000000003725,
+          "muted": true
+        },
+        {
+          "type": "playing",
+          "at": 1596.1000000014901,
+          "mediaTime": 0.009423
+        },
+        {
+          "type": "first-frame",
+          "at": 1636.9000000003725,
+          "mediaTime": 0.016667
+        },
+        {
+          "type": "static",
+          "at": 6586.5,
+          "reason": "deadline"
+        },
+        {
+          "type": "finish",
+          "at": 6587.60000000149,
+          "reason": "deadline",
+          "mediaTime": 4.9,
+          "elapsed": 5001.4000000003725,
+          "firstFrame": 50.69999999925494,
+          "playAt": 9.900000000372529,
+          "quality": {
+            "total": 294,
+            "dropped": 3
+          },
+          "muted": true
+        }
+      ]
+    },
+    "layout": []
+  },
+  {
+    "name": "FHD",
+    "status": "PASS",
+    "detail": {
+      "phase": "done",
+      "chosen": "FHD",
+      "finishCount": 1,
+      "events": [
+        {
+          "type": "preselect-fhd",
+          "at": 198.40000000037253
+        },
+        {
+          "type": "ready",
+          "at": 331.19999999925494,
+          "asset": "FHD"
+        },
+        {
+          "type": "launch",
+          "at": 377.19999999925494
+        },
+        {
+          "type": "play-request",
+          "at": 377.40000000037253,
+          "muted": true
+        },
+        {
+          "type": "playing",
+          "at": 392.40000000037253,
+          "mediaTime": 0.014765
+        },
+        {
+          "type": "first-frame",
+          "at": 431.09999999962747,
+          "mediaTime": 0.016667
+        },
+        {
+          "type": "finish",
+          "at": 5359.699999999255,
+          "reason": "ended",
+          "mediaTime": 4.9,
+          "elapsed": 4982.699999999255,
+          "firstFrame": 54.09999999962747,
+          "playAt": 15.400000000372529,
+          "quality": {
+            "total": 294,
+            "dropped": 4
+          },
+          "muted": true
+        }
+      ]
+    },
+    "layout": []
+  },
+  {
+    "name": "FHD muted retry",
+    "status": "FAIL",
+    "detail": {
+      "phase": "done",
+      "chosen": "FHD",
+      "finishCount": 1,
+      "events": [
+        {
+          "type": "preselect-fhd",
+          "at": 168.2999999988824
+        },
+        {
+          "type": "ready",
+          "at": 311.69999999925494,
+          "asset": "FHD"
+        },
+        {
+          "type": "launch",
+          "at": 384.59999999962747
+        },
+        {
+          "type": "play-request",
+          "at": 385.19999999925494,
+          "muted": false
+        },
+        {
+          "type": "play-rejected",
+          "at": 385.69999999925494,
+          "name": "NotAllowedError"
+        },
+        {
+          "type": "play-request",
+          "at": 385.7999999988824,
+          "muted": true
+        },
+        {
+          "type": "playing",
+          "at": 398.09999999962747,
+          "mediaTime": 0.011872
+        },
+        {
+          "type": "first-frame",
+          "at": 441.2999999988824,
+          "mediaTime": 0.033333
+        },
+        {
+          "type": "static",
+          "at": 5384.799999998882,
+          "reason": "deadline"
+        },
+        {
+          "type": "finish",
+          "at": 5385.89999999851,
+          "reason": "deadline",
+          "mediaTime": 4.9,
+          "elapsed": 5001.299999998882,
+          "firstFrame": 56.69999999925494,
+          "playAt": 13.5,
+          "quality": {
+            "total": 294,
+            "dropped": 11
+          },
+          "muted": true
+        }
+      ]
+    },
+    "layout": []
+  },
+  {
+    "name": "FHD skip layout",
+    "status": "PASS",
+    "detail": {
+      "phase": "done",
+      "chosen": "FHD",
+      "finishCount": 1,
+      "events": [
+        {
+          "type": "preselect-fhd",
+          "at": 275.40000000037253
+        },
+        {
+          "type": "ready",
+          "at": 432.80000000074506,
+          "asset": "FHD"
+        },
+        {
+          "type": "launch",
+          "at": 494.1000000014901
+        },
+        {
+          "type": "play-request",
+          "at": 494.2000000011176,
+          "muted": true
+        },
+        {
+          "type": "playing",
+          "at": 505.1000000014901,
+          "mediaTime": 0.01066
+        },
+        {
+          "type": "first-frame",
+          "at": 538.7000000011176,
+          "mediaTime": 0.016667
+        },
+        {
+          "type": "finish",
+          "at": 711.2000000011176,
+          "reason": "skip",
+          "mediaTime": 0.176656,
+          "elapsed": 217.09999999962747,
+          "firstFrame": 44.59999999962747,
+          "playAt": 11,
+          "quality": {
+            "total": 16,
+            "dropped": 1
+          },
+          "muted": true
+        }
+      ]
+    },
+    "layout": [
+      {
+        "width": 320,
+        "button": {
+          "x": 227.875,
+          "y": 780,
+          "width": 80.125,
+          "height": 44
+        }
+      },
+      {
+        "width": 375,
+        "button": {
+          "x": 282.875,
+          "y": 780,
+          "width": 80.125,
+          "height": 44
+        }
+      },
+      {
+        "width": 390,
+        "button": {
+          "x": 297.875,
+          "y": 780,
+          "width": 80.125,
+          "height": 44
+        }
+      },
+      {
+        "width": 430,
+        "button": {
+          "x": 337.875,
+          "y": 780,
+          "width": 80.125,
+          "height": 44
+        }
+      }
+    ]
+  }
+]
