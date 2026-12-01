@@ -36,3 +36,10 @@
 - 저장소 초기화.
 
 향후 형식: 버전/날짜, Added/Changed/Fixed/Data migration/Tests/Known issues, 커밋 또는 PR. 문서만 변경 시 런타임 버전 유지.
+
+
+## Unreleased — UX-02 시네마틱 제작 준비 (2026-12-01, feature branch)
+- Added: `cinematic/VOCAB990_preview_gui.py`, 기존 GUI 제작 스크립트의 버전 관리(커밋 [d37cd4a](https://github.com/sowhatareyoudoing/vocab990/commit/d37cd4aeb22490462aa02ab870e3628aa7d08190)).
+- Scope: 별도 브랜치에서 제작 및 관리 문서만 변경. V3.3.9 앱 실행 및 학습 데이터 변경 없음. V3.4.0은 후보이며 배포하지 않음.
+- Tests: Python AST 문법 및 제공 파일/GitHub blob 일치 PASS. Blender 실제 실행·렌더링·영상 품질·iOS·오프라인·fallback NOT RUN.
+- Known issues: Blender 설치 버전/실행 호환성 확인, MP4 제출과 품질 승인, 앱 통합 및 실기기 검증 필요.
