@@ -210,3 +210,8 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 ## UX-02 XV — 사용자 제공 원음 비교 (2026-12-01)
 - 사용자: 이전 합성음의 음정은 수용 가능하나 웅장함 부족, 첨부 원음과 동일한 소리 요청. 사용자 제공 ScreenRecording_12-01-2026 22-02-34_1.mp4의 AAC 44.1kHz stereo를 PCM WAV로 추출, 음정/음색/속도/볼륨 변경 없이 기존 XV에 2초 지연 및 끝 패딩 후 비교용 AAC 재인코딩. 직접 합성한 신규 독자 음원 아님. 실제 청취 검증 불가. 원음 권리 관계 미확인으로 비공개 비교용에 한정하며 공개 저장소/배포 자산에는 포함하지 않음.
 - 산출물 VOCAB990_reference_audio_extracted.wav 및 VOCAB990_XV_reference_comparison_{mobile,4K}.mp4 채팅 제공. 두 영상 4.900초/294프레임, AAC 44.1kHz stereo, 전체 decode PASS 및 기존 XV H.264 스트림 각각 SHA256 일치. 음원/영상 실제 파일 GitHub 미등록. 운영 코드, 기존 독자 합성 후보, 학습 데이터 미변경. 공개 사용 권한 및 총괄 통합 승인 미확인, 기존 watchdog 문제 유지.
+
+
+## UX-02 XV — Extended Sound (2026-12-01)
+- 사용자 제공 원음 유지 및 앞뒤 동일한 결의 음향 추가 요청. 원본 첨부 MP4 재디코딩 PCM과 기존 추출 WAV 샘플 완전 일치 확인. 원음의 앞부분 역잔향 기반 도입 0–1.55초, 원음 1.55–4.403197초, 후반 잔향 4.403197–4.9초. 18ms 진입/65ms 종료 crossfade 제외 원본 122166 stereo sample frames PCM 동일. 별도 음원 미사용, 원음 파생 편집이며 독자 음원 아님. WAV 44.1kHz stereo 4.9초, 모바일 -16.0 LUFS/-1.5 dBTP.
+- 산출물 VOCAB990_XV_reference_extended.py/.wav 및 _mobile.mp4/_4K.mp4 채팅 제공. 기존 XV H.264 stream SHA256 각각 동일, 양쪽 294프레임/60fps/4.900초, AAC 44.1kHz stereo, 전체 decode 무오류. 실제 청감 및 사용자 승인 미검증. 원음 권리 미확인으로 비공개 비교용, 영상/음원 공개 저장소 미등록. 앱/학습 데이터 변경 없음. 기존 watchdog 및 실제 iPhone/통합 승인 미해결.
