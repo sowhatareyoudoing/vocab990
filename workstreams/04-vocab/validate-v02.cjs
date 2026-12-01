@@ -37,7 +37,7 @@ function validate(d,m,legacy,{release=false}={}){
  if(release)must(r.rights.examples==="original-written-for-project"&&r.rights.translations==="original-written-for-project","release rights");
  must(Array.isArray(r.senses)&&r.senses.length>0&&r.senses.length===l.senses.length,"sense count");
  for(const s of r.senses){
- must(obj(s)&&typeof s.id==="string"&&s.id.startsWith(r.id+":")&&/^s\d{2,6}$/.test(s.id.split(":")[1])&&l.senses.includes(s.id)&&!sids.has(s.id),"sense identity");sids.add(s.id);
+ must(obj(s)&&typeof s.id==="string"&&new RegExp("^"+r.id+":s[0-9]{2,6}$").test(s.id)&&l.senses.includes(s.id)&&!sids.has(s.id),"sense identity");sids.add(s.id);
  must(["active","retired"].includes(s.lifecycle)&&["noun","verb","adjective","adverb"].includes(s.pos)&&txt(s.meaningKo)&&txt(s.rights),"sense fields");
  for(const k of ["collocations","examples"])must(Array.isArray(s[k])&&s[k].length&&s[k].every(a=>obj(a)&&txt(a.en)&&txt(a.ko)),k);
  must(Array.isArray(s.sources)&&s.sources.length,"sources");const direct=new Set();
