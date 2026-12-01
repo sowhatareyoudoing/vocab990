@@ -49,3 +49,9 @@
 - 1차 사용자 렌더 성공(3초, H.264, 480×432, 90프레임), 시각 품질 미승인.
 - Added: `cinematic/VOCAB990_awakening_v2.py` ([25191bb](https://github.com/sowhatareyoudoing/vocab990/commit/25191bb1dce0f82fad82a1fe616a186a31bfd169)). 4.5초 세로형 3D 수렴 및 금속 반사광/라임 정착 시안. 1차 보존. 앱 버전 V3.3.9 및 학습 데이터 변경 없음.
 - Tests: 소스 재조회 및 정적 계약 10개 PASS. Python 문법 검사 및 2차 Blender 렌더/품질/기기 테스트 NOT RUN. 앱 미통합·미배포.
+
+
+## Unreleased — UX-02 CELESTIAL preview 03 (2026-12-01)
+- 시안 02 사용자 렌더 성공(540×960, 30fps, 135프레임), 시각 품질 및 로고 방향 FAIL.
+- Added: `cinematic/VOCAB990_celestial_v3.py` ([389819e](https://github.com/sowhatareyoudoing/vocab990/commit/389819e81af50ee8d5e47d6dcfbe11e8ac385bef)). 정방향 카메라, 투영 가드, 노이즈 볼륨, 다층 에너지 흐름, 720p 세로 미리보기 및 세로 4K master preset. 5.5초, 기존 시안 보존.
+- Tests: 정적 계약 12개 PASS; Python 문법, 실제 투영 가드/Blender 렌더/4K/품질/iPhone NOT RUN. 앱 실행 파일 미변경, 미배포. V3.4.0 데이터 보호 우선(ADR-001), UX-02 릴리스 번호 미확정.
