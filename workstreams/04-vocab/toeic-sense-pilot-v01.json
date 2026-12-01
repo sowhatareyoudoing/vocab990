@@ -44,7 +44,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=refund",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
@@ -108,7 +109,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=operate",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
@@ -172,7 +174,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=promotion",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://guides.loc.gov/small-business-hub/marketing/promotion",
@@ -184,7 +187,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://guides.loc.gov/small-business-hub/marketing/promotion",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online document; exact revision unavailable"
         }
       ],
       "grade": "W1",
@@ -234,7 +238,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=available",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "D",
@@ -284,7 +289,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=contract",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "D",
@@ -334,7 +340,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.collinsdictionary.com/dictionary/english/receipt",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
@@ -346,7 +353,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online document; exact revision unavailable"
         }
       ],
       "grade": "W1",
@@ -396,19 +404,21 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.collinsdictionary.com/dictionary/english/estimate",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
           "publisher": "CFPB",
-          "locator": "§1026.7(b)(12)(ii), repayment example",
+          "locator": "§1026.7(b)(12), three-year repayment estimate example",
           "kind": "workplace",
           "note": "카드 발급자가 상환 예상 시점을 추정하는 문맥",
           "role": null,
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online document; exact revision unavailable"
         }
       ],
       "grade": "W1",
@@ -458,7 +468,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=benefit",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "D",
@@ -508,7 +519,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=provision",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "D",
@@ -555,10 +567,11 @@
           "kind": "dictionary-partial",
           "note": "균형 명사 뜻 확인; 해당 동사 정의 직접 확인은 미완료",
           "role": null,
-          "accessStatus": "full-body",
+          "accessStatus": "excerpt",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=balance",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "U",
@@ -608,7 +621,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=discount",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "D",
@@ -658,7 +672,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=request",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
@@ -722,7 +737,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=schedule",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         }
       ],
       "grade": "D",
@@ -820,7 +836,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=issue",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
@@ -832,7 +849,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://law.lis.virginia.gov/vacode/title55.1/chapter22/section55.1-2241/",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online document; exact revision unavailable"
         }
       ],
       "grade": "W1",
@@ -994,7 +1012,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.ahdictionary.com/word/search.html?q=outstanding",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online entry; exact revision unavailable"
         },
         {
           "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
@@ -1006,7 +1025,8 @@
           "accessStatus": "full-body",
           "accessed": "2026-12-02",
           "documentGroup": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
-          "rights": "reference-only; no copied sentences"
+          "rights": "reference-only; no copied sentences",
+          "sourceVersion": "online document; exact revision unavailable"
         }
       ],
       "grade": "W1",
