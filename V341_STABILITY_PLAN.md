@@ -14,7 +14,7 @@ sw.js ensureShell은 모든 필수 캐시 읽기/해시/복구를 navigation 전
 - 기존 v2 read 검증 정체: stop 이후 늦은 unblock, raw 불변/쓰기 0 재현.
 - 실제 worker 함수 VM + CacheStorage mock: 두 ensureShell 호출에서 하나의 pending cache open 공유; rejection 후 repairPromise 정리 확인.
 - 실제 worker 함수 VM + fake newer response: old expected hash 불일치 거부, cache write 0.
-- Browser 진단 job 142665004663: 조회 시점 실행 중. Chromium/WebKit loopback HTTP secure context, SW 차단한 page-level fault isolation(/vocab990/), 모듈 요청 지연/locks getter 예외/digest pending 3개씩. 최종 로그를 별도 확인할 것. 격리 HTTPS 기존/신규 worker end-to-end, 실제 iPhone 재현 NOT RUN.
+- Browser 진단 job 142665004663 SUCCESS, 6/6(Chromium 3, WebKit 3), fail/cancel/skip 0. 원본 로그 확인. Loopback HTTP secure context에서 SW 차단한 page-level fault isolation(/vocab990/): 모듈 요청 지연/locks getter 예외/digest pending 모두 실제 #app 빈 텍스트와 신규 저장 없음 재현; 지연 해제 시 정상 진행. Node+browser 합계 11/11 재현 PASS. 격리 HTTPS 기존/신규 worker end-to-end 및 실제 iPhone 장애 재현 NOT RUN.
 첫 진단 commit 4efa3e9의 async wrapper Promise 객체 동일성 assertion을 실제 cache.open 호출 1회로 교정. 제품 코드 변경 없음.
 기존 68개 시험은 그대로 보존, 이번에는 재실행하지 않음. 직접 컨테이너 DNS 제한으로 실제 파일은 GitHub CI에서 재현. 테스트 전용 workflow는 개발 브랜치 push 한정, deploy 없음.
 
