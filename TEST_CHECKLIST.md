@@ -270,3 +270,12 @@
 | 영상 보존/규격/디코딩 | PASS | H.264 stream SHA256 각각 동일, 294프레임/60fps/4.900초, AAC 44.1kHz stereo, 전체 decode |
 | 음량 | PASS | 모바일 -16.0 LUFS/-1.5 dBTP |
 | 청감/권리/실기기/통합 | NOT RUN | 비공개 비교용, 승인 필요 |
+
+
+## UX-02 XV Original Resonance 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 독립 합성 소스/구문 | PASS | 외부 음원 입력 없음, py_compile |
+| 영상 보존/규격/디코딩 | PASS | 각각 원본 XV SHA256 일치, 294프레임/60fps/4.900초, 전체 decode |
+| 최종 음량 | PASS | -14.3 LUFS/-7.7 dBTP, 48kHz stereo |
+| 청감/법적 검토/실기기/통합 | NOT RUN | 사용자/총괄 승인 및 권리 검토 필요 |
