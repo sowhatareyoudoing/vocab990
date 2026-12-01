@@ -236,3 +236,12 @@
 | 두 음/규격 | PASS | FFT 기본음 약 175/117Hz; 48kHz stereo, -15.4 LUFS/-3.5 dBTP |
 | 전체 재생 기술 규격 | PASS | 4.900초/294프레임/60fps, 양쪽 전체 decode |
 | 실제 청감/실기기/앱 통합 | NOT RUN | 기존 5초 watchdog 별도 해결 필요 |
+
+
+## UX-02 XV tonal refinement 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 두 모바일 영상 전체 decode/규격 | PASS | H.264 294프레임/4.900초, AAC 48kHz stereo |
+| 원본 영상 스트림 보존 | PASS | SHA256 9afb1fb10ec43a542b5bcb7ee1197d0a12183ea0a13165fb5287eee04f34e7a9 일치 |
+| 후보 음량 균형 | PASS | 양쪽 -16.0 LUFS; -8.5/-8.4 dBTP |
+| 실제 청감/4K 신규 mux/실기기/통합 | NOT RUN | 사용자 승인 필요 |
