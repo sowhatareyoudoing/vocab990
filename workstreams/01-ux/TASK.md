@@ -1,0 +1,6 @@
+# ADR-009 — 병렬 개발 승인 (2026-12-01 KST)
+총괄 승인. 운영 V3.4.0, V3.4.1 안정화는 06번이 별도 진행 중. 기준 main a109d0e965ec69900ea1468addd24fb21ae3bb84. ADR-008의 운영 실행 통합 보류는 유지하되, 분리 브랜치의 독립 시제품/연구/검수 데이터 제작을 허용한다. 이 문서 범위 내에서는 중간 승인 없이 결과물까지 제작·검증하라.
+공통: 최신 소스와 관련 명세를 먼저 읽고, 명세의 과거 상태를 현재 구현으로 오인하지 않는다. 각 담당 디렉터리 내부에서만 신규 파일 작성. index.html/data-safety.js/sw.js/manifest.webmanifest/icon.svg, 공통 문서·workflow/package, 기존 ID/학습 상태/운영 설정 변경 금지. main 및 타 브랜치 병합 금지. 실제 사용자 데이터 대신 합성 fixture, 독립 origin/로컬 파일; 운영 origin 접근·쓰기 금지. 유료 API/계정/호스팅 별도 승인. 공개 저장소에 비밀·개인 자료·권리 불명 자산 금지. 작업 결과는 담당 브랜치에 커밋하고 파일 목록/정확한 SHA/검증 결과/한계/통합 계약을 REPORT.md에 작성. 확인하지 않은 시험은 NOT RUN. 큰 결과물은 저장소 용량 고려, 불필요한 바이너리/빌드 결과 커밋 금지.
+
+## 01 UI·UX — UX-01 / UX-01-MOTION
+DESIGN_SYSTEM.md, index.html의 현행 CSS와 UI, ADR-008을 확인. 기존 학습 흐름을 유지하는 독립 HTML/CSS/JS 프로토타입을 실제 제작. 홈/라이브러리/분석/설정/학습 카드 및 정답 공개, 평가, 북마크, 탭, 진행률, 완료 효과. #000000/#CCFF00/#F5F5F7, 분석 다크, made by gongbuowl. 자연스러운 가감속, 학습 입력 즉시 반응, reduced motion, 44px 터치 목표, Safe Area, 대비·포커스·작은 화면. 로고 오프닝은 02번 영역이며 초기 부팅/복구는 06번 영역. mock 데이터와 메모리 상태만, localStorage 및 SW 사용 금지. 320~430 CSS px 및 일반 브라우저 검증, 모션 시간/easing 토큰·컴포넌트 상태·통합 방법 문서화. 결과: PROTOTYPE.html(또는 독립 files), MOTION_SPEC.md, REPORT.md. 실제 화면을 볼 수 있는 검증된 preview artifact 또는 로컬 실행 안내 제공. 운영 코드 변경 없이 진행. 사용자에게 중간마다 선택 요구하지 말고 통합 후보 한 개 우선 제작.
