@@ -1,0 +1,40 @@
+{
+  "source_sha256": "df2ec46a6c7c843a4589bde34ce2d166bfe12a2b1de451ee2f5b386dd28f2dc0",
+  "source_resolution": [
+    1290,
+    2796
+  ],
+  "crop_box": [
+    207,
+    899,
+    1107,
+    1799
+  ],
+  "files": {
+    "icon-1024.png": {
+      "size": 1024,
+      "sha256": "43fa82789c6e45f5d74581ae66449ee4fc105470651de6d2e95e3e894708aab8",
+      "blob": "79fb304dca40a17509e58d33a240eceab0836a7d"
+    },
+    "icon-512.png": {
+      "size": 512,
+      "sha256": "df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a",
+      "blob": "301e1f61070c67545946e86b5a7413c92f4400f2"
+    },
+    "icon-192.png": {
+      "size": 192,
+      "sha256": "790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97",
+      "blob": "a70825e07327391da35ba0fcc5a4ecd2fd1df865"
+    },
+    "apple-touch-icon-180.png": {
+      "size": 180,
+      "sha256": "f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1",
+      "blob": "2a2805dbeecde9629fe4771360905632c37e610f"
+    },
+    "icon-maskable-512.png": {
+      "size": 512,
+      "sha256": "95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33",
+      "blob": "cbd77c431d8c8b8d9da7fa92c52416433114b474"
+    }
+  }
+}
