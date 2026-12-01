@@ -1,8 +1,18 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
-문서 기준: 2026-12-01 (KST) · 운영 V3.4.0 · 출시 커밋 [2c8696b](https://github.com/sowhatareyoudoing/vocab990/commit/2c8696b82f05e8f38ba540ffcfce0a44ec52019b)
+문서 기준: 2026-12-02 (KST) · 운영 V3.4.1 · 출시 커밋 e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
 
-현재 상태: 정식 배포 완료, 재시동 후 운영 핵심 smoke PASS(사용자 확인 포함), 초기 검은 화면 원인 미확인. 아래 ADR-006을 최신 상태로 우선한다.
+현재 상태: V3.4.1 정식 배포 및 사용자 운영 핵심 smoke 확인. BUG-PWA-001 원인 미확인. ADR-011을 최신 출시 상태로 우선한다.
+
+## ADR-011 — V3.4.1 정식 출시 및 운영 확인 (2026-12-02 KST)
+- 승인 [ADR-011](https://github.com/sowhatareyoudoing/vocab990/blob/docs/adr010-qa-approval/ADR011_RELEASE_APPROVAL.md), 승인 main a109d0e965ec69900ea1468addd24fb21ae3bb84, 후보 0dd7ab424644884fa56ea7c152eab0fea33fd0db, release v3.4.1-stability-1. 가상 병합 64718f7c22b29a17fb0c27b4b647e1f712c08b2e 및 실제 [PR #2](https://github.com/sowhatareyoudoing/vocab990/pull/2) merge e19e4a8e3b5300d8e8853c403e32cb64c379b3dc: 각각 후보 대비 파일 차이 0개. 신규 아이콘/UI·UX/오프닝/FSRS 등 미포함.
+- 후보 CI [46661005417](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46661005417), 최종 PR CI [46686182801](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46686182801) 각각 193/193 PASS(역사적 79, 후보 114=Node 70+browser 44), fail/cancel/skip 0. 역사적 취약 경로 재현은 제품 안전성 PASS와 구분. CI 브라우저 설치 지연 후 성공.
+- 독립 QA [46680278670](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46680278670) HTTP200/SHA-256 5/5. QA iPhone PWA 업데이트·최초/재실행·기록/북마크/목표/시험일/세션 보존·물리 offline 학습/재실행/재연결·UI001/002·background→foreground PASS(사용자 확인/일부 화면/합성 백업). QA Safari 독립 신규 실행 PASS, 기존 기록 없음으로 보존 시험 N/A. 기기 이전 보고 iPhone 14 Pro Max/iOS27.0.1, 이번 OS 재확인 없음. 실제 운영 외부 백업 파일 열림 및 앱/탭 종료 사용자 확인, 개인 백업 미수집.
+- [Pages 46689394409](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46689394409) build/deploy/report SUCCESS, 배포 revision e19e4a8e3b5300d8e8853c403e32cb64c379b3dc, 운영 https://sowhatareyoudoing.github.io/vocab990/. Pages 설정 API 접근 제한, 공식 build 로그 main/root 확인. [운영 응답 46689614537](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46689614537) 첫 시도 HTTP200/SHA-256 5/5, slashless/index.html alias 2/2 PASS, 검증 전용 브랜치 qa/adr011-production-hash.
+- 운영 홈 화면 PWA 최소 smoke: V3.4.1 업데이트 및 정상 실행, 기존 기록/북마크/목표/시험일 유지, 종료 후 재실행 정상(사용자 완료 보고, 독립 계측/새 스크린샷 없음). 운영 중단 세션은 QA에서 보존 확인했으나 운영 smoke에서 별도 명시 확인 없음. 운영 Safari 별도 시험 및 전체 개인 JSON 정밀 비교 NOT RUN; 실제 사용 환경별 세부 증거 미제공. 개인 데이터 미등록.
+- BUG-UI-001/002 수정·QA 실기기 확인 완료. BUG-PWA-001 P0 OPEN, 근본 원인 미확인, 방어 개선; 이번 정확한 릴리스에만 출시 차단 조건부 해제. 재발 시 추가 쓰기 중단, 비파괴 진단/백업 보호/총괄 보고, 자동 롤백/삭제/재설치 금지. 후속 신규 통합 별도 승인.
+- 승인 runtime SHA-256: index.html d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952; data-safety.js dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89; sw.js 13cc5418010bf9aff5f005a0f08b6a59d08c356f78cab856a03301bb4ea09577; manifest.webmanifest 24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7; icon.svg 5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8.
+- 이번 관리 문서 갱신은 실행 코드 변경 없음, 문서-only Pages 재빌드 가능. 이전 ADR/실패 기록은 역사적 증거로 보존.
 
 ## ADR-006 — V3.4.0 정식 출시 및 운영 검증 (2026-12-01 KST)
 

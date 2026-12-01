@@ -1,8 +1,15 @@
 # CHANGELOG
 
-문서 기준: 2026-12-01 (KST) · 운영 V3.4.0 · 출시 커밋 2c8696b82f05e8f38ba540ffcfce0a44ec52019b
+문서 기준: 2026-12-02 (KST) · 운영 V3.4.1 · 출시 커밋 e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
 
 기준 저장소 커밋 메시지에서 정리한 이력. 과거 버전별 동작을 재실행 검증한 것은 아님. 실제 날짜가 확인되지 않은 과거 항목에는 날짜를 추정하지 않는다.
+
+## V3.4.1 — 정식 출시 (2026-12-02)
+- Fixed: 부팅 방어·오류 안내, 저장/복원 중단 및 안전한 재확인, SW bounded recovery/무결성, BUG-UI-001 시험일 입력창, BUG-UI-002 줄바꿈.
+- Data: schema2/legacy24-v1/영구 ID/학습 알고리즘/저장 키 유지. 아이콘·오프닝 등 신규 기능 제외.
+- Tests: 최종 PR CI 46686182801 193/193 PASS, QA 5/5, 실제 QA PWA 및 Safari 신규 실행, 운영 5/5 및 alias 2/2, 사용자 운영 PWA 핵심 smoke PASS. 전체 개인 JSON 비교/운영 Safari 독립 시험 NOT RUN; 운영 세션 별도 확인 없음.
+- Released: PR #2 merge e19e4a8e3b5300d8e8853c403e32cb64c379b3dc, Pages 46689394409 SUCCESS, 운영 응답 46689614537 SUCCESS. release v3.4.1-stability-1.
+- Known issue: BUG-PWA-001 P0 OPEN, 원인 미확인/재발 가능. ADR-011 해당 릴리스만 차단 해제. 상세 PROJECT_STATUS ADR-011.
 
 ## V3.4.0 — 정식 출시 (2026-12-01)
 - Added: 영구 ID, 스키마 2, legacy 원본 보존 이관, 검증된 백업/복원, revision 및 Web Locks 기반 저장 보호, 릴리스 자산 무결성 및 캐시 복구.
@@ -83,6 +90,6 @@
 - Data: 이전 동일 3.4.x stable patch/schema2 읽기·백업 지원; future/unsupported 버전 거부. 저장 키/ID/학습 스케줄러 불변.
 - Tests: 46617129594 SUCCESS; 46618156421 SUCCESS(기존 Node 13, 신규 37, 기존 browser 2, 신규 8, HTTPS PWA 4). 실제 hidden→visible/물리 비행기 모드 및 iPhone NOT RUN. CI package HOLD 생성. main/운영 배포 변경 없음.
 
-## Unreleased — V3.4.1 안정화 (ADR-008)
+## V3.4.1 안정화 구현 승인 당시 기록 (ADR-008, 역사적)
 - 진단 CI 46653885237 11/11 취약 경로 재현(제품 수정 검증 아님). 근본 원인 미확정, BUG-PWA-001 P0 OPEN.
 - fix/v3.4.1-stability에서 부팅·저장 취소/재시도·SW 방어 및 UI-001/002 최소 구현 승인. 기존 68+11 역사적 시험 및 후보 회귀 보존. 운영 실행 변경/병합/배포 미승인.
