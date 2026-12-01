@@ -1,0 +1,706 @@
+[
+  {
+    "id": "v000001",
+    "headword": "confirm",
+    "original": {
+      "ipa": "/kənˈfɜːrm/",
+      "pos": "동",
+      "meaning": "확인하다",
+      "collocation": "confirm a reservation",
+      "collocationKo": "예약을 확인하다",
+      "example": "Please confirm your reservation.",
+      "translation": "예약을 확인해 주세요."
+    },
+    "proposal": {
+      "ipa": "/kənˈfɜːrm/",
+      "pos": "verb",
+      "meaning": "확인하다",
+      "collocation": "confirm a reservation",
+      "collocationKo": "예약을 확인하다",
+      "example": "Please confirm your reservation.",
+      "translation": "예약을 확인해 주세요.",
+      "additionalSenses": []
+    },
+    "note": "예약 확인 의미, 타동사·예문 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000002",
+    "headword": "attend",
+    "original": {
+      "ipa": "/əˈtend/",
+      "pos": "동",
+      "meaning": "참석하다",
+      "collocation": "attend a meeting",
+      "collocationKo": "회의에 참석하다",
+      "example": "All employees must attend the meeting.",
+      "translation": "모든 직원은 회의에 참석해야 한다."
+    },
+    "proposal": {
+      "ipa": "/əˈtend/",
+      "pos": "verb",
+      "meaning": "참석하다",
+      "collocation": "attend a meeting",
+      "collocationKo": "회의에 참석하다",
+      "example": "All employees must attend the meeting.",
+      "translation": "모든 직원은 회의에 참석해야 한다.",
+      "additionalSenses": []
+    },
+    "note": "회의 참석 의미, 타동사·예문 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000003",
+    "headword": "purchase",
+    "original": {
+      "ipa": "/ˈpɜːrtʃəs/",
+      "pos": "동·명",
+      "meaning": "구매하다; 구매",
+      "collocation": "purchase supplies",
+      "collocationKo": "물품을 구매하다",
+      "example": "We need to purchase supplies.",
+      "translation": "우리는 물품을 구매해야 한다."
+    },
+    "proposal": {
+      "ipa": "/ˈpɜːrtʃəs/",
+      "pos": "verb",
+      "meaning": "구매하다",
+      "collocation": "purchase supplies",
+      "collocationKo": "물품을 구매하다",
+      "example": "We need to purchase supplies.",
+      "translation": "우리는 물품을 구매해야 한다.",
+      "additionalSenses": [
+        {
+          "id": "v000003:s02",
+          "pos": "noun",
+          "meaningKo": "구매",
+          "collocations": [
+            {
+              "en": "a major purchase",
+              "ko": "큰 금액의 구매"
+            }
+          ],
+          "examples": [
+            {
+              "en": "The purchase requires prior approval.",
+              "ko": "그 구매에는 사전 승인이 필요하다."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/purchase",
+              "scope": "meaning/pos",
+              "status": "lookup-pending"
+            }
+          ],
+          "rights": "original example and translation"
+        }
+      ]
+    },
+    "note": "동사/명사 혼재; 명사 예문 별도 추가.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000004",
+    "headword": "available",
+    "original": {
+      "ipa": "/əˈveɪləbl/",
+      "pos": "형",
+      "meaning": "이용 가능한",
+      "collocation": "available seats",
+      "collocationKo": "이용 가능한 좌석",
+      "example": "Several seats are still available.",
+      "translation": "아직 이용 가능한 좌석이 몇 개 있다."
+    },
+    "proposal": {
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adjective",
+      "meaning": "이용 가능한",
+      "collocation": "available seats",
+      "collocationKo": "이용 가능한 좌석",
+      "example": "Several seats are still available.",
+      "translation": "아직 이용 가능한 좌석이 몇 개 있다.",
+      "additionalSenses": []
+    },
+    "note": "좌석 이용 가능 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000005",
+    "headword": "receipt",
+    "original": {
+      "ipa": "/rɪˈsiːt/",
+      "pos": "명",
+      "meaning": "영수증",
+      "collocation": "keep a receipt",
+      "collocationKo": "영수증을 보관하다",
+      "example": "Keep your receipt for a refund.",
+      "translation": "환불을 위해 영수증을 보관하세요."
+    },
+    "proposal": {
+      "ipa": "/rɪˈsiːt/",
+      "pos": "noun",
+      "meaning": "영수증",
+      "collocation": "keep a receipt",
+      "collocationKo": "영수증을 보관하다",
+      "example": "Keep your receipt for a refund.",
+      "translation": "환불을 위해 영수증을 보관하세요.",
+      "additionalSenses": []
+    },
+    "note": "영수증 의미 일치; 수령 의미는 별도 범위.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000006",
+    "headword": "deliver",
+    "original": {
+      "ipa": "/dɪˈlɪvər/",
+      "pos": "동",
+      "meaning": "배송하다",
+      "collocation": "deliver a package",
+      "collocationKo": "소포를 배송하다",
+      "example": "We will deliver the package today.",
+      "translation": "오늘 소포를 배송할 것이다."
+    },
+    "proposal": {
+      "ipa": "/dɪˈlɪvər/",
+      "pos": "verb",
+      "meaning": "배송하다",
+      "collocation": "deliver a package",
+      "collocationKo": "소포를 배송하다",
+      "example": "We will deliver the package today.",
+      "translation": "오늘 소포를 배송할 것이다.",
+      "additionalSenses": []
+    },
+    "note": "소포 배송 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000007",
+    "headword": "eligible",
+    "original": {
+      "ipa": "/ˈelɪdʒəbl/",
+      "pos": "형",
+      "meaning": "자격이 있는",
+      "collocation": "eligible for a refund",
+      "collocationKo": "환불 자격이 있다",
+      "example": "Members are eligible for a discount.",
+      "translation": "회원은 할인 혜택을 받을 자격이 있다."
+    },
+    "proposal": {
+      "ipa": "/ˈelɪdʒəbl/",
+      "pos": "adjective",
+      "meaning": "자격이 있는",
+      "collocation": "eligible for a refund",
+      "collocationKo": "환불 자격이 있다",
+      "example": "Members are eligible for a discount.",
+      "translation": "회원은 할인 혜택을 받을 자격이 있다.",
+      "additionalSenses": []
+    },
+    "note": "eligible for 패턴 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000008",
+    "headword": "complimentary",
+    "original": {
+      "ipa": "/ˌkɑːmpləˈmentəri/",
+      "pos": "형",
+      "meaning": "무료로 제공되는",
+      "collocation": "complimentary breakfast",
+      "collocationKo": "무료 아침 식사",
+      "example": "The hotel offers complimentary breakfast.",
+      "translation": "호텔은 무료 아침 식사를 제공한다."
+    },
+    "proposal": {
+      "ipa": "/ˌkɑːmpləˈmentəri/",
+      "pos": "adjective",
+      "meaning": "무료로 제공되는",
+      "collocation": "complimentary breakfast",
+      "collocationKo": "무료 아침 식사",
+      "example": "The hotel offers complimentary breakfast.",
+      "translation": "호텔은 무료 아침 식사를 제공한다.",
+      "additionalSenses": []
+    },
+    "note": "무료 제공 의미 일치; 미국식 강세 검색 대조.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000009",
+    "headword": "mandatory",
+    "original": {
+      "ipa": "/ˈmændətɔːri/",
+      "pos": "형",
+      "meaning": "의무적인",
+      "collocation": "mandatory training",
+      "collocationKo": "의무 교육",
+      "example": "Safety training is mandatory.",
+      "translation": "안전 교육은 의무적이다."
+    },
+    "proposal": {
+      "ipa": "/ˈmændətɔːri/",
+      "pos": "adjective",
+      "meaning": "의무적인",
+      "collocation": "mandatory training",
+      "collocationKo": "의무 교육",
+      "example": "Safety training is mandatory.",
+      "translation": "안전 교육은 의무적이다.",
+      "additionalSenses": []
+    },
+    "note": "의무적인 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000010",
+    "headword": "inventory",
+    "original": {
+      "ipa": "/ˈɪnvəntɔːri/",
+      "pos": "명",
+      "meaning": "재고; 재고 목록",
+      "collocation": "check inventory",
+      "collocationKo": "재고를 확인하다",
+      "example": "We check inventory monthly.",
+      "translation": "매달 재고를 확인한다."
+    },
+    "proposal": {
+      "ipa": "/ˈɪnvəntɔːri/",
+      "pos": "noun",
+      "meaning": "재고",
+      "collocation": "check inventory",
+      "collocationKo": "재고를 확인하다",
+      "example": "We check inventory monthly.",
+      "translation": "매달 재고를 확인한다.",
+      "additionalSenses": [
+        {
+          "id": "v000010:s02",
+          "pos": "noun",
+          "meaningKo": "재고 목록",
+          "collocations": [
+            {
+              "en": "prepare an inventory",
+              "ko": "재고 목록을 작성하다"
+            }
+          ],
+          "examples": [
+            {
+              "en": "The team prepared an inventory of the equipment.",
+              "ko": "팀은 장비의 재고 목록을 작성했다."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/inventory",
+              "scope": "meaning/pos",
+              "status": "lookup-pending"
+            }
+          ],
+          "rights": "original example and translation"
+        }
+      ]
+    },
+    "note": "재고와 재고 목록은 인접 의미이나 후자는 별도 예문 필요.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000011",
+    "headword": "reimburse",
+    "original": {
+      "ipa": "/ˌriːɪmˈbɜːrs/",
+      "pos": "동",
+      "meaning": "비용을 상환하다",
+      "collocation": "reimburse travel expenses",
+      "collocationKo": "출장비를 상환하다",
+      "example": "The company will reimburse travel expenses.",
+      "translation": "회사는 출장비를 상환할 것이다."
+    },
+    "proposal": {
+      "ipa": "/ˌriːɪmˈbɜːrs/",
+      "pos": "verb",
+      "meaning": "지출한 비용을 돌려주다",
+      "collocation": "reimburse travel expenses",
+      "collocationKo": "출장비를 지급하다",
+      "example": "The company will reimburse travel expenses.",
+      "translation": "회사는 출장비를 돌려줄 것이다.",
+      "additionalSenses": []
+    },
+    "note": "상환보다 실비를 돌려주다/지급하다 명확; reimburse A for B 패턴 추가 권장.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000012",
+    "headword": "renovate",
+    "original": {
+      "ipa": "/ˈrenəveɪt/",
+      "pos": "동",
+      "meaning": "개조하다; 보수하다",
+      "collocation": "renovate the lobby",
+      "collocationKo": "로비를 개조하다",
+      "example": "The hotel plans to renovate its lobby.",
+      "translation": "호텔은 로비를 개조할 계획이다."
+    },
+    "proposal": {
+      "ipa": "/ˈrenəveɪt/",
+      "pos": "verb",
+      "meaning": "개조하다; 보수하다",
+      "collocation": "renovate the lobby",
+      "collocationKo": "로비를 개조하다",
+      "example": "The hotel plans to renovate its lobby.",
+      "translation": "호텔은 로비를 개조할 계획이다.",
+      "additionalSenses": []
+    },
+    "note": "개조·보수 의미 및 문맥 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000013",
+    "headword": "allocate",
+    "original": {
+      "ipa": "/ˈæləkeɪt/",
+      "pos": "동",
+      "meaning": "배정하다",
+      "collocation": "allocate resources",
+      "collocationKo": "자원을 배정하다",
+      "example": "The manager allocated funds to the project.",
+      "translation": "관리자가 프로젝트에 자금을 배정했다."
+    },
+    "proposal": {
+      "ipa": "/ˈæləkeɪt/",
+      "pos": "verb",
+      "meaning": "배정하다",
+      "collocation": "allocate resources",
+      "collocationKo": "자원을 배정하다",
+      "example": "The manager allocated funds to the project.",
+      "translation": "관리자가 프로젝트에 자금을 배정했다.",
+      "additionalSenses": []
+    },
+    "note": "배정 의미 일치; allocate A to B.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000014",
+    "headword": "waive",
+    "original": {
+      "ipa": "/weɪv/",
+      "pos": "동",
+      "meaning": "면제하다; 포기하다",
+      "collocation": "waive a fee",
+      "collocationKo": "수수료를 면제하다",
+      "example": "The hotel waived the cancellation fee.",
+      "translation": "호텔은 취소 수수료를 면제했다."
+    },
+    "proposal": {
+      "ipa": "/weɪv/",
+      "pos": "verb",
+      "meaning": "면제하다",
+      "collocation": "waive a fee",
+      "collocationKo": "수수료를 면제하다",
+      "example": "The hotel waived the cancellation fee.",
+      "translation": "호텔은 취소 수수료를 면제했다.",
+      "additionalSenses": [
+        {
+          "id": "v000014:s02",
+          "pos": "verb",
+          "meaningKo": "권리를 포기하다",
+          "collocations": [
+            {
+              "en": "waive a right",
+              "ko": "권리를 포기하다"
+            }
+          ],
+          "examples": [
+            {
+              "en": "The tenant chose not to waive that right.",
+              "ko": "임차인은 그 권리를 포기하지 않기로 했다."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/waive",
+              "scope": "meaning/pos",
+              "status": "lookup-pending"
+            }
+          ],
+          "rights": "original example and translation"
+        }
+      ]
+    },
+    "note": "수수료 면제와 권리 포기는 다른 용례; 별도 예문 추가.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000015",
+    "headword": "expedite",
+    "original": {
+      "ipa": "/ˈekspədaɪt/",
+      "pos": "동",
+      "meaning": "신속하게 처리하다",
+      "collocation": "expedite delivery",
+      "collocationKo": "배송을 신속하게 처리하다",
+      "example": "We can expedite delivery.",
+      "translation": "배송을 신속하게 처리할 수 있다."
+    },
+    "proposal": {
+      "ipa": "/ˈekspədaɪt/",
+      "pos": "verb",
+      "meaning": "신속하게 처리하다",
+      "collocation": "expedite delivery",
+      "collocationKo": "배송을 신속하게 처리하다",
+      "example": "We can expedite delivery.",
+      "translation": "배송을 신속하게 처리할 수 있다.",
+      "additionalSenses": []
+    },
+    "note": "신속 처리 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000016",
+    "headword": "adhere",
+    "original": {
+      "ipa": "/ədˈhɪr/",
+      "pos": "동",
+      "meaning": "준수하다; 들러붙다",
+      "collocation": "adhere to guidelines",
+      "collocationKo": "지침을 준수하다",
+      "example": "Staff must adhere to the guidelines.",
+      "translation": "직원은 지침을 준수해야 한다."
+    },
+    "proposal": {
+      "ipa": "/ədˈhɪr/",
+      "pos": "verb",
+      "meaning": "준수하다",
+      "collocation": "adhere to guidelines",
+      "collocationKo": "지침을 준수하다",
+      "example": "Staff must adhere to the guidelines.",
+      "translation": "직원은 지침을 준수해야 한다.",
+      "additionalSenses": [
+        {
+          "id": "v000016:s02",
+          "pos": "verb",
+          "meaningKo": "달라붙다",
+          "collocations": [
+            {
+              "en": "adhere to a surface",
+              "ko": "표면에 달라붙다"
+            }
+          ],
+          "examples": [
+            {
+              "en": "The label will not adhere to a wet surface.",
+              "ko": "라벨은 젖은 표면에 달라붙지 않는다."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://dictionary.cambridge.org/dictionary/english/adhere",
+              "scope": "meaning/pos",
+              "status": "lookup-pending"
+            }
+          ],
+          "rights": "original example and translation"
+        }
+      ]
+    },
+    "note": "준수와 물리적 부착은 별도 용례; 별도 예문 추가.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000017",
+    "headword": "prospective",
+    "original": {
+      "ipa": "/prəˈspektɪv/",
+      "pos": "형",
+      "meaning": "잠재적인; 장래의",
+      "collocation": "prospective clients",
+      "collocationKo": "잠재 고객",
+      "example": "The event attracted prospective clients.",
+      "translation": "행사는 잠재 고객을 끌어들였다."
+    },
+    "proposal": {
+      "ipa": "/prəˈspektɪv/",
+      "pos": "adjective",
+      "meaning": "잠재적인; 장래의",
+      "collocation": "prospective clients",
+      "collocationKo": "잠재 고객",
+      "example": "The event attracted prospective clients.",
+      "translation": "행사는 잠재 고객을 끌어들였다.",
+      "additionalSenses": []
+    },
+    "note": "잠재 고객 문맥 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000018",
+    "headword": "discrepancy",
+    "original": {
+      "ipa": "/dɪˈskrepənsi/",
+      "pos": "명",
+      "meaning": "불일치; 차이",
+      "collocation": "resolve a discrepancy",
+      "collocationKo": "불일치를 해결하다",
+      "example": "We found a discrepancy in the invoice.",
+      "translation": "청구서에서 불일치를 발견했다."
+    },
+    "proposal": {
+      "ipa": "/dɪˈskrepənsi/",
+      "pos": "noun",
+      "meaning": "불일치; 차이",
+      "collocation": "resolve a discrepancy",
+      "collocationKo": "불일치를 해결하다",
+      "example": "We found a discrepancy in the invoice.",
+      "translation": "청구서에서 불일치하는 부분을 발견했다.",
+      "additionalSenses": []
+    },
+    "note": "불일치 표현 자연화 가능.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000019",
+    "headword": "contingent",
+    "original": {
+      "ipa": "/kənˈtɪndʒənt/",
+      "pos": "형",
+      "meaning": "~에 달려 있는",
+      "collocation": "contingent upon approval",
+      "collocationKo": "승인 여부에 달려 있다",
+      "example": "The offer is contingent upon approval.",
+      "translation": "제안은 승인 여부에 달려 있다."
+    },
+    "proposal": {
+      "ipa": "/kənˈtɪndʒənt/",
+      "pos": "adjective",
+      "meaning": "~에 달려 있는",
+      "collocation": "contingent upon approval",
+      "collocationKo": "승인 여부에 달려 있다",
+      "example": "The offer is contingent upon approval.",
+      "translation": "제안은 승인 여부에 달려 있다.",
+      "additionalSenses": []
+    },
+    "note": "contingent on/upon 패턴; 조건 의존 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000020",
+    "headword": "stipulate",
+    "original": {
+      "ipa": "/ˈstɪpjəleɪt/",
+      "pos": "동",
+      "meaning": "명시하다; 규정하다",
+      "collocation": "stipulate a condition",
+      "collocationKo": "조건을 명시하다",
+      "example": "The contract stipulates a deadline.",
+      "translation": "계약서는 기한을 명시한다."
+    },
+    "proposal": {
+      "ipa": "/ˈstɪpjəleɪt/",
+      "pos": "verb",
+      "meaning": "명시하다; 규정하다",
+      "collocation": "stipulate a condition",
+      "collocationKo": "조건을 명시하다",
+      "example": "The contract stipulates a deadline.",
+      "translation": "계약서는 기한을 명시한다.",
+      "additionalSenses": []
+    },
+    "note": "계약상의 명시 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000021",
+    "headword": "commensurate",
+    "original": {
+      "ipa": "/kəˈmenʃərət/",
+      "pos": "형",
+      "meaning": "~에 상응하는",
+      "collocation": "commensurate with experience",
+      "collocationKo": "경력에 상응하는",
+      "example": "Pay is commensurate with experience.",
+      "translation": "급여는 경력에 상응한다."
+    },
+    "proposal": {
+      "ipa": "/kəˈmensjərət/",
+      "pos": "adjective",
+      "meaning": "~에 상응하는",
+      "collocation": "commensurate with experience",
+      "collocationKo": "경력에 상응하는",
+      "example": "Pay is commensurate with experience.",
+      "translation": "급여는 경력에 상응한다.",
+      "additionalSenses": []
+    },
+    "note": "발음 변이 별도 확인 필요; with 패턴 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000022",
+    "headword": "rectify",
+    "original": {
+      "ipa": "/ˈrektɪfaɪ/",
+      "pos": "동",
+      "meaning": "시정하다",
+      "collocation": "rectify an error",
+      "collocationKo": "오류를 바로잡다",
+      "example": "We will rectify the billing error.",
+      "translation": "청구 오류를 바로잡겠다."
+    },
+    "proposal": {
+      "ipa": "/ˈrektɪfaɪ/",
+      "pos": "verb",
+      "meaning": "시정하다",
+      "collocation": "rectify an error",
+      "collocationKo": "오류를 바로잡다",
+      "example": "We will rectify the billing error.",
+      "translation": "청구 오류를 바로잡겠다.",
+      "additionalSenses": []
+    },
+    "note": "청구 오류 시정 의미 일치.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000023",
+    "headword": "mitigate",
+    "original": {
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "pos": "동",
+      "meaning": "완화하다",
+      "collocation": "mitigate risk",
+      "collocationKo": "위험을 완화하다",
+      "example": "The policy helps mitigate financial risk.",
+      "translation": "그 정책은 재정 위험을 완화한다."
+    },
+    "proposal": {
+      "ipa": "/ˈmɪtəɡeɪt/",
+      "pos": "verb",
+      "meaning": "완화하다",
+      "collocation": "mitigate risk",
+      "collocationKo": "위험을 완화하다",
+      "example": "The policy helps mitigate financial risk.",
+      "translation": "그 정책은 재정적 위험을 줄이는 데 도움이 된다.",
+      "additionalSenses": []
+    },
+    "note": "위험을 없애지 않고 줄이는 의미; helps 반영.",
+    "status": "review-needed"
+  },
+  {
+    "id": "v000024",
+    "headword": "prerequisite",
+    "original": {
+      "ipa": "/ˌpriːˈrekwəzɪt/",
+      "pos": "명",
+      "meaning": "필수 조건",
+      "collocation": "a prerequisite for promotion",
+      "collocationKo": "승진의 필수 조건",
+      "example": "Training is a prerequisite for promotion.",
+      "translation": "교육은 승진의 필수 조건이다."
+    },
+    "proposal": {
+      "ipa": "/ˌpriːˈrekwəzɪt/",
+      "pos": "noun",
+      "meaning": "선행 필수 조건",
+      "collocation": "a prerequisite for promotion",
+      "collocationKo": "승진의 선행 필수 조건",
+      "example": "Training is a prerequisite for promotion.",
+      "translation": "교육은 승진에 앞서 충족해야 할 필수 조건이다.",
+      "additionalSenses": []
+    },
+    "note": "선행 요건 의미 강조.",
+    "status": "review-needed"
+  }
+]
