@@ -1,0 +1,67 @@
+name: Vocab 990 QA
+on:
+  push:
+    branches: [feature/data-safety]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22.16.0'
+      - name: ADR-005 freeze - compare all five runtime files to approved candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in index.html data-safety.js sw.js manifest.webmanifest icon.svg; do
+            git show 95634d8e58e20a1a84c85544ec3154fc5949930d:"$file" | cmp - "$file"
+            echo "Frozen runtime verified: $file $(git hash-object "$file")"
+          done
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - name: Prepare isolated iPhone QA archives (build only, HOLD)
+        env:
+          QA_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: node scripts/prepare-qa-packages.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: vocab990-iphone-qa-packages-HOLD
+          path: qa-packages/
+          if-no-files-found: error
+          retention-days: 7
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: failure()
+        with:
+          name: pwa-diagnostic-traces
+          path: test-results/*.zip
+          if-no-files-found: ignore
+          retention-days: 7

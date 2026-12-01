@@ -46,3 +46,31 @@
 - 저장소 초기화.
 
 향후 형식: 버전/날짜, Added/Changed/Fixed/Data migration/Tests/Known issues, 커밋 또는 PR. 문서만 변경 시 런타임 버전 유지.
+
+---
+
+## 06번 개발 브랜치의 이전 시험 이력 (역사적 기록)
+아래 기록은 당시의 상태이며 최신 승인 및 검증 상태는 위 ADR-004/005 및 후속 시험 보고를 우선한다.
+
+## Unreleased — feature/data-safety (V3.4.0 목표, 2026-12-01)
+- Added: DATA_SAFETY_SPEC.md, Node VM 기준/결함 재현 테스트, Playwright Chromium/WebKit smoke, syntax 검사, GitHub Actions QA, 개발용 package 및 ignore 설정.
+- Docs: 17개 과거 커밋 ID 매핑 조사, 신규 저장/백업/이관/복구/동시 실행 설계, 관리 문서 갱신.
+- Tests: Node 22.16.0 발췌 VM 정상 8 PASS, 기존 결함 5 재현(안전성 FAIL), 예상 외 0. 전체 JS/SW/manifest 검사, CI, Playwright, iPhone/PWA NOT RUN. DNS 제한으로 lockfile/브라우저 설치 미완료.
+- Runtime/Data migration: 없음. V3.3.9 유지, main 병합하지 않음. 실제 구현 승인 대기.
+
+
+## Unreleased — V3.4.0 개발 후보 (ADR-002)
+- DATA-01: 고정 문자열 ID, Map 조회, 자산 ID 이관. 기존 24개 내용 보존.
+- DATA-02: v2 schema/legacy SHA-256/검증/복구/backup, Web Locks+revision+raw 비교, 단일 논리 action 저장. 기존 5개 결함 안전 assertion 통과(44a59236, 9e88faf).
+- QA-01: V3.3.9 기준 SHA 별도 실행, 신규 Node 33/브라우저 8 PASS, 커밋된 lockfile npm ci PASS. 후속 raw 확인 race assertion 추가.
+- QA-02: 버전 고정 cache/동의/복수 탭 차단, HTTPS PWA CI 46612073063 FAIL(1 실패+1 취소); 네트워크 단절 진단 시험 추가. 실제 iPhone 미검증.
+- main V3.3.9 유지. Draft PR #1은 검토 전용. 배포 및 P0 완료 미승인.
+
+후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.
+
+
+## Unreleased — V3.4.0 ADR-003 (release v3.4.0-data-safety-5)
+- Diagnosed: Chromium 설치 fetching 정체, 실제 waiting null/DOM 미생성, async wait predicate 오류. 네트워크 내부 원인 미확정.
+- Fixed: 순차 full-body fetch, 실제 waiting assertion, SHA-256 release asset 검증/온라인 동일 릴리스 복구, canonical root 및 혼합 모듈 차단, 별도 이관/업데이트 동의, 학습 중 적용 차단, 활성화 전 cache/client 재확인.
+- Data: 이전 동일 3.4.x stable patch/schema2 읽기·백업 지원; future/unsupported 버전 거부. 저장 키/ID/학습 스케줄러 불변.
+- Tests: 46617129594 SUCCESS; 46618156421 SUCCESS(기존 Node 13, 신규 37, 기존 browser 2, 신규 8, HTTPS PWA 4). 실제 hidden→visible/물리 비행기 모드 및 iPhone NOT RUN. CI package HOLD 생성. main/운영 배포 변경 없음.

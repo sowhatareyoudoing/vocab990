@@ -37,3 +37,12 @@ key: vocab990-v3, JSON 객체. 기본 goal=10,target=990,exam='',r={},days={},se
 3. r, session.ids/picked 및 관련 자산 참조 전부 매핑, days/settings/북마크/due 보존. 누락/오류가 있으면 중단하고 원본 유지.
 4. 새 버전 상태를 별도 키에 쓰고 재읽기 검증; 성공 후에만 새 상태 사용. 반복 이관은 멱등. rollback 정책과 버전 충돌을 명시.
 5. 샘플 백업으로 재정렬, 추가, 중단 세션, 잘못된 JSON, 용량 오류, 재실행, 이전 버전 복구 시험. 실제 사용자 데이터 없이 검증. localStorage는 브라우저 origin/기기별이며 자동 동기화나 영구 보존 보장 없음.
+
+## ADR-001 상세 계약 연결 (2026-12-01)
+영구 ID v000001~v000024 승인. V3 최초 preview~V3.3.9의 17개 커밋에서 24개 순서와 id=i, vocab990-v3 동일 확인. 최초 커밋 index.html은 404. 버전 미상 외부 파일 자동 이관 금지. 상세 스키마/신규 키/충돌·복구·롤백 정책은 [DATA_SAFETY_SPEC.md](DATA_SAFETY_SPEC.md) 검토안 참조. 현재 실행 계약은 위 V3.3.9 그대로이며 구현 승인 대기.
+
+## ADR-002 구현 후보 계약
+feature/data-safety의 data-safety.js가 기계 검증 규칙의 기준. schemaVersion=2, datasetVersion=legacy24-v1, vocab990-state-v2 authoritative, vocab990-state-v2-prev snapshot, 기존 vocab990-v3 원본 불변. 실제 데이터 rows 마지막에 고정 ID, Map 참조. 백업 format VOCAB990_BACKUP, 외부 revision 및 무검증 integrity 거부. 사용자가 입력한 legacy 원본은 UTF-8 SHA-256 및 raw 동일성 검증. 상세 DATA_SAFETY_SPEC §8–9. main 실행 계약은 V3.3.9 유지.
+
+## ADR-003 앱 버전과 스키마 호환
+Schema 2 / legacy24-v1은 유지. appVersion은 stable 3.4.x 중 현재 writer patch 이하만 허용하며 schema/dataset 및 전체 data validation 필수. open에서 raw 수정하지 않음, 다음 명시 write만 current writer stamp. 미래/다른 minor/prerelease/malformed 거부. 가상 3.4.1 reader의 3.4.0 state/backup 및 commit, 구 writer future 거부 시험 PASS(46618156421). 데이터 키/ID 변경 없음.

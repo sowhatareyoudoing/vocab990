@@ -30,3 +30,9 @@ iPhone 중심 개인 어휘 학습. 무료 정적 배포 우선, Windows 보조 
 
 ## 변경 및 릴리스
 main은 안정 버전 우선. 기능 브랜치 → 변경 범위 검사 → TEST_CHECKLIST → 문서 갱신 → 병합 → Pages 확인. 앱 버전은 동작 변경 시 SemVer 취지에 맞게 증가(기존 V 표기 유지); 스키마/캐시 버전 별도 관리. 캐시 변경은 업데이트 시험 포함. 롤백은 코드 revert 우선; 데이터 변경은 역호환/백업 검토 후 별도 복원(코드 revert가 데이터 복구를 보장하지 않음). 공개 저장소에 개인 백업/비밀 금지. PROJECT_STATUS에 SHA, 검증 범위, 이슈, 다음 작업 기록.
+
+## ADR-002 개발 후보 (main의 현행 구현 설명과 분리)
+feature/data-safety에서 V3.4.0 구현: 별도 data-safety.js 검증/저장 모듈과 기존 UI index.html, 영구 ID, v2 schema, backup/restore/recovery, Web Locks 및 revision, 원본 SHA-256, 논리 세션 저장. SW release-specific 완전 자산 cache 및 동의 기반 전환 후보. 실제 iPhone 및 PWA HTTPS gate 미충족; CI 이력은 TEST_CHECKLIST 참조. 기존 V3.3.9 main 및 Pages 변경 금지. 상세 계약 DATA_SAFETY_SPEC.
+
+## ADR-003 PWA 후보 추가 안정화
+순차 verified full-body fetch, 정확한 SHA-256 pin 4자산 및 canonical root, cache repair same release only, 다른 release 모듈 차단, 명시 consent 및 활성화 전 검증. 앱 patch/schema 호환 분리. CI 46618156421 SUCCESS, iPhone/Cloudflare deployment 미수행. 운영 V3.3.9 유지.
