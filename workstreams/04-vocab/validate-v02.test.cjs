@@ -41,3 +41,7 @@ test("stored CSV parity",()=>assert.deepEqual(checkCSV(d,fs.readFileSync(path.jo
 test("CSV reorder",()=>assert.deepEqual(checkCSV({...d,entries:[...d.entries].reverse()},toCSV(d)),[]));
 test("CSV corruption",()=>assert.ok(checkCSV(d,toCSV(d).replace("confirm","wrong")).length));
 test("CSV quotes/newline",()=>{const a=clone(d);a.entries[0].senses[0].meaningKo='줄\n"인용"';assert.deepEqual(checkCSV(a,toCSV(a)),[])});
+
+test("all 100 prior word and sense IDs preserved",()=>{const p=JSON.parse(fs.readFileSync(path.join(__dirname,"catalog-candidate.json"),"utf8"));const identities=x=>x.entries.map(r=>[r.id,r.headword,r.senses.map(s=>s.id).sort()]).sort((a,b)=>a[0].localeCompare(b[0]));assert.deepEqual(identities(d),identities(p))});
+test("all candidate entries remain review-needed",()=>assert.ok(d.entries.length===100&&d.entries.every(r=>r.qc.status==="review-needed"&&!r.qc.humanReview)));
+test("sense suffix cannot be smuggled through ledger",()=>bad((a,b)=>{const r=a.entries[0];r.senses[0].id+=":junk";b.ledger[r.id].senses=[r.senses[0].id]}));
