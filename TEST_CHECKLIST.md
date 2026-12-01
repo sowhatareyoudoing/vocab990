@@ -314,3 +314,15 @@
 | 영상 스트림/규격/전체 decode | PASS | Majesty와 각각 SHA256 동일, 294프레임/60fps/4.900초, ffmpeg -xerror |
 | 음향 기술 규격 | PASS | 48kHz stereo, -9.9 LUFS/-1.7 dBTP |
 | 실제 청감/권리/실기기/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
+
+
+## UX-02 ENGRAM XV / APOTHEOSIS 최종 디자인 승인 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 디자인/청감 사용자 승인 | APPROVED | 사용자 ‘이걸로 확정해줘’ |
+| 기존 영상·음원·소스 무변경 | PASS | 이전 기록과 SHA256 일치 |
+| 보존 ZIP 검증 | PASS | CRC 및 추출 파일 SHA256 전수 확인 |
+| 기존 영상/음향 기술 시험 | 이전 PASS 유지 | 동일 파일, 이번 재디코딩 미수행 |
+| 최초 실행 5초 watchdog | OPEN | 기존 XV 4.713초 종료 사례 |
+| 실제 iPhone/PWA/통합/법적 검토 | NOT RUN | 총괄 승인 및 후속 시험 필요 |
+| 운영 main/배포 | 변경 없음 | feature 관리 문서만 갱신 |
