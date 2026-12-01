@@ -1,0 +1,39 @@
+name: UX prototype QA
+on:
+  push:
+    branches: [feature/ux-01-motion]
+    paths:
+      - 'workstreams/01-ux/**'
+      - '.github/workflows/ux-prototype-qa.yml'
+permissions:
+  contents: read
+jobs:
+  independent-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: workstreams/01-ux
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Syntax and independent browser QA
+        shell: bash
+        run: |
+          node --check ux.test.cjs
+          node -e "new Function(require('fs').readFileSync('PROTOTYPE.html','utf8').split('<script>')[1].split('</script>')[0])"
+          npm test
+      - name: Preserve screenshot evidence and exact candidate
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ux-prototype-${{ github.sha }}
+          path: |
+            workstreams/01-ux/PROTOTYPE.html
+            workstreams/01-ux/screenshots/
+          retention-days: 7
+          if-no-files-found: error
