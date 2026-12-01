@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: 4K prepared, full ended, single finish, cleanup
+ok 1 - 4K prepared, full ended, single finish, cleanup
+  ---
+  duration_ms: 15.412555
+  type: 'test'
+  ...
+# Subtest: 4K failure before playback selects FHD (mock decoder)
+ok 2 - 4K failure before playback selects FHD (mock decoder)
+  ---
+  duration_ms: 5.21153
+  type: 'test'
+  ...
+# Subtest: cold/pending never waits; late promise cannot install media
+ok 3 - cold/pending never waits; late promise cannot install media
+  ---
+  duration_ms: 0.629852
+  type: 'test'
+  ...
+# Subtest: both missing: static exit
+ok 4 - both missing: static exit
+  ---
+  duration_ms: 0.849573
+  type: 'test'
+  ...
+# Subtest: audible rejection retries muted once
+ok 5 - audible rejection retries muted once
+  ---
+  duration_ms: 8.2224
+  type: 'test'
+  ...
+# Subtest: both rejected -> no loop
+ok 6 - both rejected -> no loop
+  ---
+  duration_ms: 9.590219
+  type: 'test'
+  ...
+# Subtest: late rejection no retry after stop
+ok 7 - late rejection no retry after stop
+  ---
+  duration_ms: 13.440487
+  type: 'test'
+  ...
+# Subtest: post-start error -> no FHD restart
+ok 8 - post-start error -> no FHD restart
+  ---
+  duration_ms: 0.934345
+  type: 'test'
+  ...
+# Subtest: late ended at 5001ms is deadline, not PASS
+ok 9 - late ended at 5001ms is deadline, not PASS
+  ---
+  duration_ms: 2.221151
+  type: 'test'
+  ...
+# Subtest: actual 5000ms timer terminates stalled play
+ok 10 - actual 5000ms timer terminates stalled play
+  ---
+  duration_ms: 5105.514851
+  type: 'test'
+  ...
+# Subtest: reduced motion
+ok 11 - reduced motion
+  ---
+  duration_ms: 1.226762
+  type: 'test'
+  ...
+# Subtest: background and return no replay
+ok 12 - background and return no replay
+  ---
+  duration_ms: 11.966559
+  type: 'test'
+  ...
+# Subtest: reload bypass
+ok 13 - reload bypass
+  ---
+  duration_ms: 10.778673
+  type: 'test'
+  ...
+# Subtest: back_forward bypass
+ok 14 - back_forward bypass
+  ---
+  duration_ms: 10.343035
+  type: 'test'
+  ...
+# Subtest: host protection bypass
+ok 15 - host protection bypass
+  ---
+  duration_ms: 15.423324
+  type: 'test'
+  ...
+# Subtest: verified originals and corrupt/partial rejection
+ok 16 - verified originals and corrupt/partial rejection
+  ---
+  duration_ms: 96.862875
+  type: 'test'
+  ...
+# Subtest: range 200/206/416 byte accuracy
+ok 17 - range 200/206/416 byte accuracy
+  ---
+  duration_ms: 94.084616
+  type: 'test'
+  ...
+# Subtest: cache-only hit / miss / corrupt / quota failure
+ok 18 - cache-only hit / miss / corrupt / quota failure
+  ---
+  duration_ms: 60.834081
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5583.367904
