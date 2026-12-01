@@ -141,7 +141,7 @@ button:active:not(:disabled){transform:scale(.965);opacity:.82}
 .readyCheck{stroke-width:8.2}
 .readyCheckGlow{stroke-width:12;opacity:.25}
 .readyRing{stroke:#789c22;stroke-width:1.5}
-</style></head><body><main id="app"></main><nav class="nav" id="nav"></nav><script src="./data-safety.js?release=v3.4.0-data-safety-3" data-vocab-release="v3.4.0-data-safety-3"></script><script>
+</style></head><body><main id="app"></main><nav class="nav" id="nav"></nav><script src="./data-safety.js?release=v3.4.0-data-safety-4" data-vocab-release="v3.4.0-data-safety-4"></script><script>
 const data=[
 ['confirm','/kənˈfɜːrm/','동','확인하다','confirm a reservation','Please confirm your reservation.','예약을 확인해 주세요.','📅',0,'v000001'],
 ['attend','/əˈtend/','동','참석하다','attend a meeting','All employees must attend the meeting.','모든 직원은 회의에 참석해야 한다.','👥',0,'v000002'],
@@ -167,7 +167,7 @@ const data=[
 ['rectify','/ˈrektɪfaɪ/','동','시정하다','rectify an error','We will rectify the billing error.','청구 오류를 바로잡겠다.','🔧',3,'v000022'],
 ['mitigate','/ˈmɪtɪɡeɪt/','동','완화하다','mitigate risk','The policy helps mitigate financial risk.','그 정책은 재정 위험을 완화한다.','🛡️',3,'v000023'],
 ['prerequisite','/ˌpriːˈrekwəzɪt/','명','필수 조건','a prerequisite for promotion','Training is a prerequisite for promotion.','교육은 승진의 필수 조건이다.','🔐',3,'v000024']];
-if(typeof VocabSafety==='undefined'||VocabSafety.RELEASE!=='v3.4.0-data-safety-3'){document.getElementById('app').textContent='데이터 보호 모듈을 불러오지 못했습니다. 저장하지 않았습니다. 온라인에서 다시 실행하세요.';throw Error('data safety module missing')}
+if(typeof VocabSafety==='undefined'||VocabSafety.RELEASE!=='v3.4.0-data-safety-4'){document.getElementById('app').textContent='데이터 보호 모듈을 불러오지 못했습니다. 저장하지 않았습니다. 온라인에서 다시 실행하세요.';throw Error('data safety module missing')}
 const catalog=VocabSafety.buildCatalog(data),W=catalog.all,WById=catalog.byId,activeWords=catalog.active,P=['기초','700+','800+','900+'];
 if(W.length!==VocabSafety.IDS.length)throw Error('dataset version mismatch');
 const safety=VocabSafety,store=safety.store({storage:{getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)},locks:navigator.locks,digest:async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),b=>b.toString(16).padStart(2,'0')).join('')});
