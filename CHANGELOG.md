@@ -43,3 +43,9 @@
 - Scope: 별도 브랜치에서 제작 및 관리 문서만 변경. V3.3.9 앱 실행 및 학습 데이터 변경 없음. V3.4.0은 후보이며 배포하지 않음.
 - Tests: Python AST 문법 및 제공 파일/GitHub blob 일치 PASS. Blender 실제 실행·렌더링·영상 품질·iOS·오프라인·fallback NOT RUN.
 - Known issues: Blender 설치 버전/실행 호환성 확인, MP4 제출과 품질 승인, 앱 통합 및 실기기 검증 필요.
+
+
+## Unreleased — UX-02 THE AWAKENING preview 02 (2026-12-01)
+- 1차 사용자 렌더 성공(3초, H.264, 480×432, 90프레임), 시각 품질 미승인.
+- Added: `cinematic/VOCAB990_awakening_v2.py` ([25191bb](https://github.com/sowhatareyoudoing/vocab990/commit/25191bb1dce0f82fad82a1fe616a186a31bfd169)). 4.5초 세로형 3D 수렴 및 금속 반사광/라임 정착 시안. 1차 보존. 앱 버전 V3.3.9 및 학습 데이터 변경 없음.
+- Tests: 소스 재조회 및 정적 계약 10개 PASS. Python 문법 검사 및 2차 Blender 렌더/품질/기기 테스트 NOT RUN. 앱 미통합·미배포.
