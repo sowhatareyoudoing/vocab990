@@ -179,3 +179,16 @@
 | Chromium 독립 미리보기 | PASS | 최초 ended, 목표 화면, 유음 재생 media state, 기존 ended, skip, reduced motion, pageerror 0 |
 | main 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
 | 실제 청감/미감/유음 거부 경로/iPhone/PWA/통합 | NOT RUN | 별도 승인 및 실기기 검증 필요 |
+
+
+## UX-02 ENGRAM XII 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| XI 마침표 파라미터 | PASS | 좌표/타이밍/색/연결/강도 등 11 배열 일치, 픽셀 동일성 아님 |
+| V 최소 간격/그래프/부모선 도착 | PASS | 2.423638 SVG 단위, 상단 2.424835, 그래프 연결성 및 부모선 finish=onset 검증 |
+| 최초 4K 렌더 | FAIL | timeout, 200/240 유효 프레임 |
+| 분할 복구 및 규격 | PASS | 200+40, 양쪽 240프레임/60fps/4초/H.264 AAC, 전체 decode 무오류, PTS 편차 0.000000334초, 마지막 black max=0 |
+| 사운드 기술 규격 | PASS | 48kHz stereo, -17.1 LUFS / -4.0 dBTP |
+| 독립 Chromium | PASS | 최초/기존 ended, 시작하기, 유음 media state, skip, reduced motion, pageerror=0 |
+| main 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
+| 최종 미감/청감/iPhone/PWA/오프라인/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
