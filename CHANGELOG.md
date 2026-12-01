@@ -82,3 +82,7 @@
 - Fixed: 순차 full-body fetch, 실제 waiting assertion, SHA-256 release asset 검증/온라인 동일 릴리스 복구, canonical root 및 혼합 모듈 차단, 별도 이관/업데이트 동의, 학습 중 적용 차단, 활성화 전 cache/client 재확인.
 - Data: 이전 동일 3.4.x stable patch/schema2 읽기·백업 지원; future/unsupported 버전 거부. 저장 키/ID/학습 스케줄러 불변.
 - Tests: 46617129594 SUCCESS; 46618156421 SUCCESS(기존 Node 13, 신규 37, 기존 browser 2, 신규 8, HTTPS PWA 4). 실제 hidden→visible/물리 비행기 모드 및 iPhone NOT RUN. CI package HOLD 생성. main/운영 배포 변경 없음.
+
+## Unreleased — V3.4.1 안정화 (ADR-008)
+- 진단 CI 46653885237 11/11 취약 경로 재현(제품 수정 검증 아님). 근본 원인 미확정, BUG-PWA-001 P0 OPEN.
+- fix/v3.4.1-stability에서 부팅·저장 취소/재시도·SW 방어 및 UI-001/002 최소 구현 승인. 기존 68+11 역사적 시험 및 후보 회귀 보존. 운영 실행 변경/병합/배포 미승인.
