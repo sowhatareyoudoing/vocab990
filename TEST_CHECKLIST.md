@@ -261,3 +261,12 @@
 | 원본 영상 스트림 보존 | PASS | 모바일/4K 각각 SHA256 동일 |
 | 전체 decode 및 길이 | PASS | 두 파일 H.264 294프레임/4.900초, AAC stereo 44.1kHz |
 | 청감/원음 사용 권한/앱 통합 | NOT RUN | 비공개 비교만, 공개 배포 미승인 |
+
+
+## UX-02 XV Extended Sound 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 원본 PCM 보존 | PASS | 크로스페이드 외 122166 stereo sample frames 동일 |
+| 영상 보존/규격/디코딩 | PASS | H.264 stream SHA256 각각 동일, 294프레임/60fps/4.900초, AAC 44.1kHz stereo, 전체 decode |
+| 음량 | PASS | 모바일 -16.0 LUFS/-1.5 dBTP |
+| 청감/권리/실기기/통합 | NOT RUN | 비공개 비교용, 승인 필요 |
