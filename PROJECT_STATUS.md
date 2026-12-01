@@ -226,3 +226,8 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 ## UX-02 XV — Grand Resonance (2026-12-01)
 - Original Resonance 사용자 긍정 평가 후 더 웅장한 음향 요청. 기존 독립 합성 소스 기준 G3/E3, 1.72/3.23초 onset 및 지속 길이 유지. 저역 옥타브, 5개 detune 보이스의 중역 배음, 부드러운 어택, 도입 상승층, 자체 합성 반향 강화. 외부 음원 및 참고 PCM 미사용. 초기 -9.8 LUFS 측정 후 2.7dB 감쇄, 최종 모바일 -12.5 LUFS/-5.6 dBTP. 청감/권리 검토 미수행.
 - VOCAB990_XV_grand_resonance.py/.wav 및 _mobile.mp4/_4K.mp4 로컬 생성. 양쪽 294프레임/60fps/4.900초, H.264/AAC 48kHz stereo, 전체 decode 통과, 기존 영상 stream SHA256 모바일 9afb1fb10ec43a542b5bcb7ee1197d0a12183ea0a13165fb5287eee04f34e7a9 / 4K ccf51e100bd2315257767c65729cd9c108e15c80b8faba5521d98794b71f0241 동일. 기존 앱·학습 데이터 변경 없음. 실제 청감·iPhone·통합 미검증. 기존 watchdog 이슈 및 총괄 승인 조건 유지.
+
+
+## UX-02 XV — Continuum (2026-12-01)
+- Grand Resonance 대비 더 압도적인 음향, 두 음 사이 분절 완화, 시작 즉시 음악 요청. 기존 소스 재조회 및 독립 합성 유지(G3/E3, 1.72/3.23초 onset), 첫 음 지속 1.52→1.90초로 연장하여 두 음 약 0.39초 중첩. B 공통음 및 근음 교차 전환 기반의 지속 화성층, 도입 attack 0.68→0.028초, 중저역 앙상블 강화. 외부 음원 입력 없음. WAV RMS 0–0.1초 -63.4→-21.9 dBFS, 3.0–3.2초 -18.3→-10.6 dBFS. 초기 -8.8 LUFS 과도하여 2.4dB 감쇄, 최종 모바일 -11.2 LUFS/-5.2 dBTP. 실제 청감 미검증.
+- 산출물 VOCAB990_XV_continuum.py SHA256 d063fbdb0cb763def6745093084d72b0e444aac05355c538beb79f1425d074d2, .wav 05a3bfd3da0dcfeffc1c44e508ebefa35543f29918fcf173cece01e2a9689284, _mobile.mp4 d5be1b4fe424353f070f50d2cab15315d10d0efa220a5842af369fef245d5de9, _4K.mp4 1afacab4b978e9fad08fd139c4223f4ea2a1385ad173b66ddd28231398e67679. py_compile, 양쪽 H.264/AAC 48kHz stereo 4.900초/294프레임 전체 decode PASS. 영상 스트림 Grand Resonance와 각각 동일. 운영 앱/데이터 및 기존 후보 변경 없음. 소스/영상 로컬, 관리 기록만 GitHub 반영. 기존 watchdog 이슈, 실제 iPhone/청감/권리/통합 검증 및 총괄 승인 남음.
