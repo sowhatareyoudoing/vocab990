@@ -1,0 +1,62 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const os=require('node:os');
+const path=require('node:path');
+const https=require('node:https');
+const {execFileSync}=require('node:child_process');
+const {chromium,webkit}=require('playwright');
+const A=require('../data-safety.js');
+const SHA='c78e5ab793cd662f53f86f695c99f23fd3e4c7fe',CACHE='vocab990-release-'+A.RELEASE;
+const legacy=JSON.stringify({goal:10,target:990,exam:'',r:{0:{state:'learn',due:Date.UTC(2026,10,30),interval:2,correct:3},9:{star:true}},days:{'2026-11-30':4},session:{mode:'review',ids:[0],i:0,picked:[],goal:10},introDone:true,visuals:true});
+const routes={'/':['index.html','text/html'],'/index.html':['index.html','text/html'],'/data-safety.js':['data-safety.js','application/javascript'],'/manifest.webmanifest':['manifest.webmanifest','application/manifest+json'],'/sw.js':['sw.js','application/javascript'],'/icon.svg':['icon.svg','image/svg+xml']};
+async function fixture(engine,name,fn){
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'vocab990-https-'));let browser,server,mode='old',badHits=0;
+ try{
+  const key=path.join(dir,'key.pem'),cert=path.join(dir,'cert.pem');
+  execFileSync('openssl',['req','-x509','-newkey','rsa:2048','-nodes','-keyout',key,'-out',cert,'-days','1','-subj','/CN=localhost','-addext','subjectAltName=DNS:localhost,IP:127.0.0.1'],{stdio:'ignore'});
+  const old=Object.fromEntries(['index.html','sw.js','manifest.webmanifest','icon.svg'].map(p=>[p,execFileSync('git',['show',SHA+':'+p])]));
+  server=https.createServer({key:fs.readFileSync(key),cert:fs.readFileSync(cert)},(req,res)=>{const route=routes[new URL(req.url,'https://localhost').pathname];if(!route||mode==='old'&&!old[route[0]]){res.writeHead(404).end();return}let body=mode==='old'?old[route[0]]:fs.readFileSync(route[0]);if(mode==='bad'&&route[0]==='sw.js'){badHits++;body=Buffer.from(body.toString().replaceAll(A.RELEASE,A.RELEASE+'-invalid'))}res.writeHead(200,{'Content-Type':route[1]+'; charset=utf-8','Cache-Control':'no-store'}).end(body)});
+  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
+  browser=await engine.launch({headless:true,...(name==='chromium'?{args:['--ignore-certificate-errors']}: {})});
+  const context=await browser.newContext({ignoreHTTPSErrors:true,viewport:{width:390,height:844},reducedMotion:'reduce',timezoneId:'Asia/Seoul'});
+  await context.addInitScript(({k,raw})=>{if(localStorage.getItem(k)===null)localStorage.setItem(k,raw)},{k:A.LEGACY,raw:legacy});
+  await fn({context,url:'https://127.0.0.1:'+server.address().port,mode:m=>mode=m,badHits:()=>badHits});
+  await context.close();
+ }finally{if(browser)await browser.close();if(server)await new Promise(resolve=>server.close(resolve));fs.rmSync(dir,{recursive:true,force:true})}
+}
+const ready=p=>p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!busy&&!store.blocked());
+const raw=(p,key)=>p.evaluate(k=>localStorage.getItem(k),key);
+const keys=p=>p.evaluate(()=>caches.keys());
+for(const [name,engine] of Object.entries({chromium,webkit})){
+ test(name+' isolated HTTPS: V3.3.9 to V3.4.0, consent, offline and failed update',{timeout:150000},()=>fixture(engine,name,async f=>{
+  const {context,url}=f,p=await context.newPage();p.on('dialog',d=>d.accept());
+  await p.goto(url);await p.getByText('V3.3.9',{exact:true}).first().waitFor();
+  await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  assert.equal(await raw(p,A.LEGACY),legacy);
+  f.mode('new');await p.reload();await ready(p);
+  const migrated=await raw(p,A.KEY),v=A.state(migrated);assert.equal(v.data.r.v000001.interval,2);assert.equal(v.data.r.v000010.star,true);assert.deepEqual(v.data.session.ids,['v000001']);assert.equal(await raw(p,A.LEGACY),legacy);
+  await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();if(!r.waiting)await r.update()});
+  await p.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting);
+  await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();
+  // Other controlled clients must prevent immediate activation.
+  const q=await context.newPage();q.on('dialog',d=>d.accept());await q.goto(url);await ready(q);
+  await p.getByRole('button',{name:'업데이트 적용',exact:true}).click();
+  await p.getByText(/다른 VOCAB 990 탭 또는 앱을 닫고/).waitFor();
+  assert.equal(await raw(p,A.KEY),migrated);
+  await q.close();
+  await Promise.all([p.waitForNavigation({waitUntil:'load'}),p.getByRole('button',{name:'업데이트 적용',exact:true}).click()]);
+  await ready(p);assert.equal(await raw(p,A.KEY),migrated);assert.equal(await raw(p,A.LEGACY),legacy);
+  await p.waitForFunction(async c=>(await caches.keys()).includes(c)&&!(await caches.keys()).includes('vocab990-v3-1'),CACHE);
+  await context.setOffline(true);await p.reload();await ready(p);
+  assert.equal(await raw(p,A.KEY),migrated);assert.equal(await raw(p,A.LEGACY),legacy);
+  await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await ready(p);
+  await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
+  const learned=await raw(p,A.KEY),after=A.state(learned);assert.equal(after.data.session,null);assert.equal(after.data.r.v000001.interval,4);assert.equal(after.data.r.v000001.correct,4);assert.equal(await raw(p,A.LEGACY),legacy);assert.equal(await raw(p,A.PREV),migrated);
+  // A candidate with mismatched release markers cannot replace the complete active shell.
+  await context.setOffline(false);f.mode('bad');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();try{await r.update()}catch(e){}});
+  await p.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !!r.active&&!r.installing&&!r.waiting});
+  assert.ok(f.badHits()>0);assert.ok((await keys(p)).includes(CACHE));assert.ok(!(await keys(p)).includes(CACHE+'-invalid'));
+  await context.setOffline(true);await p.reload();await ready(p);assert.equal(await raw(p,A.KEY),learned);assert.equal(await raw(p,A.LEGACY),legacy);
+ }));
+}
