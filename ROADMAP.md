@@ -7,10 +7,10 @@
 | ID | 우선순위 | 작업 | 상태 | 완료 조건 |
 |---|---|---|---|---|
 | M0 | P0 | 관리 문서 9종 | 완료(문서 반영 확인) | 소스 기준 기록, 문서만 변경 확인 |
-| DATA-01 | P0 | 영구 ID 및 legacy 매핑 설계 | 구현 후보·자동 검증, 기기 gate 대기 | 0~23 매핑 고정, 재정렬·추가 후 동일 단어 기록 유지 |
-| DATA-02 | P0 | 백업 스키마/마이그레이션 | 구현 후보·자동 검증, 기기 gate 대기 | 손상/구버전/미래버전 안전 처리, 원본 보존 및 복원 시험 |
-| QA-01 | P0 | 테스트 기반 | 기준/신규 CI PASS, 최신 수정 재검증 | 시간 고정 스케줄/저장/세션/경계값 테스트 + 브라우저 smoke |
-| QA-02 | P0 | PWA 캐시/업데이트 | 구현 후보·HTTPS 시험 실패/재검증 | 이전 버전→신규→오프라인→재실행 시 데이터 유지 |
+| DATA-01 | P0 | 영구 ID 및 legacy 매핑 설계 | 후보 구현·자동화 통과, 실기기 대기 | 0~23 매핑 고정, 재정렬·추가 후 동일 단어 기록 유지 |
+| DATA-02 | P0 | 백업 스키마/마이그레이션 | 후보 구현·자동화 통과, 실기기 대기 | 손상/구버전/미래버전 안전 처리, 원본 보존 및 복원 시험 |
+| QA-01 | P0 | 테스트 기반 | 후보 일반 CI PASS, 통합 게이트 대기 | 시간 고정 스케줄/저장/세션/경계값 테스트 + 브라우저 smoke |
+| QA-02 | P0 | PWA 캐시/업데이트 | Chromium FAIL·WebKit PASS, 재검증 | 이전 버전→신규→오프라인→재실행 시 데이터 유지 |
 | ARCH-01 | P1 | 데이터/스케줄러/저장/UI 분리 | 예정 | 기존 결과 동등, 회귀 테스트 통과 |
 | LEARN-01 | P1 | 회상 이벤트 로그 및 지표 정의 | 예정 | 중복 없는 이벤트, 신규/복습 구분, 기존 집계 보존 |
 | LEARN-02 | P1 | FSRS 평가/도입 | 예정 | 버전 고정, 라이선스, 기준 비교/마이그레이션/롤백, 일정 재현성 |
@@ -31,6 +31,9 @@ DATA-01/02와 QA-01/02를 먼저 설계하고 함께 검증 → ARCH-01 → VOC-
 ## ADR-002 — 구현 단계 승인
 06번 보고 기준 fecd99e: 14개 커밋, 13개 파일, 실행 파일 무변경. 기준 CI run 46607319420 성공 확인(5개 결함 재현은 안전성 FAIL). 상세 명세 보완 및 lockfile/npm ci → DATA-01/02 동시 구현 + 신규 안전성 assertion/브라우저 시험 → QA-02 → 별도 HTTPS 시험 배포 검토 → 실제 iPhone Safari/PWA → 00번 통합/배포 승인. 승인 세부 계약은 PROJECT_STATUS의 ADR-002. P0 모두 미완료. main V3.3.9 유지, UX-02 별도 브랜치, FSRS/실제 대량 어휘/IndexedDB 보류.
 
+## ADR-003 — PWA 안정화 및 실제 기기 시험 준비
+127973a 후보 구현 검토. CI 46613890624 PWA Chromium FAIL/WebKit PASS, 일반 시험 PASS. 원인 진단 및 양 엔진 PWA 회귀 → 전체 CI 성공 확인 → 격리 고정 HTTPS 시험 origin에서 기준 V3.3.9/후보 순차 시험 배포(총괄 확인 후) → 사용자 iPhone Safari/PWA 검증 → P0 및 PR 병합/배포 별도 승인. 현 main V3.3.9. UX-02 독립 진행, FSRS 및 실제 데이터 확장 보류. 세부 조건 PROJECT_STATUS ADR-003.
+
 
 06번 후속: DATA_SAFETY_SPEC.md와 초기 QA 구성 반영. 정상 8/8, 기존 결함 5/5 재현(안전성 FAIL), CI/Playwright/실제 iPhone 미검증. 전체 P0는 완료되지 않았고 실행 변경 후속 승인 필요. Node 직접 실행 기반 확인, lockfile 및 CI 재현성 확보는 미결. 자세한 증거 TEST_CHECKLIST 및 PROJECT_STATUS 참조.
 
@@ -39,3 +42,4 @@ DATA-01/02와 QA-01/02를 먼저 설계하고 함께 검증 → ARCH-01 → VOC-
 DATA-01/02: 개발 구현, 44a59236 및 9e88faf 기준 일반 자동화 PASS; 후속 수정 재검증 및 실제 기기 gate 대기. QA-01: lockfile/npm ci, 33 신규 Node + 8 신규 browser PASS, legacy baseline 유지. QA-02: 구현 후보 있음, CI 46612073063 HTTPS PWA 0/2 PASS(Chromium timeout/cancel, WebKit reload FAIL); origin outage 진단 시험 추가, 최신 결과 미확정. 실제 iPhone 및 별도 HTTPS 시험 배포 미수행. P0 전체 완료/병합/정식 배포 금지.
 
 후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.
+

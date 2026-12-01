@@ -12,6 +12,8 @@
 
 - ADR-002: 상세 설계 검토 및 DATA-01/02 동시 구현, QA-01 신규 안전성 시험, 이후 QA-02 개발 승인(feature/data-safety 전용). 기준 CI run 46607319420 성공 확인, 기존 5개 결함 미수정, 실제 iPhone 미검증. V3.4.0 배포/병합은 미승인. 이번 main 변경은 문서 전용.
 
+- ADR-003: 후보 127973a 구현 결과 검토, CI 46613890624의 Chromium PWA FAIL/WebKit PASS 확인, 원인 진단·수정 및 조건부 격리 HTTPS 실기기 시험 계획 승인. 정식 배포/병합 미승인, main 실행 코드 변경 없음.
+
 ## V3.3.9 — c78e5ab
 - 절제된 light-traced 로고, 액체 효과 제거, 두꺼운 완료 체크 복원.
 ## V3.3.8 — 8dd2b2d
@@ -57,3 +59,4 @@
 - main V3.3.9 유지. Draft PR #1은 검토 전용. 배포 및 P0 완료 미승인.
 
 후속 CI 46613356808(464d3a9): Node 기준 13/13, 신규 34/34(원본 확인 경계 추가 포함), 기존 브라우저 2/2, 신규 8/8, committed npm ci 및 문법 PASS. HTTPS PWA origin 단절 시험 WebKit PASS, Chromium은 waiting worker 확인 후 업데이트 적용 버튼 표시 20초 timeout FAIL. 로그에서 실제 실패 위치 확인(142524106454). 물리적 오프라인 emulation 실패 이력 유지. 후속 수정은 foreground에서 registration.waiting 재조회(3초 간격, 로컬 API/네트워크 요청 아님), statechange/foreground 및 활성화 전 최신 registration 확인. release marker v3.4.0-data-safety-3. 수정 후 CI 결과 확인 필요. 실제 iPhone 미검증/P0 미완료.
+
