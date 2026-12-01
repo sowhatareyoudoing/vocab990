@@ -143,3 +143,14 @@
 | 08 보완 영상 규격·디코딩 | PASS | 7개 검정 프레임 추가 후 ffprobe H.264 1080×1920/60fps/240프레임/4초; ffmpeg 전체 decode 무오류 |
 | 08 고정 중심/원본 벡터 | PASS (소스/표본) | ANCHOR, center 불변, 확대 단조, 8개 표본 프레임; 흔들림 체감 및 미감 사용자 검토 필요 |
 | 08 HTML 실행/실기기/4K/앱 통합 | NOT RUN | 독립 시안 단계 |
+
+
+## UX-02 ENGRAM IX 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 08 선명도/안정성 | PASS (사용자 평가) | 사용자 확인, 미감 개선 및 유사성 우려 별도 |
+| 09 Python 구문/렌더/디코딩 | PASS | py_compile, ffprobe 1080×1920/60fps/240프레임/4초/H.264, 전체 decode |
+| 09 표본 프레임 | PASS | 9개 검토, 정방향 원본 V., 연결망 확장, 3.96초 픽셀 최댓값 0 |
+| 09 독립 Chromium | PASS | set_content 390×844 최초/기존 ended, skip, reduced motion, pageerror 0 |
+| 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
+| 시각 승인/법적 검토/4K/실기기/앱 통합 | NOT RUN | 승인 전 보류 |
