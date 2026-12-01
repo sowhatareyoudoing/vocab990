@@ -1,0 +1,38 @@
+name: ADR-010 independent QA response verification
+on:
+  push:
+    branches: [qa/adr010-response-hash]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Read exact QA HTTPS response bytes (no deploy)
+        run: |
+          python3 - <<'PY'
+          import urllib.request, hashlib, json
+          base='https://vocab990-qa.pages.dev/'
+          hashes={
+            'V3.4.0':{'index.html':'2f3cb963735317f2e79a2fc3ffcbb8fc8ae06c050beeddbe905c261ee684cff5','data-safety.js':'9bdeb63bae56a93b6a8850ab4a0a2b03a115108e5a0f07fe3e533a98b31709aa','sw.js':'0350fbffd3ae3bd79d9eb742b0e7aea344a8ab381b9b7ad7c334823540108712','manifest.webmanifest':'24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7','icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8'},
+            'V3.4.1':{'index.html':'d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952','data-safety.js':'dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89','sw.js':'13cc5418010bf9aff5f005a0f08b6a59d08c356f78cab856a03301bb4ea09577','manifest.webmanifest':'24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7','icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8'}}
+          releases={'V3.4.0':'v3.4.0-data-safety-5','V3.4.1':'v3.4.1-stability-1'}
+          def read(path):
+              url=base+path
+              req=urllib.request.Request(url,headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','User-Agent':'VOCAB990-ADR010-QA'})
+              with urllib.request.urlopen(req,timeout=15) as r:
+                  assert r.status==200 and r.geturl()==url,(r.status,r.geturl())
+                  result=hashlib.sha256(r.read()).hexdigest()
+                  print('HTTP 200',url,result,flush=True)
+                  return result
+          actual={'index.html':read('')}
+          matches=[v for v,h in hashes.items() if actual['index.html']==h['index.html']]
+          assert len(matches)==1,'Unknown QA baseline or candidate; STOP'
+          version=matches[0]
+          for f in ('data-safety.js','sw.js','manifest.webmanifest','icon.svg'):
+              actual[f]=read(f+('?release='+releases[version] if f=='data-safety.js' else ''))
+          assert actual==hashes[version],'QA asset mismatch; STOP'
+          print('PASS: '+version+' 5/5 exact public HTTPS response hashes',flush=True)
+          PY
