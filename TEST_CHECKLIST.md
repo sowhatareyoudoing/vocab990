@@ -203,3 +203,16 @@
 | 소닉 로고 음향 기술 검사 | PASS | 48kHz stereo, A/B/C -16.0/-15.9/-16.0 LUFS, true peak -4.0/-4.0/-5.7 dBTP |
 | 독립 Chromium | PASS | 최초/기존 ended, 시작하기, A/B/C 유음 재생 media state, skip, reduced motion, pageerror 0 |
 | 최종 미감/실제 청감/기억성/iPhone/PWA/법률/통합 | NOT RUN | 사용자 검토·총괄 승인 및 실기기 시험 필요 |
+
+
+## UX-02 ENGRAM XIV 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| XIII 구조/마침표 보존 | PASS | 14개 배열 np.array_equal, P/E 및 dot |
+| 구문/연결 인과성 | PASS | py_compile 및 assertion |
+| 4K/모바일 영상 | PASS | 분할 120+120, 양쪽 240프레임/60fps/4초 H.264 AAC 전체 decode |
+| 시간 연속성/암전 | PASS | 모바일 PTS 최대 편차 3.333e-7초, 마지막 max=0 |
+| 사운드 기술 규격 | PASS | 48kHz stereo, -18.4 LUFS/-4.4 dBTP |
+| 독립 Chromium | PASS | 최초/기존 ended, 목표, 유음 media state, skip/reduced motion, pageerror 0 |
+| 실제 iPhone/청감/미감/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
+| 운영 앱 코드 | 변경 없음 | 이번 UX-02 관리 문서만 갱신 |
