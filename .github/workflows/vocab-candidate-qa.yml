@@ -1,0 +1,26 @@
+name: VOCAB candidate branch QA
+on:
+  push:
+    branches: [feature/vocab-01-02]
+permissions:
+  contents: read
+jobs:
+  independent-vocab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Run preserved baseline
+        run: |
+          node workstreams/04-vocab/validate.cjs
+          node workstreams/04-vocab/validate.test.cjs
+      - name: Run revised validator and regression tests
+        run: |
+          node workstreams/04-vocab/validate-v02.cjs
+          node --test workstreams/04-vocab/validate-v02.test.cjs
+          if node workstreams/04-vocab/validate-v02.cjs --release; then exit 1; fi
+      - name: Benchmark 4000 entry fixture
+        run: node --expose-gc workstreams/04-vocab/benchmark-v02.cjs
