@@ -1,7 +1,7 @@
 /* ADR-002: independent validation and storage contract. No DOM or implicit writes. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VocabSafety=api})(globalThis,function(){
 'use strict';
-const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.0',RELEASE='v3.4.0-data-safety-5',MAX=10*1024*1024;
+const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.1',RELEASE='v3.4.1-stability-1',MAX=10*1024*1024;
 const WORDS=Object.freeze('confirm attend purchase available receipt deliver eligible complimentary mandatory inventory reimburse renovate allocate waive expedite adhere prospective discrepancy contingent stipulate commensurate rectify mitigate prerequisite'.split(' '));
 const IDS=Object.freeze(WORDS.map((_,i)=>'v'+String(i+1).padStart(6,'0'))),known=new Set(IDS);
 function buildCatalog(rows){
@@ -77,33 +77,47 @@ function answer(data,ok,revealed,now,date){
  if(ended)d.session=s.mode==='skim'&&s.picked.length?{mode:'learn',ids:s.picked,i:0,picked:[],goal:s.goal}:s.mode==='learn'?{mode:'review',ids:s.ids,i:0,picked:[],goal:s.goal}:null;
  return {data:validate(d),ended}
 }
-function store({storage,locks,digest,now=()=>new Date().toISOString()}){
- let current=null,raw=null,legacy=null,loaded=false,blocked=true,candidate=null;
+function store({storage,locks,digest,now=()=>new Date().toISOString(),onPhase=()=>{}}){
+ let current=null,raw=null,legacy=null,prev=null,loaded=false,blocked=true,candidate=null;
+ let epoch=0,active=null,uncertain=false;
  const read=()=>({raw:storage.getItem(KEY),legacy:storage.getItem(LEGACY),prev:storage.getItem(PREV)});
- const hash=async v=>v===null?null:await digest(v);
- const lock=async fn=>{check(locks&&typeof locks.request==='function','Web Locks 미지원: 읽기 전용');return locks.request(LOCK,{mode:'exclusive',ifAvailable:true},async l=>{check(l,'다른 실행 환경에서 저장 중');return fn()})};
- const verify=(r,l)=>{const x=read();check(x.raw===r&&x.legacy===l,'다른 실행 환경 또는 구버전 기록 변경');return x};
- async function write(data,revision,d,expected,expectedLegacy,snapshot){
-  const v=envelope(data,revision,d,now());candidate=JSON.stringify(v);
-  verify(expected,expectedLegacy);
-  if(snapshot!==null){storage.setItem(PREV,snapshot);check(storage.getItem(PREV)===snapshot,'복구 스냅샷 확인 실패')}
-  verify(expected,expectedLegacy);
-  storage.setItem(KEY,candidate);
-  verify(candidate,expectedLegacy);
-  current=v;raw=candidate;legacy=expectedLegacy;loaded=true;blocked=false;candidate=null;return clone(v)
+ const same=(a,b)=>a.raw===b.raw&&a.legacy===b.legacy&&a.prev===b.prev;
+ const guard=t=>check(active===t&&t.epoch===epoch,'중단된 저장 작업');
+ const stop=()=>{epoch++;blocked=true};
+ const verify=(t,x)=>{guard(t);check(same(read(),x),'다른 실행 환경 또는 구버전 기록 변경');guard(t)};
+ const hash=async(t,v)=>{guard(t);const d=v===null?null:await digest(v);guard(t);return d};
+ const lock=async(t,fn)=>{guard(t);check(locks&&typeof locks.request==='function','Web Locks 미지원: 읽기 전용');const out=await locks.request(LOCK,{mode:'exclusive',ifAvailable:true},async l=>{guard(t);check(l,'다른 실행 환경에서 저장 중');return fn()});guard(t);return out};
+ async function run(fn){
+  check(!active,'이전 저장 작업이 아직 진행 중');const t={epoch:++epoch};active=t;blocked=true;
+  try{const out=await fn(t);guard(t);
+   if(out.verify){blocked=out.blocked;return true}
+   // No state publication until the entire async operation (including lock release) has settled.
+   verify(t,out.x);current=out.v;raw=out.x.raw;legacy=out.x.legacy;prev=out.x.prev;loaded=true;blocked=out.blocked;uncertain=false;candidate=null;return clone(current)
+  }catch(e){blocked=true;throw e}finally{if(active===t)active=null}
  }
- async function open(repairs={}){
-  blocked=true;loaded=false;current=null;
-  const x=read();if(own(repairs,'expectedRaw'))check(x.raw===repairs.expectedRaw&&x.legacy===repairs.expectedLegacy&&x.prev===repairs.expectedPrev,'확인 이후 저장소 변경');raw=x.raw;legacy=x.legacy;
-  if(raw!==null){current=state(raw);check(current.migration.sourceDigest===await hash(legacy),'legacy 원본 변경');verify(raw,legacy);loaded=true;if(!locks||typeof locks.request!=='function')return clone(current);blocked=false;return clone(current)}
-  check(x.prev===null,'신규 상태가 없지만 직전 스냅샷이 존재합니다. 명시적 복구 필요');
-  check(locks&&typeof locks.request==='function','Web Locks 미지원: 읽기 전용');
-  return lock(async()=>{check(verify(raw,legacy).prev===null,'복구 스냅샷 변경');const data=legacy===null?defaults():migration(legacy,repairs);const d=await hash(legacy);verify(raw,legacy);return write(data,0,d,raw,legacy,null)})
+ function write(t,data,revision,d,x,snapshot){
+  guard(t);onPhase('COMMIT');guard(t);const v=envelope(data,revision,d,now());candidate=JSON.stringify(v);
+  verify(t,x);
+  // setItem is synchronous; an attempted write cannot be undone on timeout or failed readback.
+  let expected={...x};
+  if(snapshot!==null){guard(t);uncertain=true;storage.setItem(PREV,snapshot);expected.prev=snapshot;verify(t,expected)}
+  verify(t,expected);guard(t);uncertain=true;storage.setItem(KEY,candidate);expected.raw=candidate;verify(t,expected);
+  return {v,x:expected,blocked:false}
+ }
+ function open(repairs={}){
+  return run(async t=>{
+   const x=read();guard(t);
+   if(own(repairs,'expectedRaw'))check(x.raw===repairs.expectedRaw&&x.legacy===repairs.expectedLegacy&&x.prev===repairs.expectedPrev,'확인 이후 저장소 변경');
+   if(!loaded&&!uncertain){raw=x.raw;legacy=x.legacy;prev=x.prev}
+   if(x.raw!==null){const v=state(x.raw);check(v.migration.sourceDigest===await hash(t,x.legacy),'legacy 원본 변경');verify(t,x);return {v,x,blocked:!locks||typeof locks.request!=='function'}}
+   check(x.prev===null,'신규 상태가 없지만 직전 스냅샷이 존재합니다. 명시적 복구 필요');
+   check(!repairs.readOnly&&!uncertain,'읽기 전용 확인: 명시적 생성 또는 이관 필요');
+   return lock(t,async()=>{verify(t,x);const data=x.legacy===null?defaults():migration(x.legacy,repairs);const d=await hash(t,x.legacy);verify(t,x);return write(t,data,0,d,x,null)})
+  })
  }
  async function commit(data){
-  check(loaded&&!blocked&&current,'저장 불가: 재조회 필요');const expected=raw,expectedLegacy=legacy,rev=current.revision,d=current.migration.sourceDigest;
-  blocked=true;
-  try{return await lock(async()=>{verify(expected,expectedLegacy);check(state(expected).revision===rev,'revision 충돌');check(d===await hash(expectedLegacy),'legacy digest 불일치');return write(data,rev+1,d,expected,expectedLegacy,expected)})}catch(e){blocked=true;throw e}
+  check(loaded&&!blocked&&current&&!uncertain&&!active,'저장 불가: 재조회 필요');const x={raw,legacy,prev},rev=current.revision,d=current.migration.sourceDigest;
+  return run(t=>lock(t,async()=>{verify(t,x);check(state(x.raw).revision===rev,'revision 충돌');check(d===await hash(t,x.legacy),'legacy digest 불일치');verify(t,x);return write(t,data,rev+1,d,x,x.raw)}))
  }
  function recoverableRaw(raw){
   if(raw===null)return null;
@@ -115,19 +129,24 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
   version(parsed,'VOCAB990_STATE'); // never replace a valid JSON envelope of unknown version
   try{return state(raw)}catch(_){return null}
  }
- async function recover(expected,expectedLegacy,expectedPrev){
-  blocked=true;
-  return lock(async()=>{const x=verify(expected,expectedLegacy);check(x.prev!==null&&x.prev===expectedPrev,'복구본 변경');const p=state(x.prev),d=await hash(x.legacy);check(p.migration.sourceDigest===d,'legacy 원본 변경');let rev=p.revision;let snap=null;const v=recoverableRaw(x.raw);if(v){check(v.migration.sourceDigest===d,'legacy 원본 변경');rev=Math.max(rev,v.revision);snap=x.raw}
-   return write(p.data,rev+1,d,expected,expectedLegacy,snap)})
+
+ function recover(expected,expectedLegacy,expectedPrev){
+  check(!uncertain,'저장 결과 미확인: 원본 재확인 필요');
+  const x={raw:expected,legacy:expectedLegacy,prev:expectedPrev};
+  return run(t=>lock(t,async()=>{verify(t,x);check(x.prev!==null,'복구본 변경');const p=state(x.prev),d=await hash(t,x.legacy);check(p.migration.sourceDigest===d,'legacy 원본 변경');let rev=p.revision,snap=null;const v=recoverableRaw(x.raw);if(v){check(v.migration.sourceDigest===d,'legacy 원본 변경');rev=Math.max(rev,v.revision);snap=x.raw}
+   verify(t,x);return write(t,p.data,rev+1,d,x,snap)}))
  }
- async function recoverBackup(data,expected,expectedLegacy,expectedPrev){
-  validate(data);blocked=true;
-  return lock(async()=>{const x=verify(expected,expectedLegacy);check(x.prev===expectedPrev,'복구 스냅샷 변경');check(!recoverableRaw(x.raw),'정상 상태는 재조회 후 일반 복원을 사용하세요');
-   const d=await hash(x.legacy);let rev=0;if(x.prev!==null){const p=state(x.prev);check(p.migration.sourceDigest===d,'legacy 원본 변경');rev=p.revision+1}
-   return write(data,rev,d,expected,expectedLegacy,null)})
+ function recoverBackup(data,expected,expectedLegacy,expectedPrev){
+  validate(data);check(!uncertain,'저장 결과 미확인: 원본 재확인 필요');
+  const x={raw:expected,legacy:expectedLegacy,prev:expectedPrev};
+  return run(t=>lock(t,async()=>{verify(t,x);check(!recoverableRaw(x.raw),'정상 상태는 재조회 후 일반 복원을 사용하세요');const d=await hash(t,x.legacy);let rev=0;if(x.prev!==null){const p=state(x.prev);check(p.migration.sourceDigest===d,'legacy 원본 변경');rev=p.revision+1}
+   verify(t,x);return write(t,data,rev,d,x,null)}))
  }
- async function verifyCurrent(){try{check(loaded&&current,'상태 미확인');verify(raw,legacy);check(current.migration.sourceDigest===await hash(legacy),'legacy digest 변경');verify(raw,legacy);return true}catch(e){blocked=true;throw e}}
- return {open,commit,recover,recoverBackup,verifyCurrent,read,original:()=>({raw,legacy}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
+ async function verifyCurrent(){
+  check(loaded&&current&&!blocked&&!uncertain&&!active,'상태 미확인');const x={raw,legacy,prev},d=current.migration.sourceDigest;
+  return run(async t=>{verify(t,x);check(d===await hash(t,x.legacy),'legacy digest 변경');verify(t,x);return {verify:true,blocked:false}})
+ }
+ return {open,commit,recover,recoverBackup,verifyCurrent,read,original:()=>({raw,legacy,prev}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop,pending:()=>!!active,uncertain:()=>uncertain}
 }
 return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,RELEASE,MAX,WORDS,IDS,buildCatalog,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
 });

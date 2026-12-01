@@ -1,7 +1,7 @@
 name: Vocab 990 QA
 on:
   push:
-    branches: [feature/data-safety]
+    branches: [feature/data-safety, fix/v3.4.1-stability]
   pull_request:
     branches: [main]
 permissions:
@@ -10,6 +10,36 @@ concurrency:
   group: qa-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  historical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 2c8696b82f05e8f38ba540ffcfce0a44ec52019b
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Historical runtime freeze
+        run: |
+          set -euo pipefail
+          for file in index.html data-safety.js sw.js manifest.webmanifest icon.svg; do
+            git show 95634d8e58e20a1a84c85544ec3154fc5949930d:"$file" | cmp - "$file"
+          done
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - name: Frozen ADR-007 diagnostics (11 reproduction tests)
+        run: |
+          git show 8b7ec18f37b1aa40b14926c8760e281cd4427531:tests/adr007-node.cjs > tests/adr007-node.cjs
+          git show 8b7ec18f37b1aa40b14926c8760e281cd4427531:tests/adr007-browser.cjs > tests/adr007-browser.cjs
+          node --test tests/adr007-node.cjs tests/adr007-browser.cjs
   baseline:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -22,17 +52,21 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22.16.0'
-      - name: ADR-005 freeze - compare all five runtime files to approved candidate
+      - name: ADR-008 approved patch scope and release identity
         shell: bash
         run: |
           set -euo pipefail
-          for file in index.html data-safety.js sw.js manifest.webmanifest icon.svg; do
-            git show 95634d8e58e20a1a84c85544ec3154fc5949930d:"$file" | cmp - "$file"
-            echo "Frozen runtime verified: $file $(git hash-object "$file")"
+          for file in manifest.webmanifest icon.svg; do
+            git show 2c8696b82f05e8f38ba540ffcfce0a44ec52019b:"$file" | cmp - "$file"
+          done
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.4.1'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.4.1-stability-1')process.exit(1)"
+          git diff --name-only a109d0e965ec69900ea1468addd24fb21ae3bb84 HEAD | while read -r file; do
+            case "$file" in index.html|data-safety.js|sw.js|tests/*|.github/workflows/qa.yml|.github/workflows/adr007-diagnostic.yml|scripts/prepare-qa-packages.cjs|V341_STABILITY_PLAN.md|V341_IMPLEMENTATION_REPORT.md|PROJECT_STATUS.md|ROADMAP.md|CHANGELOG.md) ;; *) echo "Unapproved path $file"; exit 1;; esac
           done
       - run: npm run check:syntax
       - run: npm run test:baseline
       - run: npm test
+      - run: node --test tests/adr008-node.cjs
       - name: Prepare isolated iPhone QA archives (build only, HOLD)
         env:
           QA_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
@@ -58,6 +92,9 @@ jobs:
       - run: npm run test:baseline:browser
       - run: npm run test:browser
       - run: npm run test:pwa
+      - name: Candidate startup and UI fault injection
+        if: success() || failure()
+        run: node --test tests/adr008-browser.cjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: failure()
         with:

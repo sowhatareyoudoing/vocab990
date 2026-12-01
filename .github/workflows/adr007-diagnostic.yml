@@ -1,0 +1,38 @@
+name: ADR-007 frozen startup diagnostics
+on:
+  push:
+    branches: [fix/v3.4.1-stability]
+    paths: ['tests/adr007-*.cjs', '.github/workflows/adr007-diagnostic.yml']
+permissions:
+  contents: read
+jobs:
+  node-diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 8b7ec18f37b1aa40b14926c8760e281cd4427531
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify frozen production bytes
+        run: |
+          for f in index.html data-safety.js sw.js manifest.webmanifest icon.svg; do
+            git show 3e88e045fcf9b386e7d718da9f3197ef369397d2:"$f" | cmp - "$f" || exit 1
+          done
+      - run: node --test tests/adr007-node.cjs
+  browser-diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 8b7ec18f37b1aa40b14926c8760e281cd4427531
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: node --test tests/adr007-browser.cjs
