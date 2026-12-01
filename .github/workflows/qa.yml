@@ -17,20 +17,34 @@ jobs:
       TZ: Asia/Seoul
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22.16.0'
       - run: npm run check:syntax
+      - run: npm run test:baseline
       - run: npm test
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22.16.0'
-      # Lockfile pending: generate/review in network-enabled environment, then switch to npm ci.
-      - run: npm install --ignore-scripts --no-audit --no-fund
+      # Temporary generation path: review CI-produced public dependency lock before committing it.
+      - name: Generate lockfile if absent (temporary ADR-002 bootstrap)
+        run: |
+          if [ ! -f package-lock.json ]; then
+            npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+            echo 'VOCAB_LOCKFILE_BEGIN'
+            cat package-lock.json
+            echo 'VOCAB_LOCKFILE_END'
+          fi
+      - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run test:baseline:browser
       - run: npm run test:browser
