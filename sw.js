@@ -5,21 +5,24 @@ const ASSETS=[url('index.html'),url('data-safety.js?release='+RELEASE),url('mani
 const scopedClient=c=>{const u=new URL(c.url);return u.origin===SCOPE.origin&&u.pathname.startsWith(SCOPE.pathname)};
 async function complete(cache){for(const p of ASSETS)if(!await cache.match(p))return false;return true}
 async function installRelease(){
+ globalThis.__installPhase='fetching'; console.info('VOCAB install: fetching');
  const responses=await Promise.all(ASSETS.map(p=>fetch(new Request(p,{cache:'reload',credentials:'same-origin'}))));
  if(responses.some((r,i)=>!r.ok||r.redirected||r.url!==ASSETS[i]))throw Error('Incomplete or redirected release assets');
- const bodies=await Promise.all(responses.map(r=>r.clone().text()));
+ globalThis.__installPhase='reading-clones';console.info('VOCAB install: reading clones');
+ const bodies=await Promise.all(responses.map(async (r,i)=>{const t=await r.clone().text();console.info('VOCAB install: clone read '+i);return t}));
+ globalThis.__installPhase='validating';
  if(!bodies[0].includes('data-vocab-release="'+RELEASE+'"')||!bodies[0].includes('data-safety.js?release='+RELEASE)||!bodies[1].includes("RELEASE='"+RELEASE+"'"))throw Error('Release identity mismatch');
  JSON.parse(bodies[2]);if(!bodies[3].includes('<svg'))throw Error('Invalid SVG asset');
- const existed=(await caches.keys()).includes(CACHE),cache=await caches.open(CACHE);
+ globalThis.__installPhase='opening-cache';const existed=(await caches.keys()).includes(CACHE),cache=await caches.open(CACHE);
  if(existed){
   if(!await complete(cache))throw Error('Existing release cache is incomplete; bump release');
   for(let i=0;i<ASSETS.length;i++){const r=await cache.match(ASSETS[i]);if(await r.text()!==bodies[i])throw Error('Release reused with different content; bump release')}
   return
  }
- try{for(let i=0;i<ASSETS.length;i++)await cache.put(ASSETS[i],responses[i]);if(!await complete(cache))throw Error('Incomplete release cache')}
+ try{for(let i=0;i<ASSETS.length;i++){globalThis.__installPhase='put-'+i;console.info('VOCAB install: put '+i);await cache.put(ASSETS[i],responses[i]);console.info('VOCAB install: put complete '+i)}if(!await complete(cache))throw Error('Incomplete release cache')}
  catch(e){await caches.delete(CACHE);throw e}
 }
-self.addEventListener('install',event=>event.waitUntil(installRelease())); // no automatic skipWaiting
+self.addEventListener('install',event=>event.waitUntil(installRelease().then(()=>{globalThis.__installPhase='complete'}).catch(e=>{globalThis.__installPhase='error: '+e.message;console.error('VOCAB install failed',e);throw e}))); // no automatic skipWaiting
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);if(!await complete(cache))throw Error('Release cache is incomplete');
  const keys=await caches.keys();
