@@ -1,0 +1,20 @@
+"use strict";
+const assert=require("node:assert/strict"),{test}=require("node:test");
+const {validate,inputs,deriveGrade}=require("./validate-toeic-pilot.cjs");
+const [p,a,d,b]=inputs(),clone=x=>JSON.parse(JSON.stringify(x));
+function bad(fn){const x=clone(p),y=clone(a);fn(x,y);assert.ok(validate(x,y,d,b).length)}
+test("stored evidence and screen",()=>assert.deepEqual(validate(p,a,d,b),[]));
+test("base blob mismatch",()=>assert.ok(validate(p,a,d,"wrong").length));
+test("duplicate proposal",()=>bad(x=>x.proposals.push(clone(x.proposals[0]))));
+test("permanent sense assignment rejected",()=>bad(x=>x.proposals[0].assignedSenseId="v000039:s02"));
+test("legacy mapping tamper",()=>bad(x=>x.proposals[0].existingSenseIds=[]));
+test("unfounded frequency rejected",()=>bad(x=>x.proposals[0].trueToeicFrequency=9));
+test("unverified rank rejected",()=>bad(x=>x.proposals[0].tslRank=1));
+test("false QC rejected",()=>bad(x=>x.proposals[0].qc="verified"));
+test("unearned grade rejected",()=>bad(x=>x.proposals.find(r=>r.grade==="D").grade="T"));
+test("ETS observation requires role",()=>bad(x=>x.proposals[0].evidence.find(e=>e.kind==="official-sample").role=null));
+test("untrusted host rejected",()=>bad(x=>x.proposals[0].evidence[0].url="https://example.invalid/refund"));
+test("screen missing word",()=>bad((x,y)=>y.entries.pop()));
+test("screen duplicate word",()=>bad((x,y)=>y.entries[1]=clone(y.entries[0])));
+test("missing proposal link",()=>bad((x,y)=>y.entries.find(r=>r.pilotProposalIds.length).pilotProposalIds=[]));
+test("same document not independent",()=>{const e=p.proposals.find(r=>r.grade==="W1").evidence;assert.equal(deriveGrade([...e,...e]),"W1")});
