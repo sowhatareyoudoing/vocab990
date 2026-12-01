@@ -1,0 +1,2998 @@
+{
+  "counts": {
+    "entries": 100,
+    "senses": 104,
+    "directHeadwords": 29,
+    "ahd": 24,
+    "collins": 8,
+    "cmu": 100,
+    "verified": 0
+  },
+  "entries": [
+    {
+      "id": "v000001",
+      "headword": "confirm",
+      "note": "예약 재확인; 타동사",
+      "ipaBefore": "/kənˈfɜːrm/",
+      "ipaAfter": "/kənˈfɜːrm/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000001:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=confirm",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "예약 재확인; 타동사",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000002",
+      "headword": "attend",
+      "note": "attend+행사 직접 목적어",
+      "ipaBefore": "/əˈtend/",
+      "ipaAfter": "/əˈtend/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000002:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=attend",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "attend+행사 직접 목적어",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000003",
+      "headword": "purchase",
+      "note": "구매 명사/동사 분리",
+      "ipaBefore": "/ˈpɜːrtʃəs/",
+      "ipaAfter": "/ˈpɜːrtʃəs/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000003:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=purchase",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "구매 명사/동사 분리",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000003:s02",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=purchase",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "구매 명사/동사 분리",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000004",
+      "headword": "available",
+      "note": "좌석 이용 가능",
+      "ipaBefore": "/əˈveɪləbl/",
+      "ipaAfter": "/əˈveɪləbəl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000004:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=available",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "좌석 이용 가능",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000005",
+      "headword": "receipt",
+      "note": "영수증 의미; 수령은 제외",
+      "ipaBefore": "/rɪˈsiːt/",
+      "ipaAfter": "/rɪˈsiːt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000005:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/receipt",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "영수증 의미; 수령은 제외",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000006",
+      "headword": "deliver",
+      "note": "수취인에게 운송",
+      "ipaBefore": "/dɪˈlɪvər/",
+      "ipaAfter": "/dɪˈlɪvər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000006:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=deliver",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "수취인에게 운송",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000007",
+      "headword": "eligible",
+      "note": "eligible for 자격",
+      "ipaBefore": "/ˈelɪdʒəbl/",
+      "ipaAfter": "/ˈelɪdʒəbəl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000007:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=eligible",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "eligible for 자격",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000008",
+      "headword": "complimentary",
+      "note": "무료 제공; 칭찬 의미 제외",
+      "ipaBefore": "/ˌkɑːmpləˈmentəri/",
+      "ipaAfter": "/ˌkɑːmpləˈmentəri/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000008:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=complimentary",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "무료 제공; 칭찬 의미 제외",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000008:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/complimentary",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "무료 제공; 칭찬 의미 제외",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000009",
+      "headword": "mandatory",
+      "note": "의무적",
+      "ipaBefore": "/ˈmændətɔːri/",
+      "ipaAfter": "/ˈmændətɔːri/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000009:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=mandatory",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "의무적",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000010",
+      "headword": "inventory",
+      "note": "재고/목록; CMU 강세 이견",
+      "ipaBefore": "/ˈɪnvəntɔːri/",
+      "ipaAfter": "/ˈɪnvənˌtɔri/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification",
+        "selectedArpabet": "IH2 N V AH0 N T AO1 R IY0"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000010:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=inventory",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "재고/목록; CMU 강세 이견",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000010:s02",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=inventory",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "재고/목록; CMU 강세 이견",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000011",
+      "headword": "reimburse",
+      "note": "실비 환급; 사람 for 비용",
+      "ipaBefore": "/ˌriːɪmˈbɜːrs/",
+      "ipaAfter": "/ˌriːɪmˈbɜːrs/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000011:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=reimburse",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "실비 환급; 사람 for 비용",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000011:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/reimburse",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "실비 환급; 사람 for 비용",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000012",
+      "headword": "renovate",
+      "note": "건물 보수·개조",
+      "ipaBefore": "/ˈrenəveɪt/",
+      "ipaAfter": "/ˈrenəveɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000012:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=renovate",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "건물 보수·개조",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000013",
+      "headword": "allocate",
+      "note": "allocate A to B",
+      "ipaBefore": "/ˈæləkeɪt/",
+      "ipaAfter": "/ˈæləkeɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000013:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/allocate",
+          "status": "search-excerpt",
+          "scope": "entry/partial",
+          "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+          "accessed": "2026-12-01",
+          "level": "partial"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000014",
+      "headword": "waive",
+      "note": "면제/권리 포기",
+      "ipaBefore": "/weɪv/",
+      "ipaAfter": "/weɪv/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000014:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "면제/권리 포기",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000014:s02",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "면제/권리 포기",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000015",
+      "headword": "expedite",
+      "note": "배송 신속 처리",
+      "ipaBefore": "/ˈekspədaɪt/",
+      "ipaAfter": "/ˈekspədaɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000015:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=expedite",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "배송 신속 처리",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000016",
+      "headword": "adhere",
+      "note": "adhere to 두 의미",
+      "ipaBefore": "/ədˈhɪr/",
+      "ipaAfter": "/ədˈhɪr/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000016:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "adhere to 두 의미",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000016:s02",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "adhere to 두 의미",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000017",
+      "headword": "prospective",
+      "note": "장래 고객",
+      "ipaBefore": "/prəˈspektɪv/",
+      "ipaAfter": "/prəˈspektɪv/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000017:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/prospective",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "장래 고객",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000018",
+      "headword": "discrepancy",
+      "note": "문서 간 불일치",
+      "ipaBefore": "/dɪˈskrepənsi/",
+      "ipaAfter": "/dɪˈskrepənsi/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000018:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=discrepancy",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "문서 간 불일치",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000019",
+      "headword": "contingent",
+      "note": "on/upon 조건 의존",
+      "ipaBefore": "/kənˈtɪndʒənt/",
+      "ipaAfter": "/kənˈtɪndʒənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000019:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/contingent",
+          "status": "search-excerpt",
+          "scope": "entry/partial",
+          "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+          "accessed": "2026-12-01",
+          "level": "partial"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000020",
+      "headword": "stipulate",
+      "note": "계약 조건 규정",
+      "ipaBefore": "/ˈstɪpjəleɪt/",
+      "ipaAfter": "/ˈstɪpjəleɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000020:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=stipulate",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "계약 조건 규정",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000021",
+      "headword": "commensurate",
+      "note": "상응; s/sh 변이",
+      "ipaBefore": "/kəˈmensjərət/",
+      "ipaAfter": "/kəˈmensərɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification",
+        "selectedArpabet": "K AH0 M EH1 N S ER0 AH0 T; K AH0 M EH1 N S ER0 IH0 T"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000021:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=commensurate",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "상응; s/sh 변이",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000021:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/commensurate",
+          "status": "search-excerpt",
+          "scope": "entry/partial",
+          "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+          "accessed": "2026-12-01",
+          "level": "partial"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000022",
+      "headword": "rectify",
+      "note": "오류 시정",
+      "ipaBefore": "/ˈrektɪfaɪ/",
+      "ipaAfter": "/ˈrektɪfaɪ/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000022:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=rectify",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "오류 시정",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000023",
+      "headword": "mitigate",
+      "note": "위험 감소; 제거 아님",
+      "ipaBefore": "/ˈmɪtəɡeɪt/",
+      "ipaAfter": "/ˈmɪtəɡeɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000023:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=mitigate",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "위험 감소; 제거 아님",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000024",
+      "headword": "prerequisite",
+      "note": "선행 요건",
+      "ipaBefore": "/ˌpriːˈrekwəzɪt/",
+      "ipaAfter": "/ˌpriːˈrekwəzɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification",
+        "selectedArpabet": "P R IY0 R EH1 K W AH0 Z AH0 T"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000024:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=prerequisite",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "선행 요건",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000025",
+      "headword": "schedule",
+      "note": "일정 명사",
+      "ipaBefore": "/ˈskedʒuːl/",
+      "ipaAfter": "/ˈskedʒuːl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000025:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=schedule",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000026",
+      "headword": "appointment",
+      "note": "방문 예약",
+      "ipaBefore": "/əˈpɔɪntmənt/",
+      "ipaAfter": "/əˈpɔɪntmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000026:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=appointment",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000027",
+      "headword": "reservation",
+      "note": "숙박 예약",
+      "ipaBefore": "/ˌrezərˈveɪʃən/",
+      "ipaAfter": "/ˌrezərˈveɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000027:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=reservation",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000028",
+      "headword": "customer",
+      "note": "고객 응대",
+      "ipaBefore": "/ˈkʌstəmər/",
+      "ipaAfter": "/ˈkʌstəmər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000028:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=customer",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000029",
+      "headword": "employee",
+      "note": "직원 강세 변이",
+      "ipaBefore": "/ɪmˈplɔɪiː/",
+      "ipaAfter": "/ɪmˈplɔɪiː/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification",
+        "selectedArpabet": "EH0 M P L OY1 IY0; IH0 M P L OY1 IY0"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000029:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=employee",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "직원 강세 변이",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000030",
+      "headword": "manager",
+      "note": "부서 관리자",
+      "ipaBefore": "/ˈmænɪdʒər/",
+      "ipaAfter": "/ˈmænɪdʒər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000030:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=manager",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000031",
+      "headword": "meeting",
+      "note": "회의 개최",
+      "ipaBefore": "/ˈmiːtɪŋ/",
+      "ipaAfter": "/ˈmiːtɪŋ/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000031:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=meeting",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000032",
+      "headword": "notice",
+      "note": "공지 게시",
+      "ipaBefore": "/ˈnoʊtɪs/",
+      "ipaAfter": "/ˈnoʊtɪs/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000032:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=notice",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000033",
+      "headword": "submit",
+      "note": "신청서 제출",
+      "ipaBefore": "/səbˈmɪt/",
+      "ipaAfter": "/səbˈmɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000033:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=submit",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000034",
+      "headword": "request",
+      "note": "서면 요청 명사",
+      "ipaBefore": "/rɪˈkwest/",
+      "ipaAfter": "/rɪˈkwest/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000034:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=request",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000035",
+      "headword": "approve",
+      "note": "예산 승인",
+      "ipaBefore": "/əˈpruːv/",
+      "ipaAfter": "/əˈpruːv/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000035:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=approve",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000036",
+      "headword": "cancel",
+      "note": "발송 전 주문 취소",
+      "ipaBefore": "/ˈkænsəl/",
+      "ipaAfter": "/ˈkænsəl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000036:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=cancel",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000037",
+      "headword": "delay",
+      "note": "항공편 지연",
+      "ipaBefore": "/dɪˈleɪ/",
+      "ipaAfter": "/dɪˈleɪ/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000037:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=delay",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000038",
+      "headword": "discount",
+      "note": "가격 할인 명사",
+      "ipaBefore": "/ˈdɪskaʊnt/",
+      "ipaAfter": "/ˈdɪskaʊnt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000038:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/discount",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "가격 할인 명사",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000039",
+      "headword": "refund",
+      "note": "환불 명사; 동사와 강세 구분",
+      "ipaBefore": "/ˈriːfʌnd/",
+      "ipaAfter": "/ˈriːfʌnd/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000039:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/refund",
+          "status": "search-excerpt",
+          "scope": "entry/partial",
+          "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+          "accessed": "2026-12-01",
+          "level": "partial"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000040",
+      "headword": "invoice",
+      "note": "청구 대금 지급",
+      "ipaBefore": "/ˈɪnvɔɪs/",
+      "ipaAfter": "/ˈɪnvɔɪs/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000040:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=invoice",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000041",
+      "headword": "supplier",
+      "note": "부품 공급 업체",
+      "ipaBefore": "/səˈplaɪər/",
+      "ipaAfter": "/səˈplaɪər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000041:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=supplier",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000042",
+      "headword": "shipment",
+      "note": "발송 화물",
+      "ipaBefore": "/ˈʃɪpmənt/",
+      "ipaAfter": "/ˈʃɪpmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000042:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=shipment",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000043",
+      "headword": "warehouse",
+      "note": "물류 창고",
+      "ipaBefore": "/ˈwerhaʊs/",
+      "ipaAfter": "/ˈwerhaʊs/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000043:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=warehouse",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000044",
+      "headword": "deadline",
+      "note": "기한 준수",
+      "ipaBefore": "/ˈdedlaɪn/",
+      "ipaAfter": "/ˈdedlaɪn/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000044:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=deadline",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000045",
+      "headword": "contract",
+      "note": "계약 명사 강세",
+      "ipaBefore": "/ˈkɑntrækt/",
+      "ipaAfter": "/ˈkɑntrækt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000045:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=contract",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000046",
+      "headword": "agreement",
+      "note": "합의 on",
+      "ipaBefore": "/əˈɡriːmənt/",
+      "ipaAfter": "/əˈɡriːmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000046:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=agreement",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000047",
+      "headword": "policy",
+      "note": "반품 방침",
+      "ipaBefore": "/ˈpɑləsi/",
+      "ipaAfter": "/ˈpɑləsi/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000047:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=policy",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000048",
+      "headword": "procedure",
+      "note": "안전 절차",
+      "ipaBefore": "/prəˈsiːdʒər/",
+      "ipaAfter": "/prəˈsiːdʒər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000048:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=procedure",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000049",
+      "headword": "requirement",
+      "note": "요건 충족",
+      "ipaBefore": "/rɪˈkwaɪərmənt/",
+      "ipaAfter": "/rɪˈkwaɪərmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000049:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=requirement",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000050",
+      "headword": "qualify",
+      "note": "qualify for 지원금",
+      "ipaBefore": "/ˈkwɑləfaɪ/",
+      "ipaAfter": "/ˈkwɑləfaɪ/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000050:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=qualify",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000051",
+      "headword": "application",
+      "note": "신청서 의미",
+      "ipaBefore": "/ˌæpləˈkeɪʃən/",
+      "ipaAfter": "/ˌæpləˈkeɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000051:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=application",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000052",
+      "headword": "candidate",
+      "note": "직책 지원자",
+      "ipaBefore": "/ˈkændədət/",
+      "ipaAfter": "/ˈkændədət/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000052:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=candidate",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000053",
+      "headword": "vacancy",
+      "note": "회계 공석",
+      "ipaBefore": "/ˈveɪkənsi/",
+      "ipaAfter": "/ˈveɪkənsi/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000053:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=vacancy",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000054",
+      "headword": "recruit",
+      "note": "직원 채용",
+      "ipaBefore": "/rɪˈkruːt/",
+      "ipaAfter": "/rɪˈkruːt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 3,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000054:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=recruit",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000055",
+      "headword": "orientation",
+      "note": "신입 안내 교육",
+      "ipaBefore": "/ˌɔriənˈteɪʃən/",
+      "ipaAfter": "/ˌɔriənˈteɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000055:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=orientation",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "신입 안내 교육",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000056",
+      "headword": "training",
+      "note": "교육 불가산",
+      "ipaBefore": "/ˈtreɪnɪŋ/",
+      "ipaAfter": "/ˈtreɪnɪŋ/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000056:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=training",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000057",
+      "headword": "performance",
+      "note": "성과 평가",
+      "ipaBefore": "/pərˈfɔrməns/",
+      "ipaAfter": "/pərˈfɔrməns/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000057:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=performance",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000058",
+      "headword": "promotion",
+      "note": "승진 의미",
+      "ipaBefore": "/prəˈmoʊʃən/",
+      "ipaAfter": "/prəˈmoʊʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000058:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=promotion",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000059",
+      "headword": "salary",
+      "note": "연간 급여",
+      "ipaBefore": "/ˈsæləri/",
+      "ipaAfter": "/ˈsæləri/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000059:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=salary",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000060",
+      "headword": "benefit",
+      "note": "복리후생 복수",
+      "ipaBefore": "/ˈbenəfɪt/",
+      "ipaAfter": "/ˈbenəfɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000060:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=benefit",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000061",
+      "headword": "expense",
+      "note": "출장 경비",
+      "ipaBefore": "/ɪkˈspens/",
+      "ipaAfter": "/ɪkˈspens/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000061:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=expense",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000062",
+      "headword": "budget",
+      "note": "예산 한도",
+      "ipaBefore": "/ˈbʌdʒɪt/",
+      "ipaAfter": "/ˈbʌdʒɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000062:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=budget",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000063",
+      "headword": "revenue",
+      "note": "매출액과 이익 구분",
+      "ipaBefore": "/ˈrevənuː/",
+      "ipaAfter": "/ˈrevənuː/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000063:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/revenue",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "매출액과 이익 구분",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000064",
+      "headword": "profit",
+      "note": "이익",
+      "ipaBefore": "/ˈprɑfɪt/",
+      "ipaAfter": "/ˈprɑfɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000064:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=profit",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000065",
+      "headword": "estimate",
+      "note": "견적 명사 끝 음절",
+      "ipaBefore": "/ˈestəmət/",
+      "ipaAfter": "/ˈestəmət/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000065:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/estimate",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "견적 명사 끝 음절",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000066",
+      "headword": "quotation",
+      "note": "가격 견적",
+      "ipaBefore": "/kwoʊˈteɪʃən/",
+      "ipaAfter": "/kwoʊˈteɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000066:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=quotation",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000067",
+      "headword": "payment",
+      "note": "대금 수령",
+      "ipaBefore": "/ˈpeɪmənt/",
+      "ipaAfter": "/ˈpeɪmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000067:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=payment",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000068",
+      "headword": "balance",
+      "note": "미지급 잔액",
+      "ipaBefore": "/ˈbæləns/",
+      "ipaAfter": "/ˈbæləns/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000068:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=balance",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000069",
+      "headword": "deposit",
+      "note": "예약 보증금",
+      "ipaBefore": "/dɪˈpɑzɪt/",
+      "ipaAfter": "/dɪˈpɑzɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000069:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=deposit",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000070",
+      "headword": "transaction",
+      "note": "거래 완료",
+      "ipaBefore": "/trænˈzækʃən/",
+      "ipaAfter": "/trænˈzækʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000070:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=transaction",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000071",
+      "headword": "audit",
+      "note": "재무 감사",
+      "ipaBefore": "/ˈɔdɪt/",
+      "ipaAfter": "/ˈɔdɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000071:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=audit",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000072",
+      "headword": "expenditure",
+      "note": "지출",
+      "ipaBefore": "/ɪkˈspendɪtʃər/",
+      "ipaAfter": "/ɪkˈspendɪtʃər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000072:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=expenditure",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000073",
+      "headword": "forecast",
+      "note": "매출 전망",
+      "ipaBefore": "/ˈfɔrkæst/",
+      "ipaAfter": "/ˈfɔrkæst/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000073:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=forecast",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000074",
+      "headword": "merger",
+      "note": "합병",
+      "ipaBefore": "/ˈmɜrdʒər/",
+      "ipaAfter": "/ˈmɜrdʒər/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000074:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=merger",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000075",
+      "headword": "acquisition",
+      "note": "기업 인수",
+      "ipaBefore": "/ˌækwəˈzɪʃən/",
+      "ipaAfter": "/ˌækwəˈzɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000075:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=acquisition",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000076",
+      "headword": "facility",
+      "note": "제조 시설",
+      "ipaBefore": "/fəˈsɪləti/",
+      "ipaAfter": "/fəˈsɪləti/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000076:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=facility",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000077",
+      "headword": "maintenance",
+      "note": "정기 유지보수",
+      "ipaBefore": "/ˈmeɪntənəns/",
+      "ipaAfter": "/ˈmeɪntənəns/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000077:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=maintenance",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000078",
+      "headword": "equipment",
+      "note": "장비 불가산",
+      "ipaBefore": "/ɪˈkwɪpmənt/",
+      "ipaAfter": "/ɪˈkwɪpmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000078:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=equipment",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000079",
+      "headword": "inspection",
+      "note": "설비 점검",
+      "ipaBefore": "/ɪnˈspekʃən/",
+      "ipaAfter": "/ɪnˈspekʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000079:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=inspection",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000080",
+      "headword": "defect",
+      "note": "결함 명사 강세",
+      "ipaBefore": "/ˈdiːfekt/",
+      "ipaAfter": "/ˈdiːfekt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000080:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=defect",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000081",
+      "headword": "warranty",
+      "note": "품질 보증",
+      "ipaBefore": "/ˈwɔrənti/",
+      "ipaAfter": "/ˈwɔrənti/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000081:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=warranty",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000082",
+      "headword": "replacement",
+      "note": "교체품",
+      "ipaBefore": "/rɪˈpleɪsmənt/",
+      "ipaAfter": "/rɪˈpleɪsmənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000082:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=replacement",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000083",
+      "headword": "installation",
+      "note": "설치 일정",
+      "ipaBefore": "/ˌɪnstəˈleɪʃən/",
+      "ipaAfter": "/ˌɪnstəˈleɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000083:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=installation",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000084",
+      "headword": "operate",
+      "note": "기계 조작",
+      "ipaBefore": "/ˈɑpəreɪt/",
+      "ipaAfter": "/ˈɑpəreɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000084:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=operate",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000085",
+      "headword": "efficient",
+      "note": "효율적 절차",
+      "ipaBefore": "/ɪˈfɪʃənt/",
+      "ipaAfter": "/ɪˈfɪʃənt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000085:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=efficient",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000086",
+      "headword": "implement",
+      "note": "정책 실행 동사 끝 음절",
+      "ipaBefore": "/ˈɪmpləment/",
+      "ipaAfter": "/ˈɪmpləˌment/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification",
+        "selectedArpabet": "IH1 M P L AH0 M AH0 N T"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000086:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=implement",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "정책 실행 동사 끝 음절",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000087",
+      "headword": "comply",
+      "note": "comply with",
+      "ipaBefore": "/kəmˈplaɪ/",
+      "ipaAfter": "/kəmˈplaɪ/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000087:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=comply",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000088",
+      "headword": "regulation",
+      "note": "안전 규정",
+      "ipaBefore": "/ˌreɡjəˈleɪʃən/",
+      "ipaAfter": "/ˌreɡjəˈleɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000088:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=regulation",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000089",
+      "headword": "authorize",
+      "note": "접근 권한 허가",
+      "ipaBefore": "/ˈɔθəraɪz/",
+      "ipaAfter": "/ˈɔθəraɪz/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000089:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=authorize",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000090",
+      "headword": "confidential",
+      "note": "기밀 정보",
+      "ipaBefore": "/ˌkɑnfəˈdenʃəl/",
+      "ipaAfter": "/ˌkɑnfəˈdenʃəl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000090:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=confidential",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000091",
+      "headword": "disclose",
+      "note": "이해충돌 공개",
+      "ipaBefore": "/dɪsˈkloʊz/",
+      "ipaAfter": "/dɪsˈkloʊz/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000091:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=disclose",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000092",
+      "headword": "negotiate",
+      "note": "계약 조건 협상",
+      "ipaBefore": "/nɪˈɡoʊʃieɪt/",
+      "ipaAfter": "/nɪˈɡoʊʃieɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 2,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000092:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=negotiate",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000093",
+      "headword": "renew",
+      "note": "허가 갱신",
+      "ipaBefore": "/rɪˈnuː/",
+      "ipaAfter": "/rɪˈnuː/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000093:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=renew",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000094",
+      "headword": "terminate",
+      "note": "계약 해지",
+      "ipaBefore": "/ˈtɜrməneɪt/",
+      "ipaAfter": "/ˈtɜrməneɪt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000094:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=terminate",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000095",
+      "headword": "amend",
+      "note": "계약 수정",
+      "ipaBefore": "/əˈmend/",
+      "ipaAfter": "/əˈmend/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000095:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=amend",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000096",
+      "headword": "provision",
+      "note": "계약 조항",
+      "ipaBefore": "/prəˈvɪʒən/",
+      "ipaAfter": "/prəˈvɪʒən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000096:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=provision",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000097",
+      "headword": "obligation",
+      "note": "의무 이행",
+      "ipaBefore": "/ˌɑbləˈɡeɪʃən/",
+      "ipaAfter": "/ˌɑbləˈɡeɪʃən/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000097:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=obligation",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000098",
+      "headword": "exempt",
+      "note": "exempt from",
+      "ipaBefore": "/ɪɡˈzempt/",
+      "ipaAfter": "/ɪɡˈzempt/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000098:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=exempt",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000099",
+      "headword": "feasible",
+      "note": "실행 가능",
+      "ipaBefore": "/ˈfiːzəbəl/",
+      "ipaAfter": "/ˈfiːzəbəl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000099:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=feasible",
+          "status": "lookup-pending",
+          "scope": "meaning/pos",
+          "evidence": "not checked",
+          "accessed": null,
+          "level": "none"
+        }
+      ],
+      "qc": "review-needed"
+    },
+    {
+      "id": "v000100",
+      "headword": "substantial",
+      "note": "상당한 정도",
+      "ipaBefore": "/səbˈstænʃəl/",
+      "ipaAfter": "/səbˈstænʃəl/",
+      "cmu": {
+        "name": "CMU Pronouncing Dictionary",
+        "url": "https://github.com/cmusphinx/cmudict",
+        "localPackageVersion": "1.1.3",
+        "accessed": "2026-12-01",
+        "status": "headword-entry-observed",
+        "variants": 1,
+        "note": "ARPAbet headword lookup, not POS-specific IPA certification"
+      },
+      "sourceRecords": [
+        {
+          "senseId": "v000100:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=substantial",
+          "status": "direct-verified",
+          "scope": "meaning/pos/pronunciation",
+          "evidence": "상당한 정도",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        },
+        {
+          "senseId": "v000100:s01",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/substantial",
+          "status": "direct-verified",
+          "scope": "meaning/pos",
+          "evidence": "상당한 정도",
+          "accessed": "2026-12-01",
+          "level": "dictionary-entry"
+        }
+      ],
+      "qc": "review-needed"
+    }
+  ]
+}
