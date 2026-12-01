@@ -166,3 +166,16 @@
 | 독립 Chromium | PASS | 최초 ended, 시작하기, 기존 ended, skip, reduced motion, pageerror=0 |
 | main 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
 | 최종 시각 승인/법률/실기기/오프라인/통합 | NOT RUN | 사용자·총괄 승인 및 별도 시험 필요 |
+
+
+## UX-02 ENGRAM XI 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| Python 구문/그래프 연결성 | PASS | py_compile, dijkstra 연결성 assertion; 437 노드/1054 연결 |
+| 최초 4K 렌더 완주 | FAIL | timeout, 137 유효 프레임 복구 |
+| 분할 렌더/concat/영상 규격 | PASS | 137+35+35+33=240, 2160×3840 / 1080×1920, 60fps, 양쪽 4초, H.264 AAC, 전체 decode 무오류 |
+| 프레임 PTS/암전 | PASS | 최대 기준 편차 0.00000034초, 표본 11컷, 마지막 max=0 |
+| 음향 기술 규격 | PASS | 48kHz stereo, 4초, -17.0 LUFS / -3.0dBFS true peak |
+| Chromium 독립 미리보기 | PASS | 최초 ended, 목표 화면, 유음 재생 media state, 기존 ended, skip, reduced motion, pageerror 0 |
+| main 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
+| 실제 청감/미감/유음 거부 경로/iPhone/PWA/통합 | NOT RUN | 별도 승인 및 실기기 검증 필요 |
