@@ -2,9 +2,10 @@
   "counts": {
     "entries": 100,
     "senses": 104,
-    "directHeadwords": 29,
-    "ahd": 24,
-    "collins": 8,
+    "directHeadwords": 100,
+    "ahd": 70,
+    "collins": 33,
+    "dual": 3,
     "cmu": 100,
     "verified": 0
   },
@@ -29,10 +30,10 @@
           "senseId": "v000001:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=confirm",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "예약 재확인; 타동사",
           "accessed": "2026-12-01",
+          "evidence": "예약 재확인; 타동사; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -58,10 +59,10 @@
           "senseId": "v000002:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=attend",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "attend+행사 직접 목적어",
           "accessed": "2026-12-01",
+          "evidence": "attend+행사 직접 목적어; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -87,20 +88,20 @@
           "senseId": "v000003:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=purchase",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "구매 명사/동사 분리",
           "accessed": "2026-12-01",
+          "evidence": "구매 명사/동사 분리; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000003:s02",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=purchase",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "구매 명사/동사 분리",
           "accessed": "2026-12-01",
+          "evidence": "구매 명사/동사 분리; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -126,10 +127,10 @@
           "senseId": "v000004:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=available",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "좌석 이용 가능",
           "accessed": "2026-12-01",
+          "evidence": "좌석 이용 가능; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -155,10 +156,10 @@
           "senseId": "v000005:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/receipt",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "영수증 의미; 수령은 제외",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "영수증 의미; 수령은 제외; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -184,10 +185,10 @@
           "senseId": "v000006:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=deliver",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "수취인에게 운송",
           "accessed": "2026-12-01",
+          "evidence": "수취인에게 운송; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -213,10 +214,10 @@
           "senseId": "v000007:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=eligible",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "eligible for 자격",
           "accessed": "2026-12-01",
+          "evidence": "eligible for 자격; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -242,20 +243,20 @@
           "senseId": "v000008:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=complimentary",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "무료 제공; 칭찬 의미 제외",
           "accessed": "2026-12-01",
+          "evidence": "무료 제공; 칭찬 의미 제외; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000008:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/complimentary",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "무료 제공; 칭찬 의미 제외",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "무료 제공; 칭찬 의미 제외; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -281,10 +282,10 @@
           "senseId": "v000009:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=mandatory",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "의무적",
           "accessed": "2026-12-01",
+          "evidence": "의무적; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -311,20 +312,20 @@
           "senseId": "v000010:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=inventory",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "재고/목록; CMU 강세 이견",
           "accessed": "2026-12-01",
+          "evidence": "재고/목록; CMU 강세 이견; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000010:s02",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=inventory",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "재고/목록; CMU 강세 이견",
           "accessed": "2026-12-01",
+          "evidence": "재고/목록; CMU 강세 이견; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -350,20 +351,20 @@
           "senseId": "v000011:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=reimburse",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "실비 환급; 사람 for 비용",
           "accessed": "2026-12-01",
+          "evidence": "실비 환급; 사람 for 비용; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000011:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/reimburse",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "실비 환급; 사람 for 비용",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "실비 환급; 사람 for 비용; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -389,10 +390,10 @@
           "senseId": "v000012:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=renovate",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "건물 보수·개조",
           "accessed": "2026-12-01",
+          "evidence": "건물 보수·개조; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -418,11 +419,11 @@
           "senseId": "v000013:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/allocate",
-          "status": "search-excerpt",
-          "scope": "entry/partial",
-          "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+          "scope": "meaning/pos",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
-          "level": "partial"
+          "evidence": "allocate A to B; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -447,20 +448,20 @@
           "senseId": "v000014:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "면제/권리 포기",
           "accessed": "2026-12-01",
+          "evidence": "면제/권리 포기; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000014:s02",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "면제/권리 포기",
           "accessed": "2026-12-01",
+          "evidence": "면제/권리 포기; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -486,10 +487,10 @@
           "senseId": "v000015:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=expedite",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "배송 신속 처리",
           "accessed": "2026-12-01",
+          "evidence": "배송 신속 처리; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -515,20 +516,20 @@
           "senseId": "v000016:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "adhere to 두 의미",
           "accessed": "2026-12-01",
+          "evidence": "adhere to 두 의미; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000016:s02",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "adhere to 두 의미",
           "accessed": "2026-12-01",
+          "evidence": "adhere to 두 의미; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -554,10 +555,10 @@
           "senseId": "v000017:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/prospective",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "장래 고객",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "장래 고객; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -583,10 +584,10 @@
           "senseId": "v000018:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=discrepancy",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "문서 간 불일치",
           "accessed": "2026-12-01",
+          "evidence": "문서 간 불일치; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -612,11 +613,11 @@
           "senseId": "v000019:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/contingent",
-          "status": "search-excerpt",
-          "scope": "entry/partial",
-          "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+          "scope": "meaning/pos",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
-          "level": "partial"
+          "evidence": "on/upon 조건 의존; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -641,10 +642,10 @@
           "senseId": "v000020:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=stipulate",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "계약 조건 규정",
           "accessed": "2026-12-01",
+          "evidence": "계약 조건 규정; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -669,16 +670,6 @@
       "sourceRecords": [
         {
           "senseId": "v000021:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=commensurate",
-          "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "상응; s/sh 변이",
-          "accessed": "2026-12-01",
-          "level": "dictionary-entry"
-        },
-        {
-          "senseId": "v000021:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/commensurate",
           "status": "search-excerpt",
@@ -686,6 +677,16 @@
           "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
           "accessed": "2026-12-01",
           "level": "partial"
+        },
+        {
+          "senseId": "v000021:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=commensurate",
+          "scope": "meaning/pos",
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "상응; s/sh 변이; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -710,10 +711,10 @@
           "senseId": "v000022:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=rectify",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "오류 시정",
           "accessed": "2026-12-01",
+          "evidence": "오류 시정; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -739,10 +740,10 @@
           "senseId": "v000023:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=mitigate",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "위험 감소; 제거 아님",
           "accessed": "2026-12-01",
+          "evidence": "위험 감소; 제거 아님; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -769,10 +770,10 @@
           "senseId": "v000024:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=prerequisite",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "선행 요건",
           "accessed": "2026-12-01",
+          "evidence": "선행 요건; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -798,11 +799,11 @@
           "senseId": "v000025:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=schedule",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "일정 명사; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -827,11 +828,11 @@
           "senseId": "v000026:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=appointment",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "방문 예약; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -854,13 +855,13 @@
       "sourceRecords": [
         {
           "senseId": "v000027:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=reservation",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/reservation",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "숙박 예약; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -885,11 +886,11 @@
           "senseId": "v000028:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=customer",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "고객 응대; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -915,10 +916,10 @@
           "senseId": "v000029:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=employee",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "직원 강세 변이",
           "accessed": "2026-12-01",
+          "evidence": "직원 강세 변이; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -942,13 +943,13 @@
       "sourceRecords": [
         {
           "senseId": "v000030:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=manager",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/manager",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "부서 관리자; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -971,13 +972,13 @@
       "sourceRecords": [
         {
           "senseId": "v000031:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=meeting",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/meeting",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "회의 개최; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1002,11 +1003,11 @@
           "senseId": "v000032:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=notice",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "공지 게시; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1031,11 +1032,11 @@
           "senseId": "v000033:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=submit",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "신청서 제출; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1060,11 +1061,11 @@
           "senseId": "v000034:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=request",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "서면 요청 명사; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1089,11 +1090,11 @@
           "senseId": "v000035:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=approve",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "예산 승인; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1118,11 +1119,11 @@
           "senseId": "v000036:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=cancel",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "발송 전 주문 취소; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1147,11 +1148,11 @@
           "senseId": "v000037:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=delay",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "항공편 지연; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1176,10 +1177,10 @@
           "senseId": "v000038:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/discount",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "가격 할인 명사",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "가격 할인 명사; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -1210,6 +1211,16 @@
           "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
           "accessed": "2026-12-01",
           "level": "partial"
+        },
+        {
+          "senseId": "v000039:s01",
+          "name": "American Heritage",
+          "url": "https://www.ahdictionary.com/word/search.html?q=refund",
+          "scope": "meaning/pos",
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "환불 명사; 동사와 강세 구분; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1234,11 +1245,11 @@
           "senseId": "v000040:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=invoice",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "청구 대금 지급; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1261,13 +1272,13 @@
       "sourceRecords": [
         {
           "senseId": "v000041:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=supplier",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/supplier",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "부품 공급 업체; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1292,11 +1303,11 @@
           "senseId": "v000042:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=shipment",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "발송 화물; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1321,11 +1332,11 @@
           "senseId": "v000043:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=warehouse",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "물류 창고; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1350,11 +1361,11 @@
           "senseId": "v000044:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=deadline",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "기한 준수; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1379,11 +1390,11 @@
           "senseId": "v000045:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=contract",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "계약 명사 강세; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1406,13 +1417,13 @@
       "sourceRecords": [
         {
           "senseId": "v000046:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=agreement",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/agreement",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "합의 on; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1437,11 +1448,11 @@
           "senseId": "v000047:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=policy",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "반품 방침; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1466,11 +1477,11 @@
           "senseId": "v000048:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=procedure",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "안전 절차; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1493,13 +1504,13 @@
       "sourceRecords": [
         {
           "senseId": "v000049:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=requirement",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/requirement",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "요건 충족; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1524,11 +1535,11 @@
           "senseId": "v000050:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=qualify",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "qualify for 지원금; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1551,13 +1562,13 @@
       "sourceRecords": [
         {
           "senseId": "v000051:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=application",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/application",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "신청서 의미; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1582,11 +1593,11 @@
           "senseId": "v000052:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=candidate",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "직책 지원자; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1611,11 +1622,11 @@
           "senseId": "v000053:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=vacancy",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "회계 공석; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1640,11 +1651,11 @@
           "senseId": "v000054:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=recruit",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "직원 채용; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1669,10 +1680,10 @@
           "senseId": "v000055:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=orientation",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "신입 안내 교육",
           "accessed": "2026-12-01",
+          "evidence": "신입 안내 교육; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -1696,13 +1707,13 @@
       "sourceRecords": [
         {
           "senseId": "v000056:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=training",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/training",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "교육 불가산; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1725,13 +1736,13 @@
       "sourceRecords": [
         {
           "senseId": "v000057:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=performance",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/performance",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "성과 평가; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1756,11 +1767,11 @@
           "senseId": "v000058:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=promotion",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "승진 의미; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1785,11 +1796,11 @@
           "senseId": "v000059:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=salary",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "연간 급여; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1814,11 +1825,11 @@
           "senseId": "v000060:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=benefit",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "복리후생 복수; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1841,13 +1852,13 @@
       "sourceRecords": [
         {
           "senseId": "v000061:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=expense",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/expense",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "출장 경비; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1872,11 +1883,11 @@
           "senseId": "v000062:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=budget",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "예산 한도; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1901,10 +1912,10 @@
           "senseId": "v000063:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/revenue",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "매출액과 이익 구분",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "매출액과 이익 구분; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -1930,11 +1941,11 @@
           "senseId": "v000064:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=profit",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "이익; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -1959,10 +1970,10 @@
           "senseId": "v000065:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/estimate",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "견적 명사 끝 음절",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "견적 명사 끝 음절; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -1988,11 +1999,11 @@
           "senseId": "v000066:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=quotation",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "가격 견적; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2015,13 +2026,13 @@
       "sourceRecords": [
         {
           "senseId": "v000067:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=payment",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/payment",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "대금 수령; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2046,11 +2057,11 @@
           "senseId": "v000068:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=balance",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "미지급 잔액; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2075,11 +2086,11 @@
           "senseId": "v000069:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=deposit",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "예약 보증금; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2102,13 +2113,13 @@
       "sourceRecords": [
         {
           "senseId": "v000070:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=transaction",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/transaction",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "거래 완료; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2133,11 +2144,11 @@
           "senseId": "v000071:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=audit",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "재무 감사; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2160,13 +2171,13 @@
       "sourceRecords": [
         {
           "senseId": "v000072:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=expenditure",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/expenditure",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "지출; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2189,13 +2200,13 @@
       "sourceRecords": [
         {
           "senseId": "v000073:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=forecast",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/forecast",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "매출 전망; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2220,11 +2231,11 @@
           "senseId": "v000074:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=merger",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "합병; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2247,13 +2258,13 @@
       "sourceRecords": [
         {
           "senseId": "v000075:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=acquisition",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/acquisition",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "기업 인수; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2278,11 +2289,11 @@
           "senseId": "v000076:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=facility",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "제조 시설; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2305,13 +2316,13 @@
       "sourceRecords": [
         {
           "senseId": "v000077:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=maintenance",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/maintenance",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "정기 유지보수; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2334,13 +2345,13 @@
       "sourceRecords": [
         {
           "senseId": "v000078:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=equipment",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/equipment",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "장비 불가산; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2363,13 +2374,13 @@
       "sourceRecords": [
         {
           "senseId": "v000079:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=inspection",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/inspection",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "설비 점검; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2394,11 +2405,11 @@
           "senseId": "v000080:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=defect",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "결함 명사 강세; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2423,11 +2434,11 @@
           "senseId": "v000081:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=warranty",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "품질 보증; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2452,11 +2463,11 @@
           "senseId": "v000082:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=replacement",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "교체품; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2479,13 +2490,13 @@
       "sourceRecords": [
         {
           "senseId": "v000083:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=installation",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/installation",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "설치 일정; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2510,11 +2521,11 @@
           "senseId": "v000084:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=operate",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "기계 조작; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2539,11 +2550,11 @@
           "senseId": "v000085:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=efficient",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "효율적 절차; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2569,10 +2580,10 @@
           "senseId": "v000086:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=implement",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "정책 실행 동사 끝 음절",
           "accessed": "2026-12-01",
+          "evidence": "정책 실행 동사 끝 음절; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
@@ -2598,11 +2609,11 @@
           "senseId": "v000087:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=comply",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "comply with; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2625,13 +2636,13 @@
       "sourceRecords": [
         {
           "senseId": "v000088:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=regulation",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/regulation",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "안전 규정; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2656,11 +2667,11 @@
           "senseId": "v000089:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=authorize",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "접근 권한 허가; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2685,11 +2696,11 @@
           "senseId": "v000090:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=confidential",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "기밀 정보; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2714,11 +2725,11 @@
           "senseId": "v000091:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=disclose",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "이해충돌 공개; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2743,11 +2754,11 @@
           "senseId": "v000092:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=negotiate",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "계약 조건 협상; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2770,13 +2781,13 @@
       "sourceRecords": [
         {
           "senseId": "v000093:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=renew",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/renew",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "허가 갱신; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2799,13 +2810,13 @@
       "sourceRecords": [
         {
           "senseId": "v000094:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=terminate",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/terminate",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "계약 해지; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2830,11 +2841,11 @@
           "senseId": "v000095:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=amend",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "계약 수정; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2859,11 +2870,11 @@
           "senseId": "v000096:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=provision",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "계약 조항; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2886,13 +2897,13 @@
       "sourceRecords": [
         {
           "senseId": "v000097:s01",
-          "name": "American Heritage",
-          "url": "https://www.ahdictionary.com/word/search.html?q=obligation",
-          "status": "lookup-pending",
+          "name": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/obligation",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "의무 이행; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2917,11 +2928,11 @@
           "senseId": "v000098:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=exempt",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "exempt from; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2946,11 +2957,11 @@
           "senseId": "v000099:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=feasible",
-          "status": "lookup-pending",
           "scope": "meaning/pos",
-          "evidence": "not checked",
-          "accessed": null,
-          "level": "none"
+          "status": "direct-verified",
+          "accessed": "2026-12-01",
+          "evidence": "실행 가능; dictionary entry text observed; IPA and all usage fields not certified",
+          "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
@@ -2975,24 +2986,25 @@
           "senseId": "v000100:s01",
           "name": "American Heritage",
           "url": "https://www.ahdictionary.com/word/search.html?q=substantial",
+          "scope": "meaning/pos",
           "status": "direct-verified",
-          "scope": "meaning/pos/pronunciation",
-          "evidence": "상당한 정도",
           "accessed": "2026-12-01",
+          "evidence": "상당한 정도; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         },
         {
           "senseId": "v000100:s01",
           "name": "Collins",
           "url": "https://www.collinsdictionary.com/us/dictionary/english/substantial",
-          "status": "direct-verified",
           "scope": "meaning/pos",
-          "evidence": "상당한 정도",
+          "status": "direct-verified",
           "accessed": "2026-12-01",
+          "evidence": "상당한 정도; dictionary entry text observed; IPA and all usage fields not certified",
           "level": "dictionary-entry"
         }
       ],
       "qc": "review-needed"
     }
-  ]
+  ],
+  "method": "AI editorial review; dictionary body text observed via retrieval; CMU local Python package 1.1.3 headword lookup, not exact IPA/POS certification. No human QC. Prior v0.1.0 records preserved. Cambridge blocked previously, not retried."
 }
