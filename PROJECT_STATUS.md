@@ -54,3 +54,15 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 02번은 Blender 설치 여부 확인 후 로고 시안·렌더 샘플을 제작하고 iPhone 재생, 스킵, 정적/SVG fallback, reduced motion, 오프라인, 파일 크기·로딩을 검토한다. 기존 V3.3.9 오프닝 및 굵은 체크를 보존하고 학습/저장 로직은 변경하지 않는다. 실제 앱 통합은 별도 브랜치에서 검토한다.
 06번은 우선 최신 코드·기존 24개 ID 매핑·백업/복원·세션 경계의 위험을 분석하고 테스트 및 마이그레이션 설계를 작성한다. 실행 변경은 00번의 범위 조정 후 진행. 02와 06에서 공유 index.html을 동시에 main에 직접 수정하지 않는다. 각각 최신 main을 기준으로 브랜치를 만들고, 통합 전 최신 변경과 충돌을 확인한다.
 통합 순서와 릴리스 번호는 00번에서 결정한다. 각 채팅은 작업 결과를 이 문서와 CHANGELOG에 기록한다. 실제 기기 검증은 사용자 수행 결과와 코드/모의 테스트를 구분한다.
+
+
+## UX-02 인수인계 — 2026-12-01 (KST)
+- 상태: 진행 중(영상 미리보기 제작 단계). 후보 릴리스 V3.4.0은 00번의 통합 결정 전 확정하지 않는다.
+- 전용 브랜치: `feature/ux-02-cinematic-opening`; 기준 main HEAD: `bedd619fdfd396139ca12c3ddf7d51afe77a07bc`; 안정 앱 V3.3.9.
+- 제작 소스: [cinematic/VOCAB990_preview_gui.py](cinematic/VOCAB990_preview_gui.py), 등록 커밋 [d37cd4a](https://github.com/sowhatareyoudoing/vocab990/commit/d37cd4aeb22490462aa02ab870e3628aa7d08190). 기존 사용자 제공 파일과 blob SHA `f474df29a12a3f19b7138f01943555ddd3c22427` 일치 확인.
+- 변경 범위: Blender 제작 스크립트 및 관리 문서만. index.html, sw.js, manifest, icon, 기존 W.id/저장 키/학습·복습 로직 변경하지 않음. main에 병합하지 않음.
+- 제작 방식: 원본 SVG 로고 경로의 입체화, 좁은 빛 추적, 제한된 에너지 입자와 광학 bloom, 액체 및 마법진 없음. 480×432, 30fps, 90프레임, 무음 H.264 MP4 설정. 원본 SVG 및 완료 체크 유지.
+- 검증: Python AST 구문 검사 PASS(제공 파일과 GitHub blob 동일). Blender 설치는 사용자 보고; 설치 버전 및 실제 bpy 실행/렌더 결과 NOT RUN. 렌더 이미지·영상 품질, iOS 재생, 파일 용량, 오프라인 및 fallback NOT RUN. 배포 변경 없음.
+- 미해결: Blender 버전별 API 및 GPU 호환, 출력 파일의 색·크롭·부드러움, 마지막 영상 프레임과 기존 SVG의 위치/색상 연속성, 비디오 재생 실패/저전력/백그라운드/오프라인 시 fallback, 캐시 영향. 스크립트는 원본 장면 외 별도 장면을 만들므로 비어 있는 Blender 파일에서 실행 권장.
+- 다음: 사용자 Windows Blender에서 저장된 .py 열기 → Alt+P → Ctrl+F12 → output의 MP4 제공. 결과 검토 후 최종 해상도와 인코딩 결정; 영상 승인 뒤 브랜치에서만 통합 및 테스트. 승인 전 main 유지.
+- 롤백: 아직 main 변경 없음. 후보 브랜치 사용 중단만으로 기존 서비스 유지; 추후 통합 시 코드 롤백과 캐시 검증 필요.
