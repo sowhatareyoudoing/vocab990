@@ -1,0 +1,1656 @@
+{
+  "format": "VOCAB990_TOEIC_GAP_SCREEN",
+  "version": "gap-screen-v0.1.0",
+  "baseCatalogVersion": "candidate100-v0.2.0",
+  "baseCatalogBlob": "aa90b47452df03b44c861e0221971715cec45bc8",
+  "reviewDate": "2026-12-02",
+  "method": "AI editorial triage of stored candidate headword/POS/meaning; focus points are hypotheses, not confirmed omissions. Independent evidence only in pilot. No private file content used.",
+  "entries": [
+    {
+      "wordId": "v000001",
+      "headword": "confirm",
+      "existingSenses": [
+        {
+          "id": "v000001:s01",
+          "pos": "verb",
+          "meaningKo": "확인하다"
+        }
+      ],
+      "focus": "confirm a booking vs confirm that clause",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000002",
+      "headword": "attend",
+      "existingSenses": [
+        {
+          "id": "v000002:s01",
+          "pos": "verb",
+          "meaningKo": "참석하다"
+        }
+      ],
+      "focus": "attend to a request (phrasal); distinct from attend meeting",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000003",
+      "headword": "purchase",
+      "existingSenses": [
+        {
+          "id": "v000003:s01",
+          "pos": "verb",
+          "meaningKo": "구매하다"
+        },
+        {
+          "id": "v000003:s02",
+          "pos": "noun",
+          "meaningKo": "구매"
+        }
+      ],
+      "focus": "purchase noun/verb retained; proof of purchase context",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000004",
+      "headword": "available",
+      "existingSenses": [
+        {
+          "id": "v000004:s01",
+          "pos": "adjective",
+          "meaningKo": "이용 가능한"
+        }
+      ],
+      "focus": "availability of a person vs resource",
+      "pilotProposalIds": [
+        "pilot-004"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000005",
+      "headword": "receipt",
+      "existingSenses": [
+        {
+          "id": "v000005:s01",
+          "pos": "noun",
+          "meaningKo": "영수증"
+        }
+      ],
+      "focus": "receipt as receiving; plural receipts revenue",
+      "pilotProposalIds": [
+        "pilot-006"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000006",
+      "headword": "deliver",
+      "existingSenses": [
+        {
+          "id": "v000006:s01",
+          "pos": "verb",
+          "meaningKo": "배송하다"
+        }
+      ],
+      "focus": "deliver a speech; deliver results vs shipment",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000007",
+      "headword": "eligible",
+      "existingSenses": [
+        {
+          "id": "v000007:s01",
+          "pos": "adjective",
+          "meaningKo": "자격이 있는"
+        }
+      ],
+      "focus": "eligible for/to; eligibility conditions",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000008",
+      "headword": "complimentary",
+      "existingSenses": [
+        {
+          "id": "v000008:s01",
+          "pos": "adjective",
+          "meaningKo": "무료로 제공되는"
+        }
+      ],
+      "focus": "complimentary praise vs free provision",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000009",
+      "headword": "mandatory",
+      "existingSenses": [
+        {
+          "id": "v000009:s01",
+          "pos": "adjective",
+          "meaningKo": "의무적인"
+        }
+      ],
+      "focus": "mandatory vs optional; mandatory for",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000010",
+      "headword": "inventory",
+      "existingSenses": [
+        {
+          "id": "v000010:s01",
+          "pos": "noun",
+          "meaningKo": "재고"
+        },
+        {
+          "id": "v000010:s02",
+          "pos": "noun",
+          "meaningKo": "재고 목록"
+        }
+      ],
+      "focus": "inventory as verb; stock vs inventory list",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000011",
+      "headword": "reimburse",
+      "existingSenses": [
+        {
+          "id": "v000011:s01",
+          "pos": "verb",
+          "meaningKo": "지출한 비용을 돌려주다"
+        }
+      ],
+      "focus": "reimburse person for cost; distinguish refund",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000012",
+      "headword": "renovate",
+      "existingSenses": [
+        {
+          "id": "v000012:s01",
+          "pos": "verb",
+          "meaningKo": "개조하다; 보수하다"
+        }
+      ],
+      "focus": "renovate vs repair; building scope",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000013",
+      "headword": "allocate",
+      "existingSenses": [
+        {
+          "id": "v000013:s01",
+          "pos": "verb",
+          "meaningKo": "배정하다"
+        }
+      ],
+      "focus": "allocate A to B; allocation vs assign",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000014",
+      "headword": "waive",
+      "existingSenses": [
+        {
+          "id": "v000014:s01",
+          "pos": "verb",
+          "meaningKo": "면제하다"
+        },
+        {
+          "id": "v000014:s02",
+          "pos": "verb",
+          "meaningKo": "권리를 포기하다"
+        }
+      ],
+      "focus": "waive fee vs waive right retained",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000015",
+      "headword": "expedite",
+      "existingSenses": [
+        {
+          "id": "v000015:s01",
+          "pos": "verb",
+          "meaningKo": "신속하게 처리하다"
+        }
+      ],
+      "focus": "expedite processing; speed up contextual",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000016",
+      "headword": "adhere",
+      "existingSenses": [
+        {
+          "id": "v000016:s01",
+          "pos": "verb",
+          "meaningKo": "준수하다"
+        },
+        {
+          "id": "v000016:s02",
+          "pos": "verb",
+          "meaningKo": "달라붙다"
+        }
+      ],
+      "focus": "adhere to regulation vs physical attachment retained",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000017",
+      "headword": "prospective",
+      "existingSenses": [
+        {
+          "id": "v000017:s01",
+          "pos": "adjective",
+          "meaningKo": "잠재적인; 장래의"
+        }
+      ],
+      "focus": "prospective employee/buyer; contrast perspective",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000018",
+      "headword": "discrepancy",
+      "existingSenses": [
+        {
+          "id": "v000018:s01",
+          "pos": "noun",
+          "meaningKo": "불일치; 차이"
+        }
+      ],
+      "focus": "discrepancy between A and B; quantity mismatch",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000019",
+      "headword": "contingent",
+      "existingSenses": [
+        {
+          "id": "v000019:s01",
+          "pos": "adjective",
+          "meaningKo": "~에 달려 있는"
+        }
+      ],
+      "focus": "contingent on/upon; contingent noun group review relevance",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000020",
+      "headword": "stipulate",
+      "existingSenses": [
+        {
+          "id": "v000020:s01",
+          "pos": "verb",
+          "meaningKo": "명시하다; 규정하다"
+        }
+      ],
+      "focus": "stipulate that clause; formal agreement",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000021",
+      "headword": "commensurate",
+      "existingSenses": [
+        {
+          "id": "v000021:s01",
+          "pos": "adjective",
+          "meaningKo": "~에 상응하는"
+        }
+      ],
+      "focus": "commensurate with; compare proportional",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000022",
+      "headword": "rectify",
+      "existingSenses": [
+        {
+          "id": "v000022:s01",
+          "pos": "verb",
+          "meaningKo": "시정하다"
+        }
+      ],
+      "focus": "rectify error vs repair machine",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000023",
+      "headword": "mitigate",
+      "existingSenses": [
+        {
+          "id": "v000023:s01",
+          "pos": "verb",
+          "meaningKo": "완화하다"
+        }
+      ],
+      "focus": "mitigate risk vs eliminate; mitigation",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000024",
+      "headword": "prerequisite",
+      "existingSenses": [
+        {
+          "id": "v000024:s01",
+          "pos": "noun",
+          "meaningKo": "선행 필수 조건"
+        }
+      ],
+      "focus": "prerequisite adjective candidate; for/to patterns",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000025",
+      "headword": "schedule",
+      "existingSenses": [
+        {
+          "id": "v000025:s01",
+          "pos": "noun",
+          "meaningKo": "일정"
+        }
+      ],
+      "focus": "schedule verb; timetable and work plan contexts",
+      "pilotProposalIds": [
+        "pilot-013"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000026",
+      "headword": "appointment",
+      "existingSenses": [
+        {
+          "id": "v000026:s01",
+          "pos": "noun",
+          "meaningKo": "예약; 약속"
+        }
+      ],
+      "focus": "appointment job assignment vs reservation",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000027",
+      "headword": "reservation",
+      "existingSenses": [
+        {
+          "id": "v000027:s01",
+          "pos": "noun",
+          "meaningKo": "예약"
+        }
+      ],
+      "focus": "reservation as objection; reservations about",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000028",
+      "headword": "customer",
+      "existingSenses": [
+        {
+          "id": "v000028:s01",
+          "pos": "noun",
+          "meaningKo": "고객"
+        }
+      ],
+      "focus": "customer vs client; scope customer service",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000029",
+      "headword": "employee",
+      "existingSenses": [
+        {
+          "id": "v000029:s01",
+          "pos": "noun",
+          "meaningKo": "직원"
+        }
+      ],
+      "focus": "employee vs employer; countable",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000030",
+      "headword": "manager",
+      "existingSenses": [
+        {
+          "id": "v000030:s01",
+          "pos": "noun",
+          "meaningKo": "관리자"
+        }
+      ],
+      "focus": "manager role vs manager of",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000031",
+      "headword": "meeting",
+      "existingSenses": [
+        {
+          "id": "v000031:s01",
+          "pos": "noun",
+          "meaningKo": "회의"
+        }
+      ],
+      "focus": "meeting vs meet; meeting minutes",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000032",
+      "headword": "notice",
+      "existingSenses": [
+        {
+          "id": "v000032:s01",
+          "pos": "noun",
+          "meaningKo": "공지; 안내문"
+        }
+      ],
+      "focus": "notice advance notice, give notice, notice verb",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000033",
+      "headword": "submit",
+      "existingSenses": [
+        {
+          "id": "v000033:s01",
+          "pos": "verb",
+          "meaningKo": "제출하다"
+        }
+      ],
+      "focus": "submit proposal vs submit to (relevance check)",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000034",
+      "headword": "request",
+      "existingSenses": [
+        {
+          "id": "v000034:s01",
+          "pos": "noun",
+          "meaningKo": "요청"
+        }
+      ],
+      "focus": "request verb and noun; on request",
+      "pilotProposalIds": [
+        "pilot-012"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000035",
+      "headword": "approve",
+      "existingSenses": [
+        {
+          "id": "v000035:s01",
+          "pos": "verb",
+          "meaningKo": "승인하다"
+        }
+      ],
+      "focus": "approve of vs approve application",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000036",
+      "headword": "cancel",
+      "existingSenses": [
+        {
+          "id": "v000036:s01",
+          "pos": "verb",
+          "meaningKo": "취소하다"
+        }
+      ],
+      "focus": "cancel order vs cancel event; spelling variants",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000037",
+      "headword": "delay",
+      "existingSenses": [
+        {
+          "id": "v000037:s01",
+          "pos": "noun",
+          "meaningKo": "지연"
+        }
+      ],
+      "focus": "delay verb; delayed by vs until",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000038",
+      "headword": "discount",
+      "existingSenses": [
+        {
+          "id": "v000038:s01",
+          "pos": "noun",
+          "meaningKo": "할인"
+        }
+      ],
+      "focus": "discount adjective/verb; reduced price vs dismiss",
+      "pilotProposalIds": [
+        "pilot-011"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000039",
+      "headword": "refund",
+      "existingSenses": [
+        {
+          "id": "v000039:s01",
+          "pos": "noun",
+          "meaningKo": "환불"
+        }
+      ],
+      "focus": "refund verb with stress; noun retained",
+      "pilotProposalIds": [
+        "pilot-001"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000040",
+      "headword": "invoice",
+      "existingSenses": [
+        {
+          "id": "v000040:s01",
+          "pos": "noun",
+          "meaningKo": "청구서"
+        }
+      ],
+      "focus": "invoice verb; invoice customer for amount",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000041",
+      "headword": "supplier",
+      "existingSenses": [
+        {
+          "id": "v000041:s01",
+          "pos": "noun",
+          "meaningKo": "공급업체"
+        }
+      ],
+      "focus": "supplier vs vendor; supplier of",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000042",
+      "headword": "shipment",
+      "existingSenses": [
+        {
+          "id": "v000042:s01",
+          "pos": "noun",
+          "meaningKo": "발송된 화물"
+        }
+      ],
+      "focus": "shipment act vs goods",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000043",
+      "headword": "warehouse",
+      "existingSenses": [
+        {
+          "id": "v000043:s01",
+          "pos": "noun",
+          "meaningKo": "창고"
+        }
+      ],
+      "focus": "warehouse verb (relevance check); storage facility",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000044",
+      "headword": "deadline",
+      "existingSenses": [
+        {
+          "id": "v000044:s01",
+          "pos": "noun",
+          "meaningKo": "마감 기한"
+        }
+      ],
+      "focus": "deadline meet/miss/extend; due date",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000045",
+      "headword": "contract",
+      "existingSenses": [
+        {
+          "id": "v000045:s01",
+          "pos": "noun",
+          "meaningKo": "계약; 계약서"
+        }
+      ],
+      "focus": "contract verb and noun; stress",
+      "pilotProposalIds": [
+        "pilot-005"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000046",
+      "headword": "agreement",
+      "existingSenses": [
+        {
+          "id": "v000046:s01",
+          "pos": "noun",
+          "meaningKo": "합의; 계약"
+        }
+      ],
+      "focus": "agreement contract vs consensus; reach agreement",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000047",
+      "headword": "policy",
+      "existingSenses": [
+        {
+          "id": "v000047:s01",
+          "pos": "noun",
+          "meaningKo": "정책; 방침"
+        }
+      ],
+      "focus": "policy insurance vs organizational rule",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000048",
+      "headword": "procedure",
+      "existingSenses": [
+        {
+          "id": "v000048:s01",
+          "pos": "noun",
+          "meaningKo": "절차"
+        }
+      ],
+      "focus": "procedure steps vs process",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000049",
+      "headword": "requirement",
+      "existingSenses": [
+        {
+          "id": "v000049:s01",
+          "pos": "noun",
+          "meaningKo": "요구 사항"
+        }
+      ],
+      "focus": "requirement formal criterion; meet requirement",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000050",
+      "headword": "qualify",
+      "existingSenses": [
+        {
+          "id": "v000050:s01",
+          "pos": "verb",
+          "meaningKo": "자격을 갖추다"
+        }
+      ],
+      "focus": "qualify for vs qualify statement (relevance check)",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000051",
+      "headword": "application",
+      "existingSenses": [
+        {
+          "id": "v000051:s01",
+          "pos": "noun",
+          "meaningKo": "신청서; 지원서"
+        }
+      ],
+      "focus": "application act, form, software application",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000052",
+      "headword": "candidate",
+      "existingSenses": [
+        {
+          "id": "v000052:s01",
+          "pos": "noun",
+          "meaningKo": "지원자; 후보자"
+        }
+      ],
+      "focus": "candidate for office/job; candidate for funding",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000053",
+      "headword": "vacancy",
+      "existingSenses": [
+        {
+          "id": "v000053:s01",
+          "pos": "noun",
+          "meaningKo": "공석"
+        }
+      ],
+      "focus": "vacancy in job vs hotel room",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000054",
+      "headword": "recruit",
+      "existingSenses": [
+        {
+          "id": "v000054:s01",
+          "pos": "verb",
+          "meaningKo": "채용하다"
+        }
+      ],
+      "focus": "recruit noun vs hiring verb",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000055",
+      "headword": "orientation",
+      "existingSenses": [
+        {
+          "id": "v000055:s01",
+          "pos": "noun",
+          "meaningKo": "신규 구성원 대상 안내 교육"
+        }
+      ],
+      "focus": "orientation induction vs direction/layout",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000056",
+      "headword": "training",
+      "existingSenses": [
+        {
+          "id": "v000056:s01",
+          "pos": "noun",
+          "meaningKo": "교육; 훈련"
+        }
+      ],
+      "focus": "training countability; training session",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000057",
+      "headword": "performance",
+      "existingSenses": [
+        {
+          "id": "v000057:s01",
+          "pos": "noun",
+          "meaningKo": "성과; 업무 수행"
+        }
+      ],
+      "focus": "performance stage event vs job result vs equipment operation",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000058",
+      "headword": "promotion",
+      "existingSenses": [
+        {
+          "id": "v000058:s01",
+          "pos": "noun",
+          "meaningKo": "승진"
+        }
+      ],
+      "focus": "promotion marketing vs career",
+      "pilotProposalIds": [
+        "pilot-003"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000059",
+      "headword": "salary",
+      "existingSenses": [
+        {
+          "id": "v000059:s01",
+          "pos": "noun",
+          "meaningKo": "급여"
+        }
+      ],
+      "focus": "salary vs wage; annual salary",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000060",
+      "headword": "benefit",
+      "existingSenses": [
+        {
+          "id": "v000060:s01",
+          "pos": "noun",
+          "meaningKo": "복리후생 혜택"
+        }
+      ],
+      "focus": "benefit verb; advantage vs employee benefits",
+      "pilotProposalIds": [
+        "pilot-008"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000061",
+      "headword": "expense",
+      "existingSenses": [
+        {
+          "id": "v000061:s01",
+          "pos": "noun",
+          "meaningKo": "비용"
+        }
+      ],
+      "focus": "expense reimbursement, at one's expense",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000062",
+      "headword": "budget",
+      "existingSenses": [
+        {
+          "id": "v000062:s01",
+          "pos": "noun",
+          "meaningKo": "예산"
+        }
+      ],
+      "focus": "budget verb/adjective; within budget",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000063",
+      "headword": "revenue",
+      "existingSenses": [
+        {
+          "id": "v000063:s01",
+          "pos": "noun",
+          "meaningKo": "매출액; 수입(비용 차감 전)"
+        }
+      ],
+      "focus": "revenue vs profit; public revenue context",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000064",
+      "headword": "profit",
+      "existingSenses": [
+        {
+          "id": "v000064:s01",
+          "pos": "noun",
+          "meaningKo": "이익"
+        }
+      ],
+      "focus": "profit verb vs net profit",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000065",
+      "headword": "estimate",
+      "existingSenses": [
+        {
+          "id": "v000065:s01",
+          "pos": "noun",
+          "meaningKo": "견적; 추정치"
+        }
+      ],
+      "focus": "estimate verb vs noun and stress",
+      "pilotProposalIds": [
+        "pilot-007"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000066",
+      "headword": "quotation",
+      "existingSenses": [
+        {
+          "id": "v000066:s01",
+          "pos": "noun",
+          "meaningKo": "견적"
+        }
+      ],
+      "focus": "quotation price vs quoted text",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000067",
+      "headword": "payment",
+      "existingSenses": [
+        {
+          "id": "v000067:s01",
+          "pos": "noun",
+          "meaningKo": "지불; 결제"
+        }
+      ],
+      "focus": "payment act vs amount; installment",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000068",
+      "headword": "balance",
+      "existingSenses": [
+        {
+          "id": "v000068:s01",
+          "pos": "noun",
+          "meaningKo": "잔액; 미지급 잔금"
+        }
+      ],
+      "focus": "balance verb; account balance vs remaining amount",
+      "pilotProposalIds": [
+        "pilot-010"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000069",
+      "headword": "deposit",
+      "existingSenses": [
+        {
+          "id": "v000069:s01",
+          "pos": "noun",
+          "meaningKo": "보증금; 선불금"
+        }
+      ],
+      "focus": "deposit verb; bank deposit vs booking advance",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000070",
+      "headword": "transaction",
+      "existingSenses": [
+        {
+          "id": "v000070:s01",
+          "pos": "noun",
+          "meaningKo": "거래"
+        }
+      ],
+      "focus": "transaction business deal vs payment record",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000071",
+      "headword": "audit",
+      "existingSenses": [
+        {
+          "id": "v000071:s01",
+          "pos": "noun",
+          "meaningKo": "감사"
+        }
+      ],
+      "focus": "audit verb and noun; audit financial statements",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000072",
+      "headword": "expenditure",
+      "existingSenses": [
+        {
+          "id": "v000072:s01",
+          "pos": "noun",
+          "meaningKo": "지출"
+        }
+      ],
+      "focus": "expenditure vs expense; spending",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000073",
+      "headword": "forecast",
+      "existingSenses": [
+        {
+          "id": "v000073:s01",
+          "pos": "noun",
+          "meaningKo": "예측; 전망"
+        }
+      ],
+      "focus": "forecast verb; sales vs weather",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000074",
+      "headword": "merger",
+      "existingSenses": [
+        {
+          "id": "v000074:s01",
+          "pos": "noun",
+          "meaningKo": "합병"
+        }
+      ],
+      "focus": "merger vs acquisition; company context",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000075",
+      "headword": "acquisition",
+      "existingSenses": [
+        {
+          "id": "v000075:s01",
+          "pos": "noun",
+          "meaningKo": "인수"
+        }
+      ],
+      "focus": "acquisition of asset or company vs skill",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000076",
+      "headword": "facility",
+      "existingSenses": [
+        {
+          "id": "v000076:s01",
+          "pos": "noun",
+          "meaningKo": "시설"
+        }
+      ],
+      "focus": "facility building vs amenities plural; distinguish",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000077",
+      "headword": "maintenance",
+      "existingSenses": [
+        {
+          "id": "v000077:s01",
+          "pos": "noun",
+          "meaningKo": "유지보수"
+        }
+      ],
+      "focus": "maintenance of equipment vs upkeep",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000078",
+      "headword": "equipment",
+      "existingSenses": [
+        {
+          "id": "v000078:s01",
+          "pos": "noun",
+          "meaningKo": "장비"
+        }
+      ],
+      "focus": "equipment uncountable; piece of equipment",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000079",
+      "headword": "inspection",
+      "existingSenses": [
+        {
+          "id": "v000079:s01",
+          "pos": "noun",
+          "meaningKo": "점검; 검사"
+        }
+      ],
+      "focus": "inspection safety vs quality; conduct inspection",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000080",
+      "headword": "defect",
+      "existingSenses": [
+        {
+          "id": "v000080:s01",
+          "pos": "noun",
+          "meaningKo": "결함"
+        }
+      ],
+      "focus": "defect noun vs verb (low relevance check)",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000081",
+      "headword": "warranty",
+      "existingSenses": [
+        {
+          "id": "v000081:s01",
+          "pos": "noun",
+          "meaningKo": "품질 보증"
+        }
+      ],
+      "focus": "warranty coverage and claim; guarantee distinction",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000082",
+      "headword": "replacement",
+      "existingSenses": [
+        {
+          "id": "v000082:s01",
+          "pos": "noun",
+          "meaningKo": "교체품"
+        }
+      ],
+      "focus": "replacement person vs item vs process",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000083",
+      "headword": "installation",
+      "existingSenses": [
+        {
+          "id": "v000083:s01",
+          "pos": "noun",
+          "meaningKo": "설치"
+        }
+      ],
+      "focus": "installation act vs installed system",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000084",
+      "headword": "operate",
+      "existingSenses": [
+        {
+          "id": "v000084:s01",
+          "pos": "verb",
+          "meaningKo": "작동시키다; 운용하다"
+        }
+      ],
+      "focus": "operate business vs machine; automatic/intransitive use",
+      "pilotProposalIds": [
+        "pilot-002"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000085",
+      "headword": "efficient",
+      "existingSenses": [
+        {
+          "id": "v000085:s01",
+          "pos": "adjective",
+          "meaningKo": "효율적인"
+        }
+      ],
+      "focus": "efficient vs effective; energy efficiency",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000086",
+      "headword": "implement",
+      "existingSenses": [
+        {
+          "id": "v000086:s01",
+          "pos": "verb",
+          "meaningKo": "시행하다; 실행하다"
+        }
+      ],
+      "focus": "implement noun tool vs verb (relevance check)",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000087",
+      "headword": "comply",
+      "existingSenses": [
+        {
+          "id": "v000087:s01",
+          "pos": "verb",
+          "meaningKo": "준수하다"
+        }
+      ],
+      "focus": "comply with; compliance",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000088",
+      "headword": "regulation",
+      "existingSenses": [
+        {
+          "id": "v000088:s01",
+          "pos": "noun",
+          "meaningKo": "규정"
+        }
+      ],
+      "focus": "regulation rule vs regulation process",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000089",
+      "headword": "authorize",
+      "existingSenses": [
+        {
+          "id": "v000089:s01",
+          "pos": "verb",
+          "meaningKo": "권한을 부여하다; 허가하다"
+        }
+      ],
+      "focus": "authorize person to do vs authorize payment",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000090",
+      "headword": "confidential",
+      "existingSenses": [
+        {
+          "id": "v000090:s01",
+          "pos": "adjective",
+          "meaningKo": "기밀의"
+        }
+      ],
+      "focus": "confidential vs private; confidential information",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000091",
+      "headword": "disclose",
+      "existingSenses": [
+        {
+          "id": "v000091:s01",
+          "pos": "verb",
+          "meaningKo": "공개하다; 밝히다"
+        }
+      ],
+      "focus": "disclose information vs reveal",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000092",
+      "headword": "negotiate",
+      "existingSenses": [
+        {
+          "id": "v000092:s01",
+          "pos": "verb",
+          "meaningKo": "협상하다"
+        }
+      ],
+      "focus": "negotiate contract/terms; negotiate with",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000093",
+      "headword": "renew",
+      "existingSenses": [
+        {
+          "id": "v000093:s01",
+          "pos": "verb",
+          "meaningKo": "갱신하다"
+        }
+      ],
+      "focus": "renew contract/subscription; renewal",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000094",
+      "headword": "terminate",
+      "existingSenses": [
+        {
+          "id": "v000094:s01",
+          "pos": "verb",
+          "meaningKo": "종료하다; 해지하다"
+        }
+      ],
+      "focus": "terminate employment vs agreement; terminate service",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000095",
+      "headword": "amend",
+      "existingSenses": [
+        {
+          "id": "v000095:s01",
+          "pos": "verb",
+          "meaningKo": "수정하다; 개정하다"
+        }
+      ],
+      "focus": "amend contract vs amend legislation",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000096",
+      "headword": "provision",
+      "existingSenses": [
+        {
+          "id": "v000096:s01",
+          "pos": "noun",
+          "meaningKo": "조항"
+        }
+      ],
+      "focus": "provision supply vs clause; plural supplies",
+      "pilotProposalIds": [
+        "pilot-009"
+      ],
+      "status": "pilot-evidence-linked; review-needed",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000097",
+      "headword": "obligation",
+      "existingSenses": [
+        {
+          "id": "v000097:s01",
+          "pos": "noun",
+          "meaningKo": "의무"
+        }
+      ],
+      "focus": "obligation to pay vs contractual obligation",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000098",
+      "headword": "exempt",
+      "existingSenses": [
+        {
+          "id": "v000098:s01",
+          "pos": "adjective",
+          "meaningKo": "면제된"
+        }
+      ],
+      "focus": "exempt verb and adjective; exempt from",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000099",
+      "headword": "feasible",
+      "existingSenses": [
+        {
+          "id": "v000099:s01",
+          "pos": "adjective",
+          "meaningKo": "실행 가능한"
+        }
+      ],
+      "focus": "feasible vs practical; feasibility",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    },
+    {
+      "wordId": "v000100",
+      "headword": "substantial",
+      "existingSenses": [
+        {
+          "id": "v000100:s01",
+          "pos": "adjective",
+          "meaningKo": "상당한"
+        }
+      ],
+      "focus": "substantial vs significant; amount/size",
+      "pilotProposalIds": [],
+      "status": "editorial-screened; external-review-not-run",
+      "privateReference": "not-run",
+      "trueToeicFrequency": null
+    }
+  ]
+}
