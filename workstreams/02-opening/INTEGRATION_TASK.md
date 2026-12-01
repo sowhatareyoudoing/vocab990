@@ -1,0 +1,18 @@
+# ADR-009 UX-02 후속 — 공식 디자인 동결 / 독립 통합 준비 승인 (2026-12-01 KST)
+총괄은 사용자 승인 ENGRAM XV / APOTHEOSIS를 공식 디자인으로 인정한다. 확정 기록 commit 26fa9a9c304d612976c7317e85ba1f3dc7e692fe. main a109d0e965ec69900ea1468addd24fb21ae3bb84, V3.4.0 운영, V3.4.1 안정화는 06번 담당. 현재 UX-02 브랜치는 main 대비 90 ahead/70 behind, 예전 공통 문서 포함; 전체 브랜치 병합 금지, 이후 안정 버전을 기준으로 선별 통합. 총괄은 GitHub 기록 및 launch-gate.js 확인, 실제 ZIP/MP4 파일 바이트는 확보 못함(프로젝트/Library 검색 결과 없음). 보고된 제작/디코딩/해시 PASS와 사용자 미감/청감 승인 인정하되 총괄 직접 시험 아님.
+## 동결 기준
+- VOCAB990_APOTHEOSIS_FINAL.zip 4338913 bytes, SHA256 dd3b892c1c3ebb2233b2192f436dbcca6745c633a071da98f9d26a4908b1e025
+- VOCAB990_XV_apotheosis_mobile.mp4 935152 bytes, a88a0ab295e5e7b9ed8dd7bab67210493eb58768af3f24265a91713f9bc64f07
+- VOCAB990_XV_apotheosis_4K.mp4 2561082 bytes, 14728f21bf7b45970bcce2e8358071c20b835ea8fcddc5d81bbbf49b6d2e7388
+- VOCAB990_XV_apotheosis.wav 940844 bytes, 4ff130f8bcdc70e3ec20f2c8dae7eceae257129b9621ca1e0b5af4280c0286bf
+- VOCAB990_XV_apotheosis.py 45ad8926e0a6a3f628ad406b79653f61ea827925d0267ad1bc5aa703d92de254
+- VOCAB990_engram_v15.py 6e7ad8543b7525bfaf388bee84ed9ff3cfadf73d385d509cbd1e61679e61d713
+실제 ZIP 확보 후 SHA256/CRC/manifest/내부 파일 전수 검증. 불일치 시 중지/재확보, 재렌더/재인코딩/재합성 금지. 4K/WAV/소스는 보존용, 모바일 MP4만 앱 배포 후보. 사용자가 기존 ZIP을 로컬에 보관하고 필요 시 프로젝트에 첨부. 바이너리 GitHub 공개 등록은 권리 검토 및 별도 승인 후. 참고 영상/원음/파생 후보는 제외. 독립 합성은 비침해 보증 아님; 제작 소스·자산 provenance/라이선스 검토 필요.
+## 독립 통합 준비 (중간 승인 없이 수행 가능, 운영 변경 금지)
+- cinematic/ 또는 workstreams/02-opening/에 독립 mock shell, gate 및 테스트/통합 명세. 06번의 bootstrap/저장·복구가 항상 우선하며 영상은 부팅의 필수 조건이 아니고 학습 데이터 준비와 분리. 로딩/초기화 실패 시 오프닝이 오류/보호 화면을 가리지 않음. 기존/첫 사용자 온보딩 및 세션 resume 유지, 정상 앱 진입 한 번만, 사용자 설정·학습 데이터 변경 금지. 새 document/cold-launch 정책과 reload/BFCache/pageshow/visibility/background/update controllerchange 구분, 단순 탭/화면 전환/복귀 재생 금지. 실제 iOS cold-launch 판단 한계 명시.
+- 4.900초 파일/294프레임 유지. 현 gate timeout=5000은 play() 호출 전부터 시작되어 4.713초 종료 사례. 재생 시작/first frame/ended/media clock/wall clock 구분. 준비된 상태에서 정상 경로 완주, 로딩 지연/버퍼 정체 시 정적 fallback/skip으로 신속 진입. 전체 진입을 5초 이내로 제한하는 사용자 목표와 4.9초 완전 재생은 로딩 지연 시 동시 보장 불가; 5초 상한 우선, 완주 못한 경우 fallback/timeout으로 명시하고 PASS로 기록 금지. 5초 강제 timer 연장, 무한 대기, playbackRate 변경, 영상/음원 편집 금지. 백그라운드/복귀 elapsed, stale play promise, 중복 완료, DOM 이벤트/타이머 정리 검증. 앱 준비 자체의 시간과 오프닝에 의한 추가 지연을 구분. reduced motion 및 skip 지원.
+- 현재 gate는 muted/defaultMuted=true. 유음 자동재생을 보장하지 않는다. iOS WebKit autoplay 제한 및 muted playsinline play() rejection 대비; 사용자 제스처 기반 소리 켜기/재생 옵션은 선택적, 강제 탭 요구 금지. 기기 음량 존중, 외부 재생 실패 시 무음 또는 정적 fallback으로 앱 진입. 현재 승인 음량 수치 기술 규격, 실제 기기 음량 검증 필요. WebKit 공식 정책 https://webkit.org/blog/6784/ 및 Apple https://developer.apple.com/documentation/webkit/delivering-video-content-for-safari 참조. iOS 27 muted autoplay 관련 공개 이슈 https://bugs.webkit.org/show_bug.cgi?id=321264 는 조사 참고이며 사용자 기기 원인 증거 아님.
+- PWA optional asset: 기존 필수 shell 무결성 및 설치/부팅과 분리, 영상 다운로드/캐시 손상/누락/오프라인/저장 공간 오류 때문에 앱 차단 금지. 정확한 모바일 SHA256, versioned asset URL, 온전한 200 응답 검증, Range/206/416 및 offline media 처리 검토(https://web.dev/articles/sw-range-requests). 실패 시 정적 로고/정상 앱 진입, 기존 학습 기록 무변경. 실제 3.4.1 SW 변경은 06과 별도 통합 승인. 최종 구현 전 최신 안정 버전 소스 재조회.
+- 독립 mock 시험: 정상 ended 및 full duration, 느린 로딩, 오류/404, autoplay 거부(유음 및 무음), reduced motion, skip, foreground/background, 중복 이벤트, offline optional missing/corrupt, range 요청 및 320~430 CSS px Safe Area. Chromium/WebKit 가능한 실제 실행, 정확한 파일 없으면 synthetic video 시험으로 구분; 사용자에게 반복 미감 평가 요구 금지. 실제 iPhone/PWA, 운영 데이터 회귀, 법적 검토 NOT RUN 유지.
+## 통합 시점
+V3.4.1 안정화 출시 및 총괄의 BUG-PWA-001 방어 게이트 검토 이후, 별도 최신 안정 base에서 오프닝 통합 후보 작성 승인 검토. 01번 UX와 전환 인터페이스 협의, 06번 부팅/복구/캐시 소유권 보존. 실제 운영 파일 수정, main 병합, 배포/공개 자산 업로드는 별도 승인. 결과 OPENING_INTEGRATION.md/REPORT.md 및 테스트 코드, 검증 로그, 파일 확보·권리 상태, SHA/한계 보고. 디자인 개발 종료 인정, 독립 통합 준비만 수행.
