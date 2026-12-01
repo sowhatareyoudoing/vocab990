@@ -10,6 +10,8 @@
 
 - ADR-001: 06번 분석 접수, DATA-01/02 및 QA-01/02 설계/테스트 기반 승인, 목표 V3.4.0, UX-02 분리 진행 및 데이터 보호 릴리스 게이트 결정. 실행 코드 변경 또는 테스트 수행 없음.
 
+- ADR-002: 상세 설계 검토 및 DATA-01/02 동시 구현, QA-01 신규 안전성 시험, 이후 QA-02 개발 승인(feature/data-safety 전용). 기준 CI run 46607319420 성공 확인, 기존 5개 결함 미수정, 실제 iPhone 미검증. V3.4.0 배포/병합은 미승인. 이번 main 변경은 문서 전용.
+
 ## V3.3.9 — c78e5ab
 - 절제된 light-traced 로고, 액체 효과 제거, 두꺼운 완료 체크 복원.
 ## V3.3.8 — 8dd2b2d
@@ -39,8 +41,10 @@
 
 향후 형식: 버전/날짜, Added/Changed/Fixed/Data migration/Tests/Known issues, 커밋 또는 PR. 문서만 변경 시 런타임 버전 유지.
 
+
 ## Unreleased — feature/data-safety (V3.4.0 목표, 2026-12-01)
 - Added: DATA_SAFETY_SPEC.md, Node VM 기준/결함 재현 테스트, Playwright Chromium/WebKit smoke, syntax 검사, GitHub Actions QA, 개발용 package 및 ignore 설정.
 - Docs: 17개 과거 커밋 ID 매핑 조사, 신규 저장/백업/이관/복구/동시 실행 설계, 관리 문서 갱신.
 - Tests: Node 22.16.0 발췌 VM 정상 8 PASS, 기존 결함 5 재현(안전성 FAIL), 예상 외 0. 전체 JS/SW/manifest 검사, CI, Playwright, iPhone/PWA NOT RUN. DNS 제한으로 lockfile/브라우저 설치 미완료.
 - Runtime/Data migration: 없음. V3.3.9 유지, main 병합하지 않음. 실제 구현 승인 대기.
+
