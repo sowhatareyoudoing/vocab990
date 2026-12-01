@@ -32,10 +32,10 @@ function worker(caches,fetch){
  vm.runInContext(fs.readFileSync('sw.js','utf8'),ctx);return ctx;
 }
 test('REPRO: unresolved cache open leaves navigation shell verification pending, shares stuck repair',async()=>{
- const g=gate(),ctx=worker({open:()=>g.promise},()=>{throw Error('unexpected network')});
+ const g=gate();let opens=0;const ctx=worker({open:()=>{opens++;return g.promise}},()=>{throw Error('unexpected network')});
  const p=vm.runInContext('ensureShell()',ctx),q=vm.runInContext('ensureShell()',ctx);
- assert.equal(p,q);let settled=false;p.then(()=>settled=true,()=>settled=true);await tick();assert.equal(settled,false);
- g.reject(Error('injected cache failure'));await assert.rejects(p,/injected cache failure/);
+ let settled=0;for(const pending of [p,q])pending.then(()=>settled++,()=>settled++);await tick();assert.equal(opens,1);assert.equal(settled,0);
+ const rejections=Promise.all([assert.rejects(p,/injected cache failure/),assert.rejects(q,/injected cache failure/)]);g.reject(Error('injected cache failure'));await rejections;
  assert.equal(vm.runInContext('repairPromise',ctx),null);
 });
 test('REPRO: old worker rejects newer online asset when exact cached asset is absent',async()=>{
