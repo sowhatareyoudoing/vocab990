@@ -65,3 +65,29 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 - 차기 안정 목표 V3.4.0(확정 배포 아님): P0 데이터/QA 안정화. Blender 포함 필수 아님. main V3.3.9 유지. IndexedDB 전환과 ARCH-01 대규모 분리는 성능 검토 및 P0 이후. FSRS 및 실제 4,000개 확장은 P0 통과 이후.
 - 배포 게이트: 데이터/ID/설정/세션/복습 기록 보존, 잘못된 백업 거부, 저장 실패 안전, 이전 버전 업데이트·오프라인, 자동 및 실제 iPhone Safari/홈 화면 PWA 검증. 미수행 항목은 통과 아님. 실제 기기 검증 방법은 별도 시험 배포 후 결정.
 다음 보고: DATA_SAFETY_SPEC.md, 구버전 ID 매핑 조사 근거, 테스트 구조 및 기준/실패 재현 결과, 작업 SHA/변경 목록, 미해결 의사결정, 구현 승인 요청. 이 승인 기록 자체는 앱 실행 코드 변경이나 테스트 실행이 아니다.
+
+## 총괄 승인 ADR-002 — V3.4.0 구현 착수 (2026-12-01)
+ADR-001의 후속 구현 범위 승인으로 이전의 실행 코드 변경 금지를 feature/data-safety 내부에서만 해제한다. main 병합/배포는 여전히 금지. 검토 기준 main 5b46944812e70c44e47ddd668f1c4fb5f1616eb5, data-safety fecd99ee94708550dfc0bcfcec8d7d8d7968fa4e (14 commits ahead, 0 behind, 13 files, 실행 파일 무변경). [상세 명세 기준본](https://github.com/sowhatareyoudoing/vocab990/blob/fecd99ee94708550dfc0bcfcec8d7d8d7968fa4e/DATA_SAFETY_SPEC.md) 직접 검토. 17개 역사적 앱 커밋 ID 조사와 Node VM 8 정상/5 결함 재현은 06번 보고 및 명세 근거; 총괄이 전부 재실행한 것은 아님.
+총괄 추가 확인: [CI run 46607319420](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46607319420) (fecd99e) completed/success, baseline 및 browser job success. 전체 inline/SW/manifest 검사, npm test, npm install, Playwright Chromium/WebKit 설치 및 smoke test 단계 success. 이는 V3.3.9 기준 검증이며 5개 결함 안전성은 FAIL. 실제 iPhone/PWA/업데이트 및 lockfile 미검증.
+
+### A. 데이터 계약 확정
+- DATA_SAFETY_SPEC 채택하되 아래 보완이 우선. vocab990-v3 원본 불변, vocab990-state-v2 단일 authoritative envelope, vocab990-state-v2-prev 직전 정상 복구 스냅샷. format VOCAB990_STATE / VOCAB990_BACKUP, schemaVersion=2, datasetVersion=legacy24-v1, appVersion, revision, UTC 시각, migration, data:{r,days,session,settings} 채택; 복원은 외부 revision 사용 금지. 앱/스키마/DB/cache 버전 분리. 실제 필드 타입·범위·필수/선택·교차 제약을 구현 전 기계적으로 검증 가능한 규칙과 fixtures로 명시.
+- 0~23→v000001~v000024 고정, 자산/이벤트 핸들러/검색/발음/온보딩 inventory 참조 전수 이관. 실제 배열 재정렬/추가/retired 및 데이터 동일성 시험. 기존 24개 의미/학습 일정 변경 금지.
+- 공식 legacy 설치 데이터는 검증된 매핑을 적용하되 출처 인증으로 간주하지 않음. 외부 무버전 백업은 공식 V3 출처 및 매핑에 대한 사용자 명시 확인과 전체 검증을 모두 충족할 때만 수동 이관; 불명확하면 원본 다운로드/복구 안내, 추측 금지. 존재하지 않았던 설정에만 target=990, introDone=false, visuals=true 등 문서화한 기본값; examPeriod/examUnset 부재는 미정 metadata로 처리. 기존 설정과 날짜를 덮어쓰지 않는다. 소수 goal 등 유효하지 않은 값은 원본 보존, 변경 전 명시 확인 및 변경 내역 표시; 근거 없이 전체 초기화 금지. 세션 경계 자동 전이는 저장된 상태로 확실히 입증할 수 있고 카운트를 증가시키지 않는 경우에만; 불명확하면 사용자 확인으로 세션만 종료할 수 있도록 한다.
+- raw 읽기 실패, 부재, 손상 구별. JSON 파서 단계 중복 키(escape 해석 후 동일 키 포함), 위험 키, 미래/unknown 필드/ID 검사, 객체 크기/깊이 제한 및 안전한 렌더링. 정상 legacy에서 실제 생성 가능한 상태는 fixtures로 검증(북마크만 있는 기록 포함). 복원은 preview+확인+revision 재검사+replace. 자동 merge 없음. 원본 v3 및 현재 상태의 외부 백업 내보내기 유지.
+- 무결성: migration sourceDigest는 정확한 legacy raw 문자열의 UTF-8 SHA-256(인코딩 조건 명시), 원본 재확인은 가능한 경우 문자열 자체 비교, 변경/삭제도 감지. 백업 선택적 SHA-256은 V3.4.0 필수 아님; 구현한다면 RFC 8785 등 명시한 정규화 규격/UTF-8/해시 범위/테스트 벡터 확정 후 추가하며 포함된 해시는 반드시 검증. 해시로 출처 인증하지 않음. 10 MiB는 파일 입력 상한 후보로만 사용; 초기 구현은 10 MiB 입력 초과 거부, 크기/깊이 제한, 저장 quota 실패 별도 처리. 10 MiB 저장 가능성을 보장하지 않으며 실제 iPhone 측정 후 최종 상한 조정. 유효한 큰 원본은 삭제 금지.
+- action 하나의 논리 commit: 후보 복사→검증→lock 및 최신 raw/revision 확인→필요한 정상 snapshot 확보→단일 authoritative setItem→재읽기 검증→UI 확정. 여러 키의 원자성/장애 시 무조건 무변경 보장 금지. snapshot 확보 실패 시 위험 작업 중단; write 성공 여부 불확실/re-read 실패 시 쓰기 중지, 원본 및 후보 보존/내보내기, 중복 재시도 방지 및 재조회. 깨진 신규 상태에서 구버전 자동 복귀 금지. 이전 정상 snapshot은 명시 확인 및 손실 범위 표시 후 복원; 기존 최신 데이터 백업 우선. V3.3.9 코드 revert는 데이터 롤백이 아님; 호환 수정 우선, 역변환은 별도 승인.
+
+### B. 동시 실행
+- Web Locks exclusive lock(vocab990-state-v2-write) 및 revision/기대 raw 비교, storage/BroadcastChannel 보조 통지 승인. 초기화/이관/모든 저장/설정/undo/복원/복구를 같은 규칙으로 보호. stale writer는 자동 merge/덮어쓰기 금지, 최신 상태 확인 및 사용자 재시도. lock 미지원/획득 실패 시 임시 읽기 전용+원본 내보내기+명확한 안내 승인; 실제 주 사용 iPhone Safari 또는 홈 화면 PWA가 정상 학습 불가하면 출시 차단. 단순 localStorage 플래그/타임아웃으로 안전한 잠금 주장 금지. IndexedDB 대체는 별도 승인.
+- 구버전은 lock 미참여: 업데이트 전 모든 구버전 탭/PWA 닫기 안내, 마이그레이션 전후 및 startup/foreground/write 전 legacy raw/digest 비교, 변경 시 신규 쓰기 정지·양쪽 raw 보존·복구 UI. 감지 불가능 경쟁 구간/교차 저장 영역 한계를 명시; 절대적인 동시 실행 차단 또는 데이터 손실 0 보장 금지. 두 실제 브라우저 context 내 페이지 및 구버전 쓰기 시나리오 시험.
+
+### C. 구현 순서 및 승인 범위
+1. feature/data-safety에서 최신 main 관리 문서만 안전하게 동기화(기존 06 작업 보존). 상세 명세에 ADR-002 보완 반영. package-lock.json 생성·검토, npm ci 전환; 네트워크 제한 시 CI에서 lockfile 산출 후 검토/커밋, 무분별한 write 권한/토큰 금지. 기존 CI 성공 결과 기록.
+2. V3.3.9 테스트 재현 경로를 기준 SHA/fixture로 유지하고 신규 구현용 별도 안전성 시험 작성. 현재 VM source anchors와 numeric ID 및 저장 키 단정은 신규 코드에 그대로 적용할 수 없으므로 테스트 분리/재작성. 5개 KNOWN은 신규 안전 assertion으로 전환, 기존 기능 8개 의미 동등 보존; 미래 버전/잘못된 ID/커서 독립 시험. 새 모듈 추가 시 문법/CI 검사 범위 확장.
+3. DATA-01/02 및 세션 전이 논리 저장 동시 구현 활성화, 5개 결함 수정, 모의·브라우저 회귀. 큰 ARCH-01 분리는 제외하되 데이터 안전을 위한 최소 모듈 분리 허용. 기존 스케줄러와 UI/오프닝 시각 효과 유지(오류/복구 UI 최소 추가 승인).
+4. DATA-01/02 검증 후 QA-02 구현 승인: release-specific asset cache, 일관된 코드/자산 버전, 업데이트 중 저장 완료/사용자 동의, 구버전 캐시 관리, 실패/오프라인/롤백 시험. 현재 loopback HTTP smoke는 앱의 HTTPS 조건 때문에 SW 미검증; 별도 HTTPS origin에서 V3.3.9→V3.4.0 업데이트 시험. 실제 서비스와 origin 분리, 합성 기록만 사용. 시험 배포 생성/공개는 총괄 별도 검토. 02번 브랜치와 index.html/SW/자산 공유 충돌 협의; 02번 앱 통합/영상 변경은 이번 범위 아님.
+5. 최신 SHA에 대한 CI/Chromium/WebKit 및 추가 P0 시험 결과, 실패 로그/환경, 원본 보존 비교, 잔여 리스크, 별도 시험 배포안 제출. 실제 iPhone Safari 및 홈 화면 PWA 검증 및 총괄 배포 승인 필수.
+
+### D. 제한
+main V3.3.9 유지, 실행 구현은 feature/data-safety만. main 직접 실행 수정/병합·정식 배포 금지. FSRS/4,000개 실제 확장/IndexedDB/대규모 구조 분리 보류. 02번 시각 디자인 무변경, 사용자 실데이터 사용/커밋 금지. 필요 시 draft PR은 총괄 검토용으로만 생성 가능. V3.4.0은 목표이며 모든 P0 미완료. 본 기록은 관리 문서 변경 및 CI 결과 조회에 한정.
