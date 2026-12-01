@@ -53,10 +53,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=confirm",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "예약 재확인; 타동사",
               "accessed": "2026-12-01",
+              "evidence": "예약 재확인; 타동사; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -100,8 +100,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -152,10 +152,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=attend",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "attend+행사 직접 목적어",
               "accessed": "2026-12-01",
+              "evidence": "attend+행사 직접 목적어; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -199,8 +199,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -251,10 +251,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=purchase",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "구매 명사/동사 분리",
               "accessed": "2026-12-01",
+              "evidence": "구매 명사/동사 분리; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -293,10 +293,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=purchase",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "구매 명사/동사 분리",
               "accessed": "2026-12-01",
+              "evidence": "구매 명사/동사 분리; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -335,8 +335,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -387,10 +387,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=available",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "좌석 이용 가능",
               "accessed": "2026-12-01",
+              "evidence": "좌석 이용 가능; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -434,8 +434,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -486,10 +486,10 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/receipt",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "영수증 의미; 수령은 제외",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "영수증 의미; 수령은 제외; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -533,8 +533,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -585,10 +585,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=deliver",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "수취인에게 운송",
               "accessed": "2026-12-01",
+              "evidence": "수취인에게 운송; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -632,8 +632,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -684,10 +684,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=eligible",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "eligible for 자격",
               "accessed": "2026-12-01",
+              "evidence": "eligible for 자격; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -731,8 +731,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -789,19 +789,19 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=complimentary",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "무료 제공; 칭찬 의미 제외",
               "accessed": "2026-12-01",
+              "evidence": "무료 제공; 칭찬 의미 제외; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             },
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/complimentary",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "무료 제공; 칭찬 의미 제외",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "무료 제공; 칭찬 의미 제외; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -845,8 +845,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -897,10 +897,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=mandatory",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "의무적",
               "accessed": "2026-12-01",
+              "evidence": "의무적; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -944,8 +944,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -997,10 +997,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=inventory",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "재고/목록; CMU 강세 이견",
               "accessed": "2026-12-01",
+              "evidence": "재고/목록; CMU 강세 이견; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1039,10 +1039,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=inventory",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "재고/목록; CMU 강세 이견",
               "accessed": "2026-12-01",
+              "evidence": "재고/목록; CMU 강세 이견; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1081,8 +1081,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1133,19 +1133,19 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=reimburse",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "실비 환급; 사람 for 비용",
               "accessed": "2026-12-01",
+              "evidence": "실비 환급; 사람 for 비용; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             },
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/reimburse",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "실비 환급; 사람 for 비용",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "실비 환급; 사람 for 비용; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1189,8 +1189,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1241,10 +1241,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=renovate",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "건물 보수·개조",
               "accessed": "2026-12-01",
+              "evidence": "건물 보수·개조; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1288,8 +1288,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1340,11 +1340,11 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/allocate",
-              "status": "search-excerpt",
-              "scope": "entry/partial",
-              "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+              "scope": "meaning/pos",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
-              "level": "partial"
+              "evidence": "allocate A to B; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -1387,8 +1387,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1439,10 +1439,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "면제/권리 포기",
               "accessed": "2026-12-01",
+              "evidence": "면제/권리 포기; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1481,10 +1481,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "면제/권리 포기",
               "accessed": "2026-12-01",
+              "evidence": "면제/권리 포기; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1523,8 +1523,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1575,10 +1575,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=expedite",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "배송 신속 처리",
               "accessed": "2026-12-01",
+              "evidence": "배송 신속 처리; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1622,8 +1622,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1674,10 +1674,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "adhere to 두 의미",
               "accessed": "2026-12-01",
+              "evidence": "adhere to 두 의미; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1716,10 +1716,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "adhere to 두 의미",
               "accessed": "2026-12-01",
+              "evidence": "adhere to 두 의미; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1758,8 +1758,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1821,10 +1821,10 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/prospective",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "장래 고객",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "장래 고객; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1868,8 +1868,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -1920,10 +1920,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=discrepancy",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "문서 간 불일치",
               "accessed": "2026-12-01",
+              "evidence": "문서 간 불일치; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -1967,8 +1967,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2019,11 +2019,11 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/contingent",
-              "status": "search-excerpt",
-              "scope": "entry/partial",
-              "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
+              "scope": "meaning/pos",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
-              "level": "partial"
+              "evidence": "on/upon 조건 의존; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -2066,8 +2066,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2118,10 +2118,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=stipulate",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "계약 조건 규정",
               "accessed": "2026-12-01",
+              "evidence": "계약 조건 규정; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -2165,8 +2165,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2227,15 +2227,6 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=commensurate",
-              "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "상응; s/sh 변이",
-              "accessed": "2026-12-01",
-              "level": "dictionary-entry"
-            },
-            {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/commensurate",
               "status": "search-excerpt",
@@ -2243,6 +2234,15 @@
               "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
               "accessed": "2026-12-01",
               "level": "partial"
+            },
+            {
+              "name": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=commensurate",
+              "scope": "meaning/pos",
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "상응; s/sh 변이; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -2285,8 +2285,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2337,10 +2337,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=rectify",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "오류 시정",
               "accessed": "2026-12-01",
+              "evidence": "오류 시정; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -2384,8 +2384,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2436,10 +2436,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=mitigate",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "위험 감소; 제거 아님",
               "accessed": "2026-12-01",
+              "evidence": "위험 감소; 제거 아님; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -2483,8 +2483,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2536,10 +2536,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=prerequisite",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "선행 요건",
               "accessed": "2026-12-01",
+              "evidence": "선행 요건; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -2583,8 +2583,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2635,11 +2635,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=schedule",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "일정 명사; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -2681,8 +2681,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2731,11 +2731,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=appointment",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "방문 예약; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -2777,8 +2777,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2825,13 +2825,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=reservation",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/reservation",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "숙박 예약; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -2873,8 +2873,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -2923,11 +2923,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=customer",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "고객 응대; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -2969,8 +2969,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3031,10 +3031,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=employee",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "직원 강세 변이",
               "accessed": "2026-12-01",
+              "evidence": "직원 강세 변이; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -3077,8 +3077,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3125,13 +3125,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=manager",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/manager",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "부서 관리자; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3173,8 +3173,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3221,13 +3221,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=meeting",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/meeting",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "회의 개최; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3269,8 +3269,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3319,11 +3319,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=notice",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "공지 게시; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3365,8 +3365,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3415,11 +3415,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=submit",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "신청서 제출; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3461,8 +3461,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3511,11 +3511,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=request",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "서면 요청 명사; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3557,8 +3557,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3607,11 +3607,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=approve",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "예산 승인; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3653,8 +3653,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3703,11 +3703,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=cancel",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "발송 전 주문 취소; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3749,8 +3749,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3799,11 +3799,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=delay",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "항공편 지연; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -3845,8 +3845,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3895,10 +3895,10 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/discount",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "가격 할인 명사",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "가격 할인 명사; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -3941,8 +3941,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -3996,6 +3996,15 @@
               "evidence": "본문 일부 또는 검색 발췌; 완전 검증 아님",
               "accessed": "2026-12-01",
               "level": "partial"
+            },
+            {
+              "name": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=refund",
+              "scope": "meaning/pos",
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "환불 명사; 동사와 강세 구분; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4037,8 +4046,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4087,11 +4096,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=invoice",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "청구 대금 지급; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4133,8 +4142,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4181,13 +4190,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=supplier",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/supplier",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "부품 공급 업체; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4229,8 +4238,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4279,11 +4288,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=shipment",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "발송 화물; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4325,8 +4334,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4375,11 +4384,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=warehouse",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "물류 창고; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4421,8 +4430,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4471,11 +4480,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=deadline",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "기한 준수; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4517,8 +4526,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4567,11 +4576,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=contract",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "계약 명사 강세; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4613,8 +4622,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4661,13 +4670,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=agreement",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/agreement",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "합의 on; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4709,8 +4718,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4759,11 +4768,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=policy",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "반품 방침; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4805,8 +4814,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4855,11 +4864,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=procedure",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "안전 절차; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4901,8 +4910,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -4949,13 +4958,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=requirement",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/requirement",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "요건 충족; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -4997,8 +5006,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5047,11 +5056,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=qualify",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "qualify for 지원금; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5093,8 +5102,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5141,13 +5150,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=application",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/application",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "신청서 의미; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5189,8 +5198,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5239,11 +5248,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=candidate",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "직책 지원자; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5285,8 +5294,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5335,11 +5344,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=vacancy",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "회계 공석; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5381,8 +5390,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5431,11 +5440,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=recruit",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "직원 채용; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5477,8 +5486,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5527,10 +5536,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=orientation",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "신입 안내 교육",
               "accessed": "2026-12-01",
+              "evidence": "신입 안내 교육; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -5573,8 +5582,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5621,13 +5630,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=training",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/training",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "교육 불가산; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5669,8 +5678,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5717,13 +5726,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=performance",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/performance",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "성과 평가; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5765,8 +5774,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5815,11 +5824,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=promotion",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "승진 의미; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5861,8 +5870,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -5911,11 +5920,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=salary",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "연간 급여; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -5957,8 +5966,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6007,11 +6016,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=benefit",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "복리후생 복수; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6053,8 +6062,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6101,13 +6110,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=expense",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/expense",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "출장 경비; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6149,8 +6158,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6199,11 +6208,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=budget",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "예산 한도; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6245,8 +6254,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6295,10 +6304,10 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/revenue",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "매출액과 이익 구분",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "매출액과 이익 구분; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -6341,8 +6350,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6391,11 +6400,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=profit",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "이익; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6437,8 +6446,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6487,10 +6496,10 @@
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/estimate",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "견적 명사 끝 음절",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "견적 명사 끝 음절; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -6533,8 +6542,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6583,11 +6592,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=quotation",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "가격 견적; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6629,8 +6638,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6677,13 +6686,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=payment",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/payment",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "대금 수령; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6725,8 +6734,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6775,11 +6784,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=balance",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "미지급 잔액; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6821,8 +6830,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6871,11 +6880,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=deposit",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "예약 보증금; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -6917,8 +6926,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -6965,13 +6974,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=transaction",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/transaction",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "거래 완료; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7013,8 +7022,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7063,11 +7072,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=audit",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "재무 감사; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7109,8 +7118,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7157,13 +7166,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=expenditure",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/expenditure",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "지출; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7205,8 +7214,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7253,13 +7262,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=forecast",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/forecast",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "매출 전망; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7301,8 +7310,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7351,11 +7360,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=merger",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "합병; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7397,8 +7406,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7445,13 +7454,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=acquisition",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/acquisition",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "기업 인수; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7493,8 +7502,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7543,11 +7552,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=facility",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "제조 시설; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7589,8 +7598,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7637,13 +7646,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=maintenance",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/maintenance",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "정기 유지보수; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7685,8 +7694,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7733,13 +7742,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=equipment",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/equipment",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "장비 불가산; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7781,8 +7790,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7829,13 +7838,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=inspection",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/inspection",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "설비 점검; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7877,8 +7886,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -7927,11 +7936,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=defect",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "결함 명사 강세; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -7973,8 +7982,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8023,11 +8032,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=warranty",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "품질 보증; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8069,8 +8078,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8111,19 +8120,19 @@
           ],
           "examples": [
             {
-              "en": "We will send a replacement for the damaged item.",
-              "ko": "파손된 제품의 교체품을 보내 드리겠습니다."
+              "en": "A replacement for the faulty scanner will arrive on Wednesday.",
+              "ko": "결함이 있는 스캐너의 교체품은 수요일에 도착할 것이다."
             }
           ],
           "sources": [
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=replacement",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "교체품; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8165,8 +8174,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8213,13 +8222,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=installation",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/installation",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "설치 일정; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8261,8 +8270,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8311,11 +8320,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=operate",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "기계 조작; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8357,8 +8366,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8407,11 +8416,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=efficient",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "효율적 절차; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8453,8 +8462,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8504,10 +8513,10 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=implement",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "정책 실행 동사 끝 음절",
               "accessed": "2026-12-01",
+              "evidence": "정책 실행 동사 끝 음절; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -8550,8 +8559,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8600,11 +8609,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=comply",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "comply with; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8646,8 +8655,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8694,13 +8703,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=regulation",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/regulation",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "안전 규정; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8742,8 +8751,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8775,7 +8784,7 @@
         {
           "id": "v000089:s01",
           "pos": "verb",
-          "meaningKo": "권한을 부여하다",
+          "meaningKo": "권한을 부여하다; 허가하다",
           "collocations": [
             {
               "en": "authorize access",
@@ -8792,11 +8801,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=authorize",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "접근 권한 허가; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8838,8 +8847,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8888,11 +8897,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=confidential",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "기밀 정보; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -8934,8 +8943,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -8984,11 +8993,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=disclose",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "이해충돌 공개; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9030,8 +9039,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9080,11 +9089,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=negotiate",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "계약 조건 협상; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9126,8 +9135,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9174,13 +9183,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=renew",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/renew",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "허가 갱신; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9222,8 +9231,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9270,13 +9279,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=terminate",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/terminate",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "계약 해지; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9318,8 +9327,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9368,11 +9377,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=amend",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "계약 수정; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9414,8 +9423,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9464,11 +9473,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=provision",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "계약 조항; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9510,8 +9519,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9558,13 +9567,13 @@
           ],
           "sources": [
             {
-              "name": "American Heritage",
-              "url": "https://www.ahdictionary.com/word/search.html?q=obligation",
-              "status": "lookup-pending",
+              "name": "Collins",
+              "url": "https://www.collinsdictionary.com/us/dictionary/english/obligation",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "의무 이행; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9606,8 +9615,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9656,11 +9665,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=exempt",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "exempt from; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9702,8 +9711,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9752,11 +9761,11 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=feasible",
-              "status": "lookup-pending",
               "scope": "meaning/pos",
-              "evidence": "not checked",
-              "accessed": null,
-              "level": "none"
+              "status": "direct-verified",
+              "accessed": "2026-12-01",
+              "evidence": "실행 가능; dictionary entry text observed; IPA and all usage fields not certified",
+              "level": "dictionary-entry"
             }
           ],
           "lifecycle": "active",
@@ -9798,8 +9807,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
@@ -9848,19 +9857,19 @@
             {
               "name": "American Heritage",
               "url": "https://www.ahdictionary.com/word/search.html?q=substantial",
+              "scope": "meaning/pos",
               "status": "direct-verified",
-              "scope": "meaning/pos/pronunciation",
-              "evidence": "상당한 정도",
               "accessed": "2026-12-01",
+              "evidence": "상당한 정도; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             },
             {
               "name": "Collins",
               "url": "https://www.collinsdictionary.com/us/dictionary/english/substantial",
-              "status": "direct-verified",
               "scope": "meaning/pos",
-              "evidence": "상당한 정도",
+              "status": "direct-verified",
               "accessed": "2026-12-01",
+              "evidence": "상당한 정도; dictionary entry text observed; IPA and all usage fields not certified",
               "level": "dictionary-entry"
             }
           ],
@@ -9903,8 +9912,8 @@
         "humanReview": false,
         "fields": {
           "ipa": "CMU headword lookup; IPA review pending",
-          "pos": "editorial-reviewed",
-          "meaning": "editorial-reviewed",
+          "pos": "dictionary entry compared; human verification pending",
+          "meaning": "dictionary entry compared; editorial sense selection; human verification pending",
           "collocations": "editorial-reviewed",
           "examples": "editorial-reviewed",
           "translations": "editorial-reviewed"
