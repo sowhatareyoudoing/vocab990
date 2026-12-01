@@ -38,3 +38,9 @@
 - 저장소 초기화.
 
 향후 형식: 버전/날짜, Added/Changed/Fixed/Data migration/Tests/Known issues, 커밋 또는 PR. 문서만 변경 시 런타임 버전 유지.
+
+## Unreleased — feature/data-safety (V3.4.0 목표, 2026-12-01)
+- Added: DATA_SAFETY_SPEC.md, Node VM 기준/결함 재현 테스트, Playwright Chromium/WebKit smoke, syntax 검사, GitHub Actions QA, 개발용 package 및 ignore 설정.
+- Docs: 17개 과거 커밋 ID 매핑 조사, 신규 저장/백업/이관/복구/동시 실행 설계, 관리 문서 갱신.
+- Tests: Node 22.16.0 발췌 VM 정상 8 PASS, 기존 결함 5 재현(안전성 FAIL), 예상 외 0. 전체 JS/SW/manifest 검사, CI, Playwright, iPhone/PWA NOT RUN. DNS 제한으로 lockfile/브라우저 설치 미완료.
+- Runtime/Data migration: 없음. V3.3.9 유지, main 병합하지 않음. 실제 구현 승인 대기.
