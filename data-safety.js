@@ -77,7 +77,7 @@ function answer(data,ok,revealed,now,date){
  if(ended)d.session=s.mode==='skim'&&s.picked.length?{mode:'learn',ids:s.picked,i:0,picked:[],goal:s.goal}:s.mode==='learn'?{mode:'review',ids:s.ids,i:0,picked:[],goal:s.goal}:null;
  return {data:validate(d),ended}
 }
-function store({storage,locks,digest,now=()=>new Date().toISOString()}){
+function store({storage,locks,digest,now=()=>new Date().toISOString(),onPhase=()=>{}}){
  let current=null,raw=null,legacy=null,prev=null,loaded=false,blocked=true,candidate=null;
  let epoch=0,active=null,uncertain=false;
  const read=()=>({raw:storage.getItem(KEY),legacy:storage.getItem(LEGACY),prev:storage.getItem(PREV)});
@@ -96,7 +96,7 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
   }catch(e){blocked=true;throw e}finally{if(active===t)active=null}
  }
  function write(t,data,revision,d,x,snapshot){
-  guard(t);const v=envelope(data,revision,d,now());candidate=JSON.stringify(v);
+  guard(t);onPhase('COMMIT');guard(t);const v=envelope(data,revision,d,now());candidate=JSON.stringify(v);
   verify(t,x);
   // setItem is synchronous; an attempted write cannot be undone on timeout or failed readback.
   let expected={...x};

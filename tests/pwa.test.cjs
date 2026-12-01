@@ -92,6 +92,10 @@ for(const [name,engine] of Object.entries({chromium,webkit})) for(const base of 
    assert.ok(f.requests().slice(count).some(x=>x.mode==='new'&&new URL(x.path,url).href===u),'repair actually fetched '+asset);
    assert.equal(await raw(p,A.KEY),learned);assert.equal(await raw(p,A.LEGACY),legacy)
   }
+  stage('corrupt cached bytes are repaired from exact release without state write');
+  const corrupted=new URL('icon.svg',url).href;await p.evaluate(async ({c,u})=>(await caches.open(c)).put(u,new Response('corrupt cached icon')),{c:CACHE,u:corrupted});
+  const repairCount=f.requests().length;await p.goto(url+'?corrupt-cache=1',{waitUntil:'domcontentloaded'});await ready(p);
+  assert.ok(f.requests().slice(repairCount).some(x=>x.mode==='new'&&new URL(x.path,url).href===corrupted));assert.equal(await raw(p,A.KEY),learned);
   stage('missing module + outage fails closed; mismatched online bytes also rejected');
   const moduleURL=new URL(required[1],url).href;await p.evaluate(async ({c,u})=>(await caches.open(c)).delete(u),{c:CACHE,u:moduleURL});
   f.mode('outage');let recovery=await p.goto(url+'?missing-offline=1',{waitUntil:'domcontentloaded'});assert.equal(recovery.status(),503);await p.getByRole('heading',{name:'VOCAB 990 리소스 복구 필요'}).waitFor();assert.equal(await raw(p,A.KEY),learned);

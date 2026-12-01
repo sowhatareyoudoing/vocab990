@@ -12,6 +12,7 @@ async function fixture(engine,fn,options={}){
  }finally{if(browser)await browser.close();server.closeAllConnections();await new Promise(r=>server.close(r))}
 }
 const raw=(p,k)=>p.evaluate(k=>localStorage.getItem(k),k);
+async function makeState(){const map=new Map([[A.LEGACY,legacy]]),old={exports:{}};new Function('module',require('node:child_process').execFileSync('git',['show','2c8696b82f05e8f38ba540ffcfce0a44ec52019b:data-safety.js'],{encoding:'utf8'}))(old);const s=old.exports.store({storage:{getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)},locks:{request:(n,o,f)=>f({name:n})},digest:async v=>require('node:crypto').createHash('sha256').update(v).digest('hex')});await s.open();return map.get(A.KEY)}
 const ready=p=>p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!busy&&!store.blocked());
 const visible=p=>p.locator('#bootStatus').isVisible();
 for(const [name,engine] of Object.entries({chromium,webkit})){
@@ -42,4 +43,31 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
   p.removeAllListeners('dialog');p.on('dialog',d=>{msg=d.message();return d.dismiss()});
   await p.locator('input[type=file]').setInputFiles({name:'qa.json',mimeType:'application/json',buffer:Buffer.from(backup)});await p.waitForFunction(()=>!busy);assert.match(msg,/\n백업:/);assert.match(msg,/\n자동 병합/);assert.ok(!msg.includes('\\n'));assert.equal(await raw(p,A.KEY),before)
  }));
+ test(name+' render exception and unhandled rejection block writes, retain original state',{timeout:45000},()=>fixture(engine,async(p,url)=>{
+  const original=await makeState();
+  await p.addInitScript(({key,value})=>{localStorage.setItem(key,value);const d=Object.getOwnPropertyDescriptor(Element.prototype,'innerHTML');Object.defineProperty(Element.prototype,'innerHTML',{...d,set(v){if(this.id==='app')throw Error('injected render failure');return d.set.call(this,v)}})},{key:A.KEY,value:original});
+  await p.goto(url);await p.getByText(/추가 저장을 중지했습니다/).waitFor();const diag=await p.evaluate(()=>VocabBoot.diagnostic());assert.equal(diag.code,'RENDER_ERROR');assert.equal(diag.failureStage,'RENDER');assert.equal(await raw(p,A.KEY),original);assert.equal(await raw(p,A.LEGACY),legacy);assert.equal(await p.evaluate(()=>allowed()),false)
+ }));
+ test(name+' late file read after rejection cannot restore, prompt, or write',{timeout:45000},()=>fixture(engine,async(p,url)=>{
+  await p.goto(url);await ready(p);await p.getByRole('button',{name:'설정',exact:true}).click();const before=await raw(p,A.KEY),prev=await raw(p,A.PREV);
+  await p.evaluate(()=>{const original=Blob.prototype.arrayBuffer;Blob.prototype.arrayBuffer=function(){return new Promise((resolve,reject)=>{window.__lateFile=()=>{Blob.prototype.arrayBuffer=original;original.call(this).then(resolve,reject)}})}});
+  let prompts=0;p.removeAllListeners('dialog');p.on('dialog',d=>{prompts++;return d.dismiss()});
+  const backup=A.backup(A.state(before).data,new Date().toISOString());
+  await p.locator('input[type=file]').setInputFiles({name:'qa.json',mimeType:'application/json',buffer:Buffer.from(backup)});
+  await p.waitForFunction(()=>typeof window.__lateFile==='function');
+  await p.evaluate(()=>window.dispatchEvent(new Event('unhandledrejection')));await p.getByText(/추가 저장을 중지했습니다/).waitFor();assert.equal(await p.evaluate(()=>VocabBoot.diagnostic().failureStage),'RESTORE');
+  await p.evaluate(()=>window.__lateFile());await p.waitForFunction(()=>!busy);assert.equal(prompts,0);assert.equal(await raw(p,A.KEY),before);assert.equal(await raw(p,A.PREV),prev);assert.equal(await p.evaluate(()=>allowed()),false)
+ }));
+ test(name+' snapshot recovery confirmation has real newline; cancellation leaves all raw bytes unchanged',{timeout:45000},()=>fixture(engine,async(p,url)=>{
+  const snap=await makeState();await p.addInitScript(({key,prev,snap})=>{localStorage.setItem(key,'{broken');localStorage.setItem(prev,snap)},{key:A.KEY,prev:A.PREV,snap});
+  await p.goto(url);await p.getByRole('heading',{name:'학습 기록 보호'}).waitFor();let msg='';p.removeAllListeners('dialog');p.on('dialog',d=>{msg=d.message();return d.dismiss()});
+  await p.getByRole('button',{name:'직전 정상 스냅샷 복원 검토',exact:true}).click();await p.waitForFunction(()=>!busy);assert.match(msg,/\n현재 원본/);assert.ok(!msg.includes('\\n'));assert.equal(await raw(p,A.KEY),'{broken');assert.equal(await raw(p,A.PREV),snap);assert.equal(await raw(p,A.LEGACY),legacy)
+ }));
+ test(name+' legacy repair confirmation has real newline; cancellation leaves original unchanged',{timeout:45000},()=>fixture(engine,async(p,url)=>{
+  const invalid=JSON.stringify({...JSON.parse(legacy),session:{mode:'review',ids:[0],i:1,picked:[],goal:10}});
+  await p.addInitScript(({key,value})=>localStorage.setItem(key,value),{key:A.LEGACY,value:invalid});
+  await p.goto(url);await p.getByRole('heading',{name:'학습 기록 보호'}).waitFor();let msg='';p.removeAllListeners('dialog');p.on('dialog',d=>{msg=d.message();return d.dismiss()});
+  await p.getByRole('button',{name:'기존 V3 설정·세션 복구 검토',exact:true}).click();assert.match(msg,/\n진행 중 세션만 종료/);assert.ok(!msg.includes('\\n'));assert.equal(await raw(p,A.KEY),null);assert.equal(await raw(p,A.LEGACY),invalid)
+ }));
+
 }
