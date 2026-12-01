@@ -6,5 +6,7 @@ const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)];
 assert.ok(scripts.length,'inline scripts found');
 for(const [,script] of scripts)new vm.Script(script,{filename:'index.html'});
 new vm.Script(fs.readFileSync('sw.js','utf8'),{filename:'sw.js'});
+new vm.Script(fs.readFileSync('data-safety.js','utf8'),{filename:'data-safety.js'});
 JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));
-console.log('Inline JavaScript, SW syntax and manifest JSON parsed.');
+for(const file of fs.readdirSync('tests').filter(f=>f.endsWith('.cjs')))new vm.Script(fs.readFileSync('tests/'+file,'utf8'),{filename:file});
+console.log('Inline JavaScript, data-safety module, SW, test scripts and manifest JSON parsed.');
