@@ -30,7 +30,7 @@ const raw=(p,key)=>p.evaluate(k=>localStorage.getItem(k),key);
 const keys=p=>p.evaluate(()=>caches.keys());
 for(const [name,engine] of Object.entries({chromium,webkit})){
  test(name+' isolated HTTPS: V3.3.9 to V3.4.0, consent, origin outage and failed update',{timeout:150000},()=>fixture(engine,name,async f=>{
-  const {context,url}=f,p=await context.newPage();const stage=m=>console.log('[PWA '+name+'] '+m);p.setDefaultTimeout(20000);p.setDefaultNavigationTimeout(20000);p.on('dialog',d=>d.accept());
+  const {context,url}=f,p=await context.newPage();const stage=m=>console.log('[PWA '+name+'] '+m);p.setDefaultTimeout(20000);p.setDefaultNavigationTimeout(20000);p.on('dialog',d=>d.accept());p.on('console',m=>console.log('[console '+name+'] '+m.type()+' '+m.text().slice(0,300)));p.on('pageerror',e=>console.log('[pageerror '+name+'] '+e.message));p.on('requestfailed',r=>console.log('[requestfailed '+name+'] '+r.url()+' '+r.failure()?.errorText));
   stage('legacy online');await p.goto(url);await p.getByText('V3.3.9',{exact:true}).first().waitFor();
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
   assert.equal(await raw(p,A.LEGACY),legacy);
@@ -38,7 +38,10 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
   const migrated=await raw(p,A.KEY),v=A.state(migrated);assert.equal(v.data.r.v000001.interval,2);assert.equal(v.data.r.v000010.star,true);assert.deepEqual(v.data.session.ids,['v000001']);assert.equal(await raw(p,A.LEGACY),legacy);
   stage('wait for complete candidate');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();if(!r.waiting&&!r.installing)await Promise.race([r.update(),new Promise((_,reject)=>setTimeout(()=>reject(Error('update request timeout')),15000))])});
   await p.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting);
-  await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();
+  const inspect=()=>p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration(),w=x=>x?{state:x.state,url:x.scriptURL}:null,n=document.getElementById('updateNotice'),b=document.getElementById('updateApply'),style=x=>x?{display:getComputedStyle(x).display,visibility:getComputedStyle(x).visibility,rect:x.getBoundingClientRect().toJSON(),hidden:x.hidden}:null;return {t:performance.now(),visibility:document.visibilityState,scope:r?.scope,controller:w(navigator.serviceWorker.controller),active:w(r?.active),installing:w(r?.installing),waiting:w(r?.waiting),localScope:updateRegistration?.scope,localWaiting:w(updateRegistration?.waiting),ready,busy,study,intro,blocked:store.blocked(),updateRequested,updateMessage,notice:style(n),button:style(b),buttonText:b?.textContent,noticeText:n?.textContent}});
+  console.log('[state waiting '+name+'] '+JSON.stringify(await inspect()));
+  const timer=setInterval(()=>inspect().then(v=>console.log('[timeline '+name+'] '+JSON.stringify(v))).catch(()=>{}),2000);
+  try{await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor()}finally{clearInterval(timer);console.log('[state end '+name+'] '+JSON.stringify(await inspect()))}
   // Other controlled clients must prevent immediate activation.
   stage('second tab blocks activation');const q=await context.newPage();q.setDefaultTimeout(20000);q.setDefaultNavigationTimeout(20000);q.on('dialog',d=>d.accept());await q.goto(url);await ready(q);
   await p.getByRole('button',{name:'업데이트 적용',exact:true}).click();
