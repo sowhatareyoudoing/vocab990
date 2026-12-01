@@ -1,0 +1,57 @@
+{
+  "environment": "JavaScript V8 isolate, same validator function; Node CLI NOT RUN",
+  "tests": [
+    {
+      "name": "valid staging",
+      "result": "PASS"
+    },
+    {
+      "name": "duplicate ID",
+      "result": "PASS"
+    },
+    {
+      "name": "normalized duplicate",
+      "result": "PASS"
+    },
+    {
+      "name": "legacy mapping",
+      "result": "PASS"
+    },
+    {
+      "name": "empty translation",
+      "result": "PASS"
+    },
+    {
+      "name": "missing source",
+      "result": "PASS"
+    },
+    {
+      "name": "wrong sense reference",
+      "result": "PASS"
+    },
+    {
+      "name": "frequency assertion",
+      "result": "PASS"
+    },
+    {
+      "name": "count",
+      "result": "PASS"
+    },
+    {
+      "name": "release blocked",
+      "result": "PASS"
+    },
+    {
+      "name": "wrong source URL",
+      "result": "PASS"
+    },
+    {
+      "name": "missing IPA",
+      "result": "PASS"
+    },
+    {
+      "name": "wrong visual reference",
+      "result": "PASS"
+    }
+  ]
+}
