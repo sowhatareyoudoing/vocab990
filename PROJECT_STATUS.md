@@ -221,3 +221,8 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 - 사용자 요청: 원음 편집본의 권리 위험 해소. 원본 녹음 및 파생 샘플은 배포 후보에서 제외하고 독립 합성 후보 제작. 기존 원음의 권리자/라이선스 및 법적 비침해 여부 미확인; 편집/피치 변경만으로 권리 해결 불가. 독립 합성도 비침해 보증 아님.
 - 새 소스 VOCAB990_XV_original_resonance.py: 외부 음원 입력 없음, 자체 발진기·필터·랜덤 합성 잔향, G3→E3 (4반음), 1.72/3.23초 두 지속음, 별도 도입/여운, 전체 4.9초. 이전 참고 음원 직접 파생 아님. 제작 소스 SHA256 f7d48be652630eb253ff0012dee2f6c5fe52c735aaf7c1d12b69f3147ab2575d, WAV SHA256 11e4cb270fad8265e5febf55a4023030d3cfef31c814d26c964cc76562340913. 최초 측정 -8.6 LUFS로 과도한 음량, 5.7dB 낮춰 최종 모바일 -14.3 LUFS/-7.7 dBTP. 실제 청감 및 독창성 평가 미수행.
 - VOCAB990_XV_original_resonance_{mobile,4K}.mp4: 294프레임/60fps/4.900초, H.264/AAC 48kHz stereo, 양쪽 전체 decode 및 XV 영상 스트림 해시 동일 확인. 소스와 영상 채팅 제공, 공개 저장소에는 관리 기록만. 원음 권리 미확인 후보 미등록 유지. 기존 운영 앱/학습 데이터/HTML 변경 없음. 총괄 승인, 기존 watchdog, 실제 iPhone 및 미감/청감/권리 검토 남음.
+
+
+## UX-02 XV — Grand Resonance (2026-12-01)
+- Original Resonance 사용자 긍정 평가 후 더 웅장한 음향 요청. 기존 독립 합성 소스 기준 G3/E3, 1.72/3.23초 onset 및 지속 길이 유지. 저역 옥타브, 5개 detune 보이스의 중역 배음, 부드러운 어택, 도입 상승층, 자체 합성 반향 강화. 외부 음원 및 참고 PCM 미사용. 초기 -9.8 LUFS 측정 후 2.7dB 감쇄, 최종 모바일 -12.5 LUFS/-5.6 dBTP. 청감/권리 검토 미수행.
+- VOCAB990_XV_grand_resonance.py/.wav 및 _mobile.mp4/_4K.mp4 로컬 생성. 양쪽 294프레임/60fps/4.900초, H.264/AAC 48kHz stereo, 전체 decode 통과, 기존 영상 stream SHA256 모바일 9afb1fb10ec43a542b5bcb7ee1197d0a12183ea0a13165fb5287eee04f34e7a9 / 4K ccf51e100bd2315257767c65729cd9c108e15c80b8faba5521d98794b71f0241 동일. 기존 앱·학습 데이터 변경 없음. 실제 청감·iPhone·통합 미검증. 기존 watchdog 이슈 및 총괄 승인 조건 유지.
