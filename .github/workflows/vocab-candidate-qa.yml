@@ -24,3 +24,7 @@ jobs:
           if node workstreams/04-vocab/validate-v02.cjs --release; then exit 1; fi
       - name: Benchmark 4000 entry fixture
         run: node --expose-gc workstreams/04-vocab/benchmark-v02.cjs
+      - name: Validate TOEIC pilot and gap screen
+        run: |
+          node workstreams/04-vocab/validate-toeic-pilot.cjs
+          node --test workstreams/04-vocab/validate-toeic-pilot.test.cjs
