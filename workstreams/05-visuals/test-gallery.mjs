@@ -1,0 +1,11 @@
+// Node.js or compatible JS runtime; no browser, network or storage.
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const html=fs.readFileSync(new URL('./gallery.html',import.meta.url),'utf8');
+const js=html.split('<script>')[1].split('</script>')[0];
+class N{constructor(tag){this.tag=tag;this.children=[];this.style={};this.parentNode=null;this.listeners={};this.checked=false;this.value="";this.textContent=""}append(...nodes){for(const n of nodes){n.parentNode=this;this.children.push(n)}}replaceChildren(){this.children.forEach(n=>n.parentNode=null);this.children=[]}addEventListener(k,f){this.listeners[k]=f}replaceWith(n){const p=this.parentNode;if(p){p.children[p.children.indexOf(this)]=n;n.parentNode=p;this.parentNode=null}}}
+const ids=Object.fromEntries(["pick","enabled","fail","progress","position","card","reveal","learn","prev","next","status"].map(k=>[k,new N(k)]));ids.enabled.checked=true;
+new Function("document",js)({createElement:t=>new N(t),getElementById:k=>ids[k]});
+const descend=n=>[n,...n.children.flatMap(descend)],imgs=()=>descend(ids.card).filter(n=>n.tag==="img"),txt=()=>descend(ids.card).map(n=>n.textContent).join(" ");
+let count=0;const check=(name,b)=>{assert.ok(b,name);count++;console.log("PASS",name)};
+check("initial hidden",imgs().length===0&&!txt().includes("영수증"));ids.reveal.onclick();check("reveal receipt",imgs().length===1&&imgs()[0].src==="assets/v000005.svg"&&txt().includes("영수증"));ids.enabled.checked=false;ids.enabled.onchange();check("toggle off no image",imgs().length===0&&txt().includes("영수증"));ids.enabled.checked=true;ids.enabled.onchange();ids.fail.checked=true;ids.fail.onchange();const img=imgs()[0];check("failure source",img.src==="assets/missing-test.svg");img.listeners.error();check("fallback replaces img",imgs().length===0&&txt().includes("결제 완료된 영수증"));ids.next.onclick();check("next resets",imgs().length===0&&!txt().includes("배송하다"));ids.learn.onclick();check("learning shows asset",imgs().length===1&&txt().includes("배송하다"));ids.reveal.onclick();check("recall return hides answer",imgs().length===0&&!txt().includes("배송하다"));ids.pick.value="0";ids.pick.onchange();ids.reveal.onclick();check("no asset word text fallback",imgs().length===0&&txt().includes("확인하다"));check("audit absent from learner view",!html.includes('id="audit"'));console.log(count+" checks");
