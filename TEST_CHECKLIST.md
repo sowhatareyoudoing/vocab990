@@ -192,3 +192,14 @@
 | 독립 Chromium | PASS | 최초/기존 ended, 시작하기, 유음 media state, skip, reduced motion, pageerror=0 |
 | main 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
 | 최종 미감/청감/iPhone/PWA/오프라인/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
+
+
+## UX-02 ENGRAM XIII 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 마침표 배열 11개 / V 기하 및 그래프 | PASS | XII 배열 동일, V 최소 간격 2.650448, 경계 여유 0.717099, 부모선 도착 검사 |
+| 최초 4K 렌더 | FAIL | timeout, 203/240프레임 |
+| 분할 복구·전체 decode·규격 | PASS | 203+37, 4K/1080p 240프레임/60fps/4초, PTS 최대 편차 0.000000334초, 마지막 black max=0 |
+| 소닉 로고 음향 기술 검사 | PASS | 48kHz stereo, A/B/C -16.0/-15.9/-16.0 LUFS, true peak -4.0/-4.0/-5.7 dBTP |
+| 독립 Chromium | PASS | 최초/기존 ended, 시작하기, A/B/C 유음 재생 media state, skip, reduced motion, pageerror 0 |
+| 최종 미감/실제 청감/기억성/iPhone/PWA/법률/통합 | NOT RUN | 사용자 검토·총괄 승인 및 실기기 시험 필요 |
