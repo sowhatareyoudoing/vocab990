@@ -121,3 +121,14 @@
 | 방향 및 정착 | PASS (표본) | 8개 추출 프레임의 마지막 정방향 V. 및 오른쪽 점 확인 |
 | 독립 HTML Chromium | PASS | set_content 재생 완료, 재재생, reduced motion; pageerror 없음 |
 | file:// 및 iPhone/PWA/4K/미적 승인 | NOT RUN | file:// 관리자 정책 차단; 실제 기기·4K 및 사용자 승인 필요 |
+
+
+## UX-02 시안 07 실행 흐름 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 07 영상 규격/샘플 프레임 | PASS | ffprobe 720×1280, 30fps, 120프레임, 4초, H.264; 복귀 없이 마지막 검정 |
+| gate JS 문법/소스 동일성 | PASS | node --check, GitHub 재조회 4c14c19f8ae9cd52e69dfe2fbdc7f3cdda3c8b64 |
+| 최초 및 기존 사용자 영상 종료/목표 버튼 | PASS (독립 Chromium) | set_content 모의 화면, ended 각각 확인 및 시작하기 클릭 |
+| skip/자동재생 거부/reduced motion | PASS (독립 Chromium) | 실제 클릭/모의 rejected play/미디어 설정, pageerror 없음 |
+| 실제 앱 상태·세션·오프라인·타임아웃·background/iPhone/4K | NOT RUN | 운영 부팅 미연결; 총괄 승인 및 통합 시험 필요 |
+| 영상 품질 및 환영 화면 실제 픽셀 동일성 | NOT RUN | 사용자 승인 및 실제 기기 비교 필요 |
