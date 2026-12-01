@@ -42,7 +42,7 @@ function validate(data,catalog=known){
   for(const k of ['miss','correct'])if(own(r,k))check(integer(r[k]),k);
  }
  let total=0;for(const [k,v] of Object.entries(data.days)){check(day(k)&&integer(v),'days');total+=v;check(integer(total),'days 합계')}
- session(data.session,catalog);return data
+ session(data.session,catalog);const s=data.session;if(s){if(s.mode==='skim'){for(const id of s.ids.slice(0,s.i)){const r=data.r[id];check(r&&(s.picked.includes(id)?r.state==='learn':r.state==='known'),'선별 완료 기록 불일치')}}else for(const id of s.ids)check(data.r[id]?.state==='learn','학습/복습 세션 기록 불일치')}return data
 }
 function migration(raw,{repairGoal=false,closeSession=false}={}){
  const x=parse(raw);fields(x,['goal','exam','r','days','session'],['target','introDone','visuals',...OPT]);check(object(x.r),'legacy r');
@@ -86,7 +86,7 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
   current=v;raw=candidate;legacy=expectedLegacy;loaded=true;blocked=false;candidate=null;return clone(v)
  }
  async function open(repairs={}){
-  blocked=true;loaded=false;current=null;candidate=null;
+  blocked=true;loaded=false;current=null;
   const x=read();raw=x.raw;legacy=x.legacy;
   if(raw!==null){current=state(raw);check(current.migration.sourceDigest===await hash(legacy),'legacy 원본 변경');verify(raw,legacy);loaded=true;if(!locks||typeof locks.request!=='function')return clone(current);blocked=false;return clone(current)}
   check(locks&&typeof locks.request==='function','Web Locks 미지원: 읽기 전용');
@@ -103,7 +103,7 @@ function store({storage,locks,digest,now=()=>new Date().toISOString()}){
    return write(p.data,rev+1,d,expected,expectedLegacy,snap)})
  }
  async function verifyCurrent(){try{check(loaded&&current,'상태 미확인');verify(raw,legacy);check(current.migration.sourceDigest===await hash(legacy),'legacy digest 변경');verify(raw,legacy);return true}catch(e){blocked=true;throw e}}
- return {open,commit,recover,verifyCurrent,read,blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
+ return {open,commit,recover,verifyCurrent,read,original:()=>({raw,legacy}),blocked:()=>blocked,candidate:()=>candidate,current:()=>current&&clone(current),stop:()=>{blocked=true}}
 }
 return Object.freeze({LEGACY,KEY,PREV,LOCK,VERSION,DATASET,APP,MAX,WORDS,IDS,parse,validate,migration,state,backup,imported,defaults,flat,nested,answer,store,clone});
 });
