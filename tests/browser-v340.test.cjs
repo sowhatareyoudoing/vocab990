@@ -7,6 +7,7 @@ const {chromium,webkit}=require('playwright');
 const A=require('../data-safety.js');
 const legacy=JSON.stringify({goal:10,target:990,exam:'',r:{9:{star:true}},days:{'2026-11-30':4},session:null,introDone:true,visuals:true});
 const routes={'/':['index.html','text/html'],'/index.html':['index.html','text/html'],'/data-safety.js':['data-safety.js','application/javascript'],'/manifest.webmanifest':['manifest.webmanifest','application/manifest+json'],'/sw.js':['sw.js','application/javascript'],'/icon.svg':['icon.svg','image/svg+xml']};
+for(const file of ["engram-xv-icon-512.png","engram-xv-icon-192.png","engram-xv-apple-touch-icon-180.png","engram-xv-icon-maskable-512.png"])routes['/'+file]=[file,'image/png'];
 async function setup(engine,fn){
  const server=http.createServer((req,res)=>{const f=routes[new URL(req.url,'http://localhost').pathname];if(!f){res.writeHead(404).end();return}res.writeHead(200,{'Content-Type':f[1]+'; charset=utf-8','Cache-Control':'no-store'}).end(fs.readFileSync(f[0]))});
  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
@@ -24,8 +25,8 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
   const v=await state(p);assert.equal(v.migration.sourceDigest,createHash('sha256').update(legacy,'utf8').digest('hex'));assert.equal(v.data.r.v000010.star,true);assert.equal(v.data.days['2026-11-30'],4);assert.equal(await p.evaluate(k=>localStorage.getItem(k),A.LEGACY),legacy);
   await p.getByRole('button',{name:'스키밍 시작',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await wait(p);
   await p.getByRole('button',{name:'알고 있어요',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
-  await p.getByRole('button',{name:'↶',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await wait(p);
-  await p.getByRole('button',{name:'알고 있어요',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
+  await p.waitForTimeout(300);await p.getByRole('button',{name:'↶',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await wait(p);
+  await p.waitForTimeout(300);await p.getByRole('button',{name:'알고 있어요',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
   await p.getByRole('button',{name:'←',exact:true}).click();await p.reload();await wait(p);await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await p.getByText('attend',{exact:true}).waitFor();await wait(p);
   assert.equal((await state(p)).data.r.v000001.state,'known');assert.equal((await state(p)).data.session.i,1);
   await p.getByRole('button',{name:'←',exact:true}).click();await p.getByRole('button',{name:'설정',exact:true}).click();

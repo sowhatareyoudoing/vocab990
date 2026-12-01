@@ -55,10 +55,15 @@ test('same schema previous patch reads state and backup without rewriting, next 
  new Function('module',source)(m);const oldApi=m.exports,next=A;
  const f=fixture(legacy({r:{0:{star:true}}})),old=oldApi.store({storage:f.storage,locks:f.locks,digest,now:()=>now});await old.open();const before=f.map.get(A.KEY);
  const upgraded=next.store({storage:f.storage,locks:f.locks,digest,now:()=>now});const opened=await upgraded.open();eq(opened.appVersion,'3.4.0');eq(f.map.get(A.KEY),before);eq(next.imported(oldApi.backup(opened.data,now)),opened.data);
- const d=next.clone(opened.data);d.r[b]={star:true};const v=await upgraded.commit(d);eq(v.appVersion,'3.4.1');eq(v.revision,1);eq(f.map.get(A.PREV),before);eq(f.map.get(A.LEGACY),legacy({r:{0:{star:true}}}));
+ const d=next.clone(opened.data);d.r[b]={star:true};const v=await upgraded.commit(d);eq(v.appVersion,'3.5.0');eq(v.revision,1);eq(f.map.get(A.PREV),before);eq(f.map.get(A.LEGACY),legacy({r:{0:{star:true}}}));
  throws(()=>oldApi.state(f.map.get(A.KEY)),/버전/);throws(()=>oldApi.imported(next.backup(d,now)),/버전/);
 });
 test('app version compatibility never bypasses schema, dataset, field or future version validation',()=>{
- const original=JSON.parse(A.backup(A.defaults(),now));for(const version of ['3.4.2','3.5.0','3.3.9','3.4.00','3.4.0-rc.1',null,340]){const x=A.clone(original);x.appVersion=version;throws(()=>A.imported(JSON.stringify(x)),/버전/)}
+ const original=JSON.parse(A.backup(A.defaults(),now));for(const version of ['3.4.2','3.5.1','3.6.0','3.3.9','3.4.00','3.4.0-rc.1',null,340]){const x=A.clone(original);x.appVersion=version;throws(()=>A.imported(JSON.stringify(x)),/버전/)}
  for(const change of [x=>x.schemaVersion=3,x=>x.datasetVersion='future',x=>x.data.settings.extra=true]){const x=A.clone(original);change(x);throws(()=>A.imported(JSON.stringify(x)))}
+});
+
+test('V3.4.1 exact stable state and backup: read unchanged, first write stamps 3.5.0, old writer rejects',async()=>{
+ const m={exports:{}};new Function('module',require('node:child_process').execFileSync('git',['show','9fbe2a2f51086868a487c9c2c51f43db53cfbd63:data-safety.js'],{encoding:'utf8'}))(m);
+ const old=m.exports,f=fixture(legacy({r:{0:{star:true}}})),s=old.store({storage:f.storage,locks:f.locks,digest,now:()=>now});await s.open();const before=f.map.get(A.KEY),original=f.map.get(A.LEGACY),next=f.store();const opened=await next.open();eq(opened.appVersion,'3.4.1');eq(f.map.get(A.KEY),before);eq(A.imported(old.backup(opened.data,now)),opened.data);const v=await next.commit(opened.data);eq(v.appVersion,'3.5.0');eq(v.revision,opened.revision+1);eq(f.map.get(A.PREV),before);eq(f.map.get(A.LEGACY),original);throws(()=>old.state(f.map.get(A.KEY)),/버전/);throws(()=>old.imported(A.backup(v.data,now)),/버전/)
 });

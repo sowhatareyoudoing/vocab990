@@ -1,7 +1,7 @@
 name: Vocab 990 QA
 on:
   push:
-    branches: [feature/data-safety, fix/v3.4.1-stability]
+    branches: [feature/data-safety, fix/v3.4.1-stability, integration/v3.5.0-ui]
   pull_request:
     branches: [main]
 permissions:
@@ -53,6 +53,7 @@ jobs:
         with:
           node-version: '22.16.0'
       - name: ADR-008 approved patch scope and release identity
+        if: github.ref != 'refs/heads/integration/v3.5.0-ui'
         shell: bash
         run: |
           set -euo pipefail
@@ -63,6 +64,15 @@ jobs:
           git diff --name-only a109d0e965ec69900ea1468addd24fb21ae3bb84 HEAD | while read -r file; do
             case "$file" in index.html|data-safety.js|sw.js|tests/*|.github/workflows/qa.yml|.github/workflows/adr007-diagnostic.yml|scripts/prepare-qa-packages.cjs|V341_STABILITY_PLAN.md|V341_IMPLEMENTATION_REPORT.md|PROJECT_STATUS.md|ROADMAP.md|CHANGELOG.md) ;; *) echo "Unapproved path $file"; exit 1;; esac
           done
+      - name: ADR-012 integration scope and release identity
+        if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+        run: |
+          set -euo pipefail
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-1')process.exit(1)"
+          git diff --name-only 9fbe2a2f51086868a487c9c2c51f43db53cfbd63 HEAD | while read -r file; do
+            case "$file" in index.html|data-safety.js|sw.js|manifest.webmanifest|engram-xv-*.png|tests/*|.github/workflows/qa.yml|scripts/prepare-qa-packages.cjs|workstreams/integration/*) ;; *) echo "Unapproved path $file"; exit 1;; esac
+          done
+          git show 9fbe2a2f51086868a487c9c2c51f43db53cfbd63:icon.svg | cmp - icon.svg
       - run: npm run check:syntax
       - run: npm run test:baseline
       - run: npm test
@@ -92,6 +102,9 @@ jobs:
       - run: npm run test:baseline:browser
       - run: npm run test:browser
       - run: npm run test:pwa
+      - name: Integrated UI and asset regression
+        if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+        run: node --test tests/adr012-browser.cjs
       - name: Candidate startup and UI fault injection
         if: success() || failure()
         run: node --test tests/adr008-browser.cjs
@@ -102,3 +115,33 @@ jobs:
           path: test-results/*.zip
           if-no-files-found: ignore
           retention-days: 7
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always() && github.ref == 'refs/heads/integration/v3.5.0-ui'
+        with:
+          name: v350-screenshots-HOLD
+          path: test-results/v350-*.png
+          if-no-files-found: warn
+          retention-days: 7
+  stable341:
+    if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 9fbe2a2f51086868a487c9c2c51f43db53cfbd63
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
