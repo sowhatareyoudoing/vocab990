@@ -154,3 +154,15 @@
 | 09 독립 Chromium | PASS | set_content 390×844 최초/기존 ended, skip, reduced motion, pageerror 0 |
 | 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
 | 시각 승인/법적 검토/4K/실기기/앱 통합 | NOT RUN | 승인 전 보류 |
+
+
+## UX-02 ENGRAM X 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 09 콘셉트/빛 질감/확장 | PASS (사용자) | 기존 형태 마감만 개선 요청 |
+| 10 Python 구문/구조 보존 | PASS | py_compile; 19개 기하/상태 배열 np.array_equal, FPS/N 동일, 149 노드/285 연결 |
+| 네이티브 4K 및 모바일 렌더 | PASS | ffprobe 각각 2160×3840 / 1080×1920, 60fps/240프레임/4초; 양쪽 전체 decode 무오류 |
+| 표본 프레임 | PASS | 6개 시점 IX/X 비교, 3.96초 black max=0 (모바일) |
+| 독립 Chromium | PASS | 최초 ended, 시작하기, 기존 ended, skip, reduced motion, pageerror=0 |
+| main 실행 파일 동일성 | PASS | {"index.html":true,"sw.js":true,"manifest.webmanifest":true,"icon.svg":true} |
+| 최종 시각 승인/법률/실기기/오프라인/통합 | NOT RUN | 사용자·총괄 승인 및 별도 시험 필요 |
