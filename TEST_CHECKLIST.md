@@ -216,3 +216,14 @@
 | 독립 Chromium | PASS | 최초/기존 ended, 목표, 유음 media state, skip/reduced motion, pageerror 0 |
 | 실제 iPhone/청감/미감/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
 | 운영 앱 코드 | 변경 없음 | 이번 UX-02 관리 문서만 갱신 |
+
+
+## UX-02 ENGRAM XV 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| XIV 연결망/마침표 | PASS | 13개 배열 동일 |
+| 4K/모바일 전체 규격/디코딩 | PASS | 294프레임/60fps/4.900초, H.264/AAC, PTS 최대 편차 3.333e-7초, 마지막 max=0 |
+| 음향 규격 | PASS | 48kHz stereo, -17.9 LUFS/-4.3 dBTP |
+| 독립 최초 완전 재생 | FAIL | 5초 watchdog, 영상 4.713초에서 종료된 사례 |
+| 독립 화면 연결/기존 유음/skip/reduced motion | PASS | Chromium ended 및 목적지, pageerror 0 |
+| 실제 기기/청감/미감/통합 | NOT RUN | 승인 및 후속 테스트 필요 |
