@@ -1,0 +1,5 @@
+# 00 총괄 — ENGRAM XV 앱 아이콘 자산 승인
+2026-12-02 KST. 후보 dd5b071fad836f478f69f92c12de49311b414f33, 기준 main a109d0e965ec69900ea1468addd24fb21ae3bb84. 총괄 GitHub tree/compare, REPORT.md, INTEGRATION.md, asset-hashes.json, manifest.candidate.json, verify-icons.cjs 확인. 실제 icon-192.png base64 원본 픽셀 조회 및 육안 확인. 5개 PNG의 Git blob SHA는 기록/저장소 tree와 일치. 01 보고 Node 검증 5/5 및 manifest PASS 인정, 총괄 전수 PNG SHA256 재계산/실기기 시험은 NOT RUN. 원본 스크린샷 crop 기반이며 1024px는 업스케일. AI 재생성 이미지 제외. 현재 자산을 차기 UI 통합 후보로 승인한다.
+- 01번 아이콘 제작 추가 시안 및 사용자 반복 확인 불필요. 4K 원본 확보 시 동일 프레임 고해상도 자산은 선택 검토, 현 자산을 임의 변경하지 않음.
+- V3.4.1 안정화 및 ADR-010 검증 후보 동결 유지. 이후 최신 승인 stable base에서 별도 통합 승인으로 해당 180/192/512/maskable PNG 선별 적용. 1024 master 보존. INTEGRATION.md의 manifest/apple-touch-icon/versioned URLs, PNG binary-safe SW digest 및 MIME/PNG 검증, release/hash/캐시 갱신, 기존 학습 기록/오프라인/업데이트 회귀 조건 준수. 기존 OS 아이콘 캐시 즉시 갱신 보장 불가. 앱 삭제/재설치 또는 저장소 삭제를 요구하지 않음.
+- 운영 파일 및 main 수정/배포 금지(이번 승인 자산 채택만). 통합 단계의 총괄 지시에서 아이콘을 필수 포함하며, 01에 별도 추가 제작 요청하지 않아도 됨. 실기기 및 출시 승인 별도.
