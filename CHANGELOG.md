@@ -9,6 +9,7 @@
 - Tests: 68/68 자동화 PASS, QA iPhone 핵심 시험 PASS, 운영 5/5 SHA-256 및 URL alias 2/2 PASS.
 - Released: PR #1 merge 2c8696b82f05e8f38ba540ffcfce0a44ec52019b, Pages 46648418483 SUCCESS.
 - Known issue: 운영 PWA 최초 실행/강제 종료 후 검은 화면 FAIL; iPhone 재시동 후 V3.4.0 실행 및 핵심 smoke 사용자 확인 PASS. 근본 원인 미확인, BUG-PWA-001 추적 제안. 운영 JSON 전체 비교/내부 SW 계측/운영 Safari 별도 smoke NOT RUN.
+- ADR-007: 정식 출시 인정, 문서 재배포 CI 46650681670 SUCCESS 확인. BUG-PWA-001 P0 OPEN 정식 등록, V3.4.1 부팅 안정화 우선(분석 승인, 실행 변경 미승인). 기존 P0 출시 전 완료 유지.
 - UI 두 결함 및 신규 기능은 이번 출시 제외. 자세한 승인 및 증거는 PROJECT_STATUS의 ADR-006 참조.
 
 ## V3.3.9 — 문서 관리 체계 (역사적 기록, 2026-12-01)
