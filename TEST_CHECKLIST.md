@@ -245,3 +245,11 @@
 | 원본 영상 스트림 보존 | PASS | SHA256 9afb1fb10ec43a542b5bcb7ee1197d0a12183ea0a13165fb5287eee04f34e7a9 일치 |
 | 후보 음량 균형 | PASS | 양쪽 -16.0 LUFS; -8.5/-8.4 dBTP |
 | 실제 청감/4K 신규 mux/실기기/통합 | NOT RUN | 사용자 승인 필요 |
+
+
+## UX-02 XV Cinematic Duo 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 4K/모바일 영상 스트림 보존 및 디코딩 | PASS | 각각 SHA256 기존 XV 일치; 294프레임/4.900초, 전체 decode 무오류 |
+| 음향 기술 규격 | PASS | 48kHz stereo, -14.3 LUFS/-2.0 dBTP, 두 번째 음 80Hz 미만 에너지 77.77% |
+| 청감/실기기/통합 | NOT RUN | 사용자 승인 및 기존 watchdog 보완 필요 |
