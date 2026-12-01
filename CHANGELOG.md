@@ -76,3 +76,7 @@
 
 ## UX-02 APERTURE 06 (2026-12-01)
 - 기존 SVG와 시스템 글꼴을 보존하는 4초 로컬 광학 모션 시안 및 독립 HTML 제작. 금빛/크리스털/세리프 제외. Python 구문, 실제 720×1280 MP4 및 Chromium 독립 미리보기 검증. 미적 승인·4K·iOS 미검증. 앱 미변경, 관리 기록만 등록.
+
+
+## UX-02 APERTURE 07 launch flow (2026-12-01)
+- 4초 확대 후 암흑 종료 영상 및 독립 흐름 미리보기 제작. 최초 온보딩과 새 실행 스플래시 분리 방향 확정. Added: cinematic/launch-gate.js (4c14c19f8ae9cd52e69dfe2fbdc7f3cdda3c8b64); 기존 앱 부팅과 미연결, 기존 학습 데이터 무변경. 실제 Chromium 독립 시안의 종료/최초·기존 사용자 경로/시작하기/skip/모의 autoplay 거부/reduced motion 확인. 4K·앱 통합·iPhone 미검증. P0/ADR-004 승인 게이트 유지.
