@@ -305,3 +305,12 @@
 | 전체 디코딩 | PASS | 양쪽 ffmpeg -xerror 정상 종료 |
 | 음향 기술 규격 | PASS | 48kHz stereo, -10.3 LUFS/-4.1 dBTP |
 | 실제 청감/실기기/통합/권리 | NOT RUN | 별도 승인 및 검토 필요 |
+
+
+## UX-02 XV Apotheosis 검증 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 합성 코드 | PASS | py_compile, 외부 음원 입력 없음 |
+| 영상 스트림/규격/전체 decode | PASS | Majesty와 각각 SHA256 동일, 294프레임/60fps/4.900초, ffmpeg -xerror |
+| 음향 기술 규격 | PASS | 48kHz stereo, -9.9 LUFS/-1.7 dBTP |
+| 실제 청감/권리/실기기/통합 | NOT RUN | 사용자 및 총괄 승인 필요 |
