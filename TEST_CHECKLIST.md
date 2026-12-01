@@ -111,3 +111,13 @@
 | 05 영상 규격 재확인 | PASS | ffprobe 720×1280, 120프레임, 4초 |
 | 05 시각 승인 | FAIL | 사용자가 이전보다 나아졌으나 수준 미달로 평가 |
 | 06, 4K, 앱 통합, 실기기 | NOT RUN | 신규 제작 및 승인 전 |
+
+
+## UX-02 시안 06 검사 (2026-12-01)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 원본 로고 및 wordmark 규격 | PASS (소스) | main SVG 두 경로, CSS font-family/850/-0.9px/clamp 동일 |
+| Python 구문 및 영상 | PASS | py_compile, ffprobe H.264 720×1280, 30fps, 120프레임, 4초, 304611 bytes |
+| 방향 및 정착 | PASS (표본) | 8개 추출 프레임의 마지막 정방향 V. 및 오른쪽 점 확인 |
+| 독립 HTML Chromium | PASS | set_content 재생 완료, 재재생, reduced motion; pageerror 없음 |
+| file:// 및 iPhone/PWA/4K/미적 승인 | NOT RUN | file:// 관리자 정책 차단; 실제 기기·4K 및 사용자 승인 필요 |
