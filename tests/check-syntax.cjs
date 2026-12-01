@@ -9,4 +9,5 @@ new vm.Script(fs.readFileSync('sw.js','utf8'),{filename:'sw.js'});
 new vm.Script(fs.readFileSync('data-safety.js','utf8'),{filename:'data-safety.js'});
 JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));
 for(const file of fs.readdirSync('tests').filter(f=>f.endsWith('.cjs')))new vm.Script(fs.readFileSync('tests/'+file,'utf8'),{filename:file});
+new vm.Script(fs.readFileSync('scripts/prepare-qa-packages.cjs','utf8'),{filename:'prepare-qa-packages.cjs'});
 console.log('Inline JavaScript, data-safety module, SW, test scripts and manifest JSON parsed.');

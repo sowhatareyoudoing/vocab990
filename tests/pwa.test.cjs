@@ -11,57 +11,95 @@ const SHA='c78e5ab793cd662f53f86f695c99f23fd3e4c7fe',CACHE='vocab990-release-'+A
 const legacy=JSON.stringify({goal:10,target:990,exam:'',r:{0:{state:'learn',due:Date.UTC(2026,10,30),interval:2,correct:3},9:{star:true}},days:{'2026-11-30':4},session:{mode:'review',ids:[0],i:0,picked:[],goal:10},introDone:true,visuals:true});
 const routes={'/':['index.html','text/html'],'/index.html':['index.html','text/html'],'/data-safety.js':['data-safety.js','application/javascript'],'/manifest.webmanifest':['manifest.webmanifest','application/manifest+json'],'/sw.js':['sw.js','application/javascript'],'/icon.svg':['icon.svg','image/svg+xml']};
 async function fixture(engine,name,fn){
- const dir=fs.mkdtempSync(path.join(os.tmpdir(),'vocab990-https-'));let browser,server,mode='old',badHits=0,outageHits=0;
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'vocab990-https-'));let browser,server,mode='old',badHits=0,outageHits=0,requests=[];
  try{
   const key=path.join(dir,'key.pem'),cert=path.join(dir,'cert.pem');
   execFileSync('openssl',['req','-x509','-newkey','rsa:2048','-nodes','-keyout',key,'-out',cert,'-days','1','-subj','/CN=localhost','-addext','subjectAltName=DNS:localhost,IP:127.0.0.1'],{stdio:'ignore'});
   const old=Object.fromEntries(['index.html','sw.js','manifest.webmanifest','icon.svg'].map(p=>[p,execFileSync('git',['show',SHA+':'+p])]));
-  server=https.createServer({key:fs.readFileSync(key),cert:fs.readFileSync(cert)},(req,res)=>{if(mode==='outage'){outageHits++;req.socket.destroy();return}console.log('[origin '+name+'] '+mode+' '+req.method+' '+req.url);const route=routes[new URL(req.url,'https://localhost').pathname];if(!route||mode==='old'&&!old[route[0]]){res.writeHead(404).end();return}let body=mode==='old'?old[route[0]]:fs.readFileSync(route[0]);if(mode==='bad'&&route[0]==='sw.js'){badHits++;body=Buffer.from(body.toString().replaceAll(A.RELEASE,A.RELEASE+'-invalid'))}res.writeHead(200,{'Content-Type':route[1]+'; charset=utf-8','Cache-Control':'no-store'}).end(body)});
+  server=https.createServer({key:fs.readFileSync(key),cert:fs.readFileSync(cert)},(req,res)=>{if(mode==='outage'){outageHits++;req.socket.destroy();return}console.log('[origin '+name+'] '+mode+' '+req.method+' '+req.url);requests.push({mode,path:req.url});const pathname=new URL(req.url,'https://localhost').pathname;if(pathname==='/index.html'){res.writeHead(308,{Location:'/','Cache-Control':'no-store'}).end();return}const route=routes[pathname];if(!route||mode==='old'&&!old[route[0]]){res.writeHead(404).end();return}let body=mode==='old'||mode==='mixed'&&route[0]==='sw.js'?old[route[0]]:fs.readFileSync(route[0]);if(['mixed','wrong-asset'].includes(mode)&&route[0]==='data-safety.js')body=Buffer.from(body.toString().replaceAll(A.RELEASE,A.RELEASE+'-mismatch'));if(mode==='bad'&&route[0]==='sw.js'){badHits++;body=Buffer.from(body.toString().replaceAll(A.RELEASE,A.RELEASE+'-invalid'))}res.writeHead(200,{'Content-Type':route[1]+'; charset=utf-8','Cache-Control':'no-store'}).end(body)});
   await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
   browser=await engine.launch({headless:true,...(name==='chromium'?{args:['--ignore-certificate-errors']}: {})});
   const context=await browser.newContext({ignoreHTTPSErrors:true,viewport:{width:390,height:844},reducedMotion:'reduce',timezoneId:'Asia/Seoul'});
   await context.addInitScript(({k,raw})=>{if(localStorage.getItem(k)===null)localStorage.setItem(k,raw)},{k:A.LEGACY,raw:legacy});
-  await fn({context,url:'https://127.0.0.1:'+server.address().port,mode:m=>mode=m,badHits:()=>badHits,outageHits:()=>outageHits});
-  await context.close();
+  await context.tracing.start({screenshots:true,snapshots:true,sources:true});
+  try{await fn({context,url:'https://127.0.0.1:'+server.address().port,mode:m=>mode=m,badHits:()=>badHits,outageHits:()=>outageHits,requests:()=>requests.slice()})}
+  catch(e){fs.mkdirSync('test-results',{recursive:true});await context.tracing.stop({path:path.join('test-results','pwa-'+name+'-'+Date.now()+'.zip')});throw e}
+  finally{await context.close()}
  }finally{if(browser)await browser.close();if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}fs.rmSync(dir,{recursive:true,force:true})}
 }
 const ready=p=>p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!busy&&!store.blocked(),null,{timeout:20000});
 const raw=(p,key)=>p.evaluate(k=>localStorage.getItem(k),key);
 const keys=p=>p.evaluate(()=>caches.keys());
+// Await the resolved boolean; waitForFunction(async ...) may stop on Promise truthiness.
+async function eventually(p,fn,arg,label){const until=Date.now()+20000;do{if(await p.evaluate(fn,arg))return;await new Promise(r=>setTimeout(r,200))}while(Date.now()<until);assert.fail('20s condition not met: '+label)}
+const waiting=p=>eventually(p,async()=>{const r=await navigator.serviceWorker.getRegistration();return r?.waiting?.state==='installed'},null,'installed waiting worker');
+const activeCache=p=>eventually(p,async c=>(await caches.keys()).includes(c)&&!(await caches.keys()).includes('vocab990-v3-1'),CACHE,'active release cache');
 for(const [name,engine] of Object.entries({chromium,webkit})){
  test(name+' isolated HTTPS: V3.3.9 to V3.4.0, consent, origin outage and failed update',{timeout:150000},()=>fixture(engine,name,async f=>{
-  const {context,url}=f,p=await context.newPage();const stage=m=>console.log('[PWA '+name+'] '+m);p.setDefaultTimeout(20000);p.setDefaultNavigationTimeout(20000);p.on('dialog',d=>d.accept());p.on('console',m=>console.log('[console '+name+'] '+m.type()+' '+m.text().slice(0,300)));p.on('pageerror',e=>console.log('[pageerror '+name+'] '+e.message));p.on('requestfailed',r=>console.log('[requestfailed '+name+'] '+r.url()+' '+r.failure()?.errorText));
+  const {context,url}=f,p=await context.newPage();const stage=m=>console.log('[PWA '+name+'] '+m);p.setDefaultTimeout(20000);p.setDefaultNavigationTimeout(20000);let declineMigration=false,declineUpdate=false;const prompts=[];p.on('dialog',d=>{const message=d.message();prompts.push(message);if(declineMigration&&message.includes('기존 V3 학습 기록을 이관합니다')){declineMigration=false;return d.dismiss()}if(declineUpdate&&message.includes('학습 기록 저장 상태를 확인한 뒤 업데이트합니다')){declineUpdate=false;return d.dismiss()}return d.accept()});p.on('console',m=>console.log('[console '+name+'] '+m.type()+' '+m.text().slice(0,300)));p.on('pageerror',e=>console.log('[pageerror '+name+'] '+e.message));p.on('requestfailed',r=>console.log('[requestfailed '+name+'] '+r.url()+' '+r.failure()?.errorText));
   stage('legacy online');await p.goto(url);await p.getByText('V3.3.9',{exact:true}).first().waitFor();
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller);
   assert.equal(await raw(p,A.LEGACY),legacy);
-  stage('new online and migration');f.mode('new');await p.reload({waitUntil:'domcontentloaded'});await ready(p);
+  stage('mixed legacy/new shell rejected before any migration');f.mode('mixed');await p.reload({waitUntil:'domcontentloaded'});await p.getByText(/데이터 보호 모듈을 불러오지 못했습니다/).waitFor();assert.equal(await raw(p,A.KEY),null);assert.equal(await raw(p,A.LEGACY),legacy);
+  stage('new online and migration consent separate from worker activation');f.mode('new');declineMigration=true;await p.reload({waitUntil:'domcontentloaded'});await p.getByRole('button',{name:'저장 상태 다시 확인',exact:true}).waitFor();assert.equal(await raw(p,A.KEY),null);assert.equal(await raw(p,A.LEGACY),legacy);
+  await p.getByRole('button',{name:'저장 상태 다시 확인',exact:true}).click();await ready(p);assert.ok(prompts.some(x=>x.includes('데이터 이관용')));
+
   const migrated=await raw(p,A.KEY),v=A.state(migrated);assert.equal(v.data.r.v000001.interval,2);assert.equal(v.data.r.v000010.star,true);assert.deepEqual(v.data.session.ids,['v000001']);assert.equal(await raw(p,A.LEGACY),legacy);
   stage('wait for complete candidate');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();if(!r.waiting&&!r.installing)await Promise.race([r.update(),new Promise((_,reject)=>setTimeout(()=>reject(Error('update request timeout')),15000))])});
-  const deadline=Date.now()+20000;let waiting=false;while(Date.now()<deadline){waiting=await p.evaluate(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting);if(waiting)break;await new Promise(resolve=>setTimeout(resolve,200))}
-  console.log('[verified waiting '+name+'] '+waiting);
-  const inspect=()=>p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration(),w=x=>x?{state:x.state,url:x.scriptURL}:null,n=document.getElementById('updateNotice'),b=document.getElementById('updateApply'),style=x=>x?{display:getComputedStyle(x).display,visibility:getComputedStyle(x).visibility,rect:x.getBoundingClientRect().toJSON(),hidden:x.hidden}:null;return {t:performance.now(),visibility:document.visibilityState,scope:r?.scope,controller:w(navigator.serviceWorker.controller),active:w(r?.active),installing:w(r?.installing),waiting:w(r?.waiting),localScope:updateRegistration?.scope,localWaiting:w(updateRegistration?.waiting),ready,busy,study,intro,blocked:store.blocked(),updateRequested,updateMessage,notice:style(n),button:style(b),buttonText:b?.textContent,noticeText:n?.textContent}});
+  await waiting(p);
+  const inspect=()=>p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration(),w=x=>x?{state:x.state,url:x.scriptURL}:null,n=document.getElementById('updateNotice'),b=document.getElementById('updateApply'),style=x=>x?{display:getComputedStyle(x).display,visibility:getComputedStyle(x).visibility,rect:x.getBoundingClientRect().toJSON(),hidden:x.hidden}:null;return {t:performance.now(),visibility:document.visibilityState,scope:r?.scope,controller:w(navigator.serviceWorker.controller),active:w(r?.active),installing:w(r?.installing),waiting:w(r?.waiting),localScope:updateRegistration?.scope,localWaiting:w(updateRegistration?.waiting),ready,busy,study,intro,blocked:store.blocked(),updateRequested,notice:style(n),button:style(b),buttonText:b?.textContent}});
   console.log('[state waiting '+name+'] '+JSON.stringify(await inspect()));
-  const timer=setInterval(()=>inspect().then(v=>console.log('[timeline '+name+'] '+JSON.stringify(v))).catch(()=>{}),2000);
-  for(const w of context.serviceWorkers()){const phase=await Promise.race([w.evaluate(()=>globalThis.__installPhase||'legacy').catch(e=>String(e)),new Promise(r=>setTimeout(()=>r('worker eval timeout'),1500))]);console.log('[worker phase '+name+'] '+phase)}
-  try{assert.equal(waiting,true,'actual waiting worker after 20s');await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor()}finally{clearInterval(timer);console.log('[state end '+name+'] '+JSON.stringify(await inspect()))}
+  try{await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor()}finally{console.log('[state end '+name+'] '+JSON.stringify(await inspect()))}
+  const state=await inspect();assert.equal(state.waiting?.state,'installed');assert.equal(state.notice.hidden,false);assert.equal(state.notice.display,'block');assert.equal(state.blocked,false);assert.equal(state.study,false);
+  stage('study defers activation notice; pause restores it');
+  await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await ready(p);await p.getByText('confirm',{exact:true}).waitFor();
+  await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor({state:'hidden'});assert.equal((await inspect()).study,true);
+  await p.evaluate(()=>requestUpdate());assert.equal((await inspect()).updateRequested,false);await waiting(p);
+  await p.getByRole('button',{name:'←',exact:true}).click();await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();assert.equal(await raw(p,A.KEY),migrated);
+  stage('declined worker consent leaves data and waiting worker unchanged');declineUpdate=true;await p.getByRole('button',{name:'업데이트 적용',exact:true}).click();await waiting(p);assert.equal(await raw(p,A.KEY),migrated);assert.equal((await inspect()).updateRequested,false);
   // Other controlled clients must prevent immediate activation.
-  stage('second tab blocks activation');const q=await context.newPage();q.setDefaultTimeout(20000);q.setDefaultNavigationTimeout(20000);q.on('dialog',d=>d.accept());await q.goto(url);await ready(q);
+  stage('second tab blocks activation');const q=await context.newPage();q.setDefaultTimeout(20000);q.setDefaultNavigationTimeout(20000);q.on('dialog',d=>d.accept());await q.goto(url);await ready(q);await q.bringToFront();const background=await p.evaluate(()=>document.visibilityState);await p.bringToFront();await eventually(p,()=>document.visibilityState==='visible',null,'foreground visibility');console.log('[foreground '+name+'] background='+background+' foreground=visible');await p.getByRole('button',{name:'업데이트 적용',exact:true}).waitFor();
   await p.getByRole('button',{name:'업데이트 적용',exact:true}).click();
   await p.getByText(/다른 VOCAB 990 탭 또는 앱을 닫고/).waitFor();
   assert.equal(await raw(p,A.KEY),migrated);
   stage('sole tab consents');await q.close();
   await Promise.all([p.waitForNavigation({waitUntil:'load'}),p.getByRole('button',{name:'업데이트 적용',exact:true}).click()]);
   await ready(p);assert.equal(await raw(p,A.KEY),migrated);assert.equal(await raw(p,A.LEGACY),legacy);
-  await p.waitForFunction(async c=>(await caches.keys()).includes(c)&&!(await caches.keys()).includes('vocab990-v3-1'),CACHE);
+  await activeCache(p);
   stage('origin network disconnected; cached navigation');f.mode('outage');await p.goto(url+'?outage=1',{waitUntil:'domcontentloaded'});await ready(p);
   assert.equal(await raw(p,A.KEY),migrated);assert.equal(await raw(p,A.LEGACY),legacy);
   await p.getByRole('button',{name:'이어서 학습',exact:true}).click();await p.getByText('confirm',{exact:true}).waitFor();await ready(p);
   await p.getByRole('button',{name:'정답 확인',exact:true}).click();await p.getByRole('button',{name:'기억했어요',exact:true}).click();await ready(p);
   const learned=await raw(p,A.KEY),after=A.state(learned);assert.equal(after.data.session,null);assert.equal(after.data.r.v000001.interval,4);assert.equal(after.data.r.v000001.correct,4);assert.equal(await raw(p,A.LEGACY),legacy);assert.equal(await raw(p,A.PREV),migrated);
+  stage('each missing required asset repairs online from exact release');
+  f.mode('new');const required=['./','data-safety.js?release='+A.RELEASE,'manifest.webmanifest','icon.svg'];
+  for(const asset of required){
+   const u=new URL(asset,url).href;assert.equal(await p.evaluate(async ({c,u})=>(await caches.open(c)).delete(u),{c:CACHE,u}),true);
+   const count=f.requests().length;await p.goto(url+'?repair='+encodeURIComponent(asset),{waitUntil:'domcontentloaded'});await ready(p);
+   assert.equal(await p.evaluate(async ({c,u})=>!!await (await caches.open(c)).match(u),{c:CACHE,u}),true);
+   assert.ok(f.requests().slice(count).some(x=>x.mode==='new'&&new URL(x.path,url).href===u),'repair actually fetched '+asset);
+   assert.equal(await raw(p,A.KEY),learned);assert.equal(await raw(p,A.LEGACY),legacy)
+  }
+  stage('missing module + outage fails closed; mismatched online bytes also rejected');
+  const moduleURL=new URL(required[1],url).href;await p.evaluate(async ({c,u})=>(await caches.open(c)).delete(u),{c:CACHE,u:moduleURL});
+  f.mode('outage');let recovery=await p.goto(url+'?missing-offline=1',{waitUntil:'domcontentloaded'});assert.equal(recovery.status(),503);await p.getByRole('heading',{name:'VOCAB 990 리소스 복구 필요'}).waitFor();assert.equal(await raw(p,A.KEY),learned);
+  f.mode('wrong-asset');recovery=await p.goto(url+'?wrong-repair=1',{waitUntil:'domcontentloaded'});assert.equal(recovery.status(),503);assert.equal(await raw(p,A.KEY),learned);assert.equal(await p.evaluate(async ({c,u})=>!!await (await caches.open(c)).match(u),{c:CACHE,u:moduleURL}),false);
+  f.mode('new');await p.getByRole('button',{name:'다시 시도',exact:true}).click();await ready(p);assert.equal(await raw(p,A.KEY),learned);assert.equal(await raw(p,A.LEGACY),legacy);
+  stage('whole release cache lost; reconstruct exact shell online without migration');
+  await p.evaluate(c=>caches.delete(c),CACHE);await p.goto(url+'?whole-cache=1',{waitUntil:'domcontentloaded'});await ready(p);assert.equal(await raw(p,A.KEY),learned);assert.equal(await p.evaluate(async c=>(await (await caches.open(c)).keys()).length,CACHE),4);
   // A candidate with mismatched release markers cannot replace the complete active shell.
-  stage('network restored; invalid candidate');f.mode('bad');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();try{await Promise.race([r.update(),new Promise((_,reject)=>setTimeout(()=>reject(Error('update request timeout')),15000))])}catch(e){console.warn(String(e))}});
-  await p.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();return !!r.active&&!r.installing&&!r.waiting});
+  stage('network restored; invalid candidate');f.mode('bad');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();window.qaBadState='none';const track=()=>{const w=r.installing;if(w){window.qaBadState=w.state;w.addEventListener('statechange',()=>{window.qaBadState=w.state})}};r.addEventListener('updatefound',track);try{await Promise.race([r.update(),new Promise((_,reject)=>setTimeout(()=>reject(Error('update request timeout')),15000))]);track()}catch(e){window.qaBadState='update-error';console.warn(String(e))}});
+  await eventually(p,()=>['redundant','update-error'].includes(window.qaBadState),null,'invalid worker rejected');
+  await eventually(p,async()=>{const r=await navigator.serviceWorker.getRegistration();return !!r.active&&!r.installing&&!r.waiting},null,'invalid candidate not waiting');
   assert.ok(f.badHits()>0);assert.ok((await keys(p)).includes(CACHE));assert.ok(!(await keys(p)).includes(CACHE+'-invalid'));
   stage('origin disconnected again after failed candidate');f.mode('outage');await p.goto(url+'?outage=2',{waitUntil:'domcontentloaded'});await ready(p);assert.equal(await raw(p,A.KEY),learned);assert.equal(await raw(p,A.LEGACY),legacy);
+ }));
+ test(name+' actual V3.3.9 tab writes after v2 migration; v2 fails closed',{timeout:90000},()=>fixture(engine,name,async f=>{
+  const {context,url}=f,p=await context.newPage(),q=await context.newPage();
+  for(const page of [p,q]){page.setDefaultTimeout(20000);page.setDefaultNavigationTimeout(20000);page.on('dialog',d=>d.accept())}
+  await p.goto(url);await p.waitForFunction(()=>!!navigator.serviceWorker.controller);await q.goto(url);await q.getByText('V3.3.9',{exact:true}).first().waitFor();
+  f.mode('new');await p.reload({waitUntil:'domcontentloaded'});await ready(p);const before=await raw(p,A.KEY);assert.equal(await raw(q,A.LEGACY),legacy);await q.evaluate(()=>mark(0));
+  await eventually(p,()=>store.blocked(),null,'legacy writer detected');assert.notEqual(await raw(q,A.LEGACY),legacy);assert.equal(await raw(p,A.KEY),before);
+  await q.close();await p.reload({waitUntil:'domcontentloaded'});await p.getByRole('heading',{name:'학습 기록 보호'}).waitFor();assert.equal(await raw(p,A.KEY),before);assert.equal(await p.evaluate(()=>store.blocked()),true);
  }));
 }
