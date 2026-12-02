@@ -1,0 +1,45 @@
+name: LEARN ADR-017 isolated persistence QA
+on:
+  push:
+    branches: ['feature/learn-fsrs']
+    paths: ['workstreams/03-learning/**', '.github/workflows/learning-persistence-qa.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: learn-persistence-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  beta:
+    if: github.ref == 'refs/heads/feature/learn-fsrs'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Exact frozen tests
+        shell: bash
+        run: |
+          set -o pipefail
+          git rev-parse HEAD
+          node --version
+          node workstreams/03-learning/beta/verify.cjs | tee beta-result.json
+          node workstreams/03-learning/migration/migration-proof.test.cjs | tee alpha1-result.json
+      - name: Negative lock check in disposable copy
+        run: |
+          cp -a workstreams/03-learning "${RUNNER_TEMP}/learn-negative"
+          printf '\n// corruption fixture\n' >> "${RUNNER_TEMP}/learn-negative/simulator/model-v2.cjs"
+          if node "${RUNNER_TEMP}/learn-negative/beta/verify.cjs" > negative-lock.log 2>&1; then exit 1; fi
+          grep 'blob mismatch simulator/model-v2.cjs' negative-lock.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frozen-node-evidence
+          path: |
+            beta-result.json
+            alpha1-result.json
+            negative-lock.log
