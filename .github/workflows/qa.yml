@@ -1,7 +1,7 @@
 name: Vocab 990 QA
 on:
   push:
-    branches: [feature/data-safety, fix/v3.4.1-stability, integration/v3.5.0-ui]
+    branches: [feature/data-safety, fix/v3.4.1-stability, integration/v3.5.0-ui, fix/v3.5.0-qa]
   pull_request:
     branches: [main]
 permissions:
@@ -53,7 +53,7 @@ jobs:
         with:
           node-version: '22.16.0'
       - name: ADR-008 approved patch scope and release identity
-        if: github.ref != 'refs/heads/integration/v3.5.0-ui'
+        if: github.ref != 'refs/heads/integration/v3.5.0-ui' && github.ref != 'refs/heads/fix/v3.5.0-qa'
         shell: bash
         run: |
           set -euo pipefail
@@ -65,7 +65,7 @@ jobs:
             case "$file" in index.html|data-safety.js|sw.js|tests/*|.github/workflows/qa.yml|.github/workflows/adr007-diagnostic.yml|scripts/prepare-qa-packages.cjs|V341_STABILITY_PLAN.md|V341_IMPLEMENTATION_REPORT.md|PROJECT_STATUS.md|ROADMAP.md|CHANGELOG.md) ;; *) echo "Unapproved path $file"; exit 1;; esac
           done
       - name: ADR-012 integration scope and release identity
-        if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+        if: github.ref == 'refs/heads/integration/v3.5.0-ui' || github.ref == 'refs/heads/fix/v3.5.0-qa'
         run: |
           set -euo pipefail
           node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-1')process.exit(1)"
@@ -73,6 +73,18 @@ jobs:
             case "$file" in index.html|data-safety.js|sw.js|manifest.webmanifest|engram-xv-*.png|tests/*|.github/workflows/qa.yml|scripts/prepare-qa-packages.cjs|workstreams/integration/*) ;; *) echo "Unapproved path $file"; exit 1;; esac
           done
           git show 9fbe2a2f51086868a487c9c2c51f43db53cfbd63:icon.svg | cmp - icon.svg
+      - name: ADR-016 exact patch scope and release identity
+        if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+        run: |
+          set -euo pipefail
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-2')process.exit(1)"
+          git diff --name-only a9bf0865b172b632311f279cf8fcd8acda973233 HEAD | while read -r file; do
+            case "$file" in index.html|data-safety.js|sw.js|.github/workflows/qa.yml|tests/pwa.test.cjs|tests/adr016-browser.cjs|scripts/prepare-qa-packages.cjs|workstreams/integration/ADR016*|workstreams/integration/FINAL_VALIDATION.md) ;; *) echo "Unapproved path $file"; exit 1;; esac
+          done
+          for file in manifest.webmanifest icon.svg engram-xv-*.png workstreams/integration/engram-xv-icon-1024.png; do
+            git show a9bf0865b172b632311f279cf8fcd8acda973233:"$file" | cmp - "$file"
+          done
+          git show a9bf0865b172b632311f279cf8fcd8acda973233:data-safety.js | sed "s/v3.5.0-ui-1/v3.5.0-ui-2/g" | cmp - data-safety.js
       - run: npm run check:syntax
       - run: npm run test:baseline
       - run: npm test
@@ -115,7 +127,7 @@ jobs:
           retention-days: 7
 
   stable341:
-    if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+    if: github.ref == 'refs/heads/integration/v3.5.0-ui' || github.ref == 'refs/heads/fix/v3.5.0-qa'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -137,18 +149,47 @@ jobs:
       - run: npm run test:pwa
       - run: node --test tests/adr008-browser.cjs
 
+  frozen350:
+    if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a9bf0865b172b632311f279cf8fcd8acda973233
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+      - run: node --test tests/adr012-browser.cjs
+
   integrated-ui:
-    if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+    if: github.ref == 'refs/heads/integration/v3.5.0-ui' || github.ref == 'refs/heads/fix/v3.5.0-qa'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22.16.0'
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npx --no-install playwright install --with-deps chromium webkit
       - run: node --test tests/adr012-browser.cjs
+      - name: ADR-016 isolated header compositing, lifecycle and geometry probes
+        if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+        run: node --test tests/adr016-browser.cjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
