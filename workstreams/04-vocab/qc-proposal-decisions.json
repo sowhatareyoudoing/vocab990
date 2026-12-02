@@ -1,0 +1,651 @@
+{
+  "format": "VOCAB990_ADR014_PROPOSAL_REVIEW",
+  "version": "qc500-v0.5.0",
+  "scope": "All 25 editorial dispositions; direct sources spot-rechecked only where listed; original proposals unchanged.",
+  "rows": [
+    {
+      "proposalId": "pilot-001",
+      "headword": "refund",
+      "priorGrade": "T",
+      "decision": "환불 동사 유지; 금액 반환 용법, 명사 강세와 구분",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/refund",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p7 Q73(B)",
+          "role": "choice",
+          "answerStatus": "distractor; D correct",
+          "note": "refund verb",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-002",
+      "headword": "operate",
+      "priorGrade": "T",
+      "decision": "사업체 영업·운영 자동사와 장비 조작 타동사 분리 검토",
+      "currentDictionary": [],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p13 Q151(D)",
+          "role": "choice",
+          "answerStatus": "distractor; C correct",
+          "note": "business operation verb",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-003",
+      "headword": "promotion",
+      "priorGrade": "U",
+      "decision": "판매 촉진과 승진 의미 분리",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-004",
+      "headword": "available",
+      "priorGrade": "T",
+      "decision": "사람의 시간/업무 가능과 물건 이용 가능 분리",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/available",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p16 Q176–180",
+          "role": "passage",
+          "answerStatus": "not-applicable",
+          "note": "available to perform work",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-005",
+      "headword": "contract",
+      "priorGrade": "U",
+      "decision": "계약을 맺다 동사; 계약 명사와 품사/강세 분리",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/contract",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-006",
+      "headword": "receipt",
+      "priorGrade": "W1",
+      "decision": "수령·접수와 영수증 구분; 불가산 용법 검토",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "W1",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-007",
+      "headword": "estimate",
+      "priorGrade": "U",
+      "decision": "추산하다 동사와 견적 명사 어미 발음 구분",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/estimate",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-008",
+      "headword": "benefit",
+      "priorGrade": "T",
+      "decision": "이익을 얻다 자동사; benefit from 문형은 별도 근거 필요",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p11 Q131–134",
+          "role": "passage",
+          "answerStatus": "not-applicable",
+          "note": "intransitive benefit; not evidence for from complement",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-009",
+      "headword": "provision",
+      "priorGrade": "U",
+      "decision": "제공·공급과 계약 조항 명사 구분",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-010",
+      "headword": "balance",
+      "priorGrade": "U",
+      "decision": "균형 맞추다 동사와 잔액 명사 분리",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-011",
+      "headword": "discount",
+      "priorGrade": "U",
+      "decision": "할인 판매 수식 용법; 형용사와 명사 수식 분류 차이 보류",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/discount",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-012",
+      "headword": "request",
+      "priorGrade": "T",
+      "decision": "요청하다 동사; request 명사와 분리",
+      "currentDictionary": [],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p17 Q179",
+          "role": "question",
+          "answerStatus": "not-applicable",
+          "note": "request verb in question",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-013",
+      "headword": "schedule",
+      "priorGrade": "U",
+      "decision": "일정을 잡다 동사; 일정 명사와 구분",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-014",
+      "headword": "issue",
+      "priorGrade": "T",
+      "decision": "issue a refund는 지급·발행 의미군 내 목적어별 용례; 별도 카드 자동 생성 금지",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/issue",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p5 Q34(D)",
+          "role": "choice",
+          "answerStatus": "distractor; A correct",
+          "note": "issue a refund",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-015",
+      "headword": "issue",
+      "priorGrade": "U",
+      "decision": "증명서 발급은 신규 issue 목표 의미와 중복; 같은 학습 단위 후보",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/issue",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [],
+      "proposedGrade": "U",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-016",
+      "headword": "meet",
+      "priorGrade": "T",
+      "decision": "요건 충족·기한 준수는 의미군 공유; 사람을 만나다와 분리",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/meet",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p8 Q77(A)",
+          "role": "choice",
+          "answerStatus": "distractor; D correct",
+          "note": "meet deadline",
+          "rights": "reference-only; paraphrase"
+        },
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p15 Q161–164",
+          "role": "passage",
+          "answerStatus": "not-applicable",
+          "note": "meet requirement",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-017",
+      "headword": "cover",
+      "priorGrade": "T",
+      "decision": "보증 적용은 비용 부담과 구별 가능한 문맥; 중복 카드 금지",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/cover",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p7 Q71(D)",
+          "role": "choice",
+          "answerStatus": "distractor; B correct",
+          "note": "warranty context",
+          "rights": "reference-only; paraphrase"
+        },
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "script p4 Q32–34",
+          "role": "script",
+          "answerStatus": "not-applicable",
+          "note": "warranty cover",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "pilot-018",
+      "headword": "outstanding",
+      "priorGrade": "U",
+      "decision": "미결제·미지불은 신규 outstanding 목표 의미와 중복; 뛰어난/미해결과 분리",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/outstanding",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+          "source": "CFPB",
+          "locator": "§1026.7(b)(12)(v)(C) interpretation item 1",
+          "role": "workplace",
+          "access": "body",
+          "answerStatus": "not-applicable",
+          "note": "outstanding balance; unpaid amount",
+          "rights": "reference-only"
+        }
+      ],
+      "proposedGrade": "W1",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-019",
+      "headword": "delay",
+      "priorGrade": "T",
+      "decision": "지연시키다 동사 유지; 수동태 delayed 문맥 확인",
+      "currentDictionary": [],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p14 Q152–153",
+          "role": "passage",
+          "answerStatus": "not-applicable",
+          "note": "delayed passive",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-020",
+      "headword": "replacement",
+      "priorGrade": "T",
+      "decision": "대체 인력과 교체품 구분",
+      "currentDictionary": [],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "script p4 Q35–37",
+          "role": "script",
+          "answerStatus": "not-applicable",
+          "note": "replacement person",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-021",
+      "headword": "performance",
+      "priorGrade": "T",
+      "decision": "공연과 업무 성과/기계 성능 구분",
+      "currentDictionary": [],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "p8 Q80(B)",
+          "role": "choice",
+          "answerStatus": "distractor; D correct",
+          "note": "musical performance",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-022",
+      "headword": "invoice",
+      "priorGrade": "W1",
+      "decision": "청구 동사와 청구서 명사 구분",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "W1",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-023",
+      "headword": "appointment",
+      "priorGrade": "W1",
+      "decision": "임명과 시간 약속 구분",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "W1",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-024",
+      "headword": "deposit",
+      "priorGrade": "W1",
+      "decision": "입금 동사와 선불금/예금 명사 구분",
+      "currentDictionary": [],
+      "currentContext": [],
+      "proposedGrade": "W1",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    },
+    {
+      "proposalId": "v03-025",
+      "headword": "cover",
+      "priorGrade": "T",
+      "decision": "cover for 대행은 보증 및 비용 부담과 구별",
+      "currentDictionary": [
+        {
+          "url": "https://www.collinsdictionary.com/dictionary/english/cover",
+          "locator": "entry / relevant POS and sense",
+          "access": "body",
+          "scope": "lexical sense spot-check only"
+        }
+      ],
+      "currentContext": [
+        {
+          "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+          "source": "ETS Form ST-05 and answer key",
+          "access": "page-image",
+          "locator": "script p4 Q35–37",
+          "role": "script",
+          "answerStatus": "not-applicable",
+          "note": "cover for colleague",
+          "rights": "reference-only; paraphrase"
+        }
+      ],
+      "proposedGrade": "T",
+      "assignedSenseId": null,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed"
+    }
+  ],
+  "overlap": [
+    {
+      "proposalId": "pilot-014",
+      "target": "c500-b01-002:t",
+      "warning": "same-pos",
+      "decision": "shared issue cluster; refund object usage",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-015",
+      "target": "c500-b01-002:t",
+      "warning": "exact",
+      "decision": "merge candidate reference; no new card",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-016",
+      "target": "c500-b01-003:t",
+      "warning": "exact",
+      "decision": "merge candidate reference; no new card",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-016",
+      "target": "c500-b01-003:g",
+      "warning": "same-pos",
+      "decision": "distinct meet-person sense",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-017",
+      "target": "c500-b01-004:t",
+      "warning": "same-pos",
+      "decision": "warranty vs cost context; separate only if validated",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-017",
+      "target": "c500-b01-004:g",
+      "warning": "same-pos",
+      "decision": "warranty vs physical covering",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-018",
+      "target": "c500-b01-001:t",
+      "warning": "same-pos",
+      "decision": "unpaid semantic duplicate; merge reference",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "pilot-018",
+      "target": "c500-b01-001:g",
+      "warning": "same-pos",
+      "decision": "excellent vs unpaid",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "v03-025",
+      "target": "c500-b01-004:t",
+      "warning": "same-pos",
+      "decision": "substitute for person vs costs",
+      "status": "editorial-disposition-pending-approval"
+    },
+    {
+      "proposalId": "v03-025",
+      "target": "c500-b01-004:g",
+      "warning": "same-pos",
+      "decision": "substitute vs physical covering",
+      "status": "editorial-disposition-pending-approval"
+    }
+  ]
+}
