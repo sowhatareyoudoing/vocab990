@@ -1,7 +1,7 @@
 /* ADR-002: independent validation and storage contract. No DOM or implicit writes. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VocabSafety=api})(globalThis,function(){
 'use strict';
-const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.5.0',RELEASE='v3.5.0-ui-2',MAX=10*1024*1024;
+const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.5.0',RELEASE='v3.5.0-ui-3',MAX=10*1024*1024;
 const WORDS=Object.freeze('confirm attend purchase available receipt deliver eligible complimentary mandatory inventory reimburse renovate allocate waive expedite adhere prospective discrepancy contingent stipulate commensurate rectify mitigate prerequisite'.split(' '));
 const IDS=Object.freeze(WORDS.map((_,i)=>'v'+String(i+1).padStart(6,'0'))),known=new Set(IDS);
 function buildCatalog(rows){

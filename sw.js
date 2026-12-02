@@ -1,6 +1,6 @@
 /* ADR-003: verified immutable release shell. Bump RELEASE and regenerate exact SHA-256 digests together. */
-const RELEASE='v3.5.0-ui-2',CACHE='vocab990-release-'+RELEASE;
-const ASSET_HASHES={"index.html":"fb9ec241dfa1013a81e537ab0f34e1afc1580f113b91949e810115ad10ec1e2d","data-safety.js":"d412f752b42a29c5d4acd3df71bf6403e776297c0c4c05c9b13f60668f5c84fa","manifest.webmanifest":"b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"};
+const RELEASE='v3.5.0-ui-3',CACHE='vocab990-release-'+RELEASE;
+const ASSET_HASHES={"index.html":"79fe09aa0b50dced3a988785250495ae2c7b563f8664e91d4650b430d3ca33a2","data-safety.js":"801ffebfb69fb649a2dc493529b2a4e1da03f8241b6f3f3675a54b7ad41b2613","manifest.webmanifest":"b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"};
 const SCOPE=new URL(self.registration.scope),url=p=>new URL(p,SCOPE).href;
 const ASSETS=[
  {file:'index.html',url:url('./'),type:'text/html; charset=utf-8'},
@@ -78,6 +78,12 @@ self.addEventListener('activate',event=>{
 });
 let activationTask=null;
 self.addEventListener('message',event=>{
+ if(event.data?.type==='VOCAB990_DIAGNOSTIC_QUERY'){
+  // Reply only on the supplied channel from a scoped window; no lifecycle or storage actions.
+  try{if(event.source?.type==='window'&&scopedClient(event.source)&&event.ports?.length===1&&typeof event.data.nonce==='string'&&/^[0-9a-f]{32}$/.test(event.data.nonce)){
+   const port=event.ports[0];port.postMessage({type:'VOCAB990_DIAGNOSTIC_REPLY',nonce:event.data.nonce,release:RELEASE});port.close()
+  }}catch(_){}return
+ }
  if(event.data?.type!=='VOCAB990_ACTIVATE_UPDATE'||!event.source)return;
  const denied=()=>event.source.postMessage({type:'VOCAB990_UPDATE_BLOCKED',reason:'업데이트 준비를 확인하지 못했습니다. 다른 VOCAB 990 탭 또는 앱을 닫고 다시 시도하세요.'});
  const otherClient=()=>event.source.postMessage({type:'VOCAB990_UPDATE_BLOCKED',reason:'다른 VOCAB 990 탭 또는 앱을 닫고 다시 시도하세요.'});
