@@ -1,6 +1,6 @@
 'use strict';
 // ADR-017 durable restore progress in the isolated database. Partial import has NO active meta.
-const d=require('./domain.cjs'),p=require('./paged-replay.cjs');
+const d=require('./domain.cjs'),p=require('./paged-replay.cjs'),supplement=require('./supplement.cjs');
 const {assert,eq,fields}=d;
 const MARKER='frame-progress';
 const derived=['sessions','memory','daily','claims'];
@@ -33,7 +33,7 @@ function createSink({tx,names,prepare,checkSource}){
   await tx(names,'readwrite',async a=>{
    const m=await a.get('meta','meta'),mark=await a.get('meta',MARKER);
    checkSource(h.source);
-   if(m||mark){const s=await state(a);await readBase(a);assert(await a.eventCount()===s.seq,'checkpoint event count');if(!s.complete)for(const n of derived)assert(await a.storeCount(n)===0,'partial projection');return}
+   if(m||mark){const s=await state(a);await readBase(a);assert(await a.eventCount()===s.seq,'checkpoint event count');if(!s.complete){assert(!await a.get('meta',supplement.PROFILE),'partial profile');for(const n of derived)assert(await a.storeCount(n)===0,'partial projection')}return}
    for(const n of names)assert(await a.storeCount(n)===0,'restore target not empty');
    await a.add('source',h.source);await a.add('source',guard());for(const c of h.cards)await a.add('cards',c);
    await a.add('meta',{id:MARKER,headerDigest:hd,meta:h.meta,seq:0,chain:hd});
@@ -66,9 +66,10 @@ function createSink({tx,names,prepare,checkSource}){
    const r=await p.scan(h.cards,h.meta,{count:await a.eventCount(),readPage:(after,limit)=>a.eventPage(after,limit)});
    p.compareProjection(f.projection,r.projection);
    if(s.complete){
-    const actual={};for(const n of derived)actual[n]=d.ordered(await a.all(n),n==='sessions'||n==='daily'?'id':'cardId');p.compareProjection(actual,r.projection);return;
+    const actual={};for(const n of derived)actual[n]=d.ordered(await a.all(n),n==='sessions'||n==='daily'?'id':'cardId');const profile=await a.get('meta',supplement.PROFILE);if(profile)actual.profile=profile;p.compareProjection(actual,r.projection);return;
    }
    for(const n of derived){assert(await a.storeCount(n)===0,'partial projection');for(const row of r.projection[n])await a.add(n,row)}
+   assert(!await a.get('meta',supplement.PROFILE),'partial profile');if(r.projection.profile)await a.add('meta',r.projection.profile);
    await a.add('meta',next);await a.del('meta',MARKER);
   });
   checkSource(h.source);return next;
