@@ -3,7 +3,7 @@ export const VERSION='visual-05-preview.4';
 export const CORE=['id','word','ipa','pos','meaning','collocation','example','translation'];
 export const anchor=e=>JSON.stringify([e.id,e.word,e.pos,e.meaning,e.collocation]);
 export function classify(r,{priority=9,experimental=6}={}){
- if(!r||!Array.isArray(r.scores)||r.scores.length!==6||r.scores.some(n=>!Number.isInteger(n)||n<0||n>2)||!['illustration','concept','context','text-only'].includes(r.format)||!Object.hasOwn(r,'blocker')||!['pending-04','verified'].includes(r.semanticStatus)||r.conflict||r.evidence==='missing'||r.evidence==='conflicting')return {tier:'text-only',reason:'missing-or-conflicting-evidence',hold:true};
+ if(!r||!Array.isArray(r.scores)||r.scores.length!==6||r.scores.some(n=>!Number.isInteger(n)||n<0||n>2)||!['illustration','concept','context','text-only'].includes(r.format)||!Object.hasOwn(r,'blocker')||!['pending-04','verified'].includes(r.semanticStatus)||r.conflict||!['provisional-editorial','verified'].includes(r.evidence))return {tier:'text-only',reason:'missing-or-conflicting-evidence',hold:true};
  const total=r.scores.reduce((a,b)=>a+b,0);
  if(r.blocker!==null||r.format==='text-only'||r.scores[3]===0||r.scores[1]===0||total<experimental)return {tier:'text-only',reason:'veto-or-low-score',total,hold:true};
  return {tier:total>=priority?'priority-candidate':'experimental-candidate',reason:'editorial-only',total,hold:true};
