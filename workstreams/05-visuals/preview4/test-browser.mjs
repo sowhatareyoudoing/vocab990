@@ -28,7 +28,7 @@ try{
    console.log(JSON.stringify({engine:name,version:b.version(),origin}));
    for(const prefix of ['','/lab']){
     const c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,reducedMotion:'reduce',colorScheme:'light'});const page=await c.newPage();
-    const label=name+(prefix?' subpath':' root'),errors=[];page.on('pageerror',e=>errors.push(e.message));const select=async i=>{await page.locator('#pick').selectOption(String(i));await page.locator('#card h2').waitFor();};
+    const label=name+(prefix?' subpath':' root'),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',msg=>{if(msg.text().startsWith('VISUAL_QA'))console.log(label,msg.text())});const select=async i=>{await page.locator('#pick').selectOption(String(i));await page.locator('#card h2').waitFor();};
     const revealed=async()=>{await page.locator('#correct').click();await page.locator('#reveal').click()};
     const loaded=async()=>wait(page,()=>{const im=document.querySelector('#card img');return im&&im.complete&&im.naturalWidth>0&&/시각 자료 (캐시|로드)/.test(document.querySelector('#status').textContent)});
     const overflow=async()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
@@ -51,8 +51,22 @@ try{
      await page.setViewportSize({width:844,height:390});check(label+' landscape width',await overflow());await page.evaluate(()=>document.documentElement.style.fontSize='');
      await select(4);await page.locator('#correct').focus();await page.keyboard.press('Enter');check(label+' keyboard attempt',await page.locator('#reveal').isEnabled());await page.locator('#reveal').focus();await page.keyboard.press('Enter');await loaded();check(label+' keyboard feedback',await page.locator('#card').getByRole('img').count()===1);
      const tree=await page.locator('#card').ariaSnapshot();fs.writeFileSync(path.join(out,name+(prefix?'-sub':'-root')+'-a11y.txt'),tree);check(label+' accessibility snapshot',tree.includes(entries[4].alt));
+     // Read-only cache and decoder diagnostics: do not seed or repair the target cache.
+     const probeCache=async(phase)=>{const info=await page.evaluate(async()=>{
+      const timeout=(fn)=>Promise.race([Promise.resolve().then(fn),new Promise((_,reject)=>setTimeout(()=>reject(Error('probe deadline')),2500))]);
+      const result={secure:isSecureContext,online:navigator.onLine,api:typeof caches,steps:{}};
+      const step=async(name,fn)=>{try{result.steps[name]=await timeout(fn)}catch(e){result.steps[name]={error:e.name+': '+e.message}}};
+      let a,store,hit,bytes;
+      await step('open',async()=>{store=await caches.open('vocab990-visual-lab-preview4-only');return true});
+      await step('keys',async()=>{const keys=await store.keys();return keys.map(k=>new URL(k.url).pathname+'?'+new URL(k.url).searchParams.get('sha256'))});
+      await step('metadata',async()=>{const {AssetManager}=await import('./assets.mjs');const keys=await store.keys();const key=keys.find(k=>new URL(k.url).pathname.endsWith('/v000005.svg'));if(!key)throw Error('target not cached');const url=new URL(key.url);a={bytes:1127,sha256:'54d96b6d02fe4b2f38a31ee48b7be9dc0012db224bbc96a4aca1de2e97c84ebe'};if(url.searchParams.get('sha256')!==a.sha256)throw Error('wrong digest');hit=await store.match(key);return {ok:hit?.ok,type:hit?.type,redirected:hit?.redirected,mime:hit?.headers.get('content-type'),size:hit?.headers.get('x-visual-bytes'),body:!!hit?.body};});
+      await step('verify',async()=>{const {verifyResponse}=await import('./assets.mjs');bytes=await verifyResponse(hit,a);return bytes.length});
+      await step('blobDecode',async()=>{if(!bytes)throw Error('no verified bytes');const url=URL.createObjectURL(new Blob([bytes],{type:'image/svg+xml'}));try{const img=new Image();img.src=url;await img.decode();return {width:img.naturalWidth,height:img.naturalHeight}}finally{URL.revokeObjectURL(url)}});
+      return result;
+     });console.log(JSON.stringify({label,phase,cacheProbe:info}));return info;};
+     await probeCache('before-offline');
      // Network offline in already loaded shell, not cold offline navigation.
-     await c.setOffline(true);await select(4);await page.locator('#learn').click();await loaded();check(label+' offline cached visual',(await page.locator('#status').innerText()).includes('캐시'));
+     await c.setOffline(true);await probeCache('during-offline');await select(4);await page.locator('#learn').click();await loaded();check(label+' offline cached visual',(await page.locator('#status').innerText()).includes('캐시'));
      await page.locator('#cache').uncheck();await wait(page,()=>document.querySelector('#card .fallback'));check(label+' offline cache bypass fallback',(await page.locator('#card').innerText()).includes(entries[4].meaning));
      await c.setOffline(false);await page.locator('#cache').check();await loaded();
      await page.evaluate(async()=>{const cache=await caches.open('vocab990-visual-lab-preview4-only');for(const key of await cache.keys())await cache.put(key,new Response('corrupt',{headers:{'content-type':'image/svg+xml','x-visual-bytes':'7'}}));});
@@ -84,7 +98,7 @@ try{
      fault='manifest-slow';await page.goto(origin+prefix+'/gallery.html');await page.locator('#pick:not([disabled])').waitFor({timeout:5000});await select(4);await revealed();check(label+' slow manifest text immediately',(await page.locator('#card').innerText()).includes(entries[4].meaning));await page.locator('#card .fallback').waitFor({timeout:15000});check(label+' slow manifest bounded fallback',await page.locator('#card img').count()===0);fault=null;
      await page.goto(origin+prefix+'/experiment.html');await page.locator('#simulate').click();check(label+' synthetic UI only',(await page.locator('#output').innerText()).includes('"syntheticOnly": true'));
      check(label+' no page errors',errors.length===0);
-    }catch(e){failed++;console.error('FAIL',label,e.stack);await page.screenshot({path:path.join(out,name+(prefix?'-sub':'-root')+'-FAIL.png')}).catch(()=>{});}finally{fault=null;await c.close()}
+    }catch(e){failed++;console.error('FAIL',label,e.stack);console.error('DIAG',label,JSON.stringify(await page.evaluate(()=>({status:document.querySelector('#status')?.textContent,hasImage:!!document.querySelector('#card img'),naturalWidth:document.querySelector('#card img')?.naturalWidth??null,figure:!!document.querySelector('#card figure'),fallback:!!document.querySelector('#card .fallback'),online:navigator.onLine})).catch(()=>null)));await page.screenshot({path:path.join(out,name+(prefix?'-sub':'-root')+'-FAIL.png')}).catch(()=>{});}finally{fault=null;await c.close()}
    }
   }finally{await b.close()}
  }

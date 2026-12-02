@@ -2,7 +2,7 @@ import {VERSION,anchor,indexAssets,resolvePreview,RecallSession} from './core.mj
 import {AssetManager,hashBytes} from './assets.mjs';
 const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 let entries=[],assets=null,idx=0,epoch=0,abort=null,objectUrl=null;
-const session=new RecallSession(),manager=new AssetManager();
+const session=new RecallSession(),manager=new AssetManager({diagnose:(stage,name,message)=>console.debug('VISUAL_QA',stage,name,message)});
 async function readJson(path,signal){const response=await fetch(path,{signal,cache:'no-store',redirect:'error'});if(!response.ok)throw Error('load');return response.json()}
 async function bounded(controller,operation,ms=8000){
  const signal=controller.signal;if(signal.aborted)throw Error('aborted');
@@ -32,10 +32,10 @@ async function render(){
  const {data,status}=result;
  const img=el('img');img.alt=a.alt;img.width=360;img.height=224;
  objectUrl=URL.createObjectURL(new Blob([data.bytes],{type:'image/svg+xml'}));
- img.addEventListener('error',()=>{if(live()&&img.isConnected){img.replaceWith(el('p',a.alt,'fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}},{once:true});
+ img.addEventListener('error',()=>{if(live()&&img.isConnected){console.debug('VISUAL_QA','decode','Error','image decode failed');img.replaceWith(el('p',a.alt,'fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}},{once:true});
  img.addEventListener('load',()=>{if(live())$('status').textContent='정답 공개 · 시각 자료 '+(data.source==='cache'?'캐시':'로드')},{once:true});
  status.replaceWith(img);img.src=objectUrl;
- }catch{if(live()){const existing=c.querySelector('figure');if(existing)existing.remove();c.append(el('p',a?.alt||w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}}
+ }catch(e){if(live()){console.debug('VISUAL_QA','render',e?.name||'Error',String(e?.message||'').slice(0,100));const existing=c.querySelector('figure');if(existing)existing.remove();c.append(el('p',a?.alt||w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}}
 }
 function select(i){idx=(i+entries.length)%entries.length;session.select(entries[idx].id);void render();}
 async function boot(){
