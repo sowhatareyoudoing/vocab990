@@ -1,0 +1,5809 @@
+{
+  "format": "VOCAB990_ADR014_FIRST100",
+  "version": "qc500-v0.5.0",
+  "baseBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "selection": "existing 100 prioritized: preserve legacy 24 and prior evidence/IDs; new core four reviewed in later batch",
+  "status": "shortlist-for-qc-not-release-ready",
+  "records": [
+    {
+      "wordId": "v000001",
+      "headword": "confirm",
+      "shortlistOrder": 1,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "예약 확정/사실 확인 문맥; confirm that절 추가 후보",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/kənˈfɜːrm/",
+        "cmuARPAbet": [
+          "K AH0 N F ER1 M"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000001:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000002",
+      "headword": "attend",
+      "shortlistOrder": 2,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "타동사 attend a meeting; attend to와 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/əˈtend/",
+        "cmuARPAbet": [
+          "AH0 T EH1 N D"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000002:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p11 Q131–134 email",
+              "access": "page-image",
+              "role": "passage",
+              "scope": "세미나 참석",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000003",
+      "headword": "purchase",
+      "shortlistOrder": 3,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 구매 행위와 동사 구매하다; 같은 표제어의 두 품사 보존",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈpɜːrtʃəs/",
+        "cmuARPAbet": [
+          "P ER1 CH AH0 S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000003:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        },
+        {
+          "senseId": "v000003:s02",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000004",
+      "headword": "available",
+      "shortlistOrder": 4,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "물건·좌석 이용 가능과 사람의 시간/업무 가능 별도 문맥",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/əˈveɪləbəl/",
+        "cmuARPAbet": [
+          "AH0 V EY1 L AH0 B AH0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000004:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p15 Q161–164 notice",
+              "access": "page-image",
+              "role": "passage",
+              "scope": "게시 공간의 이용 가능",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000005",
+      "headword": "receipt",
+      "shortlistOrder": 5,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "영수증 가산명사와 수령 불가산명사 구분; invoice와 대비",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/rɪˈsiːt/",
+        "cmuARPAbet": [
+          "R IH0 S IY1 T",
+          "R IY0 S IY1 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000005:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000006",
+      "headword": "deliver",
+      "shortlistOrder": 6,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "deliver A to B; 소포 전달과 연설하다 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/dɪˈlɪvər/",
+        "cmuARPAbet": [
+          "D IH0 L IH1 V ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000006:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000007",
+      "headword": "eligible",
+      "shortlistOrder": 7,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "eligible for 명사/to 동사; 수혜 확정으로 오해 금지",
+        "suggestedPatch": {
+          "note": "예문의 환불 기간 기준이 모호; 가상의 규정 문맥 명시",
+          "example": {
+            "en": "Under our return policy, customers are eligible for a refund within thirty days of purchase.",
+            "ko": "당사 반품 정책에 따라 고객은 구매 후 30일 이내에 환불받을 자격이 있다."
+          }
+        }
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈelɪdʒəbəl/",
+        "cmuARPAbet": [
+          "EH1 L AH0 JH AH0 B AH0 L",
+          "EH1 L IH0 JH AH0 B AH0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000007:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000008",
+      "headword": "complimentary",
+      "shortlistOrder": 8,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "무료의와 칭찬하는 의미 구분; complementary와 철자 주의",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌkɑːmpləˈmentəri/",
+        "cmuARPAbet": [
+          "K AA2 M P L AH0 M EH1 N T ER0 IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000008:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000009",
+      "headword": "mandatory",
+      "shortlistOrder": 9,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "mandatory for 또는 mandatory training; 선택 사항과 대비",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈmændətɔːri/",
+        "cmuARPAbet": [
+          "M AE1 N D AH0 T AO2 R IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000009:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000010",
+      "headword": "inventory",
+      "shortlistOrder": 10,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "재고 자체와 재고 목록 구분; 무조건 두 카드로 복제하지 않음",
+        "suggestedPatch": {
+          "note": "CMU primary stress on TOR differs from current first-syllable stress; preserve variant and verify direct US dictionary"
+        }
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈɪnvənˌtɔri/",
+        "cmuARPAbet": [
+          "IH2 N V AH0 N T AO1 R IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000010:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        },
+        {
+          "senseId": "v000010:s02",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000011",
+      "headword": "reimburse",
+      "shortlistOrder": 11,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "reimburse person for expense; refund와 상환 주체 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌriːɪmˈbɜːrs/",
+        "cmuARPAbet": [
+          "R IY2 IH0 M B ER1 S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000011:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000012",
+      "headword": "renovate",
+      "shortlistOrder": 12,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "건물의 개조·보수; repair보다 넓은 범위",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈrenəveɪt/",
+        "cmuARPAbet": [
+          "R EH1 N AH0 V EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000012:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000013",
+      "headword": "allocate",
+      "shortlistOrder": 13,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "allocate A to B; assign과 목적어 차이 검토",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈæləkeɪt/",
+        "cmuARPAbet": [
+          "AE1 L AH0 K EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000013:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000014",
+      "headword": "waive",
+      "shortlistOrder": 14,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "수수료 면제와 권리 포기; 양 의미 원본 보존",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/weɪv/",
+        "cmuARPAbet": [
+          "W EY1 V"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000014:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+              "locator": "COBUILD 1–2",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "권리 포기와 규칙·요금 면제",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+              "locator": "tr.v.1–2",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "권리·청구권 포기와 규칙·요건 적용 면제",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        },
+        {
+          "senseId": "v000014:s02",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+              "locator": "COBUILD 1–2",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "권리 포기와 규칙·요금 면제",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=waive",
+              "locator": "tr.v.1–2",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "권리·청구권 포기와 규칙·요건 적용 면제",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000015",
+      "headword": "expedite",
+      "shortlistOrder": 15,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "처리 과정의 신속화; 배송에만 한정 금지",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈekspədaɪt/",
+        "cmuARPAbet": [
+          "EH1 K S P IH0 D AY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000015:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000016",
+      "headword": "adhere",
+      "shortlistOrder": 16,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "adhere to 지침/표면; 두 의미 유지, 전치사 필요",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ədˈhɪr/",
+        "cmuARPAbet": [
+          "AH0 D HH IH1 R"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000016:s01",
+          "priorGrade": "U",
+          "priorReview": "U",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/adhere",
+              "locator": "COBUILD 1,3",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "규정 준수와 물리적 부착",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+              "locator": "v.intr.1,3",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "부착과 계획 준수",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        },
+        {
+          "senseId": "v000016:s02",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/adhere",
+              "locator": "COBUILD 1,3",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "규정 준수와 물리적 부착",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=adhere",
+              "locator": "v.intr.1,3",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "부착과 계획 준수",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000017",
+      "headword": "prospective",
+      "shortlistOrder": 17,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "장래 가능성이 있는 고객; 현재 확정 고객이라는 뜻 아님",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/prəˈspektɪv/",
+        "cmuARPAbet": [
+          "P R AH0 S P EH1 K T IH0 V"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000017:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000018",
+      "headword": "discrepancy",
+      "shortlistOrder": 18,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "discrepancy between A and B; 불일치 해결",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/dɪˈskrepənsi/",
+        "cmuARPAbet": [
+          "D IH0 S K R EH1 P AH0 N S IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000018:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000019",
+      "headword": "contingent",
+      "shortlistOrder": 19,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "contingent on/upon; 조건 충족이 결과 보장을 뜻하지 않음",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/kənˈtɪndʒənt/",
+        "cmuARPAbet": [
+          "K AH0 N T IH1 N JH AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000019:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000020",
+      "headword": "stipulate",
+      "shortlistOrder": 20,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "stipulate that/condition; 규정하다, 단순 언급과 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈstɪpjəleɪt/",
+        "cmuARPAbet": [
+          "S T IH1 P Y AH0 L EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000020:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000021",
+      "headword": "commensurate",
+      "shortlistOrder": 21,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "commensurate with; 경력에 상응하는 급여, 완전 동일 수치 아님",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/kəˈmensərɪt/",
+        "cmuARPAbet": [
+          "K AH0 M EH1 N S ER0 AH0 T",
+          "K AH0 M EH1 N S ER0 IH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000021:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000022",
+      "headword": "rectify",
+      "shortlistOrder": 22,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "오류나 문제를 바로잡다; repair 물리적 수리와 대비",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈrektɪfaɪ/",
+        "cmuARPAbet": [
+          "R EH1 K T AH0 F AY2"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000022:s01",
+          "priorGrade": "D",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000023",
+      "headword": "mitigate",
+      "shortlistOrder": 23,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "위험·영향을 완화하다; 완전 제거 아님",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈmɪtəɡeɪt/",
+        "cmuARPAbet": [
+          "M IH1 T AH0 G EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000023:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000024",
+      "headword": "prerequisite",
+      "shortlistOrder": 24,
+      "legacy": true,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "prerequisite for/to; 필요조건과 충분조건 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌpriːˈrekwəzɪt/",
+        "cmuARPAbet": [
+          "P R IY0 R EH1 K W AH0 Z AH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000024:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000025",
+      "headword": "schedule",
+      "shortlistOrder": 25,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 일정 및 동사 일정을 잡다; 미국식 발음 변이 검토",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈskedʒuːl/",
+        "cmuARPAbet": [
+          "S K EH1 JH UH0 L",
+          "S K EH1 JH UW0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000025:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000026",
+      "headword": "appointment",
+      "shortlistOrder": 26,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "시간 약속/예약과 직책 임명 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/əˈpɔɪntmənt/",
+        "cmuARPAbet": [
+          "AH0 P OY1 N T M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000026:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000027",
+      "headword": "reservation",
+      "shortlistOrder": 27,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "예약과 유보 의견 구분; 현재 예약 예문 유지",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌrezərˈveɪʃən/",
+        "cmuARPAbet": [
+          "R EH2 Z ER0 V EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000027:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000028",
+      "headword": "customer",
+      "shortlistOrder": 28,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "제품·서비스 이용 고객; client와 겹치나 완전 동의어 아님",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈkʌstəmər/",
+        "cmuARPAbet": [
+          "K AH1 S T AH0 M ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000028:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000029",
+      "headword": "employee",
+      "shortlistOrder": 29,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "직원; employer와 구분; 강세 변이 확인",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪmˈplɔɪiː/",
+        "cmuARPAbet": [
+          "EH0 M P L OY1 IY0",
+          "IH0 M P L OY1 IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000029:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000030",
+      "headword": "manager",
+      "shortlistOrder": 30,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "관리자; department manager 연어 유지",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈmænɪdʒər/",
+        "cmuARPAbet": [
+          "M AE1 N AH0 JH ER0",
+          "M AE1 N IH0 JH ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000030:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000031",
+      "headword": "meeting",
+      "shortlistOrder": 31,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "회의; meet 동사와 품사 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈmiːtɪŋ/",
+        "cmuARPAbet": [
+          "M IY1 T IH0 NG"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000031:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000032",
+      "headword": "notice",
+      "shortlistOrder": 32,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "공지문과 사전 통지, 동사 알아차리다 별도 후보",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈnoʊtɪs/",
+        "cmuARPAbet": [
+          "N OW1 T AH0 S",
+          "N OW1 T IH0 S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000032:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p15 Q161–164 notice",
+              "access": "page-image",
+              "role": "passage",
+              "scope": "공지문",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000033",
+      "headword": "submit",
+      "shortlistOrder": 33,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "submit application to 대상/by 기한",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/səbˈmɪt/",
+        "cmuARPAbet": [
+          "S AH0 B M IH1 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000033:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000034",
+      "headword": "request",
+      "shortlistOrder": 34,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 요청과 동사 요청하다; 복수 문형",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/rɪˈkwest/",
+        "cmuARPAbet": [
+          "R IH0 K W EH1 S T",
+          "R IY0 K W EH1 S T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000034:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000035",
+      "headword": "approve",
+      "shortlistOrder": 35,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "approve 대상 vs approve of 지지하다; 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/əˈpruːv/",
+        "cmuARPAbet": [
+          "AH0 P R UW1 V"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000035:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p15 Q161–164 notice",
+              "access": "page-image",
+              "role": "passage",
+              "scope": "게시물 승인 수동태",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000036",
+      "headword": "cancel",
+      "shortlistOrder": 36,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "cancel an order; cancelled/canceled 철자 변이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈkænsəl/",
+        "cmuARPAbet": [
+          "K AE1 N S AH0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000036:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000037",
+      "headword": "delay",
+      "shortlistOrder": 37,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 지연/동사 지연시키다; 번역 주어 명료화",
+        "suggestedPatch": {
+          "note": "자연스러운 한국어",
+          "translation": "항공편 지연으로 우리의 도착 시간이 달라졌다."
+        }
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/dɪˈleɪ/",
+        "cmuARPAbet": [
+          "D IH0 L EY1"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000037:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000038",
+      "headword": "discount",
+      "shortlistOrder": 38,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 할인/동사 할인하다/수식 용법; 강세 차이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈdɪskaʊnt/",
+        "cmuARPAbet": [
+          "D IH0 S K AW1 N T",
+          "D IH1 S K AW0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000038:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000039",
+      "headword": "refund",
+      "shortlistOrder": 39,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 환불금/환불과 동사 환불하다; 강세 차이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈriːfʌnd/",
+        "cmuARPAbet": [
+          "R IH0 F AH1 N D",
+          "R IY1 F AH2 N D"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000039:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p5 Q34(D)",
+              "access": "page-image",
+              "role": "choice",
+              "answerStatus": "not-rechecked",
+              "scope": "환불 명사, 선택지 관찰",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000040",
+      "headword": "invoice",
+      "shortlistOrder": 40,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "청구서 vs 영수증; 동사 청구하다",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈɪnvɔɪs/",
+        "cmuARPAbet": [
+          "IH1 N V OY0 S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000040:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000041",
+      "headword": "supplier",
+      "shortlistOrder": 41,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "공급업체; supplier of 물품",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/səˈplaɪər/",
+        "cmuARPAbet": [
+          "S AH0 P L AY1 ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000041:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000042",
+      "headword": "shipment",
+      "shortlistOrder": 42,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "발송된 화물 vs 발송 행위; 원본 의미 유지",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈʃɪpmənt/",
+        "cmuARPAbet": [
+          "SH IH1 P M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000042:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000043",
+      "headword": "warehouse",
+      "shortlistOrder": 43,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "보관 시설; 동사 저장하다 별도 검토",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈwerhaʊs/",
+        "cmuARPAbet": [
+          "W EH1 R HH AW2 S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000043:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000044",
+      "headword": "deadline",
+      "shortlistOrder": 44,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "meet/miss/extend a deadline; 시간 한계",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈdedlaɪn/",
+        "cmuARPAbet": [
+          "D EH1 D L AY2 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000044:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000045",
+      "headword": "contract",
+      "shortlistOrder": 45,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "계약 명사/계약을 맺다 동사 강세 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈkɑntrækt/",
+        "cmuARPAbet": [
+          "K AA1 N T R AE2 K T",
+          "K AH0 N T R AE1 K T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000045:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000046",
+      "headword": "agreement",
+      "shortlistOrder": 46,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "합의 및 계약; reach/sign 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/əˈɡriːmənt/",
+        "cmuARPAbet": [
+          "AH0 G R IY1 M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000046:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000047",
+      "headword": "policy",
+      "shortlistOrder": 47,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "방침과 보험증권·계약 의미 분리 후보",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈpɑləsi/",
+        "cmuARPAbet": [
+          "P AA1 L AH0 S IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000047:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000048",
+      "headword": "procedure",
+      "shortlistOrder": 48,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "일련의 절차; process와 대비",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/prəˈsiːdʒər/",
+        "cmuARPAbet": [
+          "P R AH0 S IY1 JH ER0",
+          "P R OW0 S IY1 JH ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000048:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000049",
+      "headword": "requirement",
+      "shortlistOrder": 49,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "요건; meet/fulfill/satisfy 연어 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/rɪˈkwaɪərmənt/",
+        "cmuARPAbet": [
+          "R IH0 K W AY1 R M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000049:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p15 Q161–164 notice",
+              "access": "page-image",
+              "role": "passage",
+              "scope": "게시 요건",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000050",
+      "headword": "qualify",
+      "shortlistOrder": 50,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "qualify for; 자격 획득과 qualify as 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈkwɑləfaɪ/",
+        "cmuARPAbet": [
+          "K W AA1 L AH0 F AY2"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000050:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000051",
+      "headword": "application",
+      "shortlistOrder": 51,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "신청서/신청 행위/소프트웨어 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌæpləˈkeɪʃən/",
+        "cmuARPAbet": [
+          "AE2 P L AH0 K EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000051:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000052",
+      "headword": "candidate",
+      "shortlistOrder": 52,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "지원자/후보자; for 직책",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈkændədət/",
+        "cmuARPAbet": [
+          "K AE1 N D AH0 D EY0 T",
+          "K AE1 N AH0 D IH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000052:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000053",
+      "headword": "vacancy",
+      "shortlistOrder": 53,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "직책 공석 vs 호텔 빈 객실",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈveɪkənsi/",
+        "cmuARPAbet": [
+          "V EY1 K AH0 N S IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000053:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000054",
+      "headword": "recruit",
+      "shortlistOrder": 54,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "모집/채용 과정; recruit staff; 최종 채용 보장 아님",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/rɪˈkruːt/",
+        "cmuARPAbet": [
+          "R AH0 K R UW1 T",
+          "R IH0 K R UW1 T",
+          "R IY0 K R UW1 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000054:s01",
+          "priorGrade": "U",
+          "priorReview": "U",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/recruit",
+              "locator": "COBUILD 1",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "조직 인력 모집",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=recruit",
+              "locator": "v.tr.2, v.intr.2",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "고용하거나 모집하려는 행위",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [
+            {
+              "kind": "workplace",
+              "source": "OPM",
+              "url": "https://www.opm.gov/policy-data-oversight/human-capital-framework/strategic-planning-alignment",
+              "locator": "Operational View / HR professional / recruiting and hiring bullet",
+              "access": "body",
+              "scope": "recruit verb; 모집/채용",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000055",
+      "headword": "orientation",
+      "shortlistOrder": 55,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "신규 구성원 안내 교육 vs 방향·성향",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌɔriənˈteɪʃən/",
+        "cmuARPAbet": [
+          "AO2 R IY0 EH0 N T EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000055:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000056",
+      "headword": "training",
+      "shortlistOrder": 56,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "불가산 일반 훈련; session/course 가산",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈtreɪnɪŋ/",
+        "cmuARPAbet": [
+          "T R EY1 N IH0 NG"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000056:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000057",
+      "headword": "performance",
+      "shortlistOrder": 57,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "업무 성과/기계 성능/공연 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/pərˈfɔrməns/",
+        "cmuARPAbet": [
+          "P ER0 F AO1 R M AH0 N S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000057:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000058",
+      "headword": "promotion",
+      "shortlistOrder": 58,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "승진/판매 촉진 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/prəˈmoʊʃən/",
+        "cmuARPAbet": [
+          "P R AH0 M OW1 SH AH0 N",
+          "P ER0 M OW1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000058:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000059",
+      "headword": "salary",
+      "shortlistOrder": 59,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "정기 급여; wage와 구별",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈsæləri/",
+        "cmuARPAbet": [
+          "S AE1 L ER0 IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000059:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000060",
+      "headword": "benefit",
+      "shortlistOrder": 60,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "복리후생(주로 복수)과 일반 혜택 및 동사 구분",
+        "suggestedPatch": {
+          "note": "복리후생 의미는 주로 복수형 benefits; 일반 혜택과 구분",
+          "usageNote": "employee benefits (usually plural in employment context)"
+        }
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈbenəfɪt/",
+        "cmuARPAbet": [
+          "B EH1 N AH0 F IH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000060:s01",
+          "priorGrade": "U",
+          "priorReview": "U",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+              "locator": "American English n.3; COBUILD 3",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "복리후생 명사 참조 및 이익을 얻다/주다 동사",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=benefit",
+              "locator": "n.2b; v.tr/v.intr",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "급여 이외의 직원 보상 및 동사",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000061",
+      "headword": "expense",
+      "shortlistOrder": 61,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "비용/지출; 출장비 복수",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪkˈspens/",
+        "cmuARPAbet": [
+          "IH0 K S P EH1 N S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000061:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000062",
+      "headword": "budget",
+      "shortlistOrder": 62,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 예산/동사 예산을 세우다",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈbʌdʒɪt/",
+        "cmuARPAbet": [
+          "B AH1 JH IH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000062:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000063",
+      "headword": "revenue",
+      "shortlistOrder": 63,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "비용 차감 전 수입; profit과 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈrevənuː/",
+        "cmuARPAbet": [
+          "R EH1 V AH0 N UW2",
+          "R EH1 V AH0 N Y UW2"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000063:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000064",
+      "headword": "profit",
+      "shortlistOrder": 64,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "비용 차감 후 이익; 매출과 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈprɑfɪt/",
+        "cmuARPAbet": [
+          "P R AA1 F AH0 T",
+          "P R AA1 F IH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000064:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000065",
+      "headword": "estimate",
+      "shortlistOrder": 65,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 추정치·견적과 동사 추산; 어미 발음 차이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈestəmət/",
+        "cmuARPAbet": [
+          "EH1 S T AH0 M AH0 T",
+          "EH1 S T AH0 M EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000065:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [
+            {
+              "kind": "official-sample",
+              "source": "ETS",
+              "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+              "locator": "printed p16 Q176–180 advertisement",
+              "access": "page-image",
+              "role": "passage",
+              "scope": "가격 견적 명사",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000066",
+      "headword": "quotation",
+      "shortlistOrder": 66,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "가격 견적과 인용문; 견적·확정 가격 구분 주의",
+        "suggestedPatch": {
+          "note": "CMU initial unstressed; baseline initial secondary stress is notation difference candidate"
+        }
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/kwoʊˈteɪʃən/",
+        "cmuARPAbet": [
+          "K W OW0 T EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000066:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000067",
+      "headword": "payment",
+      "shortlistOrder": 67,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "지불 행위/지급액; receive a payment 문맥",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈpeɪmənt/",
+        "cmuARPAbet": [
+          "P EY1 M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000067:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000068",
+      "headword": "balance",
+      "shortlistOrder": 68,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "계좌 잔액/미납 잔금/균형 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈbæləns/",
+        "cmuARPAbet": [
+          "B AE1 L AH0 N S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000068:s01",
+          "priorGrade": "U",
+          "priorReview": "U",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/balance",
+              "locator": "COBUILD 9–10",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "계좌 잔액과 남은 지급액",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=balance",
+              "locator": "n.8b,9",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "계정의 차액 및 잔여 금액",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000069",
+      "headword": "deposit",
+      "shortlistOrder": 69,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "예약 보증금·선불금/은행 예금/동사 입금 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/dɪˈpɑzɪt/",
+        "cmuARPAbet": [
+          "D AH0 P AA1 Z IH0 T",
+          "D IH0 P AA1 Z AH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000069:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000070",
+      "headword": "transaction",
+      "shortlistOrder": 70,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "거래; 상업 거래 및 계좌 처리 문맥",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/trænˈzækʃən/",
+        "cmuARPAbet": [
+          "T R AE0 N Z AE1 K SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000070:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000071",
+      "headword": "audit",
+      "shortlistOrder": 71,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "회계 감사와 기타 점검; 동사 감사하다 후보",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈɔdɪt/",
+        "cmuARPAbet": [
+          "AO1 D IH0 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000071:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000072",
+      "headword": "expenditure",
+      "shortlistOrder": 72,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "지출액/지출 행위; expense와 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪkˈspendɪtʃər/",
+        "cmuARPAbet": [
+          "IH0 K S P EH1 N D AH0 CH ER0",
+          "IH0 K S P EH1 N D IH0 CH ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000072:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000073",
+      "headword": "forecast",
+      "shortlistOrder": 73,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 전망과 동사 예측; sales forecast",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈfɔrkæst/",
+        "cmuARPAbet": [
+          "F AO1 R K AE2 S T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000073:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000074",
+      "headword": "merger",
+      "shortlistOrder": 74,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "기업 결합; acquisition과 법적 차이 과도 단순화 금지",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈmɜrdʒər/",
+        "cmuARPAbet": [
+          "M ER1 JH ER0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000074:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000075",
+      "headword": "acquisition",
+      "shortlistOrder": 75,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "인수·취득; acquisition of skills 별도 의미 후보",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌækwəˈzɪʃən/",
+        "cmuARPAbet": [
+          "AE2 K W AH0 Z IH1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000075:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000076",
+      "headword": "facility",
+      "shortlistOrder": 76,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "시설/편의 기능; 복수 facilities 문맥",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/fəˈsɪləti/",
+        "cmuARPAbet": [
+          "F AH0 S IH1 L IH0 T IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000076:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000077",
+      "headword": "maintenance",
+      "shortlistOrder": 77,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "유지보수 불가산; maintain과 파생어 연결",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈmeɪntənəns/",
+        "cmuARPAbet": [
+          "M EY1 N T AH0 N AH0 N S",
+          "M EY1 N T N AH0 N S"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000077:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000078",
+      "headword": "equipment",
+      "shortlistOrder": 78,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "불가산 장비; a piece of equipment",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪˈkwɪpmənt/",
+        "cmuARPAbet": [
+          "IH0 K W IH1 P M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000078:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000079",
+      "headword": "inspection",
+      "shortlistOrder": 79,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "검사·점검; conduct/carry out an inspection",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪnˈspekʃən/",
+        "cmuARPAbet": [
+          "IH2 N S P EH1 K SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000079:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000080",
+      "headword": "defect",
+      "shortlistOrder": 80,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "명사 결함과 동사 이탈 강세 차이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈdiːfekt/",
+        "cmuARPAbet": [
+          "D IY1 F EH0 K T",
+          "D IH0 F EH1 K T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000080:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000081",
+      "headword": "warranty",
+      "shortlistOrder": 81,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "보증 범위·기간; 모든 수리 무료 아님",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈwɔrənti/",
+        "cmuARPAbet": [
+          "W AO1 R AH0 N T IY0"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000081:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000082",
+      "headword": "replacement",
+      "shortlistOrder": 82,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "교체품/대체 인력/교체 행위 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/rɪˈpleɪsmənt/",
+        "cmuARPAbet": [
+          "R IH0 P L EY1 S M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000082:s01",
+          "priorGrade": "D",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000083",
+      "headword": "installation",
+      "shortlistOrder": 83,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "설치 행위와 설치물·시설 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌɪnstəˈleɪʃən/",
+        "cmuARPAbet": [
+          "IH2 N S T AH0 L EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000083:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000084",
+      "headword": "operate",
+      "shortlistOrder": 84,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "기계 작동시키다/사업 영업하다; 타·자동사",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈɑpəreɪt/",
+        "cmuARPAbet": [
+          "AA1 P ER0 EY2 T",
+          "AO1 P ER0 EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000084:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000085",
+      "headword": "efficient",
+      "shortlistOrder": 85,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "효율적인 vs effective 효과적인",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪˈfɪʃənt/",
+        "cmuARPAbet": [
+          "IH0 F IH1 SH AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000085:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000086",
+      "headword": "implement",
+      "shortlistOrder": 86,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "시행·실행; 명사 도구와 구분, 동사 IPA 재검토",
+        "suggestedPatch": {
+          "note": "원본 IPA 마지막 /ment/는 CMU의 AH0와 불일치; /ˈɪmpləmənt/ 후보; 동사 강세 별도 사전 확인 필요",
+          "ipaCandidate": "/ˈɪmpləmənt/"
+        }
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈɪmpləˌment/",
+        "cmuARPAbet": [
+          "IH1 M P L AH0 M AH0 N T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000086:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000087",
+      "headword": "comply",
+      "shortlistOrder": 87,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "comply with; 준수하다",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/kəmˈplaɪ/",
+        "cmuARPAbet": [
+          "K AH0 M P L AY1"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000087:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000088",
+      "headword": "regulation",
+      "shortlistOrder": 88,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "규정/규제 과정; comply with regulations",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌreɡjəˈleɪʃən/",
+        "cmuARPAbet": [
+          "R EH2 G Y AH0 L EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000088:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000089",
+      "headword": "authorize",
+      "shortlistOrder": 89,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "authorize A to V 또는 authorize access; 허용과 권한 부여",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈɔθəraɪz/",
+        "cmuARPAbet": [
+          "AO1 TH ER0 AY2 Z"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000089:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000090",
+      "headword": "confidential",
+      "shortlistOrder": 90,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "기밀로 유지해야 하는; private와 비교",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌkɑnfəˈdenʃəl/",
+        "cmuARPAbet": [
+          "K AA2 N F AH0 D EH1 N SH AH0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000090:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000091",
+      "headword": "disclose",
+      "shortlistOrder": 91,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "정보 공개/밝히다; disclose A to B",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/dɪsˈkloʊz/",
+        "cmuARPAbet": [
+          "D IH0 S K L OW1 Z"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000091:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000092",
+      "headword": "negotiate",
+      "shortlistOrder": 92,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "계약 조건 협상; negotiate with/about",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/nɪˈɡoʊʃieɪt/",
+        "cmuARPAbet": [
+          "N AH0 G OW1 SH IY0 EY2 T",
+          "N IH0 G OW1 SH IY0 EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": true
+      },
+      "senses": [
+        {
+          "senseId": "v000092:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000093",
+      "headword": "renew",
+      "shortlistOrder": 93,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "갱신/재개; 보증·허가증 등 문맥 차이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/rɪˈnuː/",
+        "cmuARPAbet": [
+          "R IH0 N UW1"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000093:s01",
+          "priorGrade": "T",
+          "priorReview": "T",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "T",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000094",
+      "headword": "terminate",
+      "shortlistOrder": 94,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "계약·고용 종료; 일반 종료와 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈtɜrməneɪt/",
+        "cmuARPAbet": [
+          "T ER1 M AH0 N EY2 T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000094:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000095",
+      "headword": "amend",
+      "shortlistOrder": 95,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "문서·계약 수정; 의미 변경이 영구 ID 변경을 뜻하지 않음",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/əˈmend/",
+        "cmuARPAbet": [
+          "AH0 M EH1 N D"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000095:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000096",
+      "headword": "provision",
+      "shortlistOrder": 96,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "계약 조항 vs 제공; 복수 provisions 물자",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/prəˈvɪʒən/",
+        "cmuARPAbet": [
+          "P R AH0 V IH1 ZH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000096:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000097",
+      "headword": "obligation",
+      "shortlistOrder": 97,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "의무; obligation to V/under contract",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˌɑbləˈɡeɪʃən/",
+        "cmuARPAbet": [
+          "AA2 B L AH0 G EY1 SH AH0 N"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000097:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000098",
+      "headword": "exempt",
+      "shortlistOrder": 98,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "exempt from; 형용사/동사 구분",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ɪɡˈzempt/",
+        "cmuARPAbet": [
+          "IH0 G Z EH1 M P T"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000098:s01",
+          "priorGrade": "U",
+          "priorReview": "U",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/exempt",
+              "locator": "COBUILD 1",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "의무·규칙 면제 형용사",
+              "rights": "reference only; original Korean paraphrase"
+            },
+            {
+              "kind": "dictionary",
+              "source": "American Heritage",
+              "url": "https://www.ahdictionary.com/word/search.html?q=exempt",
+              "locator": "adj.1",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS only; pronunciation notation not equivalent to verified IPA",
+              "note": "의무·책임에서 면제",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
+          "currentContext": [],
+          "proposedGrade": "D",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000099",
+      "headword": "feasible",
+      "shortlistOrder": 99,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "실행 가능한; practical/possible과 범위 차이",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/ˈfiːzəbəl/",
+        "cmuARPAbet": [
+          "F IY1 Z AH0 B AH0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000099:s01",
+          "priorGrade": "W1",
+          "priorReview": "W1",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "W1",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    },
+    {
+      "wordId": "v000100",
+      "headword": "substantial",
+      "shortlistOrder": 100,
+      "legacy": false,
+      "editorPass": {
+        "actor": "AI",
+        "pass": "ADR014-editorial-v1",
+        "note": "상당한 양·규모; significant와 문맥 비교",
+        "suggestedPatch": null
+      },
+      "reviewPass": {
+        "actor": "AI",
+        "status": "partial-source-review",
+        "independentHuman": false
+      },
+      "pronunciation": {
+        "previousIPA": "/səbˈstænʃəl/",
+        "cmuARPAbet": [
+          "S AH0 B S T AE1 N SH AH0 L"
+        ],
+        "review": "source variants retained; POS-specific IPA not approved",
+        "posRisk": false
+      },
+      "senses": [
+        {
+          "senseId": "v000100:s01",
+          "priorGrade": "U",
+          "priorReview": "D",
+          "priorEvidenceStatus": "inherited-not-recertified",
+          "currentDictionary": [],
+          "currentContext": [],
+          "proposedGrade": "U",
+          "scope": "editorial recommendation; not promotion or release",
+          "fieldReview": {
+            "meaning": "editorial-reviewed",
+            "pos": "editorial-reviewed",
+            "collocation": "editorial-reviewed",
+            "example": "editorial-reviewed",
+            "translation": "editorial-reviewed",
+            "ipa": "pending-direct-POS-review",
+            "rights": "baseline declared original; independent rights review pending"
+          }
+        }
+      ],
+      "releaseReady": false,
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "blockers": [
+        "independent full-field AI review and direct IPA/POS verification incomplete",
+        "exact sense/context and source independence review incomplete",
+        "coordinator release gate locked"
+      ]
+    }
+  ]
+}
