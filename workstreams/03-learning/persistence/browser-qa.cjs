@@ -94,6 +94,17 @@ async function main(){
    await peer.evaluate(async()=>{const f=fixture;await f.open('frame-race');await f.h('frame-race').status();await f.apply('frame-race',2,f.start('s','s',f.T,[f.card(0)]))});
    await reject(()=>page.evaluate(()=>window.frameIterator.next()));assert.equal((await page.evaluate(()=>fixture.stats('frame-race'))).events,1)
   });
+  await test('byte file Blob roundtrip and truncated restore stays inactive',async()=>{
+   const result=await page.evaluate(async()=>{const f=fixture,parts=[],w={write:async x=>parts.push(x.slice()),close:async()=>{},abort:async()=>{throw Error('unexpected abort')}};
+    const out=await f.h('faults').exportFile(w),blob=new Blob(parts);if(blob.size!==out.bytes)throw Error('file size');
+    f.copySource('faults','byte-resume');await f.open('byte-resume');window.byteFixture=blob;
+    let rejected=false;try{await f.h('byte-resume').restoreFile(blob.slice(0,-1))}catch{rejected=true}if(!rejected)throw Error('truncated accepted');
+    return {source:await f.stats('faults'),size:blob.size}
+   });
+   await page.evaluate(()=>fixture.open('byte-resume'));await reject(()=>page.evaluate(()=>fixture.h('byte-resume').status()));
+   const recovered=await page.evaluate(async()=>{const f=fixture;await f.open('byte-resume');const m=await f.h('byte-resume').restoreFile(window.byteFixture);await f.installFence('byte-resume');await f.h('byte-resume').activate(m.revision,f.T);return f.stats('byte-resume')});
+   assert.deepEqual(recovered,result.source)
+  });
   let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);console.log('STRESS '+JSON.stringify(load))}
   const result={engine,version:browser.version(),groups,stress:load,actualBrowser:true,quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
   fs.writeFileSync('persistence-'+engine+'-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
