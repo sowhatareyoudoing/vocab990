@@ -2,7 +2,7 @@
   "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP",
   "version": "qc500-v0.5.1",
   "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
-  "scope": "30 word spot reviews (15 existing, 15 new); prior grades unchanged; context grades proposed and scoped. All IPA candidates AI broad transcription, not approved. MW and Collins separate editorial references; exact second sense support partial for concession, quotation, acquisition. No independence of corporate ownership asserted.",
+  "scope": "30 words / 40 existing sense slots. Evidence grade proposals per sense only; no prior grade overwritten. Direct lexical and pronunciation spot checks are AI, not human, and do not establish complete review. MW and Collins separate editorial references; exact second sense support partial for concession, quotation, acquisition. Context scope and grade are separate from QC; IPA candidates unapproved. No new IDs.",
   "records": [
     {
       "id": "c500-b01-001",
@@ -14,7 +14,9 @@
           "meaningKo": "뛰어난",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b01-001:t",
@@ -22,7 +24,11 @@
           "meaningKo": "미결제의",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "W1"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "W1",
+          "contextRefs": [
+            "TILT-2024-ex10d3"
+          ]
         }
       ],
       "sources": [
@@ -63,11 +69,11 @@
         "variantCandidate": "/ˈaʊtˌstændɪŋ/"
       },
       "editorialNote": "미결제와 미해결은 구분, 뛰어난 의미 유지. 미결제는 연체와 동의어가 아님.",
-      "proposedGrade": "W1",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b01-002",
@@ -79,7 +85,9 @@
           "meaningKo": "문제; 쟁점",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b01-002:t",
@@ -87,7 +95,10 @@
           "meaningKo": "발행하다; 발급하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": [],
+          "contextCaveat": "IRS refund use linked to pilot-014, not certificate-specific attestation"
         }
       ],
       "sources": [
@@ -128,11 +139,11 @@
         "variantCandidate": "/ˈɪʃə/ (chiefly Southern; not default)"
       },
       "editorialNote": "명사 문제와 동사 발급/발행 구분. 환불 지급은 목적어별 용례; IRS는 환불만 입증. 증명서 발급 실제 문서 미확인.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b01-003",
@@ -144,7 +155,9 @@
           "meaningKo": "만나다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b01-003:t",
@@ -152,7 +165,11 @@
           "meaningKo": "충족하다; 기한을 지키다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "W1"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "W1",
+          "contextRefs": [
+            "UCM-scholarship-deadlines"
+          ]
         }
       ],
       "sources": [
@@ -193,11 +210,11 @@
         "variantCandidate": null
       },
       "editorialNote": "만나다 vs 요건 충족. 기한 준수와 요건 충족을 한 의미군에서 연어로 관리.",
-      "proposedGrade": "W1",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b01-004",
@@ -209,7 +226,9 @@
           "meaningKo": "덮다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b01-004:t",
@@ -217,7 +236,12 @@
           "meaningKo": "비용을 부담하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "W2"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "W2",
+          "contextRefs": [
+            "UMich-ORSP-budget",
+            "Caltech-Merkin-travel"
+          ]
         }
       ],
       "sources": [
@@ -268,11 +292,11 @@
         "variantCandidate": null
       },
       "editorialNote": "비용 부담·보증 적용·대행 구분. 두 대학의 독립 행정 문서가 비용 의미 확인.",
-      "proposedGrade": "W2",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b01-011",
@@ -284,7 +308,9 @@
           "meaningKo": "명예",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": "명예; 영광",
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b01-011:t",
@@ -292,7 +318,11 @@
           "meaningKo": "약속을 이행하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "W1"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "W1",
+          "contextRefs": [
+            "SEC-14930-2018-R15"
+          ]
         }
       ],
       "sources": [
@@ -333,11 +363,11 @@
         "variantCandidate": null
       },
       "editorialNote": "a great honor는 명예보다 영광이 정확; 약속 이행 동사 유지.",
-      "proposedGrade": "W1",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b01-041",
@@ -349,15 +379,19 @@
           "meaningKo": "양보",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b01-041:t",
           "pos": "noun",
           "meaningKo": "할인; 감면",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
-          "dictionaryScope": "Collins British usage directly supports; MW second exact sense not confirmed",
-          "proposedGrade": "D"
+          "dictionaryScope": "Collins COBUILD 3 exact British discount sense; MW exact discount sense not found; independent exact cross-check pending",
+          "proposedMeaningKo": "할인; 감면 (주로 영국식, 티켓·운임 문맥)",
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -387,11 +421,11 @@
         "variantCandidate": null
       },
       "editorialNote": "운임 할인 뜻은 영국식; 미국식 중심 학습에서 지역 표기 필수. MW는 해당 할인 의미를 별도 확인하지 못함.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b02-071",
@@ -403,7 +437,9 @@
           "meaningKo": "주도권",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "c500-b02-071:t",
@@ -411,7 +447,9 @@
           "meaningKo": "새로운 계획; 사업",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -441,11 +479,11 @@
         "variantCandidate": "/ɪˈnɪʃiətɪv/"
       },
       "editorialNote": "새로운 계획/사업은 문제 해결을 위한 추진 계획; take initiative는 먼저 나서다.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b02-072",
@@ -457,7 +495,9 @@
           "meaningKo": "인턴; 실습생",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -487,11 +527,11 @@
         "variantCandidate": null
       },
       "editorialNote": "실습생/인턴 명사; 인턴으로 일하다와 억류 동사를 구분. 명사의 첫음절 강세.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b03-001",
@@ -503,7 +543,9 @@
           "meaningKo": "자산",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -533,11 +575,11 @@
         "variantCandidate": "/ˈæsət/"
       },
       "editorialNote": "자산 명사. 고정 자산 예문 적절; 회계상 정의를 법적 정의와 동일시하지 않음.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b03-010",
@@ -549,7 +591,10 @@
           "meaningKo": "관습들",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": "관습 (custom의 복수형)",
+          "evidenceGradeProposal": "D",
+          "contextRefs": [],
+          "semanticDisposition": "inflected plural of custom; no extra independent task without approved lemma/identity review"
         },
         {
           "id": "c500-b03-010:t",
@@ -557,7 +602,12 @@
           "meaningKo": "세관",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "W2"
+          "proposedMeaningKo": "세관; 통관 절차",
+          "evidenceGradeProposal": "W2",
+          "contextRefs": [
+            "NIH-OLAO-shipment",
+            "ITA-export-documents"
+          ]
         }
       ],
       "sources": [
@@ -608,11 +658,11 @@
         "variantCandidate": null
       },
       "editorialNote": "관습은 custom 복수 굴절; 별도 어휘의미로 영구 ID를 발급하지 않음. 세관/통관 절차의 customs는 별도 용례. 일반 뜻 관습들→관습.",
-      "proposedGrade": "W2",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b03-061",
@@ -624,7 +674,9 @@
           "meaningKo": "도매의",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -654,11 +706,11 @@
         "variantCandidate": null
       },
       "editorialNote": "도매의, 가격 연어 유지. 대량이라는 의미만으로 대체하지 않음.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b03-078",
@@ -670,7 +722,11 @@
           "meaningKo": "상품; 물품",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "W1"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "W1",
+          "contextRefs": [
+            "ITA-export-documents"
+          ]
         }
       ],
       "sources": [
@@ -711,11 +767,11 @@
         "variantCandidate": null
       },
       "editorialNote": "상품/물품 복수형; 형용사 good과 별개 상업 용법. 단수 a goods 금지.",
-      "proposedGrade": "W1",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b03-095",
@@ -727,7 +783,9 @@
           "meaningKo": "소매의",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -757,11 +815,11 @@
         "variantCandidate": null
       },
       "editorialNote": "소매의 형용사 또는 명사 수식 분류; 현재 POS는 MW 직접 지원.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b04-022",
@@ -773,7 +831,9 @@
           "meaningKo": "편의 시설",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": "편의 시설; 편의 서비스 (주로 복수 amenities)",
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -803,11 +863,11 @@
         "variantCandidate": "/əˈminəti/"
       },
       "editorialNote": "편의 시설·서비스; 주로 복수형 amenities. 미국식 변이 두 개 유지.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "c500-b04-095",
@@ -819,7 +879,9 @@
           "meaningKo": "불구하고",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": "D"
+          "proposedMeaningKo": "~에도 불구하고",
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -849,11 +911,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사·동명사 앞 전치사; despite of 오류 금지. 일반 뜻 ~에도 불구하고로 보완.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000086",
@@ -865,7 +927,9 @@
           "meaningKo": "시행하다; 실행하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -895,11 +959,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사 /ˈɪmpləmənt/와 동사 구분; CMU 단일 약화형만으로 원본 동사 교체 금지.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000010",
@@ -911,7 +975,9 @@
           "meaningKo": "재고",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "v000010:s02",
@@ -919,7 +985,9 @@
           "meaningKo": "재고 목록",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -949,11 +1017,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사 재고/재고 목록 각각 검증; CMU의 다른 강세 후보는 자동 확정하지 않음.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000039",
@@ -965,7 +1033,11 @@
           "meaningKo": "환불",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "W1",
+          "contextRefs": [
+            "IRS-CP30A"
+          ]
         }
       ],
       "sources": [
@@ -1006,11 +1078,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사 환불금/환불, 동사 /rɪˈfʌnd/ 또는 /ˈriˌfʌnd/; 동사 첫음절 강세도 허용.",
-      "proposedGrade": "W1",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000038",
@@ -1022,7 +1094,9 @@
           "meaningKo": "할인",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1052,11 +1126,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사 가격 할인, 동사 발음 두 후보. discount retailer의 품사 차이는 별도 보류.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000045",
@@ -1068,7 +1142,9 @@
           "meaningKo": "계약; 계약서",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1098,11 +1174,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사와 동사 강세 규칙을 단정 금지. 계약 체결 동사는 첫음절 강세도 가능(MW); 원래 /kənˈtrækt/ 후보와 함께 검토.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000065",
@@ -1114,7 +1190,9 @@
           "meaningKo": "견적; 추정치",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
           "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1144,11 +1222,11 @@
         "variantCandidate": null
       },
       "editorialNote": "명사와 동사 /ˈɛstəˌmeɪt/의 끝음절 대비.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000001",
@@ -1160,7 +1238,9 @@
           "meaningKo": "확인하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1190,11 +1270,11 @@
         "variantCandidate": null
       },
       "editorialNote": "예약 확정·확인 의미. 기존 예문 적합; MW 주문 확인, Collins 예약 문맥. 원본 T 근거 재인증 아님.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000014",
@@ -1206,7 +1286,9 @@
           "meaningKo": "면제하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         },
         {
           "id": "v000014:s02",
@@ -1214,7 +1296,9 @@
           "meaningKo": "권리를 포기하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1244,11 +1328,11 @@
         "variantCandidate": null
       },
       "editorialNote": "면제와 권리 포기 두 의미 직접 지원. 원래 U 변경 제안 유지; 실제 문맥 추가 필요.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000059",
@@ -1260,7 +1344,9 @@
           "meaningKo": "급여",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": "정기적으로 지급되는 고정 급여",
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1290,11 +1376,11 @@
         "variantCandidate": "/ˈsælri/"
       },
       "editorialNote": "정기 고정 급여. 월급만 뜻하지 않으며 annual salary 연봉 예문 유지.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000060",
@@ -1306,7 +1392,9 @@
           "meaningKo": "복리후생 혜택",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": "복리후생 혜택 (주로 복수 benefits)",
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1336,11 +1424,11 @@
         "variantCandidate": null
       },
       "editorialNote": "복리후생은 주로 benefits. benefit from 사전 문형 확인; 공식 지문에서 해당 전치사까지 나온다는 뜻 아님.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000066",
@@ -1351,8 +1439,10 @@
           "pos": "noun",
           "meaningKo": "견적",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
-          "dictionaryScope": "Collins exact work quotation; MW market price broader/partial",
-          "proposedGrade": null
+          "dictionaryScope": "Collins work quotation; MW broader market pricing; exact second source pending",
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1382,11 +1472,11 @@
         "variantCandidate": null
       },
       "editorialNote": "견적 의미 Collins 직접 지원; MW는 시장 가격 중심으로 정확한 작업 견적 교차 근거 부분. 독립 직접 근거 보류.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000068",
@@ -1398,7 +1488,9 @@
           "meaningKo": "잔액; 미지급 잔금",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1428,11 +1520,11 @@
         "variantCandidate": null
       },
       "editorialNote": "잔액/미지급 잔금 직접 지원; balance work/family 동사 별도.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000075",
@@ -1443,8 +1535,10 @@
           "pos": "noun",
           "meaningKo": "인수",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
-          "dictionaryScope": "Collins exact business purchase; MW general acquisition",
-          "proposedGrade": null
+          "dictionaryScope": "Collins company purchase; MW broader acquisition; exact second source pending",
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1474,11 +1568,11 @@
         "variantCandidate": null
       },
       "editorialNote": "기업 인수는 취득의 특정 문맥. MW 일반 취득, Collins 기업 인수. 정확한 기업 문서 추가 필요.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000093",
@@ -1490,7 +1584,9 @@
           "meaningKo": "갱신하다",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1520,11 +1616,11 @@
         "variantCandidate": "/rɪˈnju/"
       },
       "editorialNote": "허가·계약 유효기간 갱신. /rɪˈnju/ 변이 MW 표기 존재. 원본 T 근거 재인증 아님.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
     },
     {
       "id": "v000053",
@@ -1536,7 +1632,9 @@
           "meaningKo": "공석",
           "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
           "dictionaryScope": "direct lexical comparison; not release certification",
-          "proposedGrade": null
+          "proposedMeaningKo": null,
+          "evidenceGradeProposal": "D",
+          "contextRefs": []
         }
       ],
       "sources": [
@@ -1566,11 +1664,31 @@
         "variantCandidate": null
       },
       "editorialNote": "직책 공석과 호텔 빈방 구분. 기존 채용 연어 유지; 실제 문맥 추가 필요.",
-      "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
       "qc": "review-needed",
-      "permanentIdAllocated": false
+      "permanentIdAllocated": false,
+      "status": "source-supplemented-not-release-ready"
+    }
+  ],
+  "proposalLinks": [
+    {
+      "proposalId": "pilot-014",
+      "targetId": "c500-b01-002:t",
+      "contextRef": "IRS-CP30A",
+      "scope": "issue a refund; specific payment usage, not exact certificate attestation",
+      "gradeProposal": "W1",
+      "humanReviewed": false,
+      "assignedSenseId": null
+    },
+    {
+      "proposalId": "pilot-001",
+      "targetId": "v000039:s01",
+      "contextRef": "IRS-CP30A",
+      "scope": "refund noun only; does not support proposal verb",
+      "gradeProposal": null,
+      "humanReviewed": false,
+      "assignedSenseId": null
     }
   ]
 }
