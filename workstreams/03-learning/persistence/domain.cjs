@@ -1,6 +1,7 @@
 'use strict';
 // ADR-017 isolated synthetic domain; no production IDs or writes.
 const {schedule,R,DAY,assert}=require('../simulator/model-v2.cjs');
+const supplemental=require('./supplement.cjs');
 const VERSION='0.5.0-alpha.2',MODEL='fsrs6-core-v0.2.0',POLICY='binary-due-first-v1';
 const MODES=['orthographic_semantic','auditory_semantic','productive_form'];
 const token=s=>typeof s==='string'&&/^[A-Za-z0-9_-]{1,100}$/.test(s);
@@ -16,6 +17,7 @@ function cardCatalog(words,legacyData){
  return out.sort((a,b)=>a.cardId.localeCompare(b.cardId));
 }
 function normalize(input){
+ if(supplemental.TYPES.includes(input?.type))return JSON.parse(canonical(supplemental.normalize(input)));
  assert(plain(input)&&token(input.eventId)&&token(input.sessionId)&&time(input.at),'identity/time');
  const base=['eventId','type','sessionId','at'];
  if(input.type==='start'){fields(input,[...base,'cardIds']);assert(Array.isArray(input.cardIds)&&input.cardIds.length>0&&input.cardIds.length<=100&&new Set(input.cardIds).size===input.cardIds.length&&input.cardIds.every(token),'session cards')}
@@ -45,16 +47,17 @@ function ordered(rows,key){return rows.slice().sort((a,b)=>String(a[key]).locale
 function replay(cards,events,activationAt){
  const cardMap=new Map(cards.map(c=>[c.cardId,c])),sessions=new Map(),memory=new Map(),daily=new Map(),claims=new Map(),ids=new Set();
  assert(cardMap.size===cards.length&&events.length<=250000&&time(activationAt),'replay bounds');
- let last=activationAt,seq=0;
+ let last=activationAt,seq=0,profile=null;
  for(const row of events){fields(row,['eventId','seq','payload']);const e=normalize(row.payload);assert(row.eventId===e.eventId&&!ids.has(row.eventId)&&row.seq===++seq&&e.at>=last,'event sequence');ids.add(row.eventId);last=e.at;
   const s=sessions.get(e.sessionId);
+  if(supplemental.TYPES.includes(e.type)){profile=supplemental.apply(e,profile,cardMap.get(e.cardId),s,claims.get(e.cardId));continue}
   if(e.type==='start'){for(const id of e.cardIds)assert(cardMap.has(id)&&!claims.has(id),'card unavailable');for(const id of e.cardIds)claims.set(id,e.sessionId)}
   else if(e.type==='recall')assert(claims.get(e.cardId)===e.sessionId,'card ownership');
   const next=transition(e,s,cardMap.get(e.cardId),memory.get(e.cardId),daily.get(day(e.at)));
   if(e.type==='close')for(const id of s.cardIds){assert(claims.get(id)===s.id,'claim mismatch');claims.delete(id)}
   sessions.set(next.session.id,next.session);if(next.memory)memory.set(next.memory.cardId,next.memory);if(next.daily)daily.set(next.daily.id,next.daily);
  }
- return {sessions:ordered([...sessions.values()],'id'),memory:ordered([...memory.values()],'cardId'),daily:ordered([...daily.values()],'id'),claims:ordered([...claims].map(([cardId,sessionId])=>({cardId,sessionId})),'cardId'),lastAt:seq?last:null,seq};
+ return {sessions:ordered([...sessions.values()],'id'),memory:ordered([...memory.values()],'cardId'),daily:ordered([...daily.values()],'id'),claims:ordered([...claims].map(([cardId,sessionId])=>({cardId,sessionId})),'cardId'),lastAt:seq?last:null,seq,...(profile?{profile}:{})};
 }
 // Bounded duplicate-key detection before JSON.parse; no raw prototype setters.
 function strictParse(raw,max=128*1024*1024){
