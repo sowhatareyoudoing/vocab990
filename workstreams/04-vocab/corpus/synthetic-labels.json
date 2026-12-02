@@ -1,0 +1,104 @@
+{
+  "version": "synthetic-ai-labels-1",
+  "annotation": "AI-authored targeted tokens; not human or independent real gold",
+  "cases": [
+    {
+      "text": "The clerk will book a room.",
+      "token": "book",
+      "lemma": "book",
+      "pos": "VERB",
+      "sense": "book.reserve"
+    },
+    {
+      "text": "The customer reads a book.",
+      "token": "book",
+      "lemma": "book",
+      "pos": "NOUN",
+      "sense": "book.volume"
+    },
+    {
+      "text": "The clerk records each order.",
+      "token": "records",
+      "lemma": "record",
+      "pos": "VERB",
+      "sense": "record.document"
+    },
+    {
+      "text": "The manager checks a record.",
+      "token": "record",
+      "lemma": "record",
+      "pos": "NOUN",
+      "sense": "record.entry"
+    },
+    {
+      "text": "We must cover the cost.",
+      "token": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.pay"
+    },
+    {
+      "text": "The team can cover the table.",
+      "token": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.overlay"
+    },
+    {
+      "text": "The team can cover a shift.",
+      "token": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.substitute"
+    },
+    {
+      "text": "The courier delivered three packages.",
+      "token": "delivered",
+      "lemma": "deliver",
+      "pos": "VERB",
+      "sense": null
+    },
+    {
+      "text": "The clerk confirms a reservation.",
+      "token": "confirms",
+      "lemma": "confirm",
+      "pos": "VERB",
+      "sense": null
+    },
+    {
+      "text": "We order supplies.",
+      "token": "order",
+      "lemma": "order",
+      "pos": "VERB",
+      "sense": "order.request"
+    },
+    {
+      "text": "The invoice lists a delivery charge.",
+      "token": "invoice",
+      "lemma": "invoice",
+      "pos": "NOUN",
+      "sense": null
+    },
+    {
+      "text": "The manager will review the record.",
+      "token": "record",
+      "lemma": "record",
+      "pos": "NOUN",
+      "sense": "record.entry"
+    },
+    {
+      "text": "The seal remained intact.",
+      "token": "seal",
+      "lemma": "seal",
+      "pos": "NOUN",
+      "sense": null
+    },
+    {
+      "text": "Please cover the issue.",
+      "token": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.discuss"
+    }
+  ]
+}
