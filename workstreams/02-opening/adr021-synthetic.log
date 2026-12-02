@@ -1,0 +1,259 @@
+SYNTHETIC {'id': '4K', 'file': 'synthetic-4K.mp4', 'bytes': 138995, 'sha': '80196321ed95465d3cd944348a79f4b11f5dee8e761100a6811cbbe8d8f8d08b'}
+SYNTHETIC {'id': 'FHD', 'file': 'synthetic-FHD.mp4', 'bytes': 103045, 'sha': 'a8875d3446977bf7e1a273ca484d64d108cb5d2e3dd51950327c6f1d8ba531b4'}
+SYNTHETIC FIXTURES ONLY; not ENGRAM XV or APOTHEOSIS
+TAP version 13
+# Subtest: 4K prepared, full ended, single finish, cleanup
+ok 1 - 4K prepared, full ended, single finish, cleanup
+  ---
+  duration_ms: 3.532094
+  type: 'test'
+  ...
+# Subtest: 4K failure before playback selects FHD (mock decoder)
+ok 2 - 4K failure before playback selects FHD (mock decoder)
+  ---
+  duration_ms: 0.865415
+  type: 'test'
+  ...
+# Subtest: cold/pending never waits; late promise cannot install media
+ok 3 - cold/pending never waits; late promise cannot install media
+  ---
+  duration_ms: 0.482752
+  type: 'test'
+  ...
+# Subtest: both missing: static exit
+ok 4 - both missing: static exit
+  ---
+  duration_ms: 0.560989
+  type: 'test'
+  ...
+# Subtest: audible rejection retries muted once
+ok 5 - audible rejection retries muted once
+  ---
+  duration_ms: 9.73995
+  type: 'test'
+  ...
+# Subtest: both rejected -> no loop
+ok 6 - both rejected -> no loop
+  ---
+  duration_ms: 1.665231
+  type: 'test'
+  ...
+# Subtest: late rejection no retry after stop
+ok 7 - late rejection no retry after stop
+  ---
+  duration_ms: 2.250086
+  type: 'test'
+  ...
+# Subtest: post-start error -> no FHD restart
+ok 8 - post-start error -> no FHD restart
+  ---
+  duration_ms: 0.620538
+  type: 'test'
+  ...
+# Subtest: late ended at 5001ms is deadline, not PASS
+ok 9 - late ended at 5001ms is deadline, not PASS
+  ---
+  duration_ms: 0.721119
+  type: 'test'
+  ...
+# Subtest: actual 5000ms timer terminates stalled play
+ok 10 - actual 5000ms timer terminates stalled play
+  ---
+  duration_ms: 5102.248759
+  type: 'test'
+  ...
+# Subtest: reduced motion
+ok 11 - reduced motion
+  ---
+  duration_ms: 0.508551
+  type: 'test'
+  ...
+# Subtest: background and return no replay
+ok 12 - background and return no replay
+  ---
+  duration_ms: 0.618756
+  type: 'test'
+  ...
+# Subtest: reload bypass
+ok 13 - reload bypass
+  ---
+  duration_ms: 0.413178
+  type: 'test'
+  ...
+# Subtest: back_forward bypass
+ok 14 - back_forward bypass
+  ---
+  duration_ms: 0.310344
+  type: 'test'
+  ...
+# Subtest: host protection bypass
+ok 15 - host protection bypass
+  ---
+  duration_ms: 0.259679
+  type: 'test'
+  ...
+# Subtest: verified originals and corrupt/partial rejection
+ok 16 - verified originals and corrupt/partial rejection
+  ---
+  duration_ms: 22.769042
+  type: 'test'
+  ...
+# Subtest: range 200/206/416 byte accuracy
+ok 17 - range 200/206/416 byte accuracy
+  ---
+  duration_ms: 4.065343
+  type: 'test'
+  ...
+# Subtest: cache-only hit / miss / corrupt / quota failure
+ok 18 - cache-only hit / miss / corrupt / quota failure
+  ---
+  duration_ms: 5.139701
+  type: 'test'
+  ...
+# Subtest: 4K prepared, full ended, single finish, cleanup
+ok 19 - 4K prepared, full ended, single finish, cleanup
+  ---
+  duration_ms: 3.475459
+  type: 'test'
+  ...
+# Subtest: 4K failure before playback selects FHD (mock decoder)
+ok 20 - 4K failure before playback selects FHD (mock decoder)
+  ---
+  duration_ms: 0.705686
+  type: 'test'
+  ...
+# Subtest: cold/pending never waits; late promise cannot install media
+ok 21 - cold/pending never waits; late promise cannot install media
+  ---
+  duration_ms: 0.322422
+  type: 'test'
+  ...
+# Subtest: both missing: static exit
+ok 22 - both missing: static exit
+  ---
+  duration_ms: 1.295307
+  type: 'test'
+  ...
+# Subtest: audible rejection retries muted once
+ok 23 - audible rejection retries muted once
+  ---
+  duration_ms: 5.470003
+  type: 'test'
+  ...
+# Subtest: both rejected -> no loop
+ok 24 - both rejected -> no loop
+  ---
+  duration_ms: 3.038431
+  type: 'test'
+  ...
+# Subtest: late rejection no retry after stop
+ok 25 - late rejection no retry after stop
+  ---
+  duration_ms: 6.15672
+  type: 'test'
+  ...
+# Subtest: post-start error -> no FHD restart
+ok 26 - post-start error -> no FHD restart
+  ---
+  duration_ms: 0.882249
+  type: 'test'
+  ...
+# Subtest: late ended at 5001ms is deadline, not PASS
+ok 27 - late ended at 5001ms is deadline, not PASS
+  ---
+  duration_ms: 0.661309
+  type: 'test'
+  ...
+# Subtest: actual 5000ms timer terminates stalled play
+ok 28 - actual 5000ms timer terminates stalled play
+  ---
+  duration_ms: 5102.920997
+  type: 'test'
+  ...
+# Subtest: reduced motion
+ok 29 - reduced motion
+  ---
+  duration_ms: 0.533919
+  type: 'test'
+  ...
+# Subtest: background and return no replay
+ok 30 - background and return no replay
+  ---
+  duration_ms: 0.617214
+  type: 'test'
+  ...
+# Subtest: reload bypass
+ok 31 - reload bypass
+  ---
+  duration_ms: 0.322042
+  type: 'test'
+  ...
+# Subtest: back_forward bypass
+ok 32 - back_forward bypass
+  ---
+  duration_ms: 0.283474
+  type: 'test'
+  ...
+# Subtest: host protection bypass
+ok 33 - host protection bypass
+  ---
+  duration_ms: 0.239969
+  type: 'test'
+  ...
+# Subtest: verified originals and corrupt/partial rejection
+ok 34 - verified originals and corrupt/partial rejection
+  ---
+  duration_ms: 22.200963
+  type: 'test'
+  ...
+# Subtest: range 200/206/416 byte accuracy
+ok 35 - range 200/206/416 byte accuracy
+  ---
+  duration_ms: 6.078266
+  type: 'test'
+  ...
+# Subtest: cache-only hit / miss / corrupt / quota failure
+ok 36 - cache-only hit / miss / corrupt / quota failure
+  ---
+  duration_ms: 4.712832
+  type: 'test'
+  ...
+# Subtest: HAVE_CURRENT_DATA is insufficient; no play
+ok 37 - HAVE_CURRENT_DATA is insufficient; no play
+  ---
+  duration_ms: 0.341391
+  type: 'test'
+  ...
+# Subtest: 4K prep slot expires; abort and FHD gets remaining budget
+ok 38 - 4K prep slot expires; abort and FHD gets remaining budget
+  ---
+  duration_ms: 140.642478
+  type: 'test'
+  ...
+# Subtest: media time 4.9 without ended is not a success
+ok 39 - media time 4.9 without ended is not a success
+  ---
+  duration_ms: 0.612156
+  type: 'test'
+  ...
+# Subtest: premature ended is incomplete
+ok 40 - premature ended is incomplete
+  ---
+  duration_ms: 0.443403
+  type: 'test'
+  ...
+# Subtest: reduced-motion change and pagehide are terminal
+ok 41 - reduced-motion change and pagehide are terminal
+  ---
+  duration_ms: 0.764845
+  type: 'test'
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 41
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5356.498287
