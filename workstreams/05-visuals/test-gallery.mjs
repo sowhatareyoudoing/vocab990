@@ -32,3 +32,6 @@ console.log(count+" total checks");
 check("asset revision pinned",entries.filter(e=>e.asset).every(e=>e.asset==='assets/phase3/'+e.id+'.svg'&&e.research.previousAsset==='assets/'+e.id+'.svg'));
 check("stale image failure cannot mutate current card",(()=>{ids.pick.value='4';ids.pick.onchange();ids.reveal.onclick();const stale=imgs()[0];ids.next.onclick();stale.listeners.error();return imgs().length===0&&!txt().includes(entries[4].alt)})());
 console.log(count+" total checks");
+
+ids.fail.checked=false;ids.pick.value='4';ids.pick.onchange();ids.reveal.onclick();check("semantic figure and caption",descend(ids.card).filter(n=>n.tag==='figure').length===1&&descend(ids.card).filter(n=>n.tag==='figcaption').length===1&&imgs()[0].parentNode.tag==='figure');
+console.log(count+" total checks");
