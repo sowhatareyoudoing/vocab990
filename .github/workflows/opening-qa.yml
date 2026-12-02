@@ -5,7 +5,7 @@ on:
     paths:
       - 'workstreams/02-opening/*.mjs'
       - 'workstreams/02-opening/*.py'
-      - 'workstreams/02-opening/mock.html'
+      - 'workstreams/02-opening/*.html'
       - '.github/workflows/opening-qa.yml'
 concurrency:
   group: ux02-opening-${{ github.ref }}
@@ -29,6 +29,7 @@ jobs:
         with:
           node-version: '22.16.0'
       - name: Exact source and test environment
+        id: environment
         run: |
           git rev-parse HEAD
           node --version
@@ -41,6 +42,7 @@ jobs:
           "$RUNNER_TEMP/ux02-venv/bin/pip" install playwright==1.57.0 greenlet==3.2.4 pyee==13.0.0 typing-extensions==4.15.0
           "$RUNNER_TEMP/ux02-venv/bin/python" -m playwright install --with-deps ${{ matrix.engine }}
       - name: Generate and verify self-authored synthetic fixtures only
+        id: fixtures
         run: python3 workstreams/02-opening/synthetic-ci.py "$RUNNER_TEMP/ux02"
       - name: Historical and candidate Node tests (synthetic fixture)
         working-directory: ${{ runner.temp }}/ux02
@@ -51,3 +53,10 @@ jobs:
           ENGINE: ${{ matrix.engine }}
         run: |
           "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http-v3.py
+      - name: Experimental optional IDB media HTTP QA (separate candidate)
+        if: ${{ !cancelled() && steps.environment.outcome == 'success' && steps.fixtures.outcome == 'success' }}
+        working-directory: ${{ runner.temp }}/ux02
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-idb-http.py
