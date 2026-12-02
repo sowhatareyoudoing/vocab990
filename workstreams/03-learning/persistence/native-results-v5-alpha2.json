@@ -1,0 +1,58 @@
+{
+  "version": "0.5.0-alpha.2",
+  "candidate": "089b16e53d27c03fffaebd397b870d397f0f480d",
+  "execution": "actual native Node.js v22.16.0; exact source files reconstructed from GitHub and git hash-object verified",
+  "nativeDomain": {
+    "command": "node persistence/domain.test.cjs",
+    "exit": 0,
+    "groups": 16,
+    "passed": 16,
+    "recallEvents": 100000,
+    "commands": 102000,
+    "distinctReviewedCards": 4000,
+    "sessions": 1000,
+    "replayMs": 2440.7570809999997,
+    "parseMs": 1371.4944710000004,
+    "serializedEventBytes": 36594062,
+    "processElapsedSeconds": 5.59,
+    "maxRssKiB": 370476,
+    "blobs": {
+      "simulator/model-v2.cjs": "22164f2884c37603d5df1bc07bcfe3f3c07138ab",
+      "persistence/domain.cjs": "b716e0253f37f877619e4ef729272fc01bd8d721",
+      "persistence/domain.test.cjs": "0b923bc139a32b49b24af2b933c439342c19e8cf"
+    }
+  },
+  "nativeMigration": {
+    "command": "node migration/migration-proof.test.cjs",
+    "exit": 0,
+    "groups": 27,
+    "passed": 27,
+    "elapsedSeconds": 2.22,
+    "maxRssKiB": 81272,
+    "realNodeSHA256": true,
+    "backend": "in-memory simulated CAS, NOT IDB",
+    "blobs": {
+      "migration/reference/safety-v341.cjs": "97df9d5456cebdfa9799380ca72265357031324c",
+      "simulator/research-journal-v4.cjs": "66f2cfa05bfbf1f85f989f9b7d21b7bf1becf08b",
+      "migration/migration-proof.cjs": "a6318fd14d0b1baa55c0567fe26b0d03f7736907",
+      "migration/migration-proof.test.cjs": "fa3521b16946cfb440aeb900a6fa38b1b2e3ee2c"
+    }
+  },
+  "scope": {
+    "compareBase": "1e482f008cb976425ed7a72d24c22a7f57fed0f3",
+    "frozenPathsUnchanged": 46,
+    "unchangedRuntimeBlobs": 5,
+    "main": "9fbe2a2f51086868a487c9c2c51f43db53cfbd63"
+  },
+  "browser": {
+    "groupsAuthored": 14,
+    "executed": 0,
+    "persistentStressExecuted": false,
+    "reason": "local Chromium localhost access restricted; WebKit browser binary unavailable; CI push-run results inaccessible via current connector"
+  },
+  "beta": {
+    "nativeFull": "NOT RUN",
+    "reason": "GitHub DNS failure; no complete local checkout; workflow configured, results unverified"
+  },
+  "status": "HOLD"
+}
