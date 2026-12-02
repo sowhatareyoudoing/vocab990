@@ -1,0 +1,95 @@
+{
+  "version": "adr026-dev-1",
+  "class": "synthetic",
+  "annotation": "AI-authored development set, visible; not independent human",
+  "lexical": [
+    {
+      "id": "d01",
+      "text": "Please book a venue.",
+      "start": 7,
+      "end": 11,
+      "target": "book",
+      "lemma": "book",
+      "upos": "VERB",
+      "sense": "book.reserve",
+      "senseScored": true
+    },
+    {
+      "id": "d02",
+      "text": "They ordered equipment.",
+      "start": 5,
+      "end": 12,
+      "target": "ordered",
+      "lemma": "order",
+      "upos": "VERB",
+      "sense": "order.request",
+      "senseScored": true
+    },
+    {
+      "id": "d03",
+      "text": "The clerk's report arrived.",
+      "start": 4,
+      "end": 11,
+      "target": "clerk's",
+      "lemma": "clerk",
+      "upos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "d04",
+      "text": "They went upstairs.",
+      "start": 5,
+      "end": 9,
+      "target": "went",
+      "lemma": "go",
+      "upos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "d05",
+      "text": "The protective cover cracked.",
+      "start": 15,
+      "end": 20,
+      "target": "cover",
+      "lemma": "cover",
+      "upos": "NOUN",
+      "sense": "cover.protection",
+      "senseScored": true
+    },
+    {
+      "id": "d06",
+      "text": "Please cover the fee.",
+      "start": 7,
+      "end": 12,
+      "target": "cover",
+      "lemma": "cover",
+      "upos": "VERB",
+      "sense": "cover.pay",
+      "senseScored": true
+    },
+    {
+      "id": "d07",
+      "text": "The managers met.",
+      "start": 4,
+      "end": 12,
+      "target": "managers",
+      "lemma": "manager",
+      "upos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "d08",
+      "text": "Please file the application.",
+      "start": 7,
+      "end": 11,
+      "target": "file",
+      "lemma": "file",
+      "upos": "VERB",
+      "sense": "file.submit",
+      "senseScored": true
+    }
+  ]
+}
