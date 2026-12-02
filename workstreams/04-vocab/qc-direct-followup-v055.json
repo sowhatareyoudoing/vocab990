@@ -1,0 +1,440 @@
+{
+  "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP_V055",
+  "version": "qc500-v0.5.5",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousFollowupBlob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+  "previousHead": "c9567a89865a17cab66d4b8f28f9d7ef70c464b5",
+  "scope": "Five previously unlinked first100 words / six original sense slots. Two direct dictionary bodies and seven contextual records. CSArch project page returned 403, excluded. Original grades/IDs unchanged; no audio or independent human or full second AI reviewer. No release.",
+  "records": [
+    {
+      "id": "v000012",
+      "word": "renovate",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/renovate",
+          "locator": "transitive 1; headword pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/renovate",
+          "locator": "COBUILD; US WNW 1 and Random House 1",
+          "scope": "listed POS, meaning and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Michigan State University",
+          "url": "https://ipf.msu.edu/construction/current-projects/kellogg-center-porte-cochere",
+          "locator": "Overview of Scope item 4",
+          "scope": "호텔·회의 시설 로비 개선 계획; 계획 단계 용례",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "MSU-KELLOGG-SCOPE"
+        },
+        {
+          "publisher": "HR Construction Group",
+          "url": "https://www.hrconstruction.com/project/hotel-zena/",
+          "locator": "intro and Project Details",
+          "scope": "다른 호텔 로비 개보수 작업 소개; 별도 프로젝트/발행자",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "HR-CONSTRUCTION-HOTEL-ZENA"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈrɛnəˌveɪt/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000012:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "개조하다; 보수하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "renovate the lobby",
+                "ko": "로비를 개조하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The owners will renovate the lobby during the winter.",
+                "ko": "소유주들은 겨울 동안 로비를 개조할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "MSU-KELLOGG-SCOPE",
+            "HR-CONSTRUCTION-HOTEL-ZENA"
+          ],
+          "proposedMeaningKo": "(건물 등을) 보수하다; 개조하다",
+          "fieldReviewNote": "건물이나 공간을 수리·개선하는 뜻. 기존 로비 연어 및 겨울 공사 예문/번역 적합. 단순 구조 변경만 뜻하지 않으므로 뜻의 제안 순서는 보수·개조. 공사 계획과 완공을 구별.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000013",
+      "word": "allocate",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/allocate",
+          "locator": "transitive 1/2; pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/allocate",
+          "locator": "COBUILD V n + for/to; US WNW 1/2",
+          "scope": "listed POS, meaning and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2017/07/new-nist-guidance-help-organizations-better-assess-risk-allocate-resources",
+          "locator": "2017-07-10 headline and opening budget context",
+          "scope": "조직의 한정된 자원 배분; 과거 지침의 제목 용례, 현행 지침 해석 아님",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "NIST-2017-07-10"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈæləˌkeɪt/",
+        "variantCandidate": "/ˈæloʊˌkeɪt/"
+      },
+      "senses": [
+        {
+          "senseId": "v000013:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "배정하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "allocate resources",
+                "ko": "자원을 배정하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We need to allocate more resources to customer support.",
+                "ko": "고객 지원에 더 많은 자원을 배정해야 한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "NIST-2017-07-10"
+          ],
+          "proposedMeaningKo": "배정하다; 배분하다",
+          "fieldReviewNote": "특정 목적에 자원을 배정·배분하는 의미. allocate A to B, allocate A for B 문형 적합. 기존 고객 지원에 자원 배정 예문/번역 유지. 미국식 중간 모음 변이는 Collins WNW 표기 근거.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000015",
+      "word": "expedite",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/expedite",
+          "locator": "transitive 1/2; pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/expedite",
+          "locator": "COBUILD formal; US WNW 1/2 and Random House 1",
+          "scope": "listed POS, meaning and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Catholic Relief Services",
+          "url": "https://efom.crs.org/expedite-flow/",
+          "locator": "approved supplier list paragraph",
+          "scope": "조달 과정의 신속화; 배송 연어 자체는 사전 용례로 보완",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "CRS-EFOM-EXPEDITE"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈɛkspəˌdaɪt/",
+        "variantCandidate": "/ˈɛkspɪˌdaɪt/"
+      },
+      "senses": [
+        {
+          "senseId": "v000015:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "신속하게 처리하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "expedite delivery",
+                "ko": "배송을 신속하게 처리하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The supplier offered to expedite delivery of the spare parts.",
+                "ko": "공급업체는 예비 부품의 배송을 신속하게 처리하겠다고 제안했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "CRS-EFOM-EXPEDITE"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "진행을 앞당기거나 빠르게 처리하는 타동사. expedite delivery 연어와 자체 예문/번역 적합. 실제 업무 문서에서 조달 절차를 신속화하는 동일 의미 확인; 해당 문서가 배송 연어 자체를 증명하지는 않음. Collins US 두 표기의 모음 변이 후보.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000016",
+      "word": "adhere",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/adhere",
+          "locator": "intransitive 3 and 1; pronunciation variants",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/adhere",
+          "locator": "COBUILD 1/3; US WNW pronunciation",
+          "scope": "listed POS, meaning and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "NASA ESPO",
+          "url": "https://espo.nasa.gov/content/ARCSIX_ARCSIX_Code_of_Conduct_",
+          "locator": "field safety paragraph near end",
+          "scope": "현장 안전 지침 준수; 규정 의미에만 연결",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "NASA-ARCSIX-CONDUCT"
+        },
+        {
+          "publisher": "3M",
+          "url": "https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/full-story/?storyid=203aff92-f751-4db2-a75a-2ed3c40dd926",
+          "locator": "Fundamentals of Adhesion, low surface energy paragraph",
+          "scope": "접착제가 기재에 붙는 물리적 의미에만 연결; 제품 성능 일반화 금지",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "3M-SUBSTRATE-ADHESION"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ədˈhɪr/",
+        "variantCandidate": "/ædˈhɪr/"
+      },
+      "senses": [
+        {
+          "senseId": "v000016:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "준수하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "adhere to guidelines",
+                "ko": "지침을 준수하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Contractors must adhere to the site's safety guidelines.",
+                "ko": "시공업체들은 현장의 안전 지침을 준수해야 한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "NASA-ARCSIX-CONDUCT"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "규칙을 따르는 의미: adhere to guidelines 전치사 to 필수 문형으로 제시. 기존 연어/예문/번역 적합. 물리적 부착과 별도 회상 단위 유지.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        },
+        {
+          "senseId": "v000016:s02",
+          "pos": "verb",
+          "baselineMeaningKo": "달라붙다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "adhere to a surface",
+                "ko": "표면에 달라붙다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The label will not adhere to a wet surface.",
+                "ko": "라벨은 젖은 표면에 달라붙지 않는다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "3M-SUBSTRATE-ADHESION"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "표면에 붙는 의미: adhere to a surface 및 기존 예문/번역 적합. 젖은 표면에 붙지 않는다는 예문은 자체 상황 설정이며 모든 접착제의 물성에 대한 일반화가 아님. 기존 T의 ETS 자료 재검증은 하지 않음.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000017",
+      "word": "prospective",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/prospective",
+          "locator": "adjective 1,2a/b; headword variants",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/prospective",
+          "locator": "COBUILD 1/2; US WNW pronunciation and sense 2",
+          "scope": "listed POS, meaning and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "SEC",
+          "url": "https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions/frequently-asked-questions-form-crs",
+          "locator": "Recordkeeping and Recordmaking, posted June 26 2020",
+          "scope": "고객이 될 가능성이 있는 투자자와 기존 고객 구별; 규제 효력 판단 아님",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase, no source sentences or definitions reproduced",
+          "documentGroup": "SEC-FORM-CRS-RECORDKEEPING"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/prəˈspɛktɪv/",
+        "variantCandidate": "/proʊˈspɛktɪv/"
+      },
+      "senses": [
+        {
+          "senseId": "v000017:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "잠재적인; 장래의",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "prospective clients",
+                "ko": "잠재 고객"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The sales team invited prospective clients to the demonstration.",
+                "ko": "영업팀은 잠재 고객들을 시연 행사에 초대했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "SEC-FORM-CRS-RECORDKEEPING"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "prospective clients는 아직 고객이 아닐 수 있는 잠재 고객; 기존 시연 행사 연어·예문·번역 적합. 이미 확정된 future 고객과 동일시하지 않음. MW/Collins의 추가 강세·모음 변이는 전수 확정하지 않음.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
