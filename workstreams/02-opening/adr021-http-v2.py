@@ -73,7 +73,12 @@ with sync_playwright() as p:
  def persist(q,asset):
   # readOptional schedules Cache.put asynchronously; verify the actual persisted entry before outage.
   q.evaluate("""async id=>{const a=media.ASSETS.find(x=>x.id===id);await media.readOptional(a,{network:true})}""",asset)
-  q.wait_for_function("""async id=>{try{const a=media.ASSETS.find(x=>x.id===id),c=await caches.open(media.CACHE);await media.verify(await c.match(media.assetURL(a)),a);return true}catch{return false}}""",arg=asset,timeout=5000)
+  deadline=time.monotonic()+5
+  while True:
+   saved=q.evaluate("""async id=>{try{const a=media.ASSETS.find(x=>x.id===id),c=await caches.open(media.CACHE);await media.verify(await c.match(media.assetURL(a)),a);return true}catch{return false}}""",asset)
+   if saved is True:break
+   assert time.monotonic()<deadline,{'cachePersistenceTimeout':asset}
+   time.sleep(.05)
  def offline(kind):
   q=page()
   try:
