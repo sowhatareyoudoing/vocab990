@@ -1,0 +1,102 @@
+{
+  "executedRef": "d70db4c22f62d8cdf130f06a212a1390052eade9",
+  "environment": "connector V8, not node:test",
+  "pins": {
+    "nlp-v02/candidate.cjs": "56e3d5b7882ceb00d84b4e3934a74bd797ccfcad",
+    "nlp-v02/stress.cjs": "a1616f534f35f8b9c075f8be06fda2d2703d79aa",
+    "nlp-v02/evaluate.cjs": "ea05ae3fcbc7fe067560c7a9968cea09755f62a0",
+    "engine.cjs": "142cbe22d08c7fc2d1952ac540a8651cf3679887",
+    "audit-challenge-v011.json": "a83e79c2f18e7066152d61ec29199dde9c455d9e",
+    "nlp-v02/development.json": "444e977d0c47fc9043ad929fe67e17a23cfbcdd8",
+    "nlp-v02/final-holdout.json": "213a3071e39c3583373b2c6364e4560f3cbc60db",
+    "nlp-v02/candidate.test.cjs": "763263ee76d8a4884666fd67a9852097a1b52a98"
+  },
+  "total": 21,
+  "passed": 21,
+  "results": [
+    {
+      "name": "case-insensitive irregular contractions",
+      "pass": true
+    },
+    {
+      "name": "source spans after Unicode expansion",
+      "pass": true
+    },
+    {
+      "name": "contraction subword index distinct",
+      "pass": true
+    },
+    {
+      "name": "em dash boundary not a lexical token",
+      "pass": true
+    },
+    {
+      "name": "possessive spans retained",
+      "pass": true
+    },
+    {
+      "name": "irregular verb supported but unknown abstains",
+      "pass": true
+    },
+    {
+      "name": "context conflict abstention",
+      "pass": true
+    },
+    {
+      "name": "no cross-sentence expression",
+      "pass": true
+    },
+    {
+      "name": "phrase spans",
+      "pass": true
+    },
+    {
+      "name": "repeated target selected by explicit span",
+      "pass": true
+    },
+    {
+      "name": "reject non-synthetic evaluation",
+      "pass": true
+    },
+    {
+      "name": "reject malformed target span",
+      "pass": true
+    },
+    {
+      "name": "diagnostic source cases preserved and reproduce old score",
+      "pass": true
+    },
+    {
+      "name": "dev and final surface separation",
+      "pass": true
+    },
+    {
+      "name": "frozen evaluation counts and unclaimed generalization",
+      "pass": true
+    },
+    {
+      "name": "4000 generated lemma identities",
+      "pass": true
+    },
+    {
+      "name": "fixed synthetic scale only",
+      "pass": true
+    },
+    {
+      "name": "reject exact duplicate across groups",
+      "pass": true
+    },
+    {
+      "name": "detect cross-group high Jaccard near duplicate",
+      "pass": true
+    },
+    {
+      "name": "unrelated docs do not falsely reject",
+      "pass": true
+    },
+    {
+      "name": "10k exact aggregate parity with baseline",
+      "pass": true
+    }
+  ]
+}
