@@ -1,0 +1,171 @@
+{
+  "version": "voc03-0.1.0",
+  "executedRef": "8f244e06c4f6bf9834cd2b3adb7a5ba9c48bfc46",
+  "environment": "connector V8; exact retrieved portable core and cases; not node:test or GitHub Actions",
+  "inputBlobs": [
+    {
+      "name": "engine.cjs",
+      "blob": "142cbe22d08c7fc2d1952ac540a8651cf3679887"
+    },
+    {
+      "name": "engine.test.cjs",
+      "blob": "150d563814acd875aec797c5cf9f3e77add77a71"
+    },
+    {
+      "name": "VOC03_SOURCE_INVENTORY.json",
+      "blob": "3822df74c9813d7db9097b996e97615e989c66cd"
+    },
+    {
+      "name": "RIGHTS_LEDGER.json",
+      "blob": "4d2b8ff26bc89d31be8d1f775facc8d1288a50ec"
+    },
+    {
+      "name": "synthetic-fixture.json",
+      "blob": "2572ac2cb3db47ea4eba15c4f837619dbc77518a"
+    },
+    {
+      "name": "synthetic-labels.json",
+      "blob": "193183b83313a24506d59757173cca829248e2e9"
+    },
+    {
+      "name": "catalog500.json",
+      "blob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e"
+    }
+  ],
+  "passed": 33,
+  "total": 33,
+  "results": [
+    {
+      "name": "fixed original data, zero real metrics and release HOLD",
+      "pass": true
+    },
+    {
+      "name": "reject actual fixture",
+      "pass": true
+    },
+    {
+      "name": "reject mixed actual document",
+      "pass": true
+    },
+    {
+      "name": "reject official sample",
+      "pass": true
+    },
+    {
+      "name": "fail closed access",
+      "pass": true
+    },
+    {
+      "name": "fail closed processing",
+      "pass": true
+    },
+    {
+      "name": "fail closed retention",
+      "pass": true
+    },
+    {
+      "name": "fail closed aggregateRedistribution",
+      "pass": true
+    },
+    {
+      "name": "reject false rights scope",
+      "pass": true
+    },
+    {
+      "name": "reject unexpected expiration",
+      "pass": true
+    },
+    {
+      "name": "reject duplicate document ID",
+      "pass": true
+    },
+    {
+      "name": "reject Part and section conflict",
+      "pass": true
+    },
+    {
+      "name": "reject script in RC",
+      "pass": true
+    },
+    {
+      "name": "reject unknown exam group",
+      "pass": true
+    },
+    {
+      "name": "reject foreign question ID",
+      "pass": true
+    },
+    {
+      "name": "reject cross-exam exact duplicate before split",
+      "pass": true
+    },
+    {
+      "name": "reject cross-exam near duplicate",
+      "pass": true
+    },
+    {
+      "name": "reprint canonical counted once",
+      "pass": true
+    },
+    {
+      "name": "group split disjoint and deterministic",
+      "pass": true
+    },
+    {
+      "name": "counts and denominators reconcile",
+      "pass": true
+    },
+    {
+      "name": "printed LC distractors not counted as script",
+      "pass": true
+    },
+    {
+      "name": "exact hand-computed dispersion",
+      "pass": true
+    },
+    {
+      "name": "contraction, punctuation, number and hyphen normalization",
+      "pass": true
+    },
+    {
+      "name": "proper name and functional denominator",
+      "pass": true
+    },
+    {
+      "name": "sense abstention rather than forced label",
+      "pass": true
+    },
+    {
+      "name": "collocations never cross sentences",
+      "pass": true
+    },
+    {
+      "name": "collocation minimum count and finite PMI",
+      "pass": true
+    },
+    {
+      "name": "only train vocabulary ranked and no quota padding",
+      "pass": true
+    },
+    {
+      "name": "held-out-only term cannot change training rank",
+      "pass": true
+    },
+    {
+      "name": "all methods deterministic across repeated runs",
+      "pass": true
+    },
+    {
+      "name": "synthetic labels explicitly not independent human",
+      "pass": true
+    },
+    {
+      "name": "500 comparison preserves IDs and null actual ranking",
+      "pass": true
+    },
+    {
+      "name": "resampling and stability bounded",
+      "pass": true
+    }
+  ]
+}
