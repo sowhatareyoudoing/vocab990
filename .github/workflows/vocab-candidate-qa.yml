@@ -63,3 +63,8 @@ jobs:
           node workstreams/04-vocab/validate-qc-direct-v051.cjs
           node --test workstreams/04-vocab/validate-qc-direct-v051.test.cjs
           if node workstreams/04-vocab/validate-qc-direct-v051.cjs --release; then exit 1; fi
+      - name: ADR014 v052-v053 cross-version QC and HOLD
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v053.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v053.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v053.cjs --release; then exit 1; fi
