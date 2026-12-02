@@ -1,0 +1,31 @@
+{
+  "version": "candidate500-v0.4.0",
+  "status": "staging-not-approved",
+  "baseBlob": "1de084f614e638bb7d814d0c0ef9e77ebd33d75f",
+  "expectedCount": 500,
+  "humanReviewed": false,
+  "permanentIdsIssued": false,
+  "batches": [
+    {
+      "batch": 1,
+      "blob": "ce0e5e7ede424775462440d24e71896991e855f2",
+      "count": 100
+    },
+    {
+      "batch": 2,
+      "blob": "4a1441e89223164c21a437b68dada160989f4d6b",
+      "count": 100
+    },
+    {
+      "batch": 3,
+      "blob": "968f3ea4a317f5df3858f8638afdf2d51f7a554d",
+      "count": 100
+    },
+    {
+      "batch": 4,
+      "blob": "343b3308044ef845915192c405a1b2658d7c53ec",
+      "count": 100
+    }
+  ],
+  "note": "Existing v03 is immutable; 400 editorial candidates, 25 retained proposals not extra headwords; new temporary IDs only."
+}
