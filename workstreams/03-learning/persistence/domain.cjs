@@ -8,7 +8,7 @@ const time=x=>Number.isSafeInteger(x)&&x>=0&&x<=253402300799999;
 const plain=o=>o!==null&&typeof o==='object'&&!Array.isArray(o)&&[null,Object.prototype].includes(Object.getPrototypeOf(o));
 const eq=(a,b)=>canonical(a)===canonical(b);
 function canonical(x){if(x===null||typeof x==='boolean'||typeof x==='string')return JSON.stringify(x);if(typeof x==='number'){assert(Number.isFinite(x),'nonfinite');return JSON.stringify(x)}if(Array.isArray(x))return '['+x.map(canonical).join(',')+']';assert(plain(x),'object');return '{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+canonical(x[k])).join(',')+'}'}
-function fields(o,k){assert(plain(o)&&Object.keys(o).sort().join('|')===k.slice().sort().join('|'),'fields')}
+function fields(o,k){assert(plain(o)&&eq(Object.keys(o).sort(),k.slice().sort()),'fields')}
 function cardCatalog(words,legacyData){
  const out=[];for(const w of words)if(!w.retired&&w.senseIds.length===1){
   const senseId=w.senseIds[0];for(const modality of MODES)out.push({cardId:senseId+'-'+modality,wordId:w.wordId,senseId,modality,task:'free_recall',legacyDue:modality==='orthographic_semantic'&&legacyData.r[w.wordId]?.state==='learn'?legacyData.r[w.wordId].due:null});
