@@ -4,7 +4,7 @@ const d=require('./domain.cjs'),old=require('../migration/migration-proof.cjs'),
 const {assert,eq,canonical,verifyMeta,fields}=d;
 const STORES={meta:'id',source:'id',cards:'cardId',events:'eventId',memory:'cardId',sessions:'id',claims:'cardId',daily:'id'};
 const {transaction}=require('./idb-kernel.cjs');
-const paged=require('./paged-replay.cjs');
+const paged=require('./paged-replay.cjs'),frames=require('./frame-backup.cjs'),restore=require('./frame-restore.cjs');
 const sha=async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),x=>x.toString(16).padStart(2,'0')).join('');
 const safeName=n=>typeof n==='string'&&/^vocab990-adr017-fixture-[a-z0-9-]{1,60}$/.test(n);
 function isolated(){assert(typeof location!=='undefined'&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)&&location.protocol==='http:','isolated localhost only')}
@@ -34,12 +34,12 @@ function connection(db,{readSource,isFenced}){
  const checkSource=s=>assert(eq(readSource(),s.input),'source drift');
  const tx=(names,mode,fn)=>transaction(db,names,mode,fn,v=>{durability=v});
  async function operation(fn){assert(!blocked&&!pending,'blocked or busy; reopen');pending=true;try{return await fn()}catch(e){blocked=true;throw e}finally{pending=false}}
- async function readMeta(a){const m=await a.get('meta','meta');assert(m,'not staged');verifyMeta(m);return m}
+ async function readMeta(a){const m=await a.get('meta','meta');assert(m,'not staged');assert(!await a.get('meta',restore.MARKER),'partial restore conflict');verifyMeta(m);return m}
  async function readGuard(a,m){const s=await a.get('source','guard');assert(s&&s.sourceHash===m.sourceHash,'guard metadata');return s}
  const allNames=Object.keys(STORES);
  async function stage(words){
   return operation(async()=>{const p=await prepare(readSource(),words);checkSource(p.source);
-   const m=await tx(allNames,'readwrite',async a=>{const existing=await a.get('meta','meta');if(existing){verifyMeta(existing);assert(existing.sourceHash===p.sourceHash&&eq(await a.get('source','source'),p.source),'stage conflict');return existing}
+   const m=await tx(allNames,'readwrite',async a=>{assert(!await a.get('meta',restore.MARKER),'partial restore pending');const existing=await a.get('meta','meta');if(existing){verifyMeta(existing);assert(existing.sourceHash===p.sourceHash&&eq(await a.get('source','source'),p.source),'stage conflict');return existing}
     await a.add('source',p.source);await a.add('source',{id:'guard',input:p.source.input,sourceHash:p.sourceHash,unfinished:p.source.legacyData.session!==null});for(const c of p.cards)await a.add('cards',c);const meta=d.newMeta(p.sourceHash);await a.add('meta',meta);return meta});
    checkSource(p.source);await verifyPaged();ready=true;return m});
  }
@@ -94,10 +94,20 @@ function connection(db,{readSource,isFenced}){
  async function restoreBackup(raw){return operation(async()=>{const b=d.strictParse(raw);fields(b,['format','version','digest','payload']);assert(b.format==='VOCAB990_ADR017_FIXTURE_BACKUP'&&b.version===d.VERSION&&b.digest===await sha(canonical(b.payload)),'backup integrity');
   const v=b.payload;await validateSnapshot(v);checkSource(v.source);assert(['active','restore-staged'].includes(v.meta.phase),'restore active backups only');
   const next={...v.meta,phase:'restore-staged'};
-  await tx(allNames,'readwrite',async a=>{const existing=await a.get('meta','meta');if(existing){assert(eq(existing,next),'restore target not empty');const src=await a.get('source','source');assert(eq(src,v.source),'restore conflict');for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n))){const rows=n==='events'?await a.events():d.ordered(await a.all(n),STORES[n]);assert(eq(rows,v[n]),'restore conflict '+n)}return}
+  await tx(allNames,'readwrite',async a=>{assert(!await a.get('meta',restore.MARKER),'partial restore pending');const existing=await a.get('meta','meta');if(existing){assert(eq(existing,next),'restore target not empty');const src=await a.get('source','source');assert(eq(src,v.source),'restore conflict');for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n))){const rows=n==='events'?await a.events():d.ordered(await a.all(n),STORES[n]);assert(eq(rows,v[n]),'restore conflict '+n)}return}
    await a.add('source',v.source);await a.add('source',{id:'guard',input:v.source.input,sourceHash:v.meta.sourceHash,unfinished:v.source.legacyData.session!==null});for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n)))for(const row of v[n])await a.add(n,row);await a.add('meta',next)});
   checkSource(v.source);await verifyPaged();ready=true;return next})}
- return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
+ async function* exportFrames(){
+  const v=await verifyPaged(),header={format:frames.FORMAT,version:frames.VERSION,meta:v.meta,source:v.source,cards:v.cards};
+  // No external awaits in a transaction: each page is a short readonly transaction pinned to the verified revision.
+  const readPage=(after,limit)=>tx(['meta','events'],'readonly',async a=>{assert(eq(await readMeta(a),v.meta),'export revision changed');return a.eventPage(after,limit)});
+  yield* frames.encode(header,{readPage,hash:sha});
+ }
+ async function restoreFrames(input){return operation(async()=>{
+  const sink=restore.createSink({tx,names:allNames,prepare,checkSource});
+  const next=await frames.decode(input,{hash:sha,sink});await verifyPaged();checkSource((await tx(['source'],'readonly',a=>a.get('source','source'))));ready=true;return next;
+ })}
+ return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,exportFrames,restoreFrames,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
 }
 async function validateSnapshot(v){
  fields(v,['meta','source','cards','events','sessions','memory','daily','claims']);verifyMeta(v.meta);
