@@ -22,6 +22,10 @@ jobs:
       - name: Reject alternate input path
         run: |
           if node workstreams/04-vocab/corpus/run.cjs --actual; then exit 1; fi
+      - name: Independent synthetic challenge audit and arithmetic reproduction
+        run: |
+          node workstreams/04-vocab/corpus/audit-v011.cjs
+          if node workstreams/04-vocab/corpus/audit-v011.cjs --actual; then exit 1; fi
   preserved-vocab-baseline:
     runs-on: ubuntu-latest
     timeout-minutes: 15
