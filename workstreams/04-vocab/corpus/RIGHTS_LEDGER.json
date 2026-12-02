@@ -1,0 +1,118 @@
+{
+  "version": "voc03-0.1.0",
+  "asOf": "2026-12-02",
+  "policy": "https://www.ets.org/legal/permissions/licensing.html",
+  "default": "deny processing unless explicit documented permission; public runner synthetic-only regardless of claimed permission",
+  "records": [
+    {
+      "sourceId": "kr-release18",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://exam.toeic.co.kr/content/common/realQuestion.php",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "vol5-lc",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://www.ybmbooks.com/book-detail?id=2998",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "vol5-rc",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://www.ybmbooks.com/book-detail?id=2999",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "mixed-actual",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://m.toeic.ybmclass.com/toeic/toeic_view_app.asp?idx=12774",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "mixed-predicted",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://m.toeic.ybmclass.com/toeic/toeic_view_app.asp?idx=12774",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "kr-sample",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://exam.toeic.co.kr/content/TOE/sampleLc1.php",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "iibc-sample",
+      "access": "unknown",
+      "processing": "unknown",
+      "retention": "unknown",
+      "aggregateRedistribution": "unknown",
+      "evidence": "https://www.iibc-global.org/english/toeic/test/lr/about/format.html",
+      "validUntil": null,
+      "scope": "public metadata inspection only; no underlying text acquired",
+      "constraints": "no ingestion, transcription, extraction, public CI or raw retention",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    },
+    {
+      "sourceId": "syn-v1",
+      "access": "allowed",
+      "processing": "allowed",
+      "retention": "allowed",
+      "aggregateRedistribution": "allowed",
+      "evidence": "project-created synthetic fixture; no third-party text",
+      "validUntil": null,
+      "scope": "synthetic only",
+      "constraints": "no actual claim",
+      "actualUnitsVerified": 0,
+      "actualUnitsAcquired": 0
+    }
+  ],
+  "policyFindings": [
+    "ETS June 2017 policy excludes entire disclosed forms and individual questions from standard licensing; private statistical analysis permission unknown.",
+    "Korea release page restricts reuse without prior permission.",
+    "Listed L&R sample Q/A single-format fee USD1500; entire sample package USD2450; not a quote for corpus analysis. No purchase or contract.",
+    "Contact permissions@ets.org draft only; no transmission."
+  ]
+}
