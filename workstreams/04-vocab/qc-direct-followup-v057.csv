@@ -1,0 +1,6 @@
+"id","word","senseId","pos","baselineMeaningKo","gradeProposal","contextCount","ipaCandidate","releaseReady"
+"v000025","schedule","v000025:s01","noun","일정","W2","2","/ˈskɛdʒul/","false"
+"v000026","appointment","v000026:s01","noun","예약; 약속","W2","2","/əˈpɔɪntmənt/","false"
+"v000027","reservation","v000027:s01","noun","예약","W1","1","/ˌrɛzərˈveɪʃən/","false"
+"v000028","customer","v000028:s01","noun","고객","W1","1","/ˈkʌstəmər/","false"
+"v000029","employee","v000029:s01","noun","직원","W2","2","/ɪmˌplɔɪˈi/","false"
