@@ -1,0 +1,6 @@
+"id","word","senseId","pos","baselineMeaningKo","gradeProposal","contextCount","ipaCandidate","releaseReady"
+"v000004","available","v000004:s01","adjective","이용 가능한","W1","1","/əˈveɪləbəl/","false"
+"v000006","deliver","v000006:s01","verb","배송하다","W1","1","/dɪˈlɪvər/","false"
+"v000007","eligible","v000007:s01","adjective","자격이 있는","W2","2","/ˈɛlɪdʒəbəl/","false"
+"v000008","complimentary","v000008:s01","adjective","무료로 제공되는","W2","2","/ˌkɑmpləˈmɛntəri/","false"
+"v000009","mandatory","v000009:s01","adjective","의무적인","W1","1","/ˈmændəˌtɔri/","false"
