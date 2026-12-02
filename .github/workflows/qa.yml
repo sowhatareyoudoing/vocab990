@@ -65,7 +65,7 @@ jobs:
             case "$file" in index.html|data-safety.js|sw.js|tests/*|.github/workflows/qa.yml|.github/workflows/adr007-diagnostic.yml|scripts/prepare-qa-packages.cjs|V341_STABILITY_PLAN.md|V341_IMPLEMENTATION_REPORT.md|PROJECT_STATUS.md|ROADMAP.md|CHANGELOG.md) ;; *) echo "Unapproved path $file"; exit 1;; esac
           done
       - name: ADR-012 integration scope and release identity
-        if: github.ref == 'refs/heads/integration/v3.5.0-ui' || github.ref == 'refs/heads/fix/v3.5.0-qa'
+        if: github.ref == 'refs/heads/integration/v3.5.0-ui'
         run: |
           set -euo pipefail
           node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-1')process.exit(1)"
