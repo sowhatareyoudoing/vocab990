@@ -1,0 +1,22 @@
+{
+  "format": "VOCAB990_BETA_GIT_BLOB_LOCK",
+  "sourceCommit": "fbfa99d0c8eb8cba18142d375ed443a91b4d57e9",
+  "category": "experimental only",
+  "entries": {
+    "simulator/fsrs7-eval.cjs": "6322024ea26aa394d3f86e398e7b17850dd7243c",
+    "simulator/horizon-study-v4.cjs": "3414f6a6c1d9c220dd31f5cefe4dabca2fe92a88",
+    "simulator/capacity-v4.cjs": "6b4416803302101b52c73cf2477e3616966e6d4f",
+    "simulator/capacity-study-v4.cjs": "e74171d110ced49424dcc451cbeb388ead8fa4aa",
+    "simulator/balance-v4.cjs": "faeac0cb768489860c613287169904fbc0d149cd",
+    "simulator/balance-study-v4.cjs": "ebd07677b2fda5b3ec3ecf1338b0c0c66e488f74",
+    "simulator/guard-v4.cjs": "810e0337144cb96c65a4436e692d2d6b5ccf64d9",
+    "simulator/guard-study-v4.cjs": "9b375afac7e1a482018740671d1768853c042668",
+    "tests/fsrs7-eval.test.cjs": "432a53dcb11e4e8f9d9febe0f155be5b26a735c2",
+    "tests/horizon-v4.test.cjs": "a4769441c4d0ddd28aac7f698152062e40ca9607",
+    "tests/capacity-v4.test.cjs": "d4e4e631402d941299ea980567c3d4eefa8648ac",
+    "tests/balance-v4.test.cjs": "d1b15c669549f39e98da5d8fef958b70e8c3c8ae",
+    "tests/guard-v4.test.cjs": "478f260d25e5a5f3659f6da5bc042a3f89f39134",
+    "tests/reference/fsrs7-source.cjs": "4973785a3b346fa4e236da5f2aa607b1e9893fe3",
+    "tests/reference/fsrs7-provenance.json": "8fc6f07105cca6e8ae1dae758860393465a192cb"
+  }
+}
