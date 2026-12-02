@@ -31,14 +31,16 @@ function simulate({policy='adaptive',truth='power',seed=42,budgetSeconds=3600,co
      c.last=at;c.introduced=true;c.m=schedule(c.m,a.ok?3:1,at,retention);c.due=c.m.due;
      return true;
    }
-   for(const c of due(now)){if(!recall(c,now,false))break}
+   const morningDue=due(now);let morningDone=0;
+   for(const c of morningDue){if(!recall(c,now,false))break;morningDone++}
    // Estimate future work after the morning reviews; do not peek at simulated future outcomes.
    const at=now+sessionUsed*1000,remaining=count-knownCount-newCount;
-   const futureDue=Array(7).fill(0);for(const c of cards){const d=Math.ceil((c.due-at)/DAY)-1;if(d>=0&&d<7)futureDue[d]++}
-   const activeDue=cards.filter(c=>c.due<=at).length;
+   const futureDue=Array(7).fill(0);for(const c of cards){const d=Math.floor((c.due-now)/DAY)-1;if(d>=0&&d<7)futureDue[d]++}
+   const activeDue=morningDue.length-morningDone;
+   const pendingToday=Math.max(0,cards.filter(c=>c.due<=later).length-activeDue);
    const reviewSeconds=estimate(reviewTimes,8),newSeconds=estimate(newTimes,25);
    const recent=recentOutcomes.slice(-60),failureRate=(2+recent.reduce((a,b)=>a+b,0))/(10+recent.length);
-   const proposal=plan({remaining,days:days-day,budgetSeconds,spentSeconds:used,dueNow:activeDue,futureDue,newMax,reserveDays,reviewSeconds,newSeconds,failureRate});
+   const proposal=plan({remaining,days:days-day,budgetSeconds,spentSeconds:used,dueNow:activeDue,pendingToday,sessionRemainingSeconds:sessionCap-sessionUsed,futureDue,newMax,reserveDays,reviewSeconds,newSeconds,failureRate});
    const learningDays=Math.max(0,days-day-reserveDays),need=learningDays?Math.min(newMax,Math.ceil(remaining/learningDays)):0;
    if(proposal.shortfall)shortfallDays++;
    const cap=policy==='adaptive'?proposal.newLimit:need;
@@ -47,7 +49,7 @@ function simulate({policy='adaptive',truth='power',seed=42,budgetSeconds=3600,co
    for(const c of due(later)){if(!recall(c,later,false))break}
    const backlog=cards.filter(c=>c.due<=later+sessionUsed*1000).length;
    peakSeconds=Math.max(peakSeconds,used);backlogPeak=Math.max(backlogPeak,backlog);
-   daily.push({day:day+1,usedSeconds:used,added,backlog,newLimit:cap,needed:proposal.needed,reason:proposal.reason});
+   daily.push({day:day+1,usedSeconds:used,added,backlog,newLimit:cap,needed:proposal.needed,reason:proposal.reason,morningBacklog:activeDue,pendingToday});
  }
  const expected=cards.reduce((a,c)=>a+prob(c,end),0);
  return {policy,truth,seed,budgetSeconds,count,days,retention,newCount,rechecks,coverage:(knownCount+newCount)/count,attemptedCoverage:(newCount+rechecks)/count,meanExpectedRecall:expected/count,reviewAccuracy:reviewed?correct/reviewed:null,total,spentSeconds:spentTotal,peakSeconds,backlogPeak,preExamBacklog:daily[daily.length-1].backlog,shortfallDays,daily};
@@ -60,7 +62,7 @@ function benchmark(){
   const a=runs.filter(x=>x.budgetSeconds===budgetSeconds&&x.truth===truth&&x.policy===policy),mean=k=>a.reduce((s,x)=>s+x[k],0)/a.length;
   groups.push({budgetSeconds,truth,policy,n:a.length,coverage:mean('coverage'),attemptedCoverage:mean('attemptedCoverage'),recall:mean('meanExpectedRecall'),backlog:mean('preExamBacklog'),minutes:mean('spentSeconds')/60,shortfallDays:mean('shortfallDays')});
  }
- return {version:'0.3.0',assumptions:{count:4000,days:120,knownFraction:.2,newMax:40,reserveDays:7,retention:.9,sessionTimes:'morning 70% cap; evening 6h later remaining budget; new morning only',cost:'synthetic 18-32s new or 4-10s review plus 5s failure; not measured',forecast:'heuristic 7-day known due histogram + assumed 3 future reviews, not calibrated'},runs,groups};
+ return {version:'0.3.0',assumptions:{count:4000,days:120,knownFraction:.2,newMax:40,reserveDays:7,retention:.9,sessionTimes:'morning 70% cap; evening 6h later remaining budget; new morning only',cost:'synthetic 18-32s new or 4-10s review plus 5s failure; not measured',forecast:'heuristic 7-day future calendar bins + assumed 3 future reviews; morning backlog separate from intraday retries; not calibrated'},runs,groups};
 }
 if(require.main===module)console.log(JSON.stringify(benchmark(),null,2));
 module.exports={simulate,benchmark};
