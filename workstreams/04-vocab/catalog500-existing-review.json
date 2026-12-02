@@ -1,0 +1,2022 @@
+{
+  "version": "candidate500-v0.4.0",
+  "sourceCi": 46803820244,
+  "scope": "AI sense-level gloss comparison and editorial review; original grade and IDs unchanged. D is a proposed dictionary-evidence grade, not a release pass. No W1/W2 upgrade from inherited context alone.",
+  "existing": [
+    {
+      "id": "v000001:s01",
+      "word": "confirm",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000002:s01",
+      "word": "attend",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000003:s01",
+      "word": "purchase",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000003:s02",
+      "word": "purchase",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000004:s01",
+      "word": "available",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000005:s01",
+      "word": "receipt",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000006:s01",
+      "word": "deliver",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01438304",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000007:s01",
+      "word": "eligible",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00851744",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000008:s01",
+      "word": "complimentary",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01710260",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000009:s01",
+      "word": "mandatory",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00848466",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000010:s01",
+      "word": "inventory",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "04321534",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000010:s02",
+      "word": "inventory",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "06492664",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000011:s01",
+      "word": "reimburse",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02285205",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000012:s01",
+      "word": "renovate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00164201",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000013:s01",
+      "word": "allocate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02234087",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000014:s01",
+      "word": "waive",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02534062",
+        "pos": "verb",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+        "locator": "COBUILD 2: 요금·규칙 면제",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000014:s02",
+      "word": "waive",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02534062",
+        "pos": "verb",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+        "locator": "COBUILD 1: 권리 포기",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000015:s01",
+      "word": "expedite",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02548893",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000016:s01",
+      "word": "adhere",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00486557",
+        "pos": "verb",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "U",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000016:s02",
+      "word": "adhere",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000017:s01",
+      "word": "prospective",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01883898",
+        "pos": "adjective",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/prospective",
+        "locator": "COBUILD 1–2: 잠재적 고객/예정된",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000018:s01",
+      "word": "discrepancy",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "04749709",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000019:s01",
+      "word": "contingent",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00555859",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000020:s01",
+      "word": "stipulate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01018928",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000021:s01",
+      "word": "commensurate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00481222",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000022:s01",
+      "word": "rectify",
+      "originalGrade": "D",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000023:s01",
+      "word": "mitigate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00906037",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000024:s01",
+      "word": "prerequisite",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "05892427",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000025:s01",
+      "word": "schedule",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "05910940",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000026:s01",
+      "word": "appointment",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000027:s01",
+      "word": "reservation",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01218327",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000028:s01",
+      "word": "customer",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000029:s01",
+      "word": "employee",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000030:s01",
+      "word": "manager",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000031:s01",
+      "word": "meeting",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000032:s01",
+      "word": "notice",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000033:s01",
+      "word": "submit",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02262752",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000034:s01",
+      "word": "request",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "06513366",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000035:s01",
+      "word": "approve",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000036:s01",
+      "word": "cancel",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02477755",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000037:s01",
+      "word": "delay",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000038:s01",
+      "word": "discount",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00362103",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000039:s01",
+      "word": "refund",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000040:s01",
+      "word": "invoice",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000041:s01",
+      "word": "supplier",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "10677271",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000042:s01",
+      "word": "shipment",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02964389",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000043:s01",
+      "word": "warehouse",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "04551055",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000044:s01",
+      "word": "deadline",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000045:s01",
+      "word": "contract",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000046:s01",
+      "word": "agreement",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000047:s01",
+      "word": "policy",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000048:s01",
+      "word": "procedure",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00577068",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000049:s01",
+      "word": "requirement",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000050:s01",
+      "word": "qualify",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02679012",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000051:s01",
+      "word": "application",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000052:s01",
+      "word": "candidate",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000053:s01",
+      "word": "vacancy",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "14455966",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/vacancy",
+        "locator": "COBUILD 1: 채용 공석",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000054:s01",
+      "word": "recruit",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02240319",
+        "pos": "verb",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "U",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000055:s01",
+      "word": "orientation",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00891512",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000056:s01",
+      "word": "training",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000057:s01",
+      "word": "performance",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000058:s01",
+      "word": "promotion",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000059:s01",
+      "word": "salary",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13279262",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/salary",
+        "locator": "COBUILD salary 및 usage note: 정기 급여",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000060:s01",
+      "word": "benefit",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "05142641",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+        "locator": "COBUILD 1: 일반 혜택; 고용 복리후생 범위는 별도 확인 필요",
+        "access": "body",
+        "assessment": "partial"
+      },
+      "proposedGrade": "U",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000061:s01",
+      "word": "expense",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13277886",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000062:s01",
+      "word": "budget",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000063:s01",
+      "word": "revenue",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13256691",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000064:s01",
+      "word": "profit",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13258362",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000065:s01",
+      "word": "estimate",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000066:s01",
+      "word": "quotation",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "06756267",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/quotation",
+        "locator": "COBUILD 2: 작업 가격 견적",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000067:s01",
+      "word": "payment",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13278375",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000068:s01",
+      "word": "balance",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13810818",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "U",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000069:s01",
+      "word": "deposit",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000070:s01",
+      "word": "transaction",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01106808",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000071:s01",
+      "word": "audit",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13411157",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000072:s01",
+      "word": "expenditure",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "13275288",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000073:s01",
+      "word": "forecast",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "06749881",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000074:s01",
+      "word": "merger",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01238424",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000075:s01",
+      "word": "acquisition",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00077419",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/acquisition",
+        "locator": "COBUILD 1: 기업 인수",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000076:s01",
+      "word": "facility",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "03315023",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000077:s01",
+      "word": "maintenance",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00267522",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000078:s01",
+      "word": "equipment",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000079:s01",
+      "word": "inspection",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00879271",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000080:s01",
+      "word": "defect",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "14464203",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000081:s01",
+      "word": "warranty",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000082:s01",
+      "word": "replacement",
+      "originalGrade": "D",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000083:s01",
+      "word": "installation",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00240938",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000084:s01",
+      "word": "operate",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000085:s01",
+      "word": "efficient",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000086:s01",
+      "word": "implement",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02408965",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000087:s01",
+      "word": "comply",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02542280",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000088:s01",
+      "word": "regulation",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "06664051",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000089:s01",
+      "word": "authorize",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00803325",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000090:s01",
+      "word": "confidential",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "01859571",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000091:s01",
+      "word": "disclose",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00933821",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000092:s01",
+      "word": "negotiate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00761713",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000093:s01",
+      "word": "renew",
+      "originalGrade": "T",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "T",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000094:s01",
+      "word": "terminate",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00352826",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000095:s01",
+      "word": "amend",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00996328",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000096:s01",
+      "word": "provision",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "06755947",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000097:s01",
+      "word": "obligation",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "14490110",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000098:s01",
+      "word": "exempt",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "02365397",
+        "pos": "adjective",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "U",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000099:s01",
+      "word": "feasible",
+      "originalGrade": "W1",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": null,
+      "additionalDictionary": null,
+      "proposedGrade": "W1",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "id": "v000100:s01",
+      "word": "substantial",
+      "originalGrade": "U",
+      "editorialReview": "AI inspected existing POS, meaning, example, collocation and translation; independent verification pending",
+      "wordnet": {
+        "offset": "00625055",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "additionalDictionary": null,
+      "proposedGrade": "D",
+      "workplaceReverification": "pending; prior v03 references not automatically recertified",
+      "qc": "review-needed",
+      "humanReviewed": false
+    }
+  ],
+  "proposals": [
+    {
+      "proposalId": "pilot-001",
+      "word": "refund",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02284951",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "refund 명사/동사 강세 구분; 금액을 환불하다",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-002",
+      "word": "operate",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02443849",
+        "pos": "verb",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "자동사 영업하다와 타동사 사업 운영하다를 구분",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-003",
+      "word": "promotion",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "07247071",
+        "pos": "noun",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "승진과 판매 촉진 구분; 판촉 캠페인 문맥 확인",
+      "proposedGrade": "U",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-004",
+      "word": "available",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "01062631",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "사람이 시간을 내어 일을 할 수 있는 의미; 서비스 가용성과 분리",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-005",
+      "word": "contract",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "00888786",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "계약을 맺다; 명사/동사 강세 구분",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-006",
+      "word": "receipt",
+      "originalGrade": "W1",
+      "wordnet": {
+        "offset": "00090253",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "수령/접수와 영수증 구분",
+      "proposedGrade": "W1",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-007",
+      "word": "estimate",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "00672433",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "수치·비용을 추산하다; 명사와 어미 발음 구분",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-008",
+      "word": "benefit",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02290461",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "benefit from 자동사와 benefit somebody 타동사 구분; T 재확인 필요",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-009",
+      "word": "provision",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "01057200",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "제공과 계약 조항 구분",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-010",
+      "word": "balance",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "02673134",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "균형을 맞추다; 계정 잔액 명사와 분리",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-011",
+      "word": "discount",
+      "originalGrade": "U",
+      "wordnet": null,
+      "editorialNote": "attributive discount는 사전별 품사 처리 차이; 독립 카드 보류",
+      "proposedGrade": "U",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-012",
+      "word": "request",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "00752764",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "request + 명사/that절; 문형별 예문 검수",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-013",
+      "word": "schedule",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "00794981",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "일정 잡다; schedule for와 scheduled to 구분",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-014",
+      "word": "issue",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02479323",
+        "pos": "verb",
+        "assessment": "partial",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "refund 지급은 issue의 제공 의미와 중첩; 공식 선택지와 실제 사용 구분",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-015",
+      "word": "issue",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "01063049",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "증명서 발급; refund 지급과 같은 의미군으로 관리 가능",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-016",
+      "word": "meet",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02667900",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "요구/기한 충족; 두 연어를 하나의 의미군에서 학습",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-017",
+      "word": "cover",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02629793",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "보증 범위에 포함하다; 비용 부담 의미와 구분",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "pilot-018",
+      "word": "outstanding",
+      "originalGrade": "U",
+      "wordnet": {
+        "offset": "01710543",
+        "pos": "adjective",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "미결제·미지불; 뛰어난/미해결과 구분",
+      "proposedGrade": "D",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-019",
+      "word": "delay",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "00459776",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "지연시키다; 수동태의 실제 자료 문맥 재확인",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-020",
+      "word": "replacement",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "10680153",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "사람의 후임자와 물건의 교체품 구분",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-021",
+      "word": "performance",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "06891493",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "공연 의미와 업무 성과 구분",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-022",
+      "word": "invoice",
+      "originalGrade": "W1",
+      "wordnet": {
+        "offset": "02320903",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "invoice 사람/업체 for 비용; 청구서 명사 구분",
+      "proposedGrade": "W1",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-023",
+      "word": "appointment",
+      "originalGrade": "W1",
+      "wordnet": {
+        "offset": "00163779",
+        "pos": "noun",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "직책 임명과 예약 구분",
+      "proposedGrade": "W1",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-024",
+      "word": "deposit",
+      "originalGrade": "W1",
+      "wordnet": {
+        "offset": "02310855",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "계좌 입금과 보증금 명사 구분",
+      "proposedGrade": "W1",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    },
+    {
+      "proposalId": "v03-025",
+      "word": "cover",
+      "originalGrade": "T",
+      "wordnet": {
+        "offset": "02395194",
+        "pos": "verb",
+        "assessment": "supports",
+        "source": "WordNet 3.0"
+      },
+      "editorialNote": "업무 대행; cover for 문형",
+      "proposedGrade": "T",
+      "decision": "retain candidate; resolve overlap and exact source context before release",
+      "qc": "review-needed",
+      "humanReviewed": false
+    }
+  ]
+}
