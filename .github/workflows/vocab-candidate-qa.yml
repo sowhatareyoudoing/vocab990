@@ -49,3 +49,10 @@ jobs:
         run: python3 workstreams/04-vocab/catalog500-source-probe.py
       - name: ADR014 pinned source audit
         run: python3 workstreams/04-vocab/qc-source-audit.py
+
+      - name: Validate ADR014 QC ledger, hold gate and dry-run fixture
+        run: |
+          node workstreams/04-vocab/validate-qc-release.cjs
+          node --test workstreams/04-vocab/validate-qc-release.test.cjs
+          if node workstreams/04-vocab/validate-qc-release.cjs --release; then exit 1; fi
+          node --expose-gc workstreams/04-vocab/benchmark-qc-release.cjs
