@@ -99,403 +99,403 @@ v000097,obligation,0,1,AI-editorial-and-lexical-comparison; direct source partia
 v000098,exempt,0,1,AI-editorial-and-lexical-comparison; direct source partial,false,false,false
 v000099,feasible,0,1,AI-editorial-and-lexical-comparison; direct source partial,false,false,false
 v000100,substantial,0,1,AI-editorial-and-lexical-comparison; direct source partial,false,false,false
-c500-b01-001,outstanding,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-002,issue,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-003,meet,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-004,cover,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-005,address,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-006,account,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-007,board,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-008,charge,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-009,conduct,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-010,draw,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-011,honor,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-012,observe,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-013,party,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-014,present,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-015,rate,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-016,regular,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-017,run,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-018,secure,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-019,serve,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-020,subject,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-021,term,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-022,extend,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-023,accommodate,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-024,resume,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-025,access,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-026,advance,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-027,apply,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-028,assign,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-029,assume,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-030,attain,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-031,attitude,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-032,authority,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-033,brief,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-034,capacity,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-035,certificate,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-036,claim,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-037,commission,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-038,commit,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-039,compensation,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-040,competitive,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-041,concession,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-042,condition,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-043,consider,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-044,consent,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-045,consult,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-046,contact,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-047,credit,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-048,deduct,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-049,designate,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-050,discharge,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-051,dispatch,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-052,distribution,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-053,document,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-054,draft,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-055,due,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-056,enclose,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-057,endorse,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-058,engage,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-059,enroll,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-060,entitle,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-061,evaluate,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-062,execute,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-063,exhibit,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-064,expire,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-065,express,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-066,file,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-067,fine,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-068,firm,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-069,forward,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-070,grant,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-071,handle,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-072,hold,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-073,impose,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-074,inquiry,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-075,installment,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-076,instruction,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-077,interest,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-078,introduce,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-079,license,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-080,maintain,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-081,market,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-082,motion,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-083,notify,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-084,obtain,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-085,occupy,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-086,offer,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-087,order,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-088,outlet,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-089,partner,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-090,permit,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-091,post,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-092,process,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-093,prompt,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-094,property,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-095,quote,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-096,raise,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-097,record,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-098,refer,1,1,source-screen; target-review-pending,false,false,false
-c500-b01-099,release,1,2,source-screen; general-fields-drafted,false,false,false
-c500-b01-100,resolve,1,1,source-screen; target-review-pending,false,false,false
-c500-b02-001,accept,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-002,achieve,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-003,administer,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-004,advertise,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-005,applicant,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-006,arrange,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-007,assist,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-008,associate,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-009,assurance,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-010,attendance,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-011,attorney,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-012,authorization,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-013,awareness,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-014,award,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-015,branch,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-016,brochure,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-017,bulletin,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-018,campaign,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-019,career,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-020,casual,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-021,circulate,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-022,client,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-023,colleague,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-024,collaborate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-025,committee,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-026,communicate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-027,compare,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-028,complaint,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-029,complete,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-030,comprehensive,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-031,conference,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-032,congratulate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-033,consolidate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-034,consultant,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-035,consumer,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-036,contribute,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-037,convenient,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-038,coordinate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-039,corporate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-040,correspondence,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-041,courteous,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-042,credential,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-043,criterion,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-044,delegate,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-045,department,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-046,dependable,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-047,director,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-048,discuss,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-049,dismiss,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-050,diversify,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-051,division,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-052,earn,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-053,encourage,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-054,enhance,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-055,enterprise,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-056,enthusiasm,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-057,equivalent,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-058,event,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-059,executive,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-060,expertise,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-061,feedback,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-062,flexible,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-063,franchise,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-064,frequent,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-065,function,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-066,guideline,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-067,hire,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-068,incentive,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-069,independent,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-070,inform,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-071,initiative,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-072,intern,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-073,interview,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-074,involve,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-075,labor,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-076,leadership,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-077,leave,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-078,managerial,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-079,mentor,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-080,minimum,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-081,motivate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-082,nominate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-083,objective,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-084,opportunity,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-085,outcome,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-086,participate,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-087,personnel,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-088,position,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-089,productivity,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-090,profession,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-091,propose,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-092,qualification,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-093,recognition,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-094,recommend,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-095,reference,2,2,source-screen; general-fields-drafted,false,false,false
-c500-b02-096,retire,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-097,retain,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-098,satisfaction,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-099,supervisor,2,1,source-screen; target-review-pending,false,false,false
-c500-b02-100,workforce,2,1,source-screen; target-review-pending,false,false,false
-c500-b03-001,asset,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-002,bankruptcy,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-003,borrow,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-004,capital,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-005,cashier,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-006,collateral,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-007,commodity,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-008,consumption,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-009,currency,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-010,customs,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-011,debt,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-012,deficit,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-013,demand,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-014,depreciation,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-015,dividend,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-016,domestic,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-017,economical,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-018,economy,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-019,exchange,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-020,export,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-021,factor,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-022,finance,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-023,fiscal,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-024,fluctuate,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-025,fund,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-026,growth,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-027,import,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-028,income,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-029,increase,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-030,inflation,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-031,insurance,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-032,invest,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-033,investor,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-034,lend,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-035,liability,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-036,loan,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-037,loss,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-038,margin,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-039,mortgage,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-040,overdue,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-041,overhead,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-042,portfolio,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-043,premium,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-044,proceeds,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-045,projection,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-046,recession,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-047,remit,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-048,repay,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-049,reserve,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-050,return,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-051,saving,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-052,shareholder,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-053,shortage,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-054,statement,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-055,stock,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-056,subsidy,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-057,surplus,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-058,tax,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-059,transfer,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-060,turnover,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-061,wholesale,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-062,withdraw,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-063,assemble,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-064,batch,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-065,cargo,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-066,carrier,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-067,carton,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-068,component,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-069,container,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-070,conveyor,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-071,courier,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-072,damage,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-073,distribute,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-074,durable,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-075,freight,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-076,fragile,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-077,fulfill,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-078,goods,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-079,inspect,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-080,label,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-081,logistics,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-082,manufacture,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-083,material,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-084,merchandise,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-085,output,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-086,packaging,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-087,pallet,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-088,parcel,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-089,produce,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-090,prototype,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-091,recall,3,2,source-screen; general-fields-drafted,false,false,false
-c500-b03-092,recycle,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-093,reject,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-094,repair,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-095,retail,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-096,retrieve,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-097,specification,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-098,storage,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-099,supply,3,1,source-screen; target-review-pending,false,false,false
-c500-b03-100,vendor,3,1,source-screen; target-review-pending,false,false,false
-c500-b04-001,aboard,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-002,accommodation,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-003,arrival,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-004,baggage,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-005,boarding,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-006,cabin,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-007,commute,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-008,connection,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-009,departure,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-010,destination,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-011,detour,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-012,fare,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-013,itinerary,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-014,luggage,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-015,passenger,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-016,pedestrian,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-017,platform,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-018,route,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-019,shuttle,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-020,terminal,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-021,admission,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-022,amenity,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-023,banquet,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-024,buffet,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-025,catering,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-026,concierge,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-027,cuisine,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-028,dine,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-029,hospitality,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-030,occupancy,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-031,patron,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-032,reception,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-033,refreshment,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-034,resort,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-035,suite,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-036,vacant,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-037,venue,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-038,voucher,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-039,attire,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-040,compliment,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-041,adjacent,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-042,aisle,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-043,architect,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-044,basement,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-045,ceiling,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-046,construction,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-047,corridor,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-048,elevator,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-049,entrance,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-050,exit,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-051,fixture,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-052,furnish,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-053,landlord,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-054,lease,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-055,lobby,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-056,premises,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-057,relocate,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-058,renovation,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-059,tenant,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-060,utility,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-061,accessible,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-062,appliance,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-063,automatic,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-064,battery,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-065,calibrate,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-066,device,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-067,disconnect,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-068,electrician,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-069,emergency,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-070,hazard,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-071,malfunction,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-072,manual,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-073,monitor,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-074,network,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-075,prevent,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-076,sensor,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-077,shutdown,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-078,technician,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-079,troubleshoot,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-080,upgrade,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-081,adequate,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-082,alternative,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-083,approximate,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-084,consecutive,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-085,considerable,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-086,convenience,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-087,essential,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-088,exception,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-089,immediate,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-090,initial,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-091,annual,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-092,appropriate,4,2,source-screen; general-fields-drafted,false,false,false
-c500-b04-093,approximately,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-094,consequently,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-095,despite,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-096,otherwise,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-097,prior,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-098,respectively,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-099,temporary,4,1,source-screen; target-review-pending,false,false,false
-c500-b04-100,urgent,4,1,source-screen; target-review-pending,false,false,false
+c500-b01-001,outstanding,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-002,issue,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-003,meet,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-004,cover,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-005,address,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-006,account,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-007,board,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-008,charge,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-009,conduct,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-010,draw,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-011,honor,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-012,observe,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-013,party,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-014,present,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-015,rate,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-016,regular,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-017,run,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-018,secure,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-019,serve,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-020,subject,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-021,term,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-022,extend,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-023,accommodate,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-024,resume,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-025,access,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-026,advance,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-027,apply,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-028,assign,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-029,assume,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-030,attain,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-031,attitude,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-032,authority,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-033,brief,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-034,capacity,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-035,certificate,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-036,claim,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-037,commission,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-038,commit,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-039,compensation,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-040,competitive,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-041,concession,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-042,condition,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-043,consider,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-044,consent,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-045,consult,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-046,contact,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-047,credit,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-048,deduct,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-049,designate,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-050,discharge,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-051,dispatch,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-052,distribution,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-053,document,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-054,draft,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-055,due,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-056,enclose,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-057,endorse,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-058,engage,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-059,enroll,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-060,entitle,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-061,evaluate,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-062,execute,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-063,exhibit,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-064,expire,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-065,express,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-066,file,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-067,fine,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-068,firm,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-069,forward,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-070,grant,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-071,handle,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-072,hold,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-073,impose,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-074,inquiry,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-075,installment,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-076,instruction,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-077,interest,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-078,introduce,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-079,license,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-080,maintain,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-081,market,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-082,motion,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-083,notify,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-084,obtain,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-085,occupy,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-086,offer,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-087,order,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-088,outlet,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-089,partner,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-090,permit,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-091,post,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-092,process,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-093,prompt,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-094,property,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-095,quote,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-096,raise,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-097,record,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-098,refer,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-099,release,1,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b01-100,resolve,1,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-001,accept,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-002,achieve,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-003,administer,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-004,advertise,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-005,applicant,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-006,arrange,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-007,assist,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-008,associate,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-009,assurance,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-010,attendance,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-011,attorney,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-012,authorization,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-013,awareness,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-014,award,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-015,branch,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-016,brochure,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-017,bulletin,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-018,campaign,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-019,career,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-020,casual,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-021,circulate,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-022,client,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-023,colleague,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-024,collaborate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-025,committee,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-026,communicate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-027,compare,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-028,complaint,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-029,complete,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-030,comprehensive,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-031,conference,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-032,congratulate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-033,consolidate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-034,consultant,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-035,consumer,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-036,contribute,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-037,convenient,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-038,coordinate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-039,corporate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-040,correspondence,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-041,courteous,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-042,credential,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-043,criterion,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-044,delegate,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-045,department,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-046,dependable,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-047,director,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-048,discuss,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-049,dismiss,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-050,diversify,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-051,division,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-052,earn,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-053,encourage,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-054,enhance,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-055,enterprise,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-056,enthusiasm,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-057,equivalent,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-058,event,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-059,executive,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-060,expertise,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-061,feedback,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-062,flexible,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-063,franchise,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-064,frequent,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-065,function,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-066,guideline,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-067,hire,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-068,incentive,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-069,independent,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-070,inform,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-071,initiative,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-072,intern,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-073,interview,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-074,involve,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-075,labor,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-076,leadership,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-077,leave,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-078,managerial,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-079,mentor,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-080,minimum,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-081,motivate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-082,nominate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-083,objective,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-084,opportunity,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-085,outcome,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-086,participate,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-087,personnel,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-088,position,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-089,productivity,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-090,profession,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-091,propose,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-092,qualification,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-093,recognition,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-094,recommend,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-095,reference,2,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-096,retire,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-097,retain,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-098,satisfaction,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-099,supervisor,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b02-100,workforce,2,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-001,asset,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-002,bankruptcy,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-003,borrow,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-004,capital,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-005,cashier,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-006,collateral,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-007,commodity,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-008,consumption,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-009,currency,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-010,customs,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-011,debt,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-012,deficit,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-013,demand,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-014,depreciation,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-015,dividend,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-016,domestic,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-017,economical,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-018,economy,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-019,exchange,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-020,export,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-021,factor,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-022,finance,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-023,fiscal,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-024,fluctuate,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-025,fund,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-026,growth,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-027,import,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-028,income,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-029,increase,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-030,inflation,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-031,insurance,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-032,invest,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-033,investor,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-034,lend,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-035,liability,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-036,loan,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-037,loss,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-038,margin,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-039,mortgage,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-040,overdue,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-041,overhead,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-042,portfolio,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-043,premium,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-044,proceeds,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-045,projection,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-046,recession,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-047,remit,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-048,repay,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-049,reserve,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-050,return,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-051,saving,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-052,shareholder,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-053,shortage,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-054,statement,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-055,stock,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-056,subsidy,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-057,surplus,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-058,tax,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-059,transfer,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-060,turnover,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-061,wholesale,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-062,withdraw,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-063,assemble,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-064,batch,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-065,cargo,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-066,carrier,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-067,carton,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-068,component,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-069,container,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-070,conveyor,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-071,courier,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-072,damage,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-073,distribute,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-074,durable,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-075,freight,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-076,fragile,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-077,fulfill,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-078,goods,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-079,inspect,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-080,label,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-081,logistics,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-082,manufacture,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-083,material,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-084,merchandise,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-085,output,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-086,packaging,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-087,pallet,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-088,parcel,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-089,produce,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-090,prototype,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-091,recall,3,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-092,recycle,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-093,reject,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-094,repair,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-095,retail,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-096,retrieve,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-097,specification,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-098,storage,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-099,supply,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b03-100,vendor,3,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-001,aboard,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-002,accommodation,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-003,arrival,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-004,baggage,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-005,boarding,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-006,cabin,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-007,commute,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-008,connection,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-009,departure,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-010,destination,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-011,detour,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-012,fare,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-013,itinerary,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-014,luggage,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-015,passenger,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-016,pedestrian,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-017,platform,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-018,route,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-019,shuttle,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-020,terminal,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-021,admission,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-022,amenity,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-023,banquet,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-024,buffet,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-025,catering,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-026,concierge,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-027,cuisine,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-028,dine,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-029,hospitality,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-030,occupancy,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-031,patron,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-032,reception,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-033,refreshment,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-034,resort,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-035,suite,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-036,vacant,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-037,venue,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-038,voucher,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-039,attire,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-040,compliment,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-041,adjacent,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-042,aisle,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-043,architect,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-044,basement,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-045,ceiling,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-046,construction,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-047,corridor,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-048,elevator,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-049,entrance,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-050,exit,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-051,fixture,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-052,furnish,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-053,landlord,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-054,lease,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-055,lobby,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-056,premises,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-057,relocate,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-058,renovation,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-059,tenant,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-060,utility,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-061,accessible,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-062,appliance,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-063,automatic,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-064,battery,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-065,calibrate,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-066,device,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-067,disconnect,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-068,electrician,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-069,emergency,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-070,hazard,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-071,malfunction,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-072,manual,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-073,monitor,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-074,network,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-075,prevent,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-076,sensor,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-077,shutdown,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-078,technician,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-079,troubleshoot,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-080,upgrade,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-081,adequate,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-082,alternative,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-083,approximate,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-084,consecutive,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-085,considerable,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-086,convenience,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-087,essential,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-088,exception,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-089,immediate,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-090,initial,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-091,annual,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-092,appropriate,4,2,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-093,approximately,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-094,consequently,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-095,despite,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-096,otherwise,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-097,prior,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-098,respectively,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-099,temporary,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
+c500-b04-100,urgent,4,1,AI-lexical-comparison; independent context and IPA pending,false,false,false
