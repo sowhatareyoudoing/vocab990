@@ -1,0 +1,20 @@
+{
+  "format": "VOCAB990_BETA_GIT_BLOB_LOCK",
+  "sourceCommit": "fbfa99d0c8eb8cba18142d375ed443a91b4d57e9",
+  "category": "archived evidence; not new execution",
+  "entries": {
+    "simulator/results.json": "8277dd043979f32dda71cbb8544a2661a2cb58a7",
+    "simulator/results-v2.json": "f75f4e800aad1c012b74e3b2172ed4d9e18e0cca",
+    "simulator/results-v3.json": "f2c5099c4e17828be1504eb883cf195ffe5f6491",
+    "simulator/results-v4-30min.json": "305bb25daae86421dcba8235a7985bc2d49289ba",
+    "simulator/results-v4-60min.json": "8400ba502b74bd0aa71b6919a2ff78ee1c1eeb45",
+    "simulator/capacity-results-v4-30min.json": "a24477e8dbcd8754df5aaf489c4bab96a0bcd3d1",
+    "simulator/capacity-results-v4-60min.json": "e245e2905ea5daca7d88ccb6306ef5ecdfac3203",
+    "simulator/capacity-results-v4-stress.json": "578c6a7eacceee5281a89fa92aae55cf6f4541ab",
+    "simulator/balance-results-v4-30min.json": "14be015fbc3903fe391ef4f6073f9b8b16af48cb",
+    "simulator/balance-results-v4-60min.json": "53be303611a6a596777413e490b6a78dcc623c93",
+    "simulator/guard-results-v4-30min.json": "6f1a26e81a4b6ac10ed9c5757d91d0dab6760c08",
+    "simulator/guard-results-v4-60min.json": "324b0ad6f1afee9520b0940770939ffeed575b3d",
+    "tests/reference-results-v2.json": "8289ea2430dd91a0c76b9990deb5d3489b515bfb"
+  }
+}
