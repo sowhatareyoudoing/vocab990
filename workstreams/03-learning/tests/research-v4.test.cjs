@@ -1,0 +1,33 @@
+'use strict';
+const {createJournal,restore}=require('../simulator/research-journal-v4.cjs');
+const {reviewGain,rank}=require('../simulator/utility-v4.cjs');
+const {DAY,assert}=require('../simulator/model-v2.cjs');
+function run(){
+ const names=[];const t=(name,f)=>{f();names.push(name)},eq=(a,b)=>assert(JSON.stringify(a)===JSON.stringify(b),'not equal'),reject=f=>{let bad=false;try{f()}catch{bad=true}assert(bad,'must reject')};
+ const at=Date.UTC(2026,0,1),ids=['fixture-000001-s01','fixture-000001-s02'],s=ids[0],mode='orthographic_semantic';
+ const e=(n,over={})=>({eventId:'e'+n,kind:'observation',at:at+n,sessionId:'s1',senseId:s,modality:mode,task:'free_recall',assessment:'objective',correct:true,attempted:true,hintUsed:false,revealedBeforeResponse:false,feedbackShown:true,responseMode:'typed',latencyMs:3000,activeMs:5000,confidence:null,errorType:null,reason:'review',plannedDue:null,...over});
+ const claim={eventId:'c',kind:'known_claim',at,sessionId:'s1',senseId:s};
+ t('claim is not memory',()=>{const j=createJournal(ids);j.append(claim,0);assert(j.get(s,mode)===null&&j.known(s).status==='unverified','claim')});
+ t('auditory and sense independence',()=>{const j=createJournal(ids);j.append(e(1),0);assert(j.get(s,'auditory_semantic')===null&&j.get(ids[1],mode)===null,'separate');j.append(e(2,{modality:'auditory_semantic'}),1);assert(j.get(s,mode).last===at+1,'no transfer')});
+ t('hint and reveal not grade',()=>{const j=createJournal(ids);for(const [n,over] of [[1,{hintUsed:true}],[2,{revealedBeforeResponse:true}],[3,{task:'recognition',responseMode:'choice'}],[4,{task:'context_probe'}],[5,{task:'exposure',responseMode:'none',assessment:'none',correct:null,attempted:false,reason:'exposure'}]])assert(j.append(e(n,over),j.revision()).derived.grade===null,'not eligible');assert(j.get(s,mode)===null,'no fabricated history')});
+ t('held-out recall does not update state',()=>{const j=createJournal(ids);j.append(e(1),0);const prev=j.get(s,mode);const d=j.append(e(2,{reason:'delayed_test',feedbackShown:false,correct:false,errorType:'meaning'}),1).derived;assert(d.grade===null&&d.preR!==null,'heldout');eq(j.get(s,mode),prev)});
+ t('binary source and preR',()=>{const j=createJournal(ids);assert(j.append(e(1,{assessment:'self',responseMode:'mental'}),0).derived.grade===3,'self');const d=j.append(e(2,{at:at+DAY,correct:false,errorType:'meaning'}),1).derived;assert(d.grade===1&&d.preR>0&&d.preR<=1,'prior prediction')});
+ t('latency confidence never change grade',()=>{const a=createJournal(ids),b=createJournal(ids);a.append(e(1,{latencyMs:1000,confidence:4}),0);b.append(e(1,{latencyMs:4999,confidence:1}),0);eq(a.state(),b.state())});
+ t('objective delayed audit only',()=>{const j=createJournal(ids);j.append(claim,0);j.append(e(1,{reason:'known_audit',assessment:'self',responseMode:'mental'}),1);assert(j.known(s).status==='unverified','self');j.append(e(2,{reason:'known_audit'}),2);j.append(e(3,{reason:'known_audit'}),3);assert(j.known(s).status==='diagnostic_pass','not delayed');j.append(e(4,{reason:'known_audit',at:at+DAY+2}),4);assert(j.known(s).status==='verified_orthographic','delayed');j.append(e(5,{at:at+DAY+3,correct:false,errorType:'meaning'}),5);assert(j.known(s).status==='needs_learning','demote')});
+ t('invalid events no mutation',()=>{const j=createJournal(ids);for(const over of [{responseMode:'mental'},{responseMode:'choice'},{attempted:false},{latencyMs:6000},{confidence:5},{errorType:'meaning'},{senseId:'v000001'},{modality:'unknown'},{extra:true},{correct:null}])reject(()=>j.append(e(1,over),0));assert(j.revision()===0,'mutation')});
+ t('duplicate stale and conflict',()=>{const j=createJournal(ids);j.append(e(1),0);const snap=j.export();assert(j.append(e(1),0).duplicate,'duplicate');reject(()=>j.append(e(1,{confidence:1}),1));reject(()=>j.append(e(2),0));eq(j.export(),snap)});
+ t('undo and deterministic replay',()=>{const j=createJournal(ids);j.append(claim,0);const prev=j.state();j.append(e(1,{reason:'known_audit'}),1);j.append({eventId:'u',kind:'undo',at:at+2,sessionId:'s1',targetId:'e1'},2);eq(j.state(),prev);const q=restore(j.export(),ids);eq(q.state(),j.state());eq(q.records(),j.records());reject(()=>j.append(e(2,{at}),3))});
+ t('restore rejects config and duplicate',()=>{const j=createJournal(ids);j.append(e(1),0);const snap=j.export();reject(()=>restore(snap,ids,{retention:.85}));snap.events.push(snap.events[0]);snap.revision++;reject(()=>restore(snap,ids))});
+ t('4000 senses replay with modality isolation',()=>{const catalog=Array.from({length:4000},(_,i)=>'fixture-'+String(i+1).padStart(6,'0')+'-s01'),j=createJournal(catalog);for(let i=0;i<4000;i++){j.append(e(i*2,{senseId:catalog[i]}),j.revision());j.append(e(i*2+1,{senseId:catalog[i],modality:'auditory_semantic'}),j.revision())}const q=restore(j.export(),catalog);assert(q.revision()===8000&&Object.keys(q.state().memory).length===8000,'counts');eq(q.state(),j.state())});
+ const cfg={now:at+DAY,exam:at+10*DAY,budgetSeconds:30};
+ const c=(id,over={})=>({id,unit:id,kind:'new',cost:10,risk:0,uncertainty:0,mandatory:false,feasible:true,waitSince:at,forecast:{baseline:.1,after:.5},...over});
+ t('expected review gain integrates failure',()=>{const x=reviewGain({D:5,S:2,last:at},cfg.now,cfg.exam);assert(x.p>0&&x.p<1&&x.after>=0&&x.after<=1&&Math.abs(x.gain-(x.after-x.baseline))<1e-12,'gain')});
+ t('cost priority and no forced new quota',()=>{const r=rank([c('a',{cost:20}),c('b',{cost:5}),c('c',{forecast:{baseline:.5,after:.4}})],cfg);eq(r.selected.map(x=>x.id),['b','a']);assert(r.estimatedSeconds===25,'budget')});
+ t('deadline not blanket 7 days',()=>{const r=rank([c('near')],{...cfg,exam:cfg.now+DAY});assert(r.selected.length===1,'feasible opportunity supplied');assert(rank([c('bad',{feasible:false})],cfg).selected.length===0,'no opportunity')});
+ t('mandatory age and explicit unserved',()=>{const r=rank([c('new',{cost:5}),c('late',{mandatory:true,cost:20,waitSince:at+1}),c('old',{mandatory:true,cost:20})],cfg);eq(r.selected.map(x=>x.id),['old','new']);eq(r.unservedMandatory,['late'])});
+ t('one action per unit, missing forecast, zero budget',()=>{const r=rank([c('a'),c('b',{unit:'a'}),c('c',{forecast:null})],cfg);assert(r.selected.length===1&&r.deferred.length===2,'selection');assert(rank([c('a')],{...cfg,budgetSeconds:0}).selected.length===0,'zero')});
+ t('bad probability and time',()=>{reject(()=>rank([c('a',{forecast:{baseline:0,after:2}})],cfg));reject(()=>rank([c('a'),c('a')],cfg));reject(()=>reviewGain({D:5,S:2,last:at+2*DAY},cfg.now,cfg.exam))});
+ return names;
+}
+if(require.main===module)console.log(JSON.stringify(run(),null,2));
+module.exports={run};
