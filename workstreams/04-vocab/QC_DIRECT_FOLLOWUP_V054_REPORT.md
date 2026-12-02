@@ -1,0 +1,12 @@
+# ADR-014 — v0.5.4 first100 follow-up
+2026-12-02 KST | 04 → 00 | PARTIAL QC / RELEASE HOLD
+Start fb30cf12f6723eba1b78640cb0acb2f68659bf41; data checkpoint c7f8d9a9b66c330ae5730abdaf2fdb21d20e5ac5; main 9fbe2a2f51086868a487c9c2c51f43db53cfbd63.
+
+## Scope
+Five existing first100 entries: available, deliver, eligible, complimentary, mandatory; 5 original sense slots. Direct MW/Collins body sense and printed pronunciation review; seven workplace document records. W1 proposed for available/deliver/mandatory and W2 for eligible/complimentary, not grade promotion. Original T for available remains and its ETS evidence was not recertified. Exact context locators and original fields recorded; proposed translation change for available only. Original 30-day refund and weekday breakfast examples are fictional settings, not real policies. W2 sources use separate issuing organizations/documents; no claim of full independence audit. Collins US eligible/complimentary/mandatory did not initially display definitions; global pages with US sections used. Audio and independent human review not done; IPA candidates not approved. No source definitions/sentences copied.
+
+## Coverage
+v051–054 unique 47 words / 63 slots; first100 follow-up 24 words. Previous partial slots 26 linked / 113 unlinked of 139; this first100 batch adds no partial links. Coverage, not approval. 0/500 release-ready, 0 independent human-reviewed, 0 new permanent IDs. Candidate500 baseline blob b1f3f5904f9655f8299f69a2f3e6c3f6f717267e unchanged. v051/v052/v053 blobs unchanged. v054 blob 8117d35611553c8792e085f08806c6d0fbcae4e6.
+
+## Verification
+14/14 direct connector JS checks on reread remote objects: immutable baseline, immutable prior ledgers, previous linkage, 47 unique words, 63 unique senses, first100 count 24, HOLD flags, first100 identities, original fields and prior grades, source metadata, context references/grade scope, W2 distinct publisher screen, CSV parity, unapproved IPA. Structural checks only, not Node tests or linguistic truth certification. Local git ls-remote DNS failure repeated; push CI query returned no PR runs. 167 historical PASS and 22 v053 tests authored remain separate; v053 CI/Node 189 test result NOT CONFIRMED. v054 durable standalone Node validator/CI not added this turn; remote checks are not substitute. No operation app changes, merge, deploy, Catalog1000 or ID allocation. Next: obtain CI result or actual runnable checkout, integrate v054 validation and continue first100/partial review. 
