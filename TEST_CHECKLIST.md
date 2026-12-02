@@ -1,5 +1,26 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## 2026-12-03 KST — 00-2 최신 검증 증거 색인 (문서 전용)
+작성·갱신: 2026-12-03 KST | 담당: 00-2 개발 총괄 | 승인 상태: 사용자 지침 23–27에 따른 문서 관리 구현, 운영 통합·main 병합 미승인.
+
+| 대상 / 실행 SHA | 결과·검증 범위 | 증거 |
+|---|---|---|
+| V3.4.1 출시 | 기존 193/193, 운영 해시 5/5, alias 2/2, 사용자 핵심 smoke | [PR CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46686182801), [운영](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46689614537) |
+| ui-3 a298f336196328dc30a14e0ac9ff28c3ab5c07b4 | 자동화 590/590, QA 9/9, iPhone 핵심 12/12 사용자 확인 | [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46828993021); 전체 저장 바이트/정밀 접근성/독립 Safari 학습 미확인 |
+| ui-4 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5 | 동결 590+신규 150=740/740; 실제 iPhone NOT RUN | [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46910342097) |
+| ADR-025 be1c4a592e05132c2b190b40502eeaa8773184df | 실제 HTTPS ui-3 9/9, PNG 4/4, alias 2/2; ui-4 NOT VERIFIED | [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224) PREDEPLOY ONLY |
+| ADR-024 추가 be1c4a5 | CANCELLED; baseline FAIL: 신규 ADR-025 워크플로 경로 미승인; 7 jobs 취소 | [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912161); [최신 530c96f CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46914088786) 조회 시 진행 중 |
+| ADR-017 a90099fb782b81f91c7d3d6c54c3a5131f41ccf0 | Node 91/91 보고; Chromium/WebKit 각 19/19, 100000 합성 회상, 102000 명령, 4000 memory, 1000 session. 정합성 PASS; Chromium 계측 COMPLETE, WebKit UNSUPPORTED → CI FAIL | [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46909308501); 원본/복원 SHA256 양쪽 12a595fb9ef6eb4df459f64df3d657d3ade724c8dfc49a271b8dc771e25f1b14; 45140335 bytes |
+| ADR-019 Codex 8e54befcf8bc2825ad790e768a77fee122a9d12c | 실제 loopback HTTP Chromium/WebKit 952/952, native job 성공; 실제 iPhone 미검증 | [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46905491913), [PR #3](https://github.com/sowhatareyoudoing/vocab990/pull/3) |
+| ADR-021 | 합성 영상 166/166; 실제 승인 원본 Chromium 2/4, 4K/FHD 각 1건 ended 제한 실패 | [합성 CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46844455274), 담당 보고 |
+| Catalog 500 / VOC-03 | 기존 118/118 및 278/278 보고; 언어 품질/실제 기출 분석의 증명 아님 | [PROJECT_STATUS](PROJECT_STATUS.md) |
+
+ui-4 Artifact 15622495011, 외부 SHA256 c6a30f94225ec139cf92e163c86d8e8e2a980941c94b82b00568a55b029d81a7, 내부 후보 ZIP 3eced315eadc4e47219f7e40a2c669b6fdcf70a0799a8064f357de6ebae49e5a. 담당자 재검증 근거 [ADR-025](https://github.com/sowhatareyoudoing/vocab990/blob/530c96f0553e5dc3bd1b09e8785ee0ac014acf38/workstreams/integration/ADR025_QA_PREFLIGHT.md); 이번 총괄 문서 작업에서 바이너리 재다운로드/재시험하지 않음.
+실제 iPhone, 물리적 전원 차단, 실제 quota/OS eviction 및 운영 기록 이관은 해당 독립 시험 결과로 대체 불가. 미실시·미지원·실패·취소를 성공으로 집계하지 않는다. 시험 SHA, 보고서 SHA, 원본 로그 및 대상 환경을 구분한다. 기존 기준과 역사적 기록 유지.
+
+---
+
+
 문서 기준: 2026-12-02 (KST) · 운영 V3.4.1 · 출시 커밋 e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
 
 아래 체크박스는 일반 실행용이며 모두 통과했다는 의미가 아니다. 최신 실제 결과는 ADR-011 기록을 우선한다. 과거 기준 및 실패 증거 보존. 실제 백업 공개 금지.

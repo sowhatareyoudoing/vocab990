@@ -1,5 +1,30 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## 2026-12-03 KST — 00-2 총괄 최신 스냅샷 (문서 전용)
+작성·갱신: 2026-12-03 KST | 담당: 00-2 개발 총괄 | 승인 상태: 사용자 지침 23–27에 따른 문서 관리 구현, 운영 통합·main 병합 미승인.
+
+운영 main 9fbe2a2f51086868a487c9c2c51f43db53cfbd63; V3.4.1 출시 e19e4a8e3b5300d8e8853c403e32cb64c379b3dc. V3.5.0 HOLD. 이하 기존 기록은 역사적 이력으로 보존. [MASTER_HANDOVER](MASTER_HANDOVER.md) 참조.
+
+| 담당 / 브랜치 | 최신 확인 원격 HEAD | 상태 |
+|---|---|---|
+| 01 integration/v3.5.0-ui | 51268dcda6f4798e5287900fd52431a495de0399 | ui-1 317/317 기록; 추가 변경 보류 |
+| 01 feature/ux-01-app-icon | f22f7f5afa33d68b7ec3d74a08b68a630eeb282b | 승인 아이콘 보존 |
+| 01 feature/ux-01-motion | 9289b42e2ab110dc91448fe7f373209cf91f3782 | 독립 이력 보존 |
+| 02 feature/ux-02-cinematic-opening | 25a2b4065b971e2e2d2e06c40fcf98bc10d9d7e7 | 실제 원본 2/4, 통합 HOLD |
+| 03 feature/learn-fsrs | 3b4904e31478bc749759b6d444170a4520c388be | 실행 a90099fb782b81f91c7d3d6c54c3a5131f41ccf0, 정합성 양 엔진 PASS, WebKit 계측 미지원 CI FAIL |
+| 04 feature/vocab-01-02 | b7b266e6634a05e4bd9de6f739b3dbd238ee5793 | 500 후보, 64표제어/81의미 근거 연결, 첫 100 중 41, 독립 인간 검수·출시 적격·신규 ID 각 0 (담당 인계) |
+| 04-2 feature/vocab-corpus-voc03 | 20b624d675ecd4e6f0c2e2dcc6a525a219f965c4 | 합성·동결 278/278 보고, 실제 기출 취득/분석 0 |
+| 05 feature/visual-05 | 22c5fae2707d6ab8d7ad9425a8a3fbfb18507d58 | 기존 WebKit 실패, Draft PR 수정 검토 |
+| 06-2 feature/ios-statusbar-adr024 | 530c96f0553e5dc3bd1b09e8785ee0ac014acf38 | ui-4 승인 실행 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, QA 서버 마지막 확인 ui-3 |
+| Codex governance | 9fbe2a2f51086868a487c9c2c51f43db53cfbd63 | 원격 AGENTS 미구현, 로컬 상태 미확인 |
+| Codex fix-ui-004-date | 779a3584338a8fb7e9b78905d8558c5508d0248c | 수정 커밋 있음, 전체 시험 미확인 |
+| Codex visual-05-webkit-fix | 8e54befcf8bc2825ad790e768a77fee122a9d12c | Draft PR #3, CI 성공, 미병합 |
+
+증거: [ADR-025 사전 보고](https://github.com/sowhatareyoudoing/vocab990/blob/530c96f0553e5dc3bd1b09e8785ee0ac014acf38/workstreams/integration/ADR025_QA_PREFLIGHT.md); [ADR-017 CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46909308501); [PR #3](https://github.com/sowhatareyoudoing/vocab990/pull/3); [TEST_CHECKLIST](TEST_CHECKLIST.md); [DECISION_LOG](DECISION_LOG.md); [KNOWN_ISSUES](KNOWN_ISSUES.md). 실제 시험 SHA와 보고서 HEAD를 혼동하지 않는다. 이 문서의 조회 시점 이후 원격 변경은 별도 확인. 사용자 컴퓨터 재개 전 Codex 로컬 작업 미확인. 지금 사용자 필수 작업 없음. 운영·QA 서버를 이번 문서 작업으로 변경하지 않는다.
+
+---
+
+
 문서 기준: 2026-12-02 (KST) · 운영 V3.4.1 · 출시 커밋 e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
 
 현재 상태: V3.4.1 정식 배포 및 사용자 운영 핵심 smoke 확인. BUG-PWA-001 원인 미확인. ADR-011을 최신 출시 상태로 우선한다.

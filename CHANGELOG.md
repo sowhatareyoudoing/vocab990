@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## Unreleased — 2026-12-03 KST (관리 문서 / 독립 후보)
+작성·갱신: 2026-12-03 KST | 담당: 00-2 개발 총괄 | 승인 상태: 사용자 지침 23–27에 따른 문서 관리 구현, 운영 통합·main 병합 미승인.
+
+- Docs: 사용자 지침 23–27 기반 영구 지식 관리, MASTER_HANDOVER/DECISION_LOG/KNOWN_ISSUES/USER_REQUIREMENTS 추가, 기존 상태·시험·로드맵·변경 기록 보완. AGENTS.md는 ADR-023 담당. 문서 브랜치의 변경은 앱 버전 증가·출시가 아니다.
+- ui-4: 독립 실행 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 상태표시줄 black-translucent 메타 제거 및 릴리스·SW 해시 갱신, 740/740 기존 검증. ui-4 QA 배포 및 iPhone NOT RUN. ADR-025 최신 보고 530c96f, 마지막 HTTPS ui-3. 상세 [TEST_CHECKLIST](TEST_CHECKLIST.md).
+- 기타 후보: FSRS 독립 정합성 PASS/계측 CI FAIL, 삽화 Draft PR #3 CI SUCCESS, 실제 영상 원본 부분 실패, 어휘 미출시. 운영 포함 아님. [PROJECT_STATUS](PROJECT_STATUS.md).
+- 운영 V3.4.1 및 데이터 계약 유지. main 병합·정식 배포 없음.
+
+---
+
+
 문서 기준: 2026-12-02 (KST) · 운영 V3.4.1 · 출시 커밋 e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
 
 기준 저장소 커밋 메시지에서 정리한 이력. 과거 버전별 동작을 재실행 검증한 것은 아님. 실제 날짜가 확인되지 않은 과거 항목에는 날짜를 추정하지 않는다.
