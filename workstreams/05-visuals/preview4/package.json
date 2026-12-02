@@ -1,0 +1,11 @@
+{
+  "name": "vocab990-visual-qa",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.16.0"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}
