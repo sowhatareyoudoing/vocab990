@@ -33,7 +33,7 @@ export class AssetManager{
  async load(a,{permitted=false,signal,cache=true}={}){
   if(!permitted)throw Error('not permitted');const url=this.url(a);let store=null;try{if(cache)store=await this.cacheStorage?.open(CACHE)}catch{}
   if(signal?.aborted)throw Error('aborted');
-  if(store){try{const hit=await store.match(url);if(hit){const bytes=await verifyResponse(hit,a);if(signal?.aborted)throw Error('aborted');return {bytes,source:'cache'}}}catch{try{await store.delete(url)}catch{}}}
+  if(store){try{const hit=await store.match(url);if(hit){const bytes=await verifyResponse(hit,a);if(signal?.aborted)throw Error('aborted');return {bytes,source:'cache'}}}catch{if(signal?.aborted)throw Error('aborted');try{await store.delete(url)}catch{}}}
   const response=await this.fetcher(url,{signal,redirect:'error',cache:'no-store',credentials:'same-origin'});const bytes=await verifyResponse(response,a);if(signal?.aborted)throw Error('aborted');
   if(store){const write=async()=>{if(signal?.aborted)return;try{
     const keys=await store.keys();let total=0;for(const k of keys){const v=await store.match(k);const size=Number(v?.headers.get('x-visual-bytes'));if(!Number.isInteger(size)||size<1||size>MAX_BYTES){await store.delete(k);continue}total+=size}
@@ -41,6 +41,6 @@ export class AssetManager{
     while(current.length>=MAX_COUNT||total+bytes.length>MAX_TOTAL){const k=current.shift();if(!k)break;const v=await store.match(k);total-=Number(v?.headers.get('x-visual-bytes'))||0;await store.delete(k)}
     await store.put(url,new Response(bytes,{headers:{'content-type':'image/svg+xml','x-visual-bytes':String(bytes.length)}}));
   }catch{}};this.queue=this.queue.then(write,write);await this.queue;}
-  return {bytes,source:'network'};
+  if(signal?.aborted)throw Error('aborted');return {bytes,source:'network'};
  }
 }
