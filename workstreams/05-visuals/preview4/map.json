@@ -38,7 +38,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -78,7 +79,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -118,7 +120,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -158,7 +161,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -199,7 +203,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000005.svg"
+        "previousAsset": "assets/v000005.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -240,7 +245,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000006.svg"
+        "previousAsset": "assets/v000006.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -280,7 +286,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -321,7 +328,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000008.svg"
+        "previousAsset": "assets/v000008.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -361,7 +369,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -402,7 +411,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000010.svg"
+        "previousAsset": "assets/v000010.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -443,7 +453,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000011.svg"
+        "previousAsset": "assets/v000011.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -484,7 +495,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000012.svg"
+        "previousAsset": "assets/v000012.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -524,7 +536,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -564,7 +577,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -604,7 +618,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -644,7 +659,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -684,7 +700,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -724,7 +741,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -765,7 +783,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000019.svg"
+        "previousAsset": "assets/v000019.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -805,7 +824,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -845,7 +865,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -885,7 +906,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -926,7 +948,8 @@
         "assetQc": "phase4-candidate",
         "assetReview": "개선 시제품 등록; 독립 의미·렌더링·접근성 검수 대기",
         "releaseEligible": false,
-        "previousAsset": "assets/v000023.svg"
+        "previousAsset": "assets/v000023.svg",
+        "evidence": "provisional-editorial"
       }
     },
     {
@@ -966,7 +989,8 @@
         "semanticStatus": "pending-04",
         "assetQc": "not-produced",
         "assetReview": null,
-        "releaseEligible": false
+        "releaseEligible": false,
+        "evidence": "provisional-editorial"
       }
     }
   ]
