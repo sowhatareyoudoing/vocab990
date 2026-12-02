@@ -1,0 +1,22 @@
+{
+  "execution": "isolated V8, actual transformed upstream arithmetic source",
+  "commit": "40d46835e2b96d1e92c097d5f21342ff56605f26",
+  "states": 4264,
+  "curves": 63,
+  "intervals": 63,
+  "invalid": 6,
+  "appPolicyChecks": 2,
+  "oldDifferent": 32,
+  "maxError": 0,
+  "firstMismatch": {
+    "previous": {
+      "D": 1,
+      "S": 0.01
+    },
+    "grade": 1,
+    "elapsedDays": 2,
+    "old": 0.009736026249811913,
+    "official": 0.00951728,
+    "corrected": 0.00951728
+  }
+}
