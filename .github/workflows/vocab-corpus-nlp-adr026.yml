@@ -1,0 +1,118 @@
+name: ADR-026 offline NLP QA
+on:
+  push:
+    branches: [feature/vocab-corpus-nlp-adr026]
+permissions:
+  contents: read
+jobs:
+  frozen-corpus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: corpus-base
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: c37bec684ac4c46fafe459817a1cd9f56b31a828
+          path: corpus-base
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.16.0'
+      - name: Pinned synthetic input and persisted result reproduction
+        run: node workstreams/04-vocab/corpus/run.cjs
+      - name: Independent regression tests
+        run: node --test workstreams/04-vocab/corpus/engine.test.cjs
+      - name: Reject alternate input path
+        run: |
+          if node workstreams/04-vocab/corpus/run.cjs --actual; then exit 1; fi
+      - name: Independent synthetic challenge audit and arithmetic reproduction
+        run: |
+          node workstreams/04-vocab/corpus/audit-v011.cjs
+          if node workstreams/04-vocab/corpus/audit-v011.cjs --actual; then exit 1; fi
+  preserved-vocab-baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frozen
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: b7b266e6634a05e4bd9de6f739b3dbd238ee5793
+          path: frozen
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.16.0'
+      - name: Run preserved baseline
+        run: |
+          node workstreams/04-vocab/validate.cjs
+          node workstreams/04-vocab/validate.test.cjs
+      - name: Run revised validator and regression tests
+        run: |
+          node workstreams/04-vocab/validate-v02.cjs
+          node --test workstreams/04-vocab/validate-v02.test.cjs
+          if node workstreams/04-vocab/validate-v02.cjs --release; then exit 1; fi
+      - name: Benchmark 4000 entry fixture
+        run: node --expose-gc workstreams/04-vocab/benchmark-v02.cjs
+      - name: Validate TOEIC pilot and gap screen
+        run: |
+          node workstreams/04-vocab/validate-toeic-pilot.cjs
+          node --test workstreams/04-vocab/validate-toeic-pilot.test.cjs
+      - name: Validate TOEIC v03 staging revision
+        run: |
+          node workstreams/04-vocab/validate-toeic-v03.cjs
+          node --test workstreams/04-vocab/validate-toeic-v03.test.cjs
+          if node workstreams/04-vocab/validate-toeic-v03.cjs --release; then exit 1; fi
+          node --expose-gc workstreams/04-vocab/benchmark-toeic-v03.cjs
+      - name: Validate Catalog 500 batches and benchmark
+        run: |
+          for n in 1 2 3 4; do node workstreams/04-vocab/validate-catalog500.cjs --batch=$n; done
+          node --test workstreams/04-vocab/validate-catalog500.test.cjs
+          if node workstreams/04-vocab/validate-catalog500.cjs --release; then exit 1; fi
+          node --expose-gc workstreams/04-vocab/benchmark-catalog500.cjs
+      - name: Retrieve pinned lexical sources and record scope
+        run: python3 workstreams/04-vocab/catalog500-lexical-screen.py
+
+      - name: Verify persisted Catalog 500 artifacts and review ledger
+        run: node workstreams/04-vocab/validate-catalog500-artifacts.cjs
+      - name: Probe official list CSV access
+        run: python3 workstreams/04-vocab/catalog500-source-probe.py
+      - name: ADR014 pinned source audit
+        run: python3 workstreams/04-vocab/qc-source-audit.py
+
+      - name: Validate ADR014 QC ledger, hold gate and dry-run fixture
+        run: |
+          node workstreams/04-vocab/validate-qc-release.cjs
+          node --test workstreams/04-vocab/validate-qc-release.test.cjs
+          if node workstreams/04-vocab/validate-qc-release.cjs --release; then exit 1; fi
+          node --expose-gc workstreams/04-vocab/benchmark-qc-release.cjs
+      - name: Verify ADR014 four lexical review batches
+        run: node --test workstreams/04-vocab/validate-qc-batches.test.cjs
+      - name: ADR014 direct lexical follow-up gate
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v051.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v051.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v051.cjs --release; then exit 1; fi
+      - name: ADR014 v052-v053 cross-version QC and HOLD
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v053.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v053.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v053.cjs --release; then exit 1; fi
+      - name: ADR014 v054-v055 cumulative QC and HOLD
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v055.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v055.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v055.cjs --release; then exit 1; fi
+      - name: ADR014 v056 portable QC and legacy24 coverage
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v056.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v056.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v056.cjs --release; then exit 1; fi
+      - name: ADR014 v057 first100 portable regression
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v057.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v057.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v057.cjs --release; then exit 1; fi
