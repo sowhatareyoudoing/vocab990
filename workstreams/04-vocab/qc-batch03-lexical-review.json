@@ -1,0 +1,1622 @@
+{
+  "version": "qc500-v0.5.0",
+  "batch": 3,
+  "sourceRun": 46809456463,
+  "scope": "AI manually compared candidate glosses to general/target meaning; no independent external context or IPA completion; no grade promotion.",
+  "rows": [
+    {
+      "id": "c500-b03-001",
+      "word": "asset",
+      "senses": [
+        {
+          "id": "c500-b03-001:t",
+          "pos": "noun",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-002",
+      "word": "bankruptcy",
+      "senses": [
+        {
+          "id": "c500-b03-002:t",
+          "pos": "noun",
+          "offset": "01186397",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-003",
+      "word": "borrow",
+      "senses": [
+        {
+          "id": "c500-b03-003:t",
+          "pos": "verb",
+          "offset": "02324026",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-004",
+      "word": "capital",
+      "senses": [
+        {
+          "id": "c500-b03-004:g",
+          "pos": "noun",
+          "offset": "08518505",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-004:t",
+          "pos": "noun",
+          "offset": "13354420",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-005",
+      "word": "cashier",
+      "senses": [
+        {
+          "id": "c500-b03-005:t",
+          "pos": "noun",
+          "offset": "09899289",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-006",
+      "word": "collateral",
+      "senses": [
+        {
+          "id": "c500-b03-006:t",
+          "pos": "noun",
+          "offset": "13352865",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-007",
+      "word": "commodity",
+      "senses": [
+        {
+          "id": "c500-b03-007:t",
+          "pos": "noun",
+          "offset": "03076708",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-008",
+      "word": "consumption",
+      "senses": [
+        {
+          "id": "c500-b03-008:t",
+          "pos": "noun",
+          "offset": "13451804",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-009",
+      "word": "currency",
+      "senses": [
+        {
+          "id": "c500-b03-009:t",
+          "pos": "noun",
+          "offset": "13385913",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-010",
+      "word": "customs",
+      "senses": [
+        {
+          "id": "c500-b03-010:g",
+          "pos": "noun",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        },
+        {
+          "id": "c500-b03-010:t",
+          "pos": "noun",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-011",
+      "word": "debt",
+      "senses": [
+        {
+          "id": "c500-b03-011:t",
+          "pos": "noun",
+          "offset": "13397174",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-012",
+      "word": "deficit",
+      "senses": [
+        {
+          "id": "c500-b03-012:t",
+          "pos": "noun",
+          "offset": "13396276",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-013",
+      "word": "demand",
+      "senses": [
+        {
+          "id": "c500-b03-013:t",
+          "pos": "noun",
+          "offset": "13461162",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-014",
+      "word": "depreciation",
+      "senses": [
+        {
+          "id": "c500-b03-014:t",
+          "pos": "noun",
+          "offset": "13328357",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-015",
+      "word": "dividend",
+      "senses": [
+        {
+          "id": "c500-b03-015:t",
+          "pos": "noun",
+          "offset": "13408023",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-016",
+      "word": "domestic",
+      "senses": [
+        {
+          "id": "c500-b03-016:g",
+          "pos": "adjective",
+          "offset": "02919594",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b03-016:t",
+          "pos": "adjective",
+          "offset": "01036754",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-017",
+      "word": "economical",
+      "senses": [
+        {
+          "id": "c500-b03-017:t",
+          "pos": "adjective",
+          "offset": "00840212",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-018",
+      "word": "economy",
+      "senses": [
+        {
+          "id": "c500-b03-018:t",
+          "pos": "noun",
+          "offset": "08366753",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-019",
+      "word": "exchange",
+      "senses": [
+        {
+          "id": "c500-b03-019:t",
+          "pos": "noun",
+          "offset": "01093085",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-020",
+      "word": "export",
+      "senses": [
+        {
+          "id": "c500-b03-020:t",
+          "pos": "verb",
+          "offset": "02346409",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-021",
+      "word": "factor",
+      "senses": [
+        {
+          "id": "c500-b03-021:t",
+          "pos": "noun",
+          "offset": "07327805",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-022",
+      "word": "finance",
+      "senses": [
+        {
+          "id": "c500-b03-022:g",
+          "pos": "noun",
+          "offset": "01134037",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b03-022:t",
+          "pos": "verb",
+          "offset": "02217266",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-023",
+      "word": "fiscal",
+      "senses": [
+        {
+          "id": "c500-b03-023:t",
+          "pos": "adjective",
+          "offset": "02847894",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-024",
+      "word": "fluctuate",
+      "senses": [
+        {
+          "id": "c500-b03-024:t",
+          "pos": "verb",
+          "offset": "00270699",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-025",
+      "word": "fund",
+      "senses": [
+        {
+          "id": "c500-b03-025:g",
+          "pos": "noun",
+          "offset": "13358549",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-025:t",
+          "pos": "verb",
+          "offset": "02215506",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-026",
+      "word": "growth",
+      "senses": [
+        {
+          "id": "c500-b03-026:t",
+          "pos": "noun",
+          "offset": "13497135",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-027",
+      "word": "import",
+      "senses": [
+        {
+          "id": "c500-b03-027:t",
+          "pos": "verb",
+          "offset": "02346136",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-028",
+      "word": "income",
+      "senses": [
+        {
+          "id": "c500-b03-028:t",
+          "pos": "noun",
+          "offset": "13255145",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-029",
+      "word": "increase",
+      "senses": [
+        {
+          "id": "c500-b03-029:g",
+          "pos": "verb",
+          "offset": "00156601",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-029:t",
+          "pos": "noun",
+          "offset": "07356676",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-030",
+      "word": "inflation",
+      "senses": [
+        {
+          "id": "c500-b03-030:t",
+          "pos": "noun",
+          "offset": "13498828",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-031",
+      "word": "insurance",
+      "senses": [
+        {
+          "id": "c500-b03-031:t",
+          "pos": "noun",
+          "offset": "13344804",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-032",
+      "word": "invest",
+      "senses": [
+        {
+          "id": "c500-b03-032:t",
+          "pos": "verb",
+          "offset": "02271137",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-033",
+      "word": "investor",
+      "senses": [
+        {
+          "id": "c500-b03-033:t",
+          "pos": "noun",
+          "offset": "10216106",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-034",
+      "word": "lend",
+      "senses": [
+        {
+          "id": "c500-b03-034:t",
+          "pos": "verb",
+          "offset": "02324182",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-035",
+      "word": "liability",
+      "senses": [
+        {
+          "id": "c500-b03-035:t",
+          "pos": "noun",
+          "offset": "14530403",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-036",
+      "word": "loan",
+      "senses": [
+        {
+          "id": "c500-b03-036:t",
+          "pos": "noun",
+          "offset": "13398953",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-037",
+      "word": "loss",
+      "senses": [
+        {
+          "id": "c500-b03-037:t",
+          "pos": "noun",
+          "offset": "13327231",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-038",
+      "word": "margin",
+      "senses": [
+        {
+          "id": "c500-b03-038:g",
+          "pos": "noun",
+          "offset": "06389398",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b03-038:t",
+          "pos": "noun",
+          "offset": "13260762",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-039",
+      "word": "mortgage",
+      "senses": [
+        {
+          "id": "c500-b03-039:t",
+          "pos": "noun",
+          "offset": "13352138",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-040",
+      "word": "overdue",
+      "senses": [
+        {
+          "id": "c500-b03-040:t",
+          "pos": "adjective",
+          "offset": "00137120",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-041",
+      "word": "overhead",
+      "senses": [
+        {
+          "id": "c500-b03-041:g",
+          "pos": "adverb",
+          "offset": "00249641",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b03-041:t",
+          "pos": "noun",
+          "offset": "13277179",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-042",
+      "word": "portfolio",
+      "senses": [
+        {
+          "id": "c500-b03-042:g",
+          "pos": "noun",
+          "offset": "08242428",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-042:t",
+          "pos": "noun",
+          "offset": "06494153",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-043",
+      "word": "premium",
+      "senses": [
+        {
+          "id": "c500-b03-043:g",
+          "pos": "adjective",
+          "offset": "02343931",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-043:t",
+          "pos": "noun",
+          "offset": "13301620",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-044",
+      "word": "proceeds",
+      "senses": [
+        {
+          "id": "c500-b03-044:t",
+          "pos": "noun",
+          "offset": "13260190",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-045",
+      "word": "projection",
+      "senses": [
+        {
+          "id": "c500-b03-045:g",
+          "pos": "noun",
+          "offset": "06887599",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-045:t",
+          "pos": "noun",
+          "offset": "05775293",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-046",
+      "word": "recession",
+      "senses": [
+        {
+          "id": "c500-b03-046:t",
+          "pos": "noun",
+          "offset": "14013368",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-047",
+      "word": "remit",
+      "senses": [
+        {
+          "id": "c500-b03-047:t",
+          "pos": "verb",
+          "offset": "02255081",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-048",
+      "word": "repay",
+      "senses": [
+        {
+          "id": "c500-b03-048:t",
+          "pos": "verb",
+          "offset": "02284951",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-049",
+      "word": "reserve",
+      "senses": [
+        {
+          "id": "c500-b03-049:g",
+          "pos": "verb",
+          "offset": "00795632",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-049:t",
+          "pos": "noun",
+          "offset": "13368052",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-050",
+      "word": "return",
+      "senses": [
+        {
+          "id": "c500-b03-050:g",
+          "pos": "verb",
+          "offset": "02004874",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b03-050:t",
+          "pos": "noun",
+          "offset": "13260190",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-051",
+      "word": "saving",
+      "senses": [
+        {
+          "id": "c500-b03-051:t",
+          "pos": "noun",
+          "offset": "00192613",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-052",
+      "word": "shareholder",
+      "senses": [
+        {
+          "id": "c500-b03-052:t",
+          "pos": "noun",
+          "offset": "10657969",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-053",
+      "word": "shortage",
+      "senses": [
+        {
+          "id": "c500-b03-053:t",
+          "pos": "noun",
+          "offset": "05114371",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-054",
+      "word": "statement",
+      "senses": [
+        {
+          "id": "c500-b03-054:g",
+          "pos": "noun",
+          "offset": "06722453",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-054:t",
+          "pos": "noun",
+          "offset": "06516595",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-055",
+      "word": "stock",
+      "senses": [
+        {
+          "id": "c500-b03-055:g",
+          "pos": "noun",
+          "offset": "04321534",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-055:t",
+          "pos": "noun",
+          "offset": "13417071",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-056",
+      "word": "subsidy",
+      "senses": [
+        {
+          "id": "c500-b03-056:t",
+          "pos": "noun",
+          "offset": "13267014",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-057",
+      "word": "surplus",
+      "senses": [
+        {
+          "id": "c500-b03-057:t",
+          "pos": "noun",
+          "offset": "05119714",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-058",
+      "word": "tax",
+      "senses": [
+        {
+          "id": "c500-b03-058:t",
+          "pos": "noun",
+          "offset": "13308999",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-059",
+      "word": "transfer",
+      "senses": [
+        {
+          "id": "c500-b03-059:t",
+          "pos": "verb",
+          "offset": "02232190",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-060",
+      "word": "turnover",
+      "senses": [
+        {
+          "id": "c500-b03-060:t",
+          "pos": "noun",
+          "offset": "13826221",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-061",
+      "word": "wholesale",
+      "senses": [
+        {
+          "id": "c500-b03-061:t",
+          "pos": "adjective",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-062",
+      "word": "withdraw",
+      "senses": [
+        {
+          "id": "c500-b03-062:t",
+          "pos": "verb",
+          "offset": "02311387",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-063",
+      "word": "assemble",
+      "senses": [
+        {
+          "id": "c500-b03-063:g",
+          "pos": "verb",
+          "offset": "02428924",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-063:t",
+          "pos": "verb",
+          "offset": "01656788",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-064",
+      "word": "batch",
+      "senses": [
+        {
+          "id": "c500-b03-064:t",
+          "pos": "noun",
+          "offset": "08400452",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-065",
+      "word": "cargo",
+      "senses": [
+        {
+          "id": "c500-b03-065:t",
+          "pos": "noun",
+          "offset": "02964389",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-066",
+      "word": "carrier",
+      "senses": [
+        {
+          "id": "c500-b03-066:g",
+          "pos": "noun",
+          "offset": "09897696",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b03-066:t",
+          "pos": "noun",
+          "offset": "08057633",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-067",
+      "word": "carton",
+      "senses": [
+        {
+          "id": "c500-b03-067:t",
+          "pos": "noun",
+          "offset": "02971356",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-068",
+      "word": "component",
+      "senses": [
+        {
+          "id": "c500-b03-068:t",
+          "pos": "noun",
+          "offset": "03081021",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-069",
+      "word": "container",
+      "senses": [
+        {
+          "id": "c500-b03-069:t",
+          "pos": "noun",
+          "offset": "03094503",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-070",
+      "word": "conveyor",
+      "senses": [
+        {
+          "id": "c500-b03-070:t",
+          "pos": "noun",
+          "offset": "03100897",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-071",
+      "word": "courier",
+      "senses": [
+        {
+          "id": "c500-b03-071:t",
+          "pos": "noun",
+          "offset": "10311021",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-072",
+      "word": "damage",
+      "senses": [
+        {
+          "id": "c500-b03-072:t",
+          "pos": "noun",
+          "offset": "07420770",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-073",
+      "word": "distribute",
+      "senses": [
+        {
+          "id": "c500-b03-073:t",
+          "pos": "verb",
+          "offset": "02479990",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-074",
+      "word": "durable",
+      "senses": [
+        {
+          "id": "c500-b03-074:t",
+          "pos": "adjective",
+          "offset": "02124096",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-075",
+      "word": "freight",
+      "senses": [
+        {
+          "id": "c500-b03-075:t",
+          "pos": "noun",
+          "offset": "02964389",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-076",
+      "word": "fragile",
+      "senses": [
+        {
+          "id": "c500-b03-076:t",
+          "pos": "adjective",
+          "offset": "00709215",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-077",
+      "word": "fulfill",
+      "senses": [
+        {
+          "id": "c500-b03-077:t",
+          "pos": "verb",
+          "offset": "02671880",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-078",
+      "word": "goods",
+      "senses": [
+        {
+          "id": "c500-b03-078:t",
+          "pos": "noun",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-079",
+      "word": "inspect",
+      "senses": [
+        {
+          "id": "c500-b03-079:t",
+          "pos": "verb",
+          "offset": "02165543",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-080",
+      "word": "label",
+      "senses": [
+        {
+          "id": "c500-b03-080:g",
+          "pos": "noun",
+          "offset": "07272172",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-080:t",
+          "pos": "verb",
+          "offset": "01588493",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-081",
+      "word": "logistics",
+      "senses": [
+        {
+          "id": "c500-b03-081:t",
+          "pos": "noun",
+          "offset": "01060745",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-082",
+      "word": "manufacture",
+      "senses": [
+        {
+          "id": "c500-b03-082:t",
+          "pos": "verb",
+          "offset": "01758696",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-083",
+      "word": "material",
+      "senses": [
+        {
+          "id": "c500-b03-083:t",
+          "pos": "noun",
+          "offset": "03729951",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-084",
+      "word": "merchandise",
+      "senses": [
+        {
+          "id": "c500-b03-084:t",
+          "pos": "noun",
+          "offset": "03748886",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-085",
+      "word": "output",
+      "senses": [
+        {
+          "id": "c500-b03-085:t",
+          "pos": "noun",
+          "offset": "13758745",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-086",
+      "word": "packaging",
+      "senses": [
+        {
+          "id": "c500-b03-086:t",
+          "pos": "noun",
+          "offset": "03871524",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-087",
+      "word": "pallet",
+      "senses": [
+        {
+          "id": "c500-b03-087:t",
+          "pos": "noun",
+          "offset": "03879582",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-088",
+      "word": "parcel",
+      "senses": [
+        {
+          "id": "c500-b03-088:t",
+          "pos": "noun",
+          "offset": "03871083",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-089",
+      "word": "produce",
+      "senses": [
+        {
+          "id": "c500-b03-089:t",
+          "pos": "verb",
+          "offset": "01621555",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-090",
+      "word": "prototype",
+      "senses": [
+        {
+          "id": "c500-b03-090:t",
+          "pos": "noun",
+          "offset": "05937524",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-091",
+      "word": "recall",
+      "senses": [
+        {
+          "id": "c500-b03-091:g",
+          "pos": "verb",
+          "offset": "00607780",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b03-091:t",
+          "pos": "noun",
+          "offset": "07280072",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-092",
+      "word": "recycle",
+      "senses": [
+        {
+          "id": "c500-b03-092:t",
+          "pos": "verb",
+          "offset": "01162425",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-093",
+      "word": "reject",
+      "senses": [
+        {
+          "id": "c500-b03-093:t",
+          "pos": "verb",
+          "offset": "02237338",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-094",
+      "word": "repair",
+      "senses": [
+        {
+          "id": "c500-b03-094:t",
+          "pos": "verb",
+          "offset": "00260648",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-095",
+      "word": "retail",
+      "senses": [
+        {
+          "id": "c500-b03-095:t",
+          "pos": "adjective",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-096",
+      "word": "retrieve",
+      "senses": [
+        {
+          "id": "c500-b03-096:t",
+          "pos": "verb",
+          "offset": "02247977",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-097",
+      "word": "specification",
+      "senses": [
+        {
+          "id": "c500-b03-097:t",
+          "pos": "noun",
+          "offset": "06725067",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-098",
+      "word": "storage",
+      "senses": [
+        {
+          "id": "c500-b03-098:t",
+          "pos": "noun",
+          "offset": "04329190",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-099",
+      "word": "supply",
+      "senses": [
+        {
+          "id": "c500-b03-099:t",
+          "pos": "verb",
+          "offset": "02327200",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b03-100",
+      "word": "vendor",
+      "senses": [
+        {
+          "id": "c500-b03-100:t",
+          "pos": "noun",
+          "offset": "10577284",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    }
+  ]
+}
