@@ -4,7 +4,7 @@ const d=require('./domain.cjs'),old=require('../migration/migration-proof.cjs'),
 const {assert,eq,canonical,verifyMeta,fields}=d;
 const STORES={meta:'id',source:'id',cards:'cardId',events:'eventId',memory:'cardId',sessions:'id',claims:'cardId',daily:'id'};
 const {transaction}=require('./idb-kernel.cjs');
-const paged=require('./paged-replay.cjs'),frames=require('./frame-backup.cjs'),restore=require('./frame-restore.cjs');
+const paged=require('./paged-replay.cjs'),frames=require('./frame-backup.cjs'),restore=require('./frame-restore.cjs'),transport=require('./byte-transport.cjs');
 const sha=async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),x=>x.toString(16).padStart(2,'0')).join('');
 const safeName=n=>typeof n==='string'&&/^vocab990-adr017-fixture-[a-z0-9-]{1,60}$/.test(n);
 function isolated(){assert(typeof location!=='undefined'&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)&&location.protocol==='http:','isolated localhost only')}
@@ -107,7 +107,9 @@ function connection(db,{readSource,isFenced}){
   const sink=restore.createSink({tx,names:allNames,prepare,checkSource});
   const next=await frames.decode(input,{hash:sha,sink});await verifyPaged();checkSource((await tx(['source'],'readonly',a=>a.get('source','source'))));ready=true;return next;
  })}
- return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,exportFrames,restoreFrames,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
+ async function exportFile(writable){return transport.writeFrames(exportFrames(),writable)}
+ async function restoreFile(blob){return restoreFrames(transport.unpack(transport.blobChunks(blob)))}
+ return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,exportFrames,restoreFrames,exportFile,restoreFile,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
 }
 async function validateSnapshot(v){
  fields(v,['meta','source','cards','events','sessions','memory','daily','claims']);verifyMeta(v.meta);
