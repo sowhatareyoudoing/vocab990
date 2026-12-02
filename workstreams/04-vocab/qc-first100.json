@@ -47,6 +47,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00665886",
+            "pos": "verb",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -113,6 +121,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02612762",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -167,6 +183,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02207206",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         },
         {
@@ -186,6 +210,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00079018",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -252,6 +284,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00183053",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -307,6 +347,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06520222",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -361,6 +409,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01438304",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -422,6 +478,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00851744",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -476,6 +540,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01710260",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -530,6 +602,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00848466",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -599,6 +679,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "04321534",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         },
         {
@@ -630,6 +718,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06492664",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -684,6 +780,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02285205",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -738,6 +842,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00164201",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -792,6 +904,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02234087",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -869,6 +989,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02534062",
+            "pos": "verb",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         },
         {
@@ -911,6 +1039,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02534062",
+            "pos": "verb",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -965,6 +1101,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02548893",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1042,6 +1186,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02718178",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         },
         {
@@ -1084,6 +1236,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01220885",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1138,6 +1298,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01883898",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1192,6 +1360,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "04749709",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1246,6 +1422,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00555859",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1300,6 +1484,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01018928",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1355,6 +1547,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00481222",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1409,6 +1609,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00199659",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1463,6 +1671,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00906037",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1517,6 +1733,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "05892427",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1572,6 +1796,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "05910940",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1626,6 +1858,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "08385009",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1680,6 +1920,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01218327",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1734,6 +1982,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "09984659",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1789,6 +2045,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "10053808",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1844,6 +2108,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "10014939",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1898,6 +2170,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "08307589",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -1965,6 +2245,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06747670",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2019,6 +2307,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02262752",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2074,6 +2370,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06513366",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2140,6 +2444,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00806502",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2194,6 +2506,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02477755",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2251,6 +2571,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01066163",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2321,6 +2649,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00362103",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2404,6 +2740,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13282161",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2458,6 +2802,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06516955",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2512,6 +2864,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "10677271",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2566,6 +2926,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02964389",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2620,6 +2988,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "04551055",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2674,6 +3050,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "15180082",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2744,6 +3128,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06520944",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2798,6 +3190,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06770275",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2852,6 +3252,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "05901508",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2907,6 +3315,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00577068",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -2973,6 +3389,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "09367203",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3027,6 +3451,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02679012",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3081,6 +3513,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06512580",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3136,6 +3576,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "09890749",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3190,6 +3638,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "14455966",
+            "pos": "noun",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3280,6 +3736,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02240319",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3334,6 +3798,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00891512",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3388,6 +3860,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00893955",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3442,6 +3922,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00097504",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3497,6 +3985,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00198451",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3551,6 +4047,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13279262",
+            "pos": "noun",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3631,6 +4135,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "05142641",
+            "pos": "noun",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3685,6 +4197,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13277886",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3739,6 +4259,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13421832",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3794,6 +4322,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13256691",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3849,6 +4385,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13258362",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3931,6 +4475,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06783598",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -3987,6 +4539,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06756267",
+            "pos": "noun",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4041,6 +4601,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13278375",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4129,6 +4697,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13810818",
+            "pos": "noun",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4184,6 +4760,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13349834",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4238,6 +4822,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01106808",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4292,6 +4884,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13411157",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4347,6 +4947,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "13275288",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4401,6 +5009,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06749881",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4455,6 +5071,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01238424",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4509,6 +5133,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00077419",
+            "pos": "noun",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4563,6 +5195,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "03315023",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4618,6 +5258,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00267522",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4672,6 +5320,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "03294048",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4726,6 +5382,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00879271",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4781,6 +5445,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "14464203",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4835,6 +5507,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06685456",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4889,6 +5569,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "05696425",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4943,6 +5631,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00240938",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -4998,6 +5694,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01224744",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5052,6 +5756,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00839619",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5121,6 +5833,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02408965",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5175,6 +5895,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02542280",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5229,6 +5957,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06664051",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5283,6 +6019,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00803325",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5337,6 +6081,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01859571",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5391,6 +6143,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00933821",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5446,6 +6206,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00761713",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5500,6 +6268,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01631072",
+            "pos": "verb",
+            "assessment": "partial; narrower or broader context requires direct dictionary",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5554,6 +6330,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00352826",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5608,6 +6392,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00996328",
+            "pos": "verb",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5662,6 +6454,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "06755947",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5716,6 +6516,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "14490110",
+            "pos": "noun",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5804,6 +6612,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "02365397",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5858,6 +6674,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "01822563",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
@@ -5912,6 +6736,14 @@
             "translation": "editorial-reviewed",
             "ipa": "pending-direct-POS-review",
             "rights": "baseline declared original; independent rights review pending"
+          },
+          "wordnetReview": {
+            "version": "3.0",
+            "offset": "00625055",
+            "pos": "adjective",
+            "assessment": "supports selected lexical sense; not workplace or IPA certification",
+            "actor": "AI separate lexical comparison",
+            "sourceRun": 46809456463
           }
         }
       ],
