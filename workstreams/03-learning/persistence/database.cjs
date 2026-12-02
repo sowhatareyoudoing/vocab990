@@ -50,7 +50,7 @@ function connection(db,{readSource,isFenced}){
   return operation(async()=>{assert(ready,'validate first');const e=d.normalize(input);assert([null,'abort','quota','lost-ack'].includes(fault),'fault');
    const out=await tx(allNames,'readwrite',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='active','not active');
     const previous=await a.get('events',e.eventId);if(previous){assert(eq(previous.payload,e),'event ID conflict');return {meta:m,duplicate:true,source:s}}
-    assert(expected===m.revision,'stale revision');const next=d.advance(m,e),session=await a.get('sessions',e.sessionId);
+    assert(expected===m.revision,'stale revision');const next=d.advance(m,e),session=e.sessionId?await a.get('sessions',e.sessionId):null;
     let card=null,prior=null,count=null;
     if(e.type==='start'){for(const id of e.cardIds){assert(await a.get('cards',id),'unknown card');assert(!await a.get('claims',id),'card owned by another session')} }
     if(e.type==='recall'){card=await a.get('cards',e.cardId);prior=await a.get('memory',e.cardId);count=await a.get('daily',d.day(e.at));assert((await a.get('claims',e.cardId))?.sessionId===e.sessionId,'ownership')}
@@ -125,7 +125,7 @@ function connection(db,{readSource,isFenced}){
  return {stage,intent,activate,apply,status,saveCheckpoint,preferences,queryDue,snapshot,exportBackup,restoreBackup,exportFrames,restoreFrames,exportFile,restoreFile,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
 }
 async function validateSnapshot(v){
- fields(v,['meta','source','cards','events','sessions','memory','daily','claims',...(Object.hasOwn(v,'profile')?['profile']:[])]);verifyMeta(v.meta);
+ fields(v,['meta','source','cards','events','sessions','memory','daily','claims',...(Object.hasOwn(v,'profile')?['profile']:[])]);verifyMeta(v.meta);assert(!Object.hasOwn(v,'profile')||v.profile!==null,'null profile');
  const p=await prepare(v.source.input,v.source.catalog);assert(eq(v.source,p.source)&&v.meta.sourceHash===p.sourceHash&&eq(v.cards,p.cards),'source/catalog mismatch');
  if(v.meta.phase==='staged'||v.meta.phase==='intent'){assert(v.events.length===0&&!Object.hasOwn(v,'profile')&&['sessions','memory','daily','claims'].every(n=>v[n].length===0),'staged invariant');return true}
  assert(v.source.legacyData.session===null,'unfinished legacy session');
