@@ -29,6 +29,7 @@ jobs:
           node --version
           node workstreams/03-learning/beta/verify.cjs | tee beta-result.json
           node workstreams/03-learning/migration/migration-proof.test.cjs | tee alpha1-result.json
+          node workstreams/03-learning/persistence/domain.test.cjs | tee persistence-domain-result.json
       - name: Negative lock check in disposable copy
         run: |
           cp -a workstreams/03-learning "${RUNNER_TEMP}/learn-negative"
@@ -43,3 +44,39 @@ jobs:
             beta-result.json
             alpha1-result.json
             negative-lock.log
+            persistence-domain-result.json
+
+  browser:
+    if: github.ref == 'refs/heads/feature/learn-fsrs'
+    needs: beta
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Install pinned browser tools
+        run: |
+          git rev-parse HEAD
+          node --version
+          npm ci
+          npx --no-install playwright install --with-deps ${{ matrix.engine }}
+      - name: Actual isolated browser correctness and 100k recall transactions
+        shell: bash
+        run: |
+          set -o pipefail
+          node workstreams/03-learning/persistence/browser-qa.cjs ${{ matrix.engine }} --stress | tee persistence-${{ matrix.engine }}.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learn-persistence-${{ matrix.engine }}
+          path: |
+            persistence-${{ matrix.engine }}.log
+            persistence-${{ matrix.engine }}-result.json
