@@ -1,0 +1,605 @@
+{
+  "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP_V053",
+  "version": "qc500-v0.5.3",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousFollowupBlob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+  "previousHead": "d997869b68f9b7d8b6ba8c24a647b997a30eb8c2",
+  "scope": "7 distinct words, 10 senses; 7 partial slots from batch 1. Two dictionaries and actual contextual sources as scoped; existing T evidence not recertified. No promotions, no permanent IDs or release. AI-only editorial/source review. Pittsburgh steering committee source returned 403; excluded. Collins global enclose initial response had no visible definitions; US page used.",
+  "records": [
+    {
+      "id": "c500-b01-038",
+      "word": "commit",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/commit",
+          "locator": "verb transitive 2a/b; intransitive 1; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/commit",
+          "locator": "COBUILD 4; verb + to; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Bureau of Land Management",
+          "url": "https://www.blm.gov/policy/im-ca-2012-020",
+          "locator": "CA IM-2012-020, Purpose, 2012-08-14",
+          "scope": "조직의 환경 정책 이행 확약; 만료된 지침을 언어 용례로만 사용",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "BLM-CA-IM-2012-020"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/kəˈmɪt/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "c500-b01-038:t",
+          "pos": "verb",
+          "baselineMeaningKo": "전념하다; 약속하다",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "commit to a plan",
+              "ko": "계획을 이행하기로 약속하다"
+            },
+            "example": {
+              "en": "Both teams committed to the new plan.",
+              "ko": "두 팀은 새 계획을 이행하기로 약속했다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "BLM-CA-IM-2012-020"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "commit to a plan: 계획 이행을 약속하다; to는 전치사로 명사/동명사 목적어 가능. 기존 예문/번역 적합. 전념하다라는 뜻 전체보다 확약/책임 의미로 범위를 좁히는 것이 적절.",
+          "proposedFieldPatch": {
+            "meaningKo": "~하기로 확약하다; ~에 전념하기로 하다"
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-045",
+      "word": "consult",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/consult",
+          "locator": "verb transitive 2a/b; intransitive 1; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/consult",
+          "locator": "COBUILD 1,2,3; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "New Mexico Courts",
+          "url": "https://selfrepresentation.nmcourts.gov/landlord-tenant/",
+          "locator": "Overview; landlord/tenant law",
+          "scope": "임대차 법률 관련 변호사 상담 권고; 자료 참조 의미는 미지원",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "NM-COURTS-LANDLORD-TENANT"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/kənˈsʌlt/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "c500-b01-045:t",
+          "pos": "verb",
+          "baselineMeaningKo": "상담하다; 참조하다",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "consult an adviser",
+              "ko": "자문가와 상담하다"
+            },
+            "example": {
+              "en": "We consulted an adviser about the lease.",
+              "ko": "우리는 임대차 계약에 대해 자문가와 상담했다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "NM-COURTS-LANDLORD-TENANT"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "사람에게 자문을 구하는 의미와 자료를 참조하는 의미를 구별. consult an adviser / about the lease 및 기존 번역 적합. 실제 법원 자료는 변호사에게 상담하는 의미만 지원. 참조 의미는 사전 근거만 존재.",
+          "proposedFieldPatch": {
+            "meaningKo": "(사람에게) 자문을 구하다; 상담하다",
+            "separateSenseProposal": "(자료를) 참조하다 — 별도 의미 후보, ID 미발급"
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-047",
+      "word": "credit",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/credit",
+          "locator": "noun 1,2a–e,3b,6b; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/credit",
+          "locator": "COBUILD 1,4,5,6; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Consumer Financial Protection Bureau",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/can-my-credit-card-issuer-reduce-my-credit-limit-en-74/",
+          "locator": "answer, last reviewed 2022-07-12",
+          "scope": "카드 발급사의 신용 한도 조정; 회계상 대변 미지원",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "CFPB-ASK-74"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/ˈkrɛdɪt/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "c500-b01-047:g",
+          "pos": "noun",
+          "baselineMeaningKo": "신뢰; 공로",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "give someone credit",
+              "ko": "누군가의 공로를 인정하다"
+            },
+            "example": {
+              "en": "The leader gave her credit for the idea.",
+              "ko": "리더는 그 아이디어가 그녀의 공로라고 인정했다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "D",
+          "contextRefs": [],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "공로 인정의 연어/예문은 적합. MW는 신뢰 의미도 지원하나 Collins 해당 본문에서 그 의미의 정확한 독립 대응은 미확인. 일반 카드에 신뢰와 공로를 합치지 않는 수정 제안.",
+          "proposedFieldPatch": {
+            "meaningKo": "공로; 공로에 대한 인정",
+            "exampleKo": "팀장은 그 아이디어에 대한 그녀의 공로를 인정했다.",
+            "separateSenseProposal": "신뢰는 별도 검토, 두 번째 정확한 사전 근거 필요"
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        },
+        {
+          "senseId": "c500-b01-047:t",
+          "pos": "noun",
+          "baselineMeaningKo": "신용; 대변 금액",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "credit limit",
+              "ko": "신용 한도"
+            },
+            "example": {
+              "en": "The bank increased her credit limit.",
+              "ko": "은행은 그녀의 신용 한도를 높였다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "CFPB-ASK-74"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "credit limit은 이용 가능한 신용 한도; 대변 금액과 별개. 기존 연어·예문·번역 적합. 회계 용어는 사전 근거 있으나 실제 회계 문서 미확인.",
+          "proposedFieldPatch": {
+            "meaningKo": "신용; 신용 거래에 제공되는 금액",
+            "separateSenseProposal": "회계상 대변 기입액은 별도 의미 후보, ID 미발급"
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-055",
+      "word": "due",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/due",
+          "locator": "adjective 5,6; pronunciation dü/dyü",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/due",
+          "locator": "COBUILD 3,5; US pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "CFPB",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/i-received-my-bill-this-month-and-the-payment-is-due-the-same-day-as-usual-but-the-bill-came-much-later-than-usual-can-i-get-more-time-to-pay-en-80/",
+          "locator": "answer, last reviewed 2022-09-23",
+          "scope": "카드 대금 납부기한",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "CFPB-ASK-80"
+        },
+        {
+          "publisher": "New Mexico Courts",
+          "url": "https://selfrepresentation.nmcourts.gov/landlord-tenant/",
+          "locator": "What should be in a rental agreement?",
+          "scope": "매월 임대료 지급 기한; 별도 기관의 임대차 안내",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "NM-COURTS-LANDLORD-TENANT"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/du/",
+        "variantCandidate": "/dju/"
+      },
+      "senses": [
+        {
+          "senseId": "c500-b01-055:t",
+          "pos": "adjective",
+          "baselineMeaningKo": "기한이 된; 예정된",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "payment due",
+              "ko": "납부 기한이 된 대금"
+            },
+            "example": {
+              "en": "The final payment is due on June 10.",
+              "ko": "최종 대금의 납부 기한은 6월 10일이다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "CFPB-ASK-80",
+            "NM-COURTS-LANDLORD-TENANT"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "대금 지급기한 의미와 예정된 사건 의미는 사전에서 구분. payment is due on 날짜 문형 및 기존 예문 번역 적합. payment due의 번역은 문맥에 따라 납부 예정/지급해야 할 대금. due to 원인 표현과 분리. 예정 의미는 현재 업무 근거 미확인.",
+          "proposedFieldPatch": {
+            "meaningKo": "(대금 등의) 지급 기한이 된; 지급해야 하는",
+            "collocationEn": "payment is due",
+            "collocationKo": "대금을 납부해야 한다",
+            "separateSenseProposal": "예정된 사건/도착 의미는 별도 검토"
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-056",
+      "word": "enclose",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/enclose",
+          "locator": "transitive verb 1a(1),2; pronunciation in-/en-",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/enclose",
+          "locator": "COBUILD 1,2; US pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "New Jersey Department of Banking and Insurance",
+          "url": "https://www.nj.gov/dobi/bankdedfund/ded_salesfinanceco.htm",
+          "locator": "Additional License Specific information; change of address",
+          "scope": "영업장 계약 사본 동봉",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "NJDOBI-SALES-FINANCE-FAQ"
+        },
+        {
+          "publisher": "Nassau County",
+          "url": "https://www.nassaucountyny.gov/2343/Parking-Permit-Instructions",
+          "locator": "Parking Permit Instructions, item 4",
+          "scope": "신분증 사본 동봉",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples",
+          "documentGroup": "NASSAU-PARKING-PERMIT"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/ɪnˈkloʊz/",
+        "variantCandidate": "/ɛnˈkloʊz/"
+      },
+      "senses": [
+        {
+          "senseId": "c500-b01-056:g",
+          "pos": "verb",
+          "baselineMeaningKo": "둘러싸다",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "enclose a garden",
+              "ko": "정원을 둘러싸다"
+            },
+            "example": {
+              "en": "A stone wall encloses the garden.",
+              "ko": "돌담이 정원을 둘러싸고 있다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "D",
+          "contextRefs": [],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "둘러싸다: 돌담이 정원을 둘러싼다는 일반 예문/연어/번역 적합. 동봉과 별개 의미.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        },
+        {
+          "senseId": "c500-b01-056:t",
+          "pos": "verb",
+          "baselineMeaningKo": "동봉하다",
+          "reviewedOriginalFields": {
+            "collocation": {
+              "en": "enclose a copy",
+              "ko": "사본을 동봉하다"
+            },
+            "example": {
+              "en": "We enclosed a copy of the amended form.",
+              "ko": "수정된 양식의 사본을 동봉했다.",
+              "rights": "original-editorial"
+            }
+          },
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "NJDOBI-SALES-FINANCE-FAQ",
+            "NASSAU-PARKING-PERMIT"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "사본을 동봉하다: 종이 문서와 함께 보내는 의미, 이메일 첨부와 자동 동일시 금지. 기존 예문/번역 적합. 두 행정기관의 별개 서류 지침에서 사본 동봉 확인.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000002",
+      "word": "attend",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/attend",
+          "locator": "transitive verb 1; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/attend",
+          "locator": "COBUILD 1; American English transitive 5; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/əˈtɛnd/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000002:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "참석하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "attend a meeting",
+                "ko": "회의에 참석하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Two technicians will attend the afternoon meeting.",
+                "ko": "기술자 두 명이 오후 회의에 참석할 것이다."
+              }
+            ]
+          },
+          "gradeProposal": "D",
+          "contextRefs": [],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "회의에 참석하다: 직접 목적어, attend to는 처리/돌봄 등 다른 의미. 기존 연어·예문·번역 적합. 기존 T는 보존하되 이번 ETS 원문 재검증 없음.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000003",
+      "word": "purchase",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/purchase",
+          "locator": "verb 1a; noun 1/2; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/purchase",
+          "locator": "COBUILD 1–3; American English verb 1 noun 5/6; pronunciation",
+          "scope": "listed sense/POS and pronunciation notation; no claim every broader baseline meaning is supported",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "contexts": [],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+        "ipaCandidate": "/ˈpɝtʃəs/",
+        "variantCandidate": "/ˈpɝtʃɪs/"
+      },
+      "senses": [
+        {
+          "senseId": "v000003:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "구매하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "purchase supplies",
+                "ko": "물품을 구매하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Our team will purchase supplies before the workshop.",
+                "ko": "우리 팀은 워크숍 전에 물품을 구매할 것이다."
+              }
+            ]
+          },
+          "gradeProposal": "D",
+          "contextRefs": [],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "구매하다: 비교적 격식 있는 동사, purchase supplies 문형 및 예문 번역 적합. 기존 T 원문 재검증 없음.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        },
+        {
+          "senseId": "v000003:s02",
+          "pos": "noun",
+          "baselineMeaningKo": "구매",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "a major purchase",
+                "ko": "큰 금액의 구매"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The purchase requires prior approval.",
+                "ko": "그 구매에는 사전 승인이 필요하다."
+              }
+            ]
+          },
+          "gradeProposal": "D",
+          "contextRefs": [],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "구매 행위 또는 구매품인 명사; 기존 예문은 구매 행위 의미. a major purchase는 큰 규모의 구매; 기존 뜻을 보존하고 구매품 의미는 별도 후보로만 기록.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; evidence restricted to explicitly described meaning",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
