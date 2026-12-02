@@ -1,0 +1,1154 @@
+{
+  "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP",
+  "version": "qc500-v0.5.1",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "scope": "21 word spot reviews; prior grades unchanged; context grades are proposed and scoped to source meaning. MW pronunciation is respelling, AI IPA not direct transcription certification. Collins and MW separate dictionary editorial sources; no independence of corporate ownership asserted without verification.",
+  "records": [
+    {
+      "id": "c500-b01-001",
+      "word": "outstanding",
+      "senses": [
+        {
+          "id": "c500-b01-001:g",
+          "pos": "adjective",
+          "meaningKo": "뛰어난",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b01-001:t",
+          "pos": "adjective",
+          "meaningKo": "미결제의",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "W1"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/outstanding",
+          "locator": "adj 2a,2b,3b; pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/outstanding",
+          "locator": "COBUILD 1–3; American English",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "TILT Holdings contract exhibit via SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1761510/000155837024000675/tilt-20240128xex10d3.htm",
+          "locator": "Appendix 1, definition of Outstanding Balance",
+          "scope": "unpaid invoice balance; contract-specific definition",
+          "documentGroup": "TILT-2024-ex10d3",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˌaʊtˈstændɪŋ/",
+        "variantCandidate": "/ˈaʊtˌstændɪŋ/"
+      },
+      "editorialNote": "미결제와 미해결은 구분, 뛰어난 의미 유지. 미결제는 연체와 동의어가 아님.",
+      "proposedGrade": "W1",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-002",
+      "word": "issue",
+      "senses": [
+        {
+          "id": "c500-b01-002:g",
+          "pos": "noun",
+          "meaningKo": "문제; 쟁점",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b01-002:t",
+          "pos": "verb",
+          "meaningKo": "발행하다; 발급하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/issue",
+          "locator": "noun 1a,2a; transitive verb 1a–b",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/issue",
+          "locator": "COBUILD 1,4–6",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "IRS",
+          "url": "https://www.irs.gov/individuals/understanding-your-cp30a-notice",
+          "locator": "FAQ on when refund is received",
+          "scope": "issue a refund; payment, not certificate issuance",
+          "documentGroup": "IRS-CP30A",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈɪʃu/",
+        "variantCandidate": "/ˈɪʃə/ (chiefly Southern; not default)"
+      },
+      "editorialNote": "명사 문제와 동사 발급/발행 구분. 환불 지급은 목적어별 용례; IRS는 환불만 입증. 증명서 발급 실제 문서 미확인.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-003",
+      "word": "meet",
+      "senses": [
+        {
+          "id": "c500-b01-003:g",
+          "pos": "verb",
+          "meaningKo": "만나다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b01-003:t",
+          "pos": "verb",
+          "meaningKo": "충족하다; 기한을 지키다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "W1"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/meet",
+          "locator": "transitive verb 1a–c,4a–b",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/meet",
+          "locator": "COBUILD verb meeting people and requirements; AHD v.tr.7a",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "University of Central Missouri",
+          "url": "https://www.ucmo.edu/future-students/financing-your-education/scholarships/index.php",
+          "locator": "March 15 final deadline / Why Meet the Deadline?",
+          "scope": "deadline compliance in administrative application",
+          "documentGroup": "UCM-scholarship-deadlines",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/mit/",
+        "variantCandidate": null
+      },
+      "editorialNote": "만나다 vs 요건 충족. 기한 준수와 요건 충족을 한 의미군에서 연어로 관리.",
+      "proposedGrade": "W1",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-004",
+      "word": "cover",
+      "senses": [
+        {
+          "id": "c500-b01-004:g",
+          "pos": "verb",
+          "meaningKo": "덮다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b01-004:t",
+          "pos": "verb",
+          "meaningKo": "비용을 부담하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "W2"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/cover",
+          "locator": "transitive 1c,13; intransitive 2; physical sense",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cover",
+          "locator": "COBUILD 1; AHD v.tr.1a,5a/c",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "University of Michigan ORSP",
+          "url": "https://orsp.umich.edu/project-lifecycle/develop-proposal/budget-and-cost-resources/",
+          "locator": "travel cost paragraph before Publishing reports",
+          "scope": "grant funding covers travel costs",
+          "documentGroup": "UMich-ORSP-budget",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        },
+        {
+          "publisher": "Caltech Merkin Institute",
+          "url": "https://merkin.caltech.edu/request-proposals/merkin-travel-grants",
+          "locator": "Guidelines and Eligibility",
+          "scope": "grant pays part of travel costs",
+          "documentGroup": "Caltech-Merkin-travel",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈkʌvər/",
+        "variantCandidate": null
+      },
+      "editorialNote": "비용 부담·보증 적용·대행 구분. 두 대학의 독립 행정 문서가 비용 의미 확인.",
+      "proposedGrade": "W2",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-011",
+      "word": "honor",
+      "senses": [
+        {
+          "id": "c500-b01-011:g",
+          "pos": "noun",
+          "meaningKo": "명예",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b01-011:t",
+          "pos": "verb",
+          "meaningKo": "약속을 이행하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "W1"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/honor",
+          "locator": "noun 1; Kids verb 2; verb pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/honor",
+          "locator": "American English noun; honor spelling",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "Corporate filing via SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/14930/000001493018000148/R15.htm",
+          "locator": "2018 selling/general/administrative expense paragraph",
+          "scope": "honor purchase commitments; contractual performance",
+          "documentGroup": "SEC-14930-2018-R15",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈɑnər/",
+        "variantCandidate": null
+      },
+      "editorialNote": "a great honor는 명예보다 영광이 정확; 약속 이행 동사 유지.",
+      "proposedGrade": "W1",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-041",
+      "word": "concession",
+      "senses": [
+        {
+          "id": "c500-b01-041:g",
+          "pos": "noun",
+          "meaningKo": "양보",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b01-041:t",
+          "pos": "noun",
+          "meaningKo": "할인; 감면",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "Collins British usage directly supports; MW second exact sense not confirmed",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/concession",
+          "locator": "noun 1; discount sense not found",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/concession",
+          "locator": "COBUILD 1,3 (British)",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/kənˈsɛʃən/",
+        "variantCandidate": null
+      },
+      "editorialNote": "운임 할인 뜻은 영국식; 미국식 중심 학습에서 지역 표기 필수. MW는 해당 할인 의미를 별도 확인하지 못함.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-071",
+      "word": "initiative",
+      "senses": [
+        {
+          "id": "c500-b02-071:g",
+          "pos": "noun",
+          "meaningKo": "주도권",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b02-071:t",
+          "pos": "noun",
+          "meaningKo": "새로운 계획; 사업",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/initiative",
+          "locator": "noun 1–2; Kids noun 3",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/initiative",
+          "locator": "COBUILD 1–3",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ɪˈnɪʃətɪv/",
+        "variantCandidate": "/ɪˈnɪʃiətɪv/"
+      },
+      "editorialNote": "새로운 계획/사업은 문제 해결을 위한 추진 계획; take initiative는 먼저 나서다.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-072",
+      "word": "intern",
+      "senses": [
+        {
+          "id": "c500-b02-072:t",
+          "pos": "noun",
+          "meaningKo": "인턴; 실습생",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/intern",
+          "locator": "noun; verb1/2 distinct",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/intern",
+          "locator": "COBUILD 2 and pronunciation note",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈɪntɜrn/",
+        "variantCandidate": null
+      },
+      "editorialNote": "실습생/인턴 명사; 인턴으로 일하다와 억류 동사를 구분. 명사의 첫음절 강세.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-001",
+      "word": "asset",
+      "senses": [
+        {
+          "id": "c500-b03-001:t",
+          "pos": "noun",
+          "meaningKo": "자산",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/asset",
+          "locator": "Legal noun 2, fixed asset; noun pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/asset",
+          "locator": "American English noun 1,3",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈæsɛt/",
+        "variantCandidate": "/ˈæsət/"
+      },
+      "editorialNote": "자산 명사. 고정 자산 예문 적절; 회계상 정의를 법적 정의와 동일시하지 않음.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-010",
+      "word": "customs",
+      "senses": [
+        {
+          "id": "c500-b03-010:g",
+          "pos": "noun",
+          "meaningKo": "관습들",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        },
+        {
+          "id": "c500-b03-010:t",
+          "pos": "noun",
+          "meaningKo": "세관",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "W2"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/customs",
+          "locator": "custom noun 1a,2a/b (customs); pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/customs",
+          "locator": "customs COBUILD 1–2 and American; custom COBUILD 1",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "NIH OLAO",
+          "url": "https://olao.od.nih.gov/division-logistics-services/transportation-management-branch/shipment-services-other/domestic-versus-international-shipments",
+          "locator": "shipment timing paragraph",
+          "scope": "clear Customs for international shipments",
+          "documentGroup": "NIH-OLAO-shipment",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        },
+        {
+          "publisher": "US International Trade Administration",
+          "url": "https://www.trade.gov/documents-export-transaction",
+          "locator": "export document requirements paragraph",
+          "scope": "clear customs in destination country",
+          "documentGroup": "ITA-export-documents",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈkʌstəmz/",
+        "variantCandidate": null
+      },
+      "editorialNote": "관습은 custom 복수 굴절; 별도 어휘의미로 영구 ID를 발급하지 않음. 세관/통관 절차의 customs는 별도 용례. 일반 뜻 관습들→관습.",
+      "proposedGrade": "W2",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-061",
+      "word": "wholesale",
+      "senses": [
+        {
+          "id": "c500-b03-061:t",
+          "pos": "adjective",
+          "meaningKo": "도매의",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/wholesale",
+          "locator": "adjective 2; noun pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/wholesale",
+          "locator": "COBUILD 1 attributive wholesale prices",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈhoʊlseɪl/",
+        "variantCandidate": null
+      },
+      "editorialNote": "도매의, 가격 연어 유지. 대량이라는 의미만으로 대체하지 않음.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-078",
+      "word": "goods",
+      "senses": [
+        {
+          "id": "c500-b03-078:t",
+          "pos": "noun",
+          "meaningKo": "상품; 물품",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "W1"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/goods",
+          "locator": "good noun 3c (goods plural) and 3b pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/goods",
+          "locator": "COBUILD 1–2 plural noun",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "US International Trade Administration",
+          "url": "https://www.trade.gov/common-export-documents",
+          "locator": "Commercial Invoice",
+          "scope": "goods being sold; commercial products",
+          "documentGroup": "ITA-export-documents",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ɡʊdz/",
+        "variantCandidate": null
+      },
+      "editorialNote": "상품/물품 복수형; 형용사 good과 별개 상업 용법. 단수 a goods 금지.",
+      "proposedGrade": "W1",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-095",
+      "word": "retail",
+      "senses": [
+        {
+          "id": "c500-b03-095:t",
+          "pos": "adjective",
+          "meaningKo": "소매의",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/retail",
+          "locator": "adjective entry; pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/retail",
+          "locator": "COBUILD 1 noun modifier; pronunciation note sales/story",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈriteɪl/",
+        "variantCandidate": null
+      },
+      "editorialNote": "소매의 형용사 또는 명사 수식 분류; 현재 POS는 MW 직접 지원.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-022",
+      "word": "amenity",
+      "senses": [
+        {
+          "id": "c500-b04-022:t",
+          "pos": "noun",
+          "meaningKo": "편의 시설",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/amenity",
+          "locator": "noun 1; pronunciation variants",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/amenity",
+          "locator": "American English 2b and COBUILD countable usually plural",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/əˈmɛnəti/",
+        "variantCandidate": "/əˈminəti/"
+      },
+      "editorialNote": "편의 시설·서비스; 주로 복수형 amenities. 미국식 변이 두 개 유지.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-095",
+      "word": "despite",
+      "senses": [
+        {
+          "id": "c500-b04-095:t",
+          "pos": "preposition",
+          "meaningKo": "불구하고",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": "D"
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/despite",
+          "locator": "preposition; pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/despite",
+          "locator": "COBUILD preposition 1",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/dɪˈspaɪt/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사·동명사 앞 전치사; despite of 오류 금지. 일반 뜻 ~에도 불구하고로 보완.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000086",
+      "word": "implement",
+      "senses": [
+        {
+          "id": "v000086:s01",
+          "pos": "verb",
+          "meaningKo": "시행하다; 실행하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/implement",
+          "locator": "verb 1; noun/verb pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/implement",
+          "locator": "COBUILD pronunciation note and verb 1",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈɪmpləˌmɛnt/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사 /ˈɪmpləmənt/와 동사 구분; CMU 단일 약화형만으로 원본 동사 교체 금지.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000010",
+      "word": "inventory",
+      "senses": [
+        {
+          "id": "v000010:s01",
+          "pos": "noun",
+          "meaningKo": "재고",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        },
+        {
+          "id": "v000010:s02",
+          "pos": "noun",
+          "meaningKo": "재고 목록",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/inventory",
+          "locator": "noun 1a,2; pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/inventory",
+          "locator": "COBUILD 1–2, US pronunciation",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈɪnvənˌtɔri/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사 재고/재고 목록 각각 검증; CMU의 다른 강세 후보는 자동 확정하지 않음.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000039",
+      "word": "refund",
+      "senses": [
+        {
+          "id": "v000039:s01",
+          "pos": "noun",
+          "meaningKo": "환불",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/refund",
+          "locator": "noun 1–2; verb1 2; two verb pronunciations",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/refund",
+          "locator": "COBUILD 1–2 and pronunciation note",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [
+        {
+          "publisher": "IRS",
+          "url": "https://www.irs.gov/individuals/understanding-your-cp30a-notice",
+          "locator": "FAQ on refund receipt",
+          "scope": "refund noun; not refund verb",
+          "documentGroup": "IRS-CP30A",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference-only; no reproduced source passage"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈriˌfʌnd/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사 환불금/환불, 동사 /rɪˈfʌnd/ 또는 /ˈriˌfʌnd/; 동사 첫음절 강세도 허용.",
+      "proposedGrade": "W1",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000038",
+      "word": "discount",
+      "senses": [
+        {
+          "id": "v000038:s01",
+          "pos": "noun",
+          "meaningKo": "할인",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/discount",
+          "locator": "noun 1a; verb variants; price sense",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/discount",
+          "locator": "COBUILD 1–3 pronunciation distinction",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈdɪsˌkaʊnt/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사 가격 할인, 동사 발음 두 후보. discount retailer의 품사 차이는 별도 보류.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000045",
+      "word": "contract",
+      "senses": [
+        {
+          "id": "v000045:s01",
+          "pos": "noun",
+          "meaningKo": "계약; 계약서",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/contract",
+          "locator": "noun 1–2; verb pronunciation by sense, transitive 2a",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/contract",
+          "locator": "COBUILD noun and verb pronunciation note",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈkɑnˌtrækt/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사와 동사 강세 규칙을 단정 금지. 계약 체결 동사는 첫음절 강세도 가능(MW); 원래 /kənˈtrækt/ 후보와 함께 검토.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000065",
+      "word": "estimate",
+      "senses": [
+        {
+          "id": "v000065:s01",
+          "pos": "noun",
+          "meaningKo": "견적; 추정치",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; proposed adjustments in note; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; word-level source locators and specific sense note; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/estimate",
+          "locator": "noun 1a,2; verb 1a–c; pronunciation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/estimate",
+          "locator": "COBUILD verb 1 and noun/verb pronunciation note",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈɛstəmət/",
+        "variantCandidate": null
+      },
+      "editorialNote": "명사와 동사 /ˈɛstəˌmeɪt/의 끝음절 대비.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    }
+  ]
+}
