@@ -9,6 +9,7 @@ function run(){
  t('zero capacity or zero attendance',()=>{for(const policy of POLICIES){const a=simulate({count:100,days:10,budgetSeconds:0,policy}),b=simulate({count:100,days:10,attendance:0,policy});assert(a.total===0&&b.total===0&&a.verifiedCount===0&&b.predN===0,'zero')}});
  t('deterministic replay',()=>{const o={count:200,days:30,budgetSeconds:300,policy:'lookahead',truth:'mixture'};eq(simulate(o),simulate(o))});
  t('metrics bounds',()=>{for(const policy of POLICIES){const x=simulate({count:100,days:30,budgetSeconds:600,policy});assert(x.predN>0&&x.brier>=0&&x.brier<=1&&x.logLoss>=0&&x.calibrationECE>=0&&x.calibrationECE<=1,'metrics')}});
+ t('sub-day exam horizon falls back without synthetic forecast',()=>{for(const policy of ['marginal','lookahead']){const x=simulate({count:100,days:5,budgetSeconds:300,policy});assert(x.unsupportedHorizonFallbacks===1,'fallback')}});
  t('4000-card stress',()=>{const x=simulate({count:4000,days:10,budgetSeconds:1800,policy:'lookahead'});assert(x.count===4000&&x.daily.every(d=>d.used<=d.cap),'stress')});
  return names;
 }
