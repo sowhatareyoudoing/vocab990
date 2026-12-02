@@ -1,0 +1,71 @@
+{
+  "version": "0.4.0-beta.1",
+  "sourceCommit": "fbfa99d0c8eb8cba18142d375ed443a91b4d57e9",
+  "executableCandidate": "ec084d36fe24d1965069194592619a88dada096c",
+  "execution": "isolated V8 CommonJS wrappers; Node runner NOT RUN",
+  "lockedFiles": 46,
+  "frozenPathsUnchanged": true,
+  "runtimeBlobsUnchanged": 5,
+  "ordinaryGroups": {
+    "legacy": 21,
+    "studyV2": 7,
+    "v3": 19,
+    "alpha1": 20,
+    "alpha2": 8,
+    "alpha3": 12,
+    "alpha4": 10,
+    "alpha5": 13,
+    "total": 110
+  },
+  "fsrs6": {
+    "states": 4264,
+    "curves": 63,
+    "intervals": 63,
+    "maxError": 0,
+    "invalid": 6,
+    "policy": 2
+  },
+  "fsrs7": {
+    "transitions": 6468,
+    "curves": 1617,
+    "intervals": 658,
+    "saturated": 77,
+    "maxResidual": 0.0008433541438188641,
+    "rejects": 4
+  },
+  "smoke": {
+    "assertions": 6,
+    "transitions": 120000,
+    "environment": "V8 assertion shim, not Node"
+  },
+  "archive": {
+    "runs": 136,
+    "matchedBlocks": 34,
+    "capPass": 136,
+    "fullCoverage": 0,
+    "zeroNew": 8,
+    "guardPass": {
+      "reserve-only": 4,
+      "age-guard": 1,
+      "age-reserve": 0
+    }
+  },
+  "exactReplays": [
+    {
+      "seed": 501,
+      "truth": "mixture",
+      "budgetSeconds": 1800,
+      "recall": 0.06242359368336709,
+      "netGain": 135.8479469010226
+    },
+    {
+      "seed": 502,
+      "truth": "power",
+      "budgetSeconds": 3600,
+      "recall": 0.30424161608536404,
+      "netGain": 1058.2935295445407
+    }
+  ],
+  "policyPromotion": "HOLD",
+  "productionIntegration": "NOT_AUTHORIZED"
+}
