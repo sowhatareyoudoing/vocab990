@@ -16,7 +16,9 @@ for(const [name,engine] of Object.entries({chromium,webkit}))test(name+' ADR016 
   const active=await p.evaluate(fn=>{go('library');return (new Function('return ('+fn+')'))()()},snapshot.toString());
   await p.waitForTimeout(500);const idle=await p.evaluate(snapshot);
   console.log('ADR016',name,version,JSON.stringify({active,idle}));
-  assert.equal(idle.statusBar,'black-translucent');assert.equal(idle.rootTransform,'none');assert.equal(idle.rootOpacity,'1');
+  assert.equal(idle.statusBar,'black-translucent');assert.equal(idle.rootOpacity,'1');
+  // A filled identity transform is geometrically unchanged, but can retain a compositing layer.
+  if(version==='frozen')assert.match(idle.rootTransform,/^(none|matrix\(1, 0, 0, 1, 0, 0\))$/);else assert.equal(idle.rootTransform,'none');
   if(version==='frozen'){
    assert.equal(active.rootAnimation,'uxEnter');assert.equal(idle.rootAnimation,'uxEnter');assert.equal(idle.rootFill,'both');settled=idle;
    // One factor per probe, no persisted state or product changes.
