@@ -6,6 +6,7 @@ const prob=x=>Number.isFinite(x)&&x>=0&&x<=1;
 const timestamp=x=>Number.isSafeInteger(x)&&x>=0&&x<=8640000000000000;
 function reviewGain(state,now,exam){
  assert(timestamp(now)&&timestamp(exam)&&exam>=now&&state&&timestamp(state.last)&&state.last<=now,'time/state');
+ assert(now-state.last>=DAY&&exam-now>=DAY,'intraday forecast not supported by day-floor core');
  const t=Math.floor((now-state.last)/DAY),h=Math.floor((exam-now)/DAY);
  const p=R(state.S,t),baseline=R(state.S,Math.floor((exam-state.last)/DAY));
  const good=step(state,3,t),again=step(state,1,t);
@@ -22,7 +23,8 @@ function rank(candidates,{budgetSeconds,now,exam,backlogPenalty=0,uncertaintyPen
   assert(['review','relearn','known_audit','new','transfer_probe'].includes(c.kind),'kind');
   assert(Number.isFinite(c.cost)&&c.cost>0&&c.cost<=600&&prob(c.risk)&&prob(c.uncertainty)&&typeof c.mandatory==='boolean'&&typeof c.feasible==='boolean'&&timestamp(c.waitSince)&&c.waitSince<=now,'candidate constraints');
   // New, audit and probe require explicit independently supplied forecasts; no fabricated cold-start R.
-  const g=c.kind==='review'||c.kind==='relearn'?reviewGain(c.state,now,exam):c.forecast;
+  const longReview=c.kind==='review'&&c.state&&timestamp(c.state.last)&&now-c.state.last>=DAY&&exam-now>=DAY;
+  const g=longReview?reviewGain(c.state,now,exam):c.forecast;
   if(g===null||g===undefined||!c.feasible){deferred.push({id:c.id,reason:'forecast-or-opportunity-missing'});continue}
   assert(prob(g.baseline)&&prob(g.after),'forecast probability');
   const gain=g.after-g.baseline,score=gain/c.cost-backlogPenalty*c.risk-uncertaintyPenalty*c.uncertainty;
