@@ -2,7 +2,7 @@
   "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP",
   "version": "qc500-v0.5.1",
   "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
-  "scope": "21 word spot reviews; prior grades unchanged; context grades are proposed and scoped to source meaning. MW pronunciation is respelling, AI IPA not direct transcription certification. Collins and MW separate dictionary editorial sources; no independence of corporate ownership asserted without verification.",
+  "scope": "30 word spot reviews (15 existing, 15 new); prior grades unchanged; context grades proposed and scoped. All IPA candidates AI broad transcription, not approved. MW and Collins separate editorial references; exact second sense support partial for concession, quotation, acquisition. No independence of corporate ownership asserted.",
   "records": [
     {
       "id": "c500-b01-001",
@@ -1144,6 +1144,428 @@
         "variantCandidate": null
       },
       "editorialNote": "명사와 동사 /ˈɛstəˌmeɪt/의 끝음절 대비.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000001",
+      "word": "confirm",
+      "senses": [
+        {
+          "id": "v000001:s01",
+          "pos": "verb",
+          "meaningKo": "확인하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/confirm",
+          "locator": "transitive 2; confirm an order",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/confirm",
+          "locator": "COBUILD 3 arrangement/appointment",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/kənˈfɝm/",
+        "variantCandidate": null
+      },
+      "editorialNote": "예약 확정·확인 의미. 기존 예문 적합; MW 주문 확인, Collins 예약 문맥. 원본 T 근거 재인증 아님.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000014",
+      "word": "waive",
+      "senses": [
+        {
+          "id": "v000014:s01",
+          "pos": "verb",
+          "meaningKo": "면제하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        },
+        {
+          "id": "v000014:s02",
+          "pos": "verb",
+          "meaningKo": "권리를 포기하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/waive",
+          "locator": "transitive 1a and 1b",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+          "locator": "COBUILD 1 and 2",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/weɪv/",
+        "variantCandidate": null
+      },
+      "editorialNote": "면제와 권리 포기 두 의미 직접 지원. 원래 U 변경 제안 유지; 실제 문맥 추가 필요.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000059",
+      "word": "salary",
+      "senses": [
+        {
+          "id": "v000059:s01",
+          "pos": "noun",
+          "meaningKo": "급여",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/salary",
+          "locator": "noun; regular fixed compensation",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/salary",
+          "locator": "COBUILD noun and usage note",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈsæləri/",
+        "variantCandidate": "/ˈsælri/"
+      },
+      "editorialNote": "정기 고정 급여. 월급만 뜻하지 않으며 annual salary 연봉 예문 유지.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000060",
+      "word": "benefit",
+      "senses": [
+        {
+          "id": "v000060:s01",
+          "pos": "noun",
+          "meaningKo": "복리후생 혜택",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/benefit",
+          "locator": "noun 2c; intransitive verb",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+          "locator": "American English n.3 and n.2 example; COBUILD verb 3",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈbɛnəfɪt/",
+        "variantCandidate": null
+      },
+      "editorialNote": "복리후생은 주로 benefits. benefit from 사전 문형 확인; 공식 지문에서 해당 전치사까지 나온다는 뜻 아님.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000066",
+      "word": "quotation",
+      "senses": [
+        {
+          "id": "v000066:s01",
+          "pos": "noun",
+          "meaningKo": "견적",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "Collins exact work quotation; MW market price broader/partial",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/quotation",
+          "locator": "noun 2b market prices; not exact furniture quote",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/quotation",
+          "locator": "COBUILD noun 2 work price",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/kwoʊˈteɪʃən/",
+        "variantCandidate": null
+      },
+      "editorialNote": "견적 의미 Collins 직접 지원; MW는 시장 가격 중심으로 정확한 작업 견적 교차 근거 부분. 독립 직접 근거 보류.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000068",
+      "word": "balance",
+      "senses": [
+        {
+          "id": "v000068:s01",
+          "pos": "noun",
+          "meaningKo": "잔액; 미지급 잔금",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/balance",
+          "locator": "noun 5a/c; transitive 1b",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/balance",
+          "locator": "COBUILD 9–10; accounting noun",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈbæləns/",
+        "variantCandidate": null
+      },
+      "editorialNote": "잔액/미지급 잔금 직접 지원; balance work/family 동사 별도.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000075",
+      "word": "acquisition",
+      "senses": [
+        {
+          "id": "v000075:s01",
+          "pos": "noun",
+          "meaningKo": "인수",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "Collins exact business purchase; MW general acquisition",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/acquisition",
+          "locator": "noun 1 act of acquiring",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/acquisition",
+          "locator": "COBUILD 1 company purchase",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˌækwəˈzɪʃən/",
+        "variantCandidate": null
+      },
+      "editorialNote": "기업 인수는 취득의 특정 문맥. MW 일반 취득, Collins 기업 인수. 정확한 기업 문서 추가 필요.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000093",
+      "word": "renew",
+      "senses": [
+        {
+          "id": "v000093:s01",
+          "pos": "verb",
+          "meaningKo": "갱신하다",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/renew",
+          "locator": "transitive 7a license; pronunciation variants",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/renew",
+          "locator": "COBUILD 3; US -nu",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/rɪˈnu/",
+        "variantCandidate": "/rɪˈnju/"
+      },
+      "editorialNote": "허가·계약 유효기간 갱신. /rɪˈnju/ 변이 MW 표기 존재. 원본 T 근거 재인증 아님.",
+      "proposedGrade": "D",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "qc": "review-needed",
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000053",
+      "word": "vacancy",
+      "senses": [
+        {
+          "id": "v000053:s01",
+          "pos": "noun",
+          "meaningKo": "공석",
+          "fieldReview": "AI reread existing meaning, collocation, example and Korean translation; external full QC pending",
+          "dictionaryScope": "direct lexical comparison; not release certification",
+          "proposedGrade": null
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/vacancy",
+          "locator": "noun 1",
+          "scope": "meaning/POS and non-IPA pronunciation where shown",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        },
+        {
+          "publisher": "Collins / HarperCollins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/vacancy",
+          "locator": "COBUILD 1–2",
+          "scope": "meaning/POS and pronunciation as displayed",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no copied definitions or source examples"
+        }
+      ],
+      "context": [],
+      "pronunciation": {
+        "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+        "ipaCandidate": "/ˈveɪkənsi/",
+        "variantCandidate": null
+      },
+      "editorialNote": "직책 공석과 호텔 빈방 구분. 기존 채용 연어 유지; 실제 문맥 추가 필요.",
       "proposedGrade": "D",
       "releaseReady": false,
       "humanReviewed": false,
