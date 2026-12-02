@@ -1,0 +1,701 @@
+{
+  "version": "voc03-synthetic-1",
+  "author": "project AI-authored artificial sentences; not taken from TOEIC",
+  "materialClass": "synthetic",
+  "completeExam": false,
+  "examGroups": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "documents": [
+    {
+      "id": "S01-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 1,
+      "section": "LC",
+      "role": "script",
+      "text": "Mira can book a quiet room. The clerk confirms the reservation.",
+      "questionIds": [
+        "S01-Q1",
+        "S01-Q4"
+      ]
+    },
+    {
+      "id": "S01-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 5,
+      "section": "RC",
+      "role": "passage",
+      "text": "The manager reviewed the invoice. We must cover the delivery cost.",
+      "questionIds": [
+        "S01-Q2",
+        "S01-Q5"
+      ]
+    },
+    {
+      "id": "S01-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The team will allocate resources. Please submit the receipt.",
+      "questionIds": [
+        "S01-Q3",
+        "S01-Q6"
+      ]
+    },
+    {
+      "id": "S01-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 1,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the clerk do next?",
+      "questionIds": [
+        "S01-Q1"
+      ]
+    },
+    {
+      "id": "S01-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 1,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A quiet room.",
+      "questionIds": [
+        "S01-Q1"
+      ]
+    },
+    {
+      "id": "S01-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 1,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A green folder.",
+      "questionIds": [
+        "S01-Q1"
+      ]
+    },
+    {
+      "id": "S02-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 2,
+      "section": "LC",
+      "role": "script",
+      "text": "The courier delivered two packages. Our clerk can book a room.",
+      "questionIds": [
+        "S02-Q1",
+        "S02-Q4"
+      ]
+    },
+    {
+      "id": "S02-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 6,
+      "section": "RC",
+      "role": "passage",
+      "text": "Please review the invoice. The invoice lists a delivery charge.",
+      "questionIds": [
+        "S02-Q2",
+        "S02-Q5"
+      ]
+    },
+    {
+      "id": "S02-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The manager will allocate resources. The customer requests a refund.",
+      "questionIds": [
+        "S02-Q3",
+        "S02-Q6"
+      ]
+    },
+    {
+      "id": "S02-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 2,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the manager do next?",
+      "questionIds": [
+        "S02-Q1"
+      ]
+    },
+    {
+      "id": "S02-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 2,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A small room.",
+      "questionIds": [
+        "S02-Q1"
+      ]
+    },
+    {
+      "id": "S02-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 2,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A blue folder.",
+      "questionIds": [
+        "S02-Q1"
+      ]
+    },
+    {
+      "id": "S03-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S03",
+      "part": 3,
+      "section": "LC",
+      "role": "script",
+      "text": "The clerk records each order. The team can cover the table.",
+      "questionIds": [
+        "S03-Q1",
+        "S03-Q4"
+      ]
+    },
+    {
+      "id": "S03-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S03",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The manager checks a record. Please confirm the delivery date.",
+      "questionIds": [
+        "S03-Q2",
+        "S03-Q5"
+      ]
+    },
+    {
+      "id": "S03-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S03",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The customer submitted an invoice. We must allocate resources.",
+      "questionIds": [
+        "S03-Q3",
+        "S03-Q6"
+      ]
+    },
+    {
+      "id": "S03-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S03",
+      "part": 3,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the customer do next?",
+      "questionIds": [
+        "S03-Q1"
+      ]
+    },
+    {
+      "id": "S03-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S03",
+      "part": 3,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A new room.",
+      "questionIds": [
+        "S03-Q1"
+      ]
+    },
+    {
+      "id": "S03-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S03",
+      "part": 3,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A red folder.",
+      "questionIds": [
+        "S03-Q1"
+      ]
+    },
+    {
+      "id": "S04-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S04",
+      "part": 4,
+      "section": "LC",
+      "role": "script",
+      "text": "The courier can't deliver the package today. The employee calls Mira.",
+      "questionIds": [
+        "S04-Q1",
+        "S04-Q4"
+      ]
+    },
+    {
+      "id": "S04-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S04",
+      "part": 5,
+      "section": "RC",
+      "role": "passage",
+      "text": "The clerk will book a room. The schedule includes training.",
+      "questionIds": [
+        "S04-Q2",
+        "S04-Q5"
+      ]
+    },
+    {
+      "id": "S04-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S04",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "Please cover the cost. The manager reviewed the receipt.",
+      "questionIds": [
+        "S04-Q3",
+        "S04-Q6"
+      ]
+    },
+    {
+      "id": "S04-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S04",
+      "part": 4,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the courier do next?",
+      "questionIds": [
+        "S04-Q1"
+      ]
+    },
+    {
+      "id": "S04-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S04",
+      "part": 4,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A large room.",
+      "questionIds": [
+        "S04-Q1"
+      ]
+    },
+    {
+      "id": "S04-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S04",
+      "part": 4,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A white folder.",
+      "questionIds": [
+        "S04-Q1"
+      ]
+    },
+    {
+      "id": "S05-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S05",
+      "part": 1,
+      "section": "LC",
+      "role": "script",
+      "text": "The employee records a delivery. The clerk confirms an appointment.",
+      "questionIds": [
+        "S05-Q1",
+        "S05-Q4"
+      ]
+    },
+    {
+      "id": "S05-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S05",
+      "part": 6,
+      "section": "RC",
+      "role": "passage",
+      "text": "The manager allocates resources for training. Please submit the invoice.",
+      "questionIds": [
+        "S05-Q2",
+        "S05-Q5"
+      ]
+    },
+    {
+      "id": "S05-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S05",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The customer reads a book. The courier delivers the package.",
+      "questionIds": [
+        "S05-Q3",
+        "S05-Q6"
+      ]
+    },
+    {
+      "id": "S05-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S05",
+      "part": 1,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the clerk do next?",
+      "questionIds": [
+        "S05-Q1"
+      ]
+    },
+    {
+      "id": "S05-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S05",
+      "part": 1,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A quiet room.",
+      "questionIds": [
+        "S05-Q1"
+      ]
+    },
+    {
+      "id": "S05-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S05",
+      "part": 1,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A green folder.",
+      "questionIds": [
+        "S05-Q1"
+      ]
+    },
+    {
+      "id": "S06-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S06",
+      "part": 2,
+      "section": "LC",
+      "role": "script",
+      "text": "The clerk will book a hall. Our customer needs an appointment.",
+      "questionIds": [
+        "S06-Q1",
+        "S06-Q4"
+      ]
+    },
+    {
+      "id": "S06-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S06",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The employee reviewed the receipt. The manager must cover the cost.",
+      "questionIds": [
+        "S06-Q2",
+        "S06-Q5"
+      ]
+    },
+    {
+      "id": "S06-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S06",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "We allocate resources for a new project. Please confirm the order.",
+      "questionIds": [
+        "S06-Q3",
+        "S06-Q6"
+      ]
+    },
+    {
+      "id": "S06-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S06",
+      "part": 2,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the manager do next?",
+      "questionIds": [
+        "S06-Q1"
+      ]
+    },
+    {
+      "id": "S06-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S06",
+      "part": 2,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A small room.",
+      "questionIds": [
+        "S06-Q1"
+      ]
+    },
+    {
+      "id": "S06-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S06",
+      "part": 2,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A blue folder.",
+      "questionIds": [
+        "S06-Q1"
+      ]
+    },
+    {
+      "id": "S07-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S07",
+      "part": 3,
+      "section": "LC",
+      "role": "script",
+      "text": "The courier delivers an order. The clerk confirms a reservation.",
+      "questionIds": [
+        "S07-Q1",
+        "S07-Q4"
+      ]
+    },
+    {
+      "id": "S07-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S07",
+      "part": 5,
+      "section": "RC",
+      "role": "passage",
+      "text": "The customer will submit a receipt. The manager reviews the invoice.",
+      "questionIds": [
+        "S07-Q2",
+        "S07-Q5"
+      ]
+    },
+    {
+      "id": "S07-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S07",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The team can cover a shift. We allocate resources for training.",
+      "questionIds": [
+        "S07-Q3",
+        "S07-Q6"
+      ]
+    },
+    {
+      "id": "S07-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S07",
+      "part": 3,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the customer do next?",
+      "questionIds": [
+        "S07-Q1"
+      ]
+    },
+    {
+      "id": "S07-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S07",
+      "part": 3,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A new room.",
+      "questionIds": [
+        "S07-Q1"
+      ]
+    },
+    {
+      "id": "S07-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S07",
+      "part": 3,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A red folder.",
+      "questionIds": [
+        "S07-Q1"
+      ]
+    },
+    {
+      "id": "S08-D0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S08",
+      "part": 4,
+      "section": "LC",
+      "role": "script",
+      "text": "The manager can book a room. The courier delivered three packages.",
+      "questionIds": [
+        "S08-Q1",
+        "S08-Q4"
+      ]
+    },
+    {
+      "id": "S08-D1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S08",
+      "part": 6,
+      "section": "RC",
+      "role": "passage",
+      "text": "The employee reviews a record. The customer requests a refund.",
+      "questionIds": [
+        "S08-Q2",
+        "S08-Q5"
+      ]
+    },
+    {
+      "id": "S08-D2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S08",
+      "part": 7,
+      "section": "RC",
+      "role": "passage",
+      "text": "The clerk will allocate resources. Please cover the delivery charge.",
+      "questionIds": [
+        "S08-Q3",
+        "S08-Q6"
+      ]
+    },
+    {
+      "id": "S08-L0",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S08",
+      "part": 4,
+      "section": "LC",
+      "role": "question",
+      "text": "What will the courier do next?",
+      "questionIds": [
+        "S08-Q1"
+      ]
+    },
+    {
+      "id": "S08-L1",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S08",
+      "part": 4,
+      "section": "LC",
+      "role": "correct_choice",
+      "text": "A large room.",
+      "questionIds": [
+        "S08-Q1"
+      ]
+    },
+    {
+      "id": "S08-L2",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S08",
+      "part": 4,
+      "section": "LC",
+      "role": "distractor",
+      "text": "A white folder.",
+      "questionIds": [
+        "S08-Q1"
+      ]
+    },
+    {
+      "id": "S01-D0-reprint",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 1,
+      "section": "LC",
+      "role": "script",
+      "text": "Mira can book a quiet room. The clerk confirms the reservation.",
+      "questionIds": [
+        "S01-Q99"
+      ]
+    },
+    {
+      "id": "S01-instructions",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S01",
+      "part": 1,
+      "section": "LC",
+      "role": "instruction",
+      "text": "Choose an answer.",
+      "questionIds": []
+    },
+    {
+      "id": "S02-explanation",
+      "sourceId": "syn-v1",
+      "materialClass": "synthetic",
+      "examGroup": "S02",
+      "part": 5,
+      "section": "RC",
+      "role": "explanation",
+      "text": "The correct response is explained.",
+      "questionIds": []
+    }
+  ]
+}
