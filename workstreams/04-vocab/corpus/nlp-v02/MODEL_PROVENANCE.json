@@ -1,0 +1,107 @@
+{
+  "version": "voc03-0.2.0-alpha.1",
+  "date": "2026-12-03",
+  "scope": "research only, not production, actual TOEIC prohibited",
+  "pythonTarget": "3.11",
+  "candidates": [
+    {
+      "name": "spaCy",
+      "package": "spacy==3.8.7",
+      "codeLicense": "MIT",
+      "codeSource": "https://github.com/explosion/spaCy/blob/v3.8.7/LICENSE",
+      "model": "en_core_web_sm==3.8.0",
+      "modelSource": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+      "modelBytesAdvertised": 12806118,
+      "modelLicense": "MIT per publisher metadata",
+      "sha256Official": null,
+      "sha256ThirdPartyReference": "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85",
+      "hashStatus": "official release API digest null; third-party checksum not authority; acquire from official release, record and independently reverify before loading",
+      "sources": [
+        {
+          "name": "OntoNotes 5",
+          "license": "commercial (licensed by Explosion); do not obtain or redistribute corpus under wheel license",
+          "url": "https://catalog.ldc.upenn.edu/products/LDC2013T19"
+        },
+        {
+          "name": "ClearNLP conversion",
+          "license": "citation in model metadata; do not infer source corpus rights",
+          "url": "https://github.com/explosion/spacy-models/blob/master/meta/en_core_web_sm-3.8.0.json"
+        },
+        {
+          "name": "WordNet 3.0",
+          "license": "permissive notice/conditions",
+          "url": "https://wordnet.princeton.edu/license-and-commercial-use"
+        }
+      ],
+      "modelStatus": "BLOCKED until downloaded and full lock verified",
+      "adoption": "NONE"
+    },
+    {
+      "name": "Stanza",
+      "package": "stanza==1.10.1",
+      "codeLicense": "Apache-2.0",
+      "codeSource": "https://stanfordnlp.github.io/stanza/",
+      "model": "English EWT nocharlm, resources 1.10.0",
+      "resourceCommit": "6c91e03e9281e297a6d7a7d0649a6c7b642058da",
+      "resourceURL": "https://raw.githubusercontent.com/stanfordnlp/stanza-resources/6c91e03e9281e297a6d7a7d0649a6c7b642058da/resources_1.10.0.json",
+      "modelURLTemplate": "https://huggingface.co/stanfordnlp/stanza-en/resolve/v1.10.0/models/{filename}",
+      "files": [
+        {
+          "file": "tokenize/ewt.pt",
+          "publisherMD5": "aea768a5d9d0d66bf93d0a714d1b9110",
+          "sha256": null
+        },
+        {
+          "file": "mwt/ewt.pt",
+          "publisherMD5": "6241a4b46f2b9d57bca4019a679418ef",
+          "sha256": null
+        },
+        {
+          "file": "pos/ewt_nocharlm.pt",
+          "publisherMD5": "37f84897b34544d4fc1a35f5b2d39fa4",
+          "sha256": null
+        },
+        {
+          "file": "lemma/ewt_nocharlm.pt",
+          "publisherMD5": "12846d080f67e513c4f1380304e203e6",
+          "sha256": null
+        },
+        {
+          "file": "pretrain/conll17.pt",
+          "publisherMD5": "c339580492002fb1f759537dfbc57fb2",
+          "sha256": null
+        }
+      ],
+      "modelLicense": "publisher model card Apache-2.0; Stanford language-pack note ODC Attribution 1.0 to extent of ownership; third-party data scope not blanket",
+      "sources": [
+        {
+          "name": "UD English EWT",
+          "license": "CC BY-SA 4.0",
+          "url": "https://universaldependencies.org/treebanks/en_ewt/"
+        },
+        {
+          "name": "CoNLL17 pretrain",
+          "license": "exact upstream vector package and terms not fully verified",
+          "url": "https://stanfordnlp.github.io/stanza/word_vectors.html"
+        },
+        {
+          "name": "language pack policy",
+          "license": "ODC Attribution 1.0 limited to Stanford rights",
+          "url": "https://stanfordnlp.github.io/stanza/performance.html"
+        }
+      ],
+      "modelStatus": "BLOCKED; exact model SHA256, pretrain rights and dependency lock incomplete",
+      "adoption": "NONE"
+    }
+  ],
+  "local": {
+    "python": "3.13.5",
+    "node": "22.16.0",
+    "spacyLibraryPresent": true,
+    "spacyEnglishModelPresent": false,
+    "stanzaPresent": false,
+    "githubDNS": "failed"
+  },
+  "dependencyLockStatus": "UNRESOLVED; direct versions are proposed pins only, no claim of full lock",
+  "deployment": "Do not bundle packages, weights, training data in app or public Git. Do not install or load any unresolved model. Commercial release legal review pending."
+}
