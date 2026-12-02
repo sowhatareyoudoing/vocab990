@@ -1,0 +1,34 @@
+'use strict';
+const {createJournal,restoreJournal}=require('../simulator/journal-v3.cjs');
+const {plan,estimate}=require('../simulator/planner-v3.cjs');
+const {simulate}=require('../simulator/study-v3.cjs');
+const {assert,DAY}=require('../simulator/model-v2.cjs');
+function run(){
+ const names=[];const t=(name,f)=>{f();names.push(name)};const equal=(a,b)=>assert(JSON.stringify(a)===JSON.stringify(b),'not equal');
+ const reject=f=>{let ok=false;try{f()}catch{ok=true}assert(ok,'expected rejection')};
+ const ids=['v000001','v000002'],at=Date.UTC(2026,0,1);
+ const event=(i=1,over={})=>({eventId:'e'+i,kind:'recall',at:at+i,sessionId:'s1',wordId:ids[0],prompt:'en-ko',rating:3,source:'binary',durationMs:9000,attempted:true,revealed:true,...over});
+ const undo=(i,targetId,over={})=>({eventId:'u'+i,kind:'undo',at:at+i,sessionId:'s1',targetId,...over});
+ t('first recall and duplicate',()=>{const j=createJournal(ids);j.append(event(),0);const raw=j.export();assert(j.append(event(),0).duplicate,'duplicate');equal(raw,j.export())});
+ t('conflicting duplicate',()=>{const j=createJournal(ids);j.append(event(),0);const raw=j.export();reject(()=>j.append(event(1,{rating:1}),1));equal(raw,j.export())});
+ t('stale revision nonmutation',()=>{const j=createJournal(ids);j.append(event(),0);const raw=j.export();reject(()=>j.append(event(2),0));equal(raw,j.export())});
+ t('undo first recall removes state',()=>{const j=createJournal(ids);j.append(event(),0);j.append(undo(2,'e1'),1);assert(j.get(ids[0])===null&&j.activeCount()===0&&j.revision()===2,'undo');assert(j.append(undo(2,'e1'),0).duplicate,'undo duplicate')});
+ t('undo restores previous state and replay',()=>{const j=createJournal(ids);j.append(event(),0);const before=j.get(ids[0]);j.append(event(2,{at:at+DAY,rating:1}),1);j.append(undo(3,'e2',{at:at+DAY+1}),2);equal(j.get(ids[0]),before);equal(restoreJournal(j.export(),ids).state(),j.state());assert(j.activeCount()===1,'count')});
+ t('undo only last and same session',()=>{const j=createJournal(ids);j.append(event(),0);j.append(event(2,{wordId:ids[1]}),1);const raw=j.export();reject(()=>j.append(undo(3,'e1'),2));reject(()=>j.append(undo(3,'e2',{sessionId:'s2'}),2));equal(raw,j.export());j.append(undo(3,'e2'),2);reject(()=>j.append(undo(4,'e1'),3))});
+ t('bad events no mutation',()=>{const j=createJournal(ids);for(const bad of [{rating:2},{wordId:'v999999'},{attempted:false},{revealed:false},{prompt:'ko-en'},{durationMs:0},{extra:1},{at:NaN},{kind:'skim'}])reject(()=>j.append(event(1,bad),0));assert(j.revision()===0,'mutation')});
+ t('clock rollback after undo',()=>{const j=createJournal(ids);j.append(event(),0);j.append(undo(5,'e1'),1);reject(()=>j.append(event(4),2))});
+ t('equal timestamps insertion order',()=>{const j=createJournal(ids);j.append(event(),0);j.append(event(2,{at:at+1}),1);equal(j.state(),restoreJournal(j.export(),ids).state())});
+ t('restore rejects tampering',()=>{const j=createJournal(ids);j.append(event(),0);for(const modify of [x=>x.revision++,x=>x.config.retention=.85,x=>x.config.version='future',x=>x.config.catalog.reverse(),x=>{x.events.push(x.events[0]);x.revision++}]){const x=j.export();modify(x);reject(()=>restoreJournal(x,ids))}});
+ t('defensive copies',()=>{const j=createJournal(ids);const e=event();j.append(e,0);e.rating=1;j.get(ids[0]).S=0;const x=j.export();x.events[0].rating=1;x.config.catalog.pop();assert(j.export().events[0].rating===3&&j.get(ids[0]).S>0&&j.export().config.catalog.length===2,'copy')});
+ t('4000 words 12000 recall + 4000 undo replay',()=>{const catalog=Array.from({length:4000},(_,i)=>'v'+String(i+1).padStart(6,'0')),j=createJournal(catalog);for(let i=0;i<4000;i++){for(let k=0;k<3;k++){let n=i*4+k;j.append(event(n,{eventId:'r'+n,wordId:catalog[i],at:at+n,rating:k===2?1:3}),j.revision())}j.append(undo(i,'r'+(i*4+2),{at:at+i*4+3}),j.revision())}const snap=j.export();const q=restoreJournal(snap,catalog);assert(q.revision()===16000&&q.activeCount()===8000,'counts');equal(q.state(),j.state())});
+ const cfg={remaining:3200,days:120,budgetSeconds:3600,futureDue:[10,10,10,10,10,10,10]};
+ t('plan cutoff and due priority',()=>{assert(plan({...cfg,days:7}).newLimit===0&&plan({...cfg,dueNow:1}).newLimit===0,'stop')});
+ t('plan no budget and near deadline',()=>{assert(plan({...cfg,budgetSeconds:0}).newLimit===0&&plan({...cfg,days:1}).shortfall,'shortfall')});
+ t('forecast congestion reduces new',()=>{const a=plan(cfg),b=plan({...cfg,futureDue:Array(7).fill(400)});assert(a.newLimit>0&&b.newLimit===0,'forecast')});
+ t('duration adjustment and inputs',()=>{assert(estimate([100,100],8)>8&&estimate([],8)===8,'estimate');reject(()=>estimate([NaN],8));reject(()=>plan({...cfg,spentSeconds:4000}))});
+ t('time capacity and exam cutoff',()=>{for(const policy of ['adaptive','due-first']){const x=simulate({count:4000,days:30,budgetSeconds:1800,policy});assert(x.peakSeconds<=1800&&x.daily.every(d=>d.usedSeconds<=1800)&&x.daily.slice(-7).every(d=>d.added===0),'cap')}});
+ t('zero and repeat simulation',()=>{const o={count:100,days:20,budgetSeconds:0};const x=simulate(o);assert(x.total===0&&x.attemptedCoverage===0,'zero');equal(simulate({...o,budgetSeconds:500}),simulate({...o,budgetSeconds:500}))});
+ return names;
+}
+if(require.main===module)console.log(JSON.stringify(run(),null,2));
+module.exports={run};
