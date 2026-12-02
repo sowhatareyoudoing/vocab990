@@ -552,7 +552,8 @@
         "pass": "ADR014-editorial-v1",
         "note": "재고 자체와 재고 목록 구분; 무조건 두 카드로 복제하지 않음",
         "suggestedPatch": {
-          "note": "CMU primary stress on TOR differs from current first-syllable stress; preserve variant and verify direct US dictionary"
+          "note": "명사 첫 음절 강세 표기 확인; CMU의 TOR 주강세와 변이 대조 보류",
+          "decision": "retain baseline pending full direct verification"
         }
       },
       "reviewPass": {
@@ -565,7 +566,7 @@
         "cmuARPAbet": [
           "IH2 N V AH0 N T AO1 R IY0"
         ],
-        "review": "source variants retained; POS-specific IPA not approved",
+        "review": "명사 첫 음절 강세 표기 확인; CMU의 TOR 주강세와 변이 대조 보류; POS-specific full variants pending",
         "posRisk": true
       },
       "senses": [
@@ -574,7 +575,19 @@
           "priorGrade": "U",
           "priorReview": "D",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/inventory",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "명사 첫 음절 강세 표기 확인; CMU의 TOR 주강세와 변이 대조 보류",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [],
           "proposedGrade": "U",
           "scope": "editorial recommendation; not promotion or release",
@@ -593,7 +606,19 @@
           "priorGrade": "U",
           "priorReview": "D",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/inventory",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "명사 첫 음절 강세 표기 확인; CMU의 TOR 주강세와 변이 대조 보류",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [],
           "proposedGrade": "U",
           "scope": "editorial recommendation; not promotion or release",
@@ -2247,7 +2272,10 @@
         "actor": "AI",
         "pass": "ADR014-editorial-v1",
         "note": "명사 할인/동사 할인하다/수식 용법; 강세 차이",
-        "suggestedPatch": null
+        "suggestedPatch": {
+          "note": "가격 할인 명사/동사와 무시하다 동사의 발음·강세 구별; 명사/동사만으로 일률 구분하지 않음",
+          "decision": "retain baseline pending full direct verification"
+        }
       },
       "reviewPass": {
         "actor": "AI",
@@ -2260,7 +2288,7 @@
           "D IH0 S K AW1 N T",
           "D IH1 S K AW0 N T"
         ],
-        "review": "source variants retained; POS-specific IPA not approved",
+        "review": "가격 할인 명사/동사와 무시하다 동사의 발음·강세 구별; 명사/동사만으로 일률 구분하지 않음; POS-specific full variants pending",
         "posRisk": true
       },
       "senses": [
@@ -2269,7 +2297,19 @@
           "priorGrade": "U",
           "priorReview": "D",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/discount",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "가격 할인 명사/동사와 무시하다 동사의 발음·강세 구별; 명사/동사만으로 일률 구분하지 않음",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [],
           "proposedGrade": "U",
           "scope": "editorial recommendation; not promotion or release",
@@ -2302,7 +2342,10 @@
         "actor": "AI",
         "pass": "ADR014-editorial-v1",
         "note": "명사 환불금/환불과 동사 환불하다; 강세 차이",
-        "suggestedPatch": null
+        "suggestedPatch": {
+          "note": "명사와 동사 강세 구별; 변이 별도 확인",
+          "decision": "retain baseline pending full direct verification"
+        }
       },
       "reviewPass": {
         "actor": "AI",
@@ -2315,7 +2358,7 @@
           "R IH0 F AH1 N D",
           "R IY1 F AH2 N D"
         ],
-        "review": "source variants retained; POS-specific IPA not approved",
+        "review": "명사와 동사 강세 구별; 변이 별도 확인; POS-specific full variants pending",
         "posRisk": true
       },
       "senses": [
@@ -2324,7 +2367,19 @@
           "priorGrade": "T",
           "priorReview": "T",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/refund",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "명사와 동사 강세 구별; 변이 별도 확인",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [
             {
               "kind": "official-sample",
@@ -2333,7 +2388,7 @@
               "locator": "printed p5 Q34(D)",
               "access": "page-image",
               "role": "choice",
-              "answerStatus": "not-rechecked",
+              "answerStatus": "distractor; answer A confirmed from key",
               "scope": "환불 명사, 선택지 관찰",
               "accessed": "2026-12-02",
               "rights": "reference only"
@@ -2640,7 +2695,10 @@
         "actor": "AI",
         "pass": "ADR014-editorial-v1",
         "note": "계약 명사/계약을 맺다 동사 강세 구분",
-        "suggestedPatch": null
+        "suggestedPatch": {
+          "note": "명사와 계약 체결 동사 강세 구별",
+          "decision": "retain baseline pending full direct verification"
+        }
       },
       "reviewPass": {
         "actor": "AI",
@@ -2653,7 +2711,7 @@
           "K AA1 N T R AE2 K T",
           "K AH0 N T R AE1 K T"
         ],
-        "review": "source variants retained; POS-specific IPA not approved",
+        "review": "명사와 계약 체결 동사 강세 구별; POS-specific full variants pending",
         "posRisk": true
       },
       "senses": [
@@ -2662,7 +2720,19 @@
           "priorGrade": "T",
           "priorReview": "T",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/contract",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "명사와 계약 체결 동사 강세 구별",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [],
           "proposedGrade": "T",
           "scope": "editorial recommendation; not promotion or release",
@@ -3800,7 +3870,10 @@
         "actor": "AI",
         "pass": "ADR014-editorial-v1",
         "note": "명사 추정치·견적과 동사 추산; 어미 발음 차이",
-        "suggestedPatch": null
+        "suggestedPatch": {
+          "note": "명사와 동사의 마지막 음절 구별",
+          "decision": "retain baseline pending full direct verification"
+        }
       },
       "reviewPass": {
         "actor": "AI",
@@ -3813,7 +3886,7 @@
           "EH1 S T AH0 M AH0 T",
           "EH1 S T AH0 M EY2 T"
         ],
-        "review": "source variants retained; POS-specific IPA not approved",
+        "review": "명사와 동사의 마지막 음절 구별; POS-specific full variants pending",
         "posRisk": true
       },
       "senses": [
@@ -3822,7 +3895,19 @@
           "priorGrade": "T",
           "priorReview": "T",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/estimate",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "명사와 동사의 마지막 음절 구별",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [
             {
               "kind": "official-sample",
@@ -4022,8 +4107,19 @@
               "rights": "reference only; original Korean paraphrase"
             }
           ],
-          "currentContext": [],
-          "proposedGrade": "D",
+          "currentContext": [
+            {
+              "kind": "workplace",
+              "source": "CFPB",
+              "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+              "locator": "Official interpretation of §1026.7(b)(12)(v)(C), item 1",
+              "access": "body",
+              "scope": "미결제 잔액 명사",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "W1",
           "scope": "editorial recommendation; not promotion or release",
           "fieldReview": {
             "meaning": "editorial-reviewed",
@@ -4978,8 +5074,8 @@
         "pass": "ADR014-editorial-v1",
         "note": "시행·실행; 명사 도구와 구분, 동사 IPA 재검토",
         "suggestedPatch": {
-          "note": "원본 IPA 마지막 /ment/는 CMU의 AH0와 불일치; /ˈɪmpləmənt/ 후보; 동사 강세 별도 사전 확인 필요",
-          "ipaCandidate": "/ˈɪmpləmənt/"
+          "note": "동사 어미 /ment/와 명사 약화 어미 구분; CMU 비품사 표기만으로 동사 수정 금지",
+          "decision": "retain baseline pending full direct verification"
         }
       },
       "reviewPass": {
@@ -4992,7 +5088,7 @@
         "cmuARPAbet": [
           "IH1 M P L AH0 M AH0 N T"
         ],
-        "review": "source variants retained; POS-specific IPA not approved",
+        "review": "동사 어미 /ment/와 명사 약화 어미 구분; CMU 비품사 표기만으로 동사 수정 금지; POS-specific full variants pending",
         "posRisk": true
       },
       "senses": [
@@ -5001,7 +5097,19 @@
           "priorGrade": "U",
           "priorReview": "D",
           "priorEvidenceStatus": "inherited-not-recertified",
-          "currentDictionary": [],
+          "currentDictionary": [
+            {
+              "kind": "dictionary",
+              "source": "Collins",
+              "url": "https://www.collinsdictionary.com/dictionary/english/implement",
+              "locator": "American English / COBUILD entry",
+              "access": "body",
+              "accessed": "2026-12-02",
+              "scope": "meaning/POS and pronunciation contrast spot-check; no comprehensive IPA certification",
+              "note": "동사 어미 /ment/와 명사 약화 어미 구분; CMU 비품사 표기만으로 동사 수정 금지",
+              "rights": "reference only; original Korean paraphrase"
+            }
+          ],
           "currentContext": [],
           "proposedGrade": "U",
           "scope": "editorial recommendation; not promotion or release",
@@ -5674,8 +5782,19 @@
               "rights": "reference only; original Korean paraphrase"
             }
           ],
-          "currentContext": [],
-          "proposedGrade": "D",
+          "currentContext": [
+            {
+              "kind": "workplace",
+              "source": "CFPB",
+              "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/7/",
+              "locator": "Official interpretation of §1026.7(b)(12)(v)(C), item 1",
+              "access": "body",
+              "scope": "공시 요건 면제 형용사 exempt from",
+              "accessed": "2026-12-02",
+              "rights": "reference only"
+            }
+          ],
+          "proposedGrade": "W1",
           "scope": "editorial recommendation; not promotion or release",
           "fieldReview": {
             "meaning": "editorial-reviewed",
