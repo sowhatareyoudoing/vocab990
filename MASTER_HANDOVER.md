@@ -1,5 +1,12 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## ADR-025 종료 후 인계 우선 사항
+2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
+이전 ui-3 사전 검증 상태는 역사적 기록이며 최신 QA는 ui-4. [HTTPS](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224/attempts/2), [최종 보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md). 기존 설치에서 흐림 지속(FAIL), 사용자 학습·조작 지장 없음, 데이터 보존·재실행 사용자 확인. BUG-UI-003 OPEN 출시 차단, V3.5.0 HOLD. 추가 실행 수정/재배포/재설치 금지. 현재 사용자 추가 작업 없음. 필요한 신규 설치 시험은 별도 승인; 읽기 전용 진단만 검토 가능. 향후 iOS 패키징에서 별도 확인, 해결 보장 없음. 독립 FSRS·어휘 QA와 기존 Codex 업무 범위 유지. [DECISION_LOG](DECISION_LOG.md), [KNOWN_ISSUES](KNOWN_ISSUES.md), [TEST_CHECKLIST](TEST_CHECKLIST.md).
+
+---
+
+
 ## 최신 제품 방향 (후속 인계 우선)
 2026-12-03 KST | 00-2 개발 총괄 | 사용자 명시 방향 승인, 세부 기술 설계 제안·구현/비용/병합/배포 미승인.
 사용자 최우선 목표: TOEIC 집중형 영어 단어 학습 앱의 App Store 출시. 수능/TOEFL 현재 제외. 빠르고 효율적인 개발과 정확도 동시 유지. 핵심 학습 기능이 대략 완성된 후 회원가입·Apple/Google/Kakao 로그인 및 보안 개발. 기존 PWA 개발/시험 활용, iOS 패키징/백엔드 방식·비용·동기화 범위는 별도 검토. [USER_REQUIREMENTS](USER_REQUIREMENTS.md) UR-13~16 및 [ROADMAP](ROADMAP.md) 최신 절 우선. 현재 작업 및 출시 HOLD 변경 없음. AGENTS/공통 CI는 Codex 담당 유지.

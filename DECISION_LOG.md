@@ -1,5 +1,14 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-025 종료 — 총괄 후속 결정
+2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
+승인 업무의 종료와 기존 실기기 업데이트·보존 증거 인정. BUG-UI-003 해결/출시 예외는 승인하지 않음. 기존 설치에서 black-translucent 제거 단독으로 개선하지 못했으므로 동일 접근 반복 및 근거 없는 CSS 수정은 중단. WebKit 자체 결함, 설치 시점 설정의 영향 및 신규 설치 결과는 미확정. PWA와 향후 App Store iOS 패키지의 결함 양상이 동일하다고 가정하지 않으며, 네이티브 전환이 해결을 보장하지 않음.
+총괄 결정: 해당 시각 결함의 추가 실행 변경 및 QA 재배포 동결; 06-2에는 필요 시 기존 증거와 공식 WebKit 자료 기반 읽기 전용 원인/신규 설치 시험 설계 검토만 허용(기기 조작, 신규 설치 시험, 코드 변경, 신규 배포 미승인). 별도 격리 환경에서 신규 설치와 기존 설치 차이를 검증하는 계획을 마련하되 실제 시험은 별도 승인. 현재 사용자 추가 작업 없음. 독립 FSRS·어휘·시각 자료 및 현재 승인된 Codex 범위는 이 결함으로 전면 중단하지 않음; Codex 로컬 재개는 사용자 명시 후. 향후 iOS 패키징 기술 검증에서 상태표시줄/안전 영역/접근성/저장 호환을 검토하도록 로드맵에 반영할 사항이며 현재 구현 승인 아님. V3.5.0 PWA 출시 HOLD 유지. P0/기타 결함 별도 게이트.
+CI 경로 관리: 46913912161 CANCELLED 및 46914088786 FAILURE 보존. ADR-024 기존 allowlist 완화 금지. 향후 독립 QA 도구는 후보 브랜치와 별도 QA 브랜치에서 정확한 후보 SHA를 검증하도록 분리하는 원칙 채택, ADR-023 공통 CI 실제 변경은 해당 담당 별도 승인. [보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md), [HTTPS](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224/attempts/2).
+
+---
+
+
 ## ADR-017 — 총괄 후속 판정 (2026-12-03 KST)
 담당: 00-2 개발 총괄. 보고서 3b4904e31478bc749759b6d444170a4520c388be / 실행 a90099fb782b81f91c7d3d6c54c3a5131f41ccf0. [CI 46909308501](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46909308501) 최종 FAILURE. Beta/Chromium SUCCESS, WebKit FAILURE. 양 엔진 원본 로그에서 19/19, 100000회 회상, 102000명령, 4000 기억 상태, 1000 세션, 12000 카드, 동일 백업 해시 확인. 정합성과 부하 PASS 인정; WebKit StorageManager estimate/persisted/persist UNSUPPORTED, 계측 INCOMPLETE 유지. 전체 QA HOLD 및 기존 실패 판정 보존.
 후속 업무: 기존 승인 범위 내 독립 QA를 계속한다. 03은 종료 결과를 담당 보고서에 반영하고, 실제 지원 환경에서 계측 가능성 및 안전한 대체 관측 방법을 검토한다. 미지원 값은 UNKNOWN/UNSUPPORTED로 유지하며 0 또는 PASS로 대체 금지. 독립 합성 데이터에서 실제 quota 및 프로세스 강제 종료, 완전 오프라인 재실행을 검증 가능한 범위에서 수행하고 OS eviction 등 재현 불가 항목은 NOT RUN 사유·대체 증거 기록. 강제 종료와 물리 전원 차단 구분. 이미 성공한 exact candidate 대규모 시험은 단순 보고서 변경/계측 조사만으로 반복 요구하지 않음. 저장/복원·FSRS·체크포인트 실행 계약 변경 시 영향 회귀 및 필요 부하 재검증. 체크포인트 최적화는 현행 replay 검증 보존, 측정 근거 및 안전성 검토 우선; 기존 기준 변경/계측 gate 예외는 별도 총괄 결정. 실제 iPhone, 운영 이관, 통합, main 병합/배포 및 Codex Phase 3 중복 작업 미승인. V3.5.0 HOLD. 사용자 기기 작업 요청 없음.

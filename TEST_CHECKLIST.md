@@ -1,5 +1,12 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-025 최종 검증 — ui-4 (2026-12-03 KST)
+2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
+9/9 단계 수행(8 PASS, 시각 1 FAIL). 기존 740/740 승계(재실행 아님). Artifact 15622495011 외부 SHA256 c6a30f94225ec139cf92e163c86d8e8e2a980941c94b82b00568a55b029d81a7, 후보 ZIP 3eced315eadc4e47219f7e40a2c669b6fdcf70a0799a8064f357de6ebae49e5a; 담당 재검증 내부 ZIP 7/7·파일 50/50(54/54 과거 표기 정정). 총괄 바이너리 재검증 미실시. 외부 합성 백업/단일 쓰기 4/4 사용자 확인, 배포 사용자 보고. [HTTPS attempt 2](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224/attempts/2) job 143613391876 원본 로그: 9/9 승인 실행 해시, PNG 4/4, alias 2/2 및 root 재검증 PASS; 서버 ui-4. 첫 attempt ui-3는 역사적 사전 결과. 기존 iPhone PWA ui-4 MATCH/activated, 기록·설정·재실행 5/5 사용자 확인. 전체 바이트/독립 이미지 분석·신규 설치·별도 학습 쓰기 NOT RUN. 상단 흐림 개선 FAIL. 46913912161 CANCELLED 및 46914088786 FAILURE(ADR-025 신규 워크플로 경로 제한) 보존, 기존 동결 기준 유지. 총괄 원본 로그·변경 경로 검토, 시험 재실행 없음. [최종 보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md).
+
+---
+
+
 ## ADR-017 — 종료 로그 재확인 및 잔여 게이트 (2026-12-03 KST)
 담당: 00-2. [CI 46909308501](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46909308501), 실행 a90099fb782b81f91c7d3d6c54c3a5131f41ccf0, 담당 보고서 SHA 3b4904e31478bc749759b6d444170a4520c388be. 전체 FAILURE; Beta SUCCESS, Chromium SUCCESS, WebKit FAILURE.
 | 지표 (합성 기록의 실제 엔진 실행) | Chromium 141 | WebKit 26 |

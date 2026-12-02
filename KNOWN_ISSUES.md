@@ -1,5 +1,13 @@
 # KNOWN_ISSUES — 결함 및 위험 추적
 
+## ADR-025 후속 결함 상태 (2026-12-03 KST)
+2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
+BUG-UI-003 OPEN/출시 차단: ui-4 기존 설치에서 statusBar omitted, viewport-fit cover, Safe Area 59/34px, root padding79px 유지(사용자 제공 진단), 상단 흐림 지속, 최신 사용자 학습·조작 지장 없음. 이전 지장 보고와 현재 관찰 모두 보존. overscroll 가능 관찰은 원인 확정 아님. 신규 설치/이미지 정량화 NOT RUN. 추가 임시 수정/재배포/삭제·재설치 금지. [보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md).
+CI 46914088786 최종 FAILURE (Unapproved path .github/workflows/adr025-qa-verify.yml), 46913912161 CANCELLED 유지; 제품 런타임 회귀 증거 아님. 기존 740/740 유지. BUG-PWA-001 P0 OPEN, BUG-ICON-001 기존 설치 아이콘만 조건부 예외 유지·신규 설치 미검증, BUG-UI-004 Codex 별도 담당. V3.5.0 출시 HOLD.
+
+---
+
+
 작성·갱신: 2026-12-03 KST | 담당: 00-2 개발 총괄 | 승인 상태: 사용자 지침 23–27에 따른 문서 관리 구현, 운영 통합·main 병합 미승인.
 
 | ID | 심각도·상태 | 재현/관찰 | 근거·후속 조치 |
