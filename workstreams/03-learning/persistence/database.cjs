@@ -4,6 +4,7 @@ const d=require('./domain.cjs'),old=require('../migration/migration-proof.cjs'),
 const {assert,eq,canonical,verifyMeta,fields}=d;
 const STORES={meta:'id',source:'id',cards:'cardId',events:'eventId',memory:'cardId',sessions:'id',claims:'cardId',daily:'id'};
 const {transaction}=require('./idb-kernel.cjs');
+const paged=require('./paged-replay.cjs');
 const sha=async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),x=>x.toString(16).padStart(2,'0')).join('');
 const safeName=n=>typeof n==='string'&&/^vocab990-adr017-fixture-[a-z0-9-]{1,60}$/.test(n);
 function isolated(){assert(typeof location!=='undefined'&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)&&location.protocol==='http:','isolated localhost only')}
@@ -40,7 +41,7 @@ function connection(db,{readSource,isFenced}){
   return operation(async()=>{const p=await prepare(readSource(),words);checkSource(p.source);
    const m=await tx(allNames,'readwrite',async a=>{const existing=await a.get('meta','meta');if(existing){verifyMeta(existing);assert(existing.sourceHash===p.sourceHash&&eq(await a.get('source','source'),p.source),'stage conflict');return existing}
     await a.add('source',p.source);await a.add('source',{id:'guard',input:p.source.input,sourceHash:p.sourceHash,unfinished:p.source.legacyData.session!==null});for(const c of p.cards)await a.add('cards',c);const meta=d.newMeta(p.sourceHash);await a.add('meta',meta);return meta});
-   checkSource(p.source);await validateSnapshot(await snapshot());ready=true;return m});
+   checkSource(p.source);await verifyPaged();ready=true;return m});
  }
  async function intent(expected){return operation(async()=>{const {m,s}=await tx(['meta','source'],'readwrite',async a=>{assert(ready,'validate first');const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='staged'&&m.revision===expected&&!s.unfinished,'activation blocked');const n={...m,phase:'intent',revision:1};await a.put('meta',n);return {m:n,s}});sourceGuard(s);return m})}
  async function activate(expected,at){return operation(async()=>{assert(d.time(at),'activation time');const {m,s}=await tx(['meta','source'],'readwrite',async a=>{assert(ready,'validate first');const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.revision===expected&&['intent','restore-staged'].includes(m.phase)&&!s.unfinished,'activation state');const n={...m,phase:'active',revision:2+m.seq,activationAt:m.phase==='restore-staged'?m.activationAt:at};verifyMeta(n);await a.put('meta',n);return {m:n,s}});sourceGuard(s);return m})}
@@ -66,7 +67,23 @@ function connection(db,{readSource,isFenced}){
   })
  }
  async function snapshot(){return tx(allNames,'readonly',async a=>{const m=await readMeta(a),source=await a.get('source','source');const guard=await readGuard(a,m);assert(eq(guard.input,source.input)&&guard.unfinished===(source.legacyData.session!==null),'guard/source mismatch');const out={meta:m,source,events:await a.events()};for(const [n,k] of Object.entries(STORES))if(!['meta','source','events'].includes(n))out[n]=d.ordered(await a.all(n),k);return out})}
- async function status(){return operation(async()=>{const snap=await snapshot();await validateSnapshot(snap);checkSource(snap.source);if(snap.meta.phase==='active')sourceGuard(snap.source);ready=true;return snap.meta})}
+ async function verifyPaged(){
+  const v=await tx(allNames,'readonly',async a=>{
+   const meta=await readMeta(a),source=await a.get('source','source'),guard=await readGuard(a,meta);
+   assert(eq(guard.input,source.input)&&guard.unfinished===(source.legacyData.session!==null),'guard/source mismatch');
+   const cards=d.ordered(await a.all('cards'),'cardId');
+   const r=await paged.scan(cards,meta,{count:await a.eventCount(),readPage:(after,limit)=>a.eventPage(after,limit)});
+   const actual={};for(const n of ['sessions','memory','daily','claims'])actual[n]=d.ordered(await a.all(n),STORES[n]);
+   paged.compareProjection(actual,r.projection);
+   if(['active','restore-staged','intent'].includes(meta.phase))assert(!guard.unfinished,'unfinished legacy session');
+   return {meta,source,cards,pages:r.pages,peakPage:r.peakPage};
+  });
+  // Hash/canonical source verification after the IDB transaction completes.
+  const p=await prepare(v.source.input,v.source.catalog);
+  assert(eq(v.source,p.source)&&v.meta.sourceHash===p.sourceHash&&eq(v.cards,p.cards),'source/catalog mismatch');
+  return v;
+ }
+ async function status(){return operation(async()=>{const v=await verifyPaged();checkSource(v.source);if(v.meta.phase==='active')sourceGuard(v.source);ready=true;return v.meta})}
  async function queryDue(at,limit=100){return operation(async()=>{assert(ready&&d.time(at)&&Number.isSafeInteger(limit)&&limit>=1&&limit<=1000,'due query');return tx(['meta','source','cards','memory'],'readonly',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='active','not active');const rows=(await a.due('memory','due',at,limit)).map(x=>({cardId:x.cardId,due:x.state.due,kind:'fsrs'}));for(const c of await a.due('cards','legacyDue',at,24))if(!await a.get('memory',c.cardId))rows.push({cardId:c.cardId,due:c.legacyDue,kind:'legacy'});return rows.sort((x,y)=>x.due-y.due||x.cardId.localeCompare(y.cardId)).slice(0,limit)})})}
  async function exportBackup(){
   // Rescue export is read-only and permitted on a blocked handle. No source mutation.
@@ -79,7 +96,7 @@ function connection(db,{readSource,isFenced}){
   const next={...v.meta,phase:'restore-staged'};
   await tx(allNames,'readwrite',async a=>{const existing=await a.get('meta','meta');if(existing){assert(eq(existing,next),'restore target not empty');const src=await a.get('source','source');assert(eq(src,v.source),'restore conflict');for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n))){const rows=n==='events'?await a.events():d.ordered(await a.all(n),STORES[n]);assert(eq(rows,v[n]),'restore conflict '+n)}return}
    await a.add('source',v.source);await a.add('source',{id:'guard',input:v.source.input,sourceHash:v.meta.sourceHash,unfinished:v.source.legacyData.session!==null});for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n)))for(const row of v[n])await a.add(n,row);await a.add('meta',next)});
-  checkSource(v.source);await validateSnapshot(await snapshot());ready=true;return next})}
+  checkSource(v.source);await verifyPaged();ready=true;return next})}
  return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
 }
 async function validateSnapshot(v){
