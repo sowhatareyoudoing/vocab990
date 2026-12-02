@@ -56,3 +56,5 @@ jobs:
           node --test workstreams/04-vocab/validate-qc-release.test.cjs
           if node workstreams/04-vocab/validate-qc-release.cjs --release; then exit 1; fi
           node --expose-gc workstreams/04-vocab/benchmark-qc-release.cjs
+      - name: Verify ADR014 four lexical review batches
+        run: node --test workstreams/04-vocab/validate-qc-batches.test.cjs
