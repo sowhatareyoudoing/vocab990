@@ -1,0 +1,43 @@
+{
+  "version": "0.5.0-alpha.2",
+  "candidate": "ae7ea7843797a57afe1049311f640a0103d8fdf9",
+  "execution": "Native Node.js v22.16.0, six reconstructed source files git blob SHA-verified; mock transaction adapter and synthetic prepare, no real IDB",
+  "frame": {
+    "groups": 12,
+    "passed": 12,
+    "exit": 0,
+    "elapsedSeconds": 9.05,
+    "maxRssKiB": 225048,
+    "commands": 102000,
+    "recalls": 100000,
+    "pages": 399,
+    "encodedFrameBytes": 39002211,
+    "maxFrameBytes": 2328583,
+    "codecMs": 8191.100416,
+    "stressSink": "count and validate projection only, NOT persisted 102000 commands",
+    "sourceBlobs": {
+      "persistence/frame-backup.cjs": "c753fda70de5ceec0ff5cfa1f5e4e666479b648a",
+      "persistence/frame-restore.cjs": "3ef09e44ad5b9fef4fc5a8426c4f157280c0229f",
+      "persistence/frame-backup.test.cjs": "e2f3c5b6a7084f64c1d7a6d16cef854e81729f97",
+      "persistence/domain.cjs": "b716e0253f37f877619e4ef729272fc01bd8d721",
+      "persistence/paged-replay.cjs": "df61ddd8033ef4e94ed3151886dab702e07b6131",
+      "simulator/model-v2.cjs": "22164f2884c37603d5df1bc07bcfe3f3c07138ab"
+    }
+  },
+  "priorPaged": {
+    "candidate": "94dfd3e264e0b5764d5588416d253211deeae193",
+    "groups": 8,
+    "passed": 8,
+    "commands": 102000,
+    "pages": 399,
+    "peakPage": 256,
+    "elapsedMs": 1941.135228,
+    "execution": "prior native Node result, not rerun"
+  },
+  "browser": {
+    "authoredGroups": 16,
+    "verifiedRuns": 0
+  },
+  "ci": "configured; no visible status/run results",
+  "status": "HOLD"
+}
