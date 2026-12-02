@@ -388,7 +388,7 @@
       "part": 1,
       "section": "LC",
       "role": "question",
-      "text": "What will the clerk do next?",
+      "text": "When will the clerk arrive?",
       "questionIds": [
         "S05-Q1"
       ]
@@ -401,7 +401,7 @@
       "part": 1,
       "section": "LC",
       "role": "correct_choice",
-      "text": "A quiet room.",
+      "text": "A quiet hall.",
       "questionIds": [
         "S05-Q1"
       ]
@@ -414,7 +414,7 @@
       "part": 1,
       "section": "LC",
       "role": "distractor",
-      "text": "A green folder.",
+      "text": "A wooden table.",
       "questionIds": [
         "S05-Q1"
       ]
@@ -469,7 +469,7 @@
       "part": 2,
       "section": "LC",
       "role": "question",
-      "text": "What will the manager do next?",
+      "text": "Where will the manager meet the team?",
       "questionIds": [
         "S06-Q1"
       ]
@@ -482,7 +482,7 @@
       "part": 2,
       "section": "LC",
       "role": "correct_choice",
-      "text": "A small room.",
+      "text": "A meeting room.",
       "questionIds": [
         "S06-Q1"
       ]
@@ -495,7 +495,7 @@
       "part": 2,
       "section": "LC",
       "role": "distractor",
-      "text": "A blue folder.",
+      "text": "A new project.",
       "questionIds": [
         "S06-Q1"
       ]
@@ -550,7 +550,7 @@
       "part": 3,
       "section": "LC",
       "role": "question",
-      "text": "What will the customer do next?",
+      "text": "What does the customer request?",
       "questionIds": [
         "S07-Q1"
       ]
@@ -563,7 +563,7 @@
       "part": 3,
       "section": "LC",
       "role": "correct_choice",
-      "text": "A new room.",
+      "text": "A refund receipt.",
       "questionIds": [
         "S07-Q1"
       ]
@@ -576,7 +576,7 @@
       "part": 3,
       "section": "LC",
       "role": "distractor",
-      "text": "A red folder.",
+      "text": "A training schedule.",
       "questionIds": [
         "S07-Q1"
       ]
@@ -631,7 +631,7 @@
       "part": 4,
       "section": "LC",
       "role": "question",
-      "text": "What will the courier do next?",
+      "text": "Why does the courier call?",
       "questionIds": [
         "S08-Q1"
       ]
@@ -644,7 +644,7 @@
       "part": 4,
       "section": "LC",
       "role": "correct_choice",
-      "text": "A large room.",
+      "text": "A delivery date.",
       "questionIds": [
         "S08-Q1"
       ]
@@ -657,7 +657,7 @@
       "part": 4,
       "section": "LC",
       "role": "distractor",
-      "text": "A white folder.",
+      "text": "A small package.",
       "questionIds": [
         "S08-Q1"
       ]
