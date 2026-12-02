@@ -1,0 +1,57 @@
+{
+  "version": "0.5.0-alpha.2",
+  "candidate": "57eb40773f973295b35b5592ef8f634ad1a91d47",
+  "native": {
+    "runtime": "Node.js v22.16.0",
+    "command": "node persistence/supplement-checkpoint.test.cjs",
+    "groups": 12,
+    "passed": 12,
+    "exit": 0,
+    "checkpointBytes": 724,
+    "realSHA256": true,
+    "sourceBlobs": {
+      "simulator/model-v2.cjs": "22164f2884c37603d5df1bc07bcfe3f3c07138ab",
+      "persistence/supplement.cjs": "5859477e3eeed81825e142ee37a28cba671f215f",
+      "persistence/verified-checkpoint.cjs": "6e24f7dffba824e225ef54f487d5a1756f6dc7f8",
+      "persistence/domain.cjs": "039555102d13cece68543535ab9bc3260b076a34",
+      "persistence/paged-replay.cjs": "ec0ed3f52ee15dbb50a82de4dff2cd02bbf59de7",
+      "persistence/frame-backup.cjs": "c753fda70de5ceec0ff5cfa1f5e4e666479b648a",
+      "persistence/supplement-checkpoint.test.cjs": "b1e4925d1516bd6c69efa9765ab5f71933c90c9d"
+    }
+  },
+  "v8": {
+    "groups": 48,
+    "passed": 48,
+    "breakdown": {
+      "supplement": 12,
+      "domain": 16,
+      "paged": 8,
+      "frame": 12
+    },
+    "execution": "exact fetched sources, injected assertion/encoding/identity digest adapters; no native SHA256 claim for this run"
+  },
+  "previousByteTransport": {
+    "candidate": "a193d7b4815a54bad6f211d8541a7c6ee41cbf86",
+    "reportedGroups": 8,
+    "reportedPassed": 8,
+    "reportedFileMB": 39,
+    "reportedWriteSeconds": 3.68,
+    "reportedReadSeconds": 3.66,
+    "reportedProcessSeconds": 11.06,
+    "reportedMaxRssMiB": 162.6,
+    "rerun": false
+  },
+  "cumulativeNativeGroupsAcrossDevelopmentRuns": 83,
+  "scope": {
+    "frozenPathsUnchangedByDiff": 46,
+    "main": "9fbe2a2f51086868a487c9c2c51f43db53cfbd63",
+    "candidateChangedPaths": 26
+  },
+  "browser": {
+    "authoredGroups": 19,
+    "verifiedRuns": 0
+  },
+  "ci": "configured; no status/run results visible",
+  "betaFullNative": "NOT RUN",
+  "status": "HOLD"
+}
