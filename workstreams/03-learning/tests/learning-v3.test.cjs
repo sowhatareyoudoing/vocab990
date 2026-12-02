@@ -27,6 +27,7 @@ function run(){
  t('forecast congestion reduces new',()=>{const a=plan(cfg),b=plan({...cfg,futureDue:Array(7).fill(400)});assert(a.newLimit>0&&b.newLimit===0,'forecast')});
  t('duration adjustment and inputs',()=>{assert(estimate([100,100],8)>8&&estimate([],8)===8,'estimate');reject(()=>estimate([NaN],8));reject(()=>plan({...cfg,spentSeconds:4000}))});
  t('time capacity and exam cutoff',()=>{for(const policy of ['adaptive','due-first']){const x=simulate({count:4000,days:30,budgetSeconds:1800,policy});assert(x.peakSeconds<=1800&&x.daily.every(d=>d.usedSeconds<=1800)&&x.daily.slice(-7).every(d=>d.added===0),'cap')}});
+ t('intraday lapse does not deadlock new admission',()=>{const a=plan({...cfg,pendingToday:10,sessionRemainingSeconds:1000});assert(a.newLimit>0,'retry reserve must not be hard block');assert(plan({...cfg,pendingToday:10000}).newLimit===0,'retry overload');assert(plan({...cfg,sessionRemainingSeconds:0}).newLimit===0,'session budget');const x=simulate({count:4000,days:120,budgetSeconds:7200,truth:'power'});assert(x.newCount>100,'previous deadlock regression')});
  t('zero and repeat simulation',()=>{const o={count:100,days:20,budgetSeconds:0};const x=simulate(o);assert(x.total===0&&x.attemptedCoverage===0,'zero');equal(simulate({...o,budgetSeconds:500}),simulate({...o,budgetSeconds:500}))});
  return names;
 }
