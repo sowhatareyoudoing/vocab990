@@ -30,7 +30,7 @@ async function fixture(engine,name,base,fn){
   finally{await context.close()}
  }finally{if(browser)await browser.close();if(server){server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}fs.rmSync(dir,{recursive:true,force:true})}
 }
-const ready=p=>p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!busy&&!store.blocked(),null,{timeout:20000});
+const ready=async p=>{try{return await (p=>p.waitForFunction(()=>typeof ready!=='undefined'&&ready&&!busy&&!store.blocked(),null,{timeout:20000}))(p)}catch(e){console.error('PWA readiness diagnostic',JSON.stringify(await p.evaluate(()=>({boot:window.VocabBoot?.diagnostic(),ready:typeof ready==='undefined'?null:ready,busy:typeof busy==='undefined'?null:busy,blocked:typeof store==='undefined'?null:store.blocked(),message:document.getElementById('bootMessage')?.textContent})).catch(err=>({error:String(err)}))));throw e}};
 const raw=(p,key)=>p.evaluate(k=>localStorage.getItem(k),key);
 const keys=p=>p.evaluate(()=>caches.keys());
 // Await the resolved boolean; waitForFunction(async ...) may stop on Promise truthiness.
