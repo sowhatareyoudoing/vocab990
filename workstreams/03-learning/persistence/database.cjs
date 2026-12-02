@@ -13,46 +13,48 @@ async function prepare(input,words){
  const v=reader.state(input.raw),digest=input.legacy===null?null:await sha(input.legacy);
  assert(v.migration.sourceDigest===digest,'legacy digest');if(input.legacy!==null)reader.parse(input.legacy);
  if(input.prev!==null){const p=reader.state(input.prev);assert(p.revision<v.revision&&p.migration.sourceDigest===digest,'previous snapshot')}
- const catalog=old.catalog(words),cards=d.cardCatalog(catalog);
+ const catalog=old.catalog(words),cards=d.cardCatalog(catalog,v.data);
  const backup=reader.backup(v.data,v.updatedAt);assert(eq(reader.imported(backup),v.data),'backup roundtrip');
  const source={id:'source',input,reader:reader.APP,rawHash:await sha(input.raw),legacyHash:digest,prevHash:input.prev===null?null:await sha(input.prev),backup,backupHash:await sha(backup),legacyData:v.data,sourceRevision:v.revision,catalog};
  return {source,cards,sourceHash:await sha(canonical(source))};
 }
 function openDatabase(name){
  isolated();assert(safeName(name),'fixture database name');
- return new Promise((ok,bad)=>{let done=false;const r=indexedDB.open(name,1);
-  r.onupgradeneeded=()=>{if(r.oldVersion!==0){r.transaction.abort();return}for(const [n,keyPath] of Object.entries(STORES)){const s=r.result.createObjectStore(n,{keyPath});if(n==='events')s.createIndex('seq','seq',{unique:true})}};
-  r.onblocked=()=>{done=true;bad(Error('open blocked'))};r.onerror=()=>{done=true;bad(r.error)};
-  r.onsuccess=()=>{if(done){r.result.close();return}const db=r.result;db.onversionchange=()=>db.close();try{assert(db.version===1&&eq(Array.from(db.objectStoreNames).sort(),Object.keys(STORES).sort()),'schema');ok(db)}catch(e){db.close();bad(e)}};
+ return new Promise((ok,bad)=>{let done=false;const r=indexedDB.open(name,1);const timer=setTimeout(()=>{done=true;bad(Error('open timeout'))},15000);
+  r.onupgradeneeded=e=>{if(e.oldVersion!==0){r.transaction.abort();return}for(const [n,keyPath] of Object.entries(STORES)){const s=r.result.createObjectStore(n,{keyPath});if(n==='events')s.createIndex('seq','seq',{unique:true});if(n==='memory')s.createIndex('due','state.due');if(n==='cards')s.createIndex('legacyDue','legacyDue')}};
+  r.onblocked=()=>{clearTimeout(timer);done=true;bad(Error('open blocked'))};r.onerror=()=>{clearTimeout(timer);done=true;bad(r.error)};
+  r.onsuccess=()=>{clearTimeout(timer);if(done){r.result.close();return}const db=r.result;db.onversionchange=()=>db.close();try{assert(db.version===1&&eq(Array.from(db.objectStoreNames).sort(),Object.keys(STORES).sort()),'schema');ok(db)}catch(e){db.close();bad(e)}};
  });
 }
 function connection(db,{readSource,isFenced}){
  assert(typeof readSource==='function'&&typeof isFenced==='function','adapters');
- let blocked=false,durability='unknown',pending=false;
+ let blocked=false,durability='unknown',pending=false,ready=false;
  const sourceGuard=s=>{assert(eq(readSource(),s.input)&&isFenced()===true,'source drift or fence missing')};
  const checkSource=s=>assert(eq(readSource(),s.input),'source drift');
  async function tx(names,mode,fn){
   let t;if(mode==='readwrite'){try{t=db.transaction(names,mode,{durability:'strict'})}catch(e){if(!(e instanceof TypeError))throw e;t=db.transaction(names,mode)}durability=t.durability??'unsupported'}else t=db.transaction(names,mode);
-  const finished=new Promise((ok,bad)=>{t.oncomplete=ok;t.onabort=()=>bad(t.error||Error('transaction aborted'));t.onerror=()=>{}});
+  let timedOut=false;const timer=setTimeout(()=>{timedOut=true;try{t.abort()}catch{}},120000);
+  const finished=new Promise((ok,bad)=>{t.oncomplete=()=>{clearTimeout(timer);timedOut?bad(Error('unknown commit after timeout')):ok()};t.onabort=()=>{clearTimeout(timer);bad(t.error||Error('transaction aborted'))};t.onerror=()=>{}});
   // Install a rejection handler immediately; requests below can reject before completion.
   finished.catch(()=>{});
-  const api={get:(s,k)=>request(t.objectStore(s).get(k)),put:(s,v)=>request(t.objectStore(s).put(v)),add:(s,v)=>request(t.objectStore(s).add(v)),del:(s,k)=>request(t.objectStore(s).delete(k)),all:s=>request(t.objectStore(s).getAll()),events:()=>request(t.objectStore('events').index('seq').getAll()),abort:()=>t.abort()};
-  try{const result=await fn(api);await finished;return result}catch(e){try{t.abort()}catch{}try{await finished}catch{}throw e}
+  const api={get:(s,k)=>request(t.objectStore(s).get(k)),put:(s,v)=>request(t.objectStore(s).put(v)),add:(s,v)=>request(t.objectStore(s).add(v)),del:(s,k)=>request(t.objectStore(s).delete(k)),all:s=>request(t.objectStore(s).getAll()),events:()=>request(t.objectStore('events').index('seq').getAll()),due:(s,i,at,limit)=>request(t.objectStore(s).index(i).getAll(IDBKeyRange.upperBound(at),limit)),abort:()=>t.abort()};
+  try{if(mode==='readwrite')assert(durability==='strict','strict durability unavailable');const result=await fn(api);await finished;return result}catch(e){try{t.abort()}catch{}try{await finished}catch{}throw e}
  }
  async function operation(fn){assert(!blocked&&!pending,'blocked or busy; reopen');pending=true;try{return await fn()}catch(e){blocked=true;throw e}finally{pending=false}}
  async function readMeta(a){const m=await a.get('meta','meta');assert(m,'not staged');verifyMeta(m);return m}
+ async function readGuard(a,m){const s=await a.get('source','guard');assert(s&&s.sourceHash===m.sourceHash,'guard metadata');return s}
  const allNames=Object.keys(STORES);
  async function stage(words){
   return operation(async()=>{const p=await prepare(readSource(),words);checkSource(p.source);
    const m=await tx(allNames,'readwrite',async a=>{const existing=await a.get('meta','meta');if(existing){verifyMeta(existing);assert(existing.sourceHash===p.sourceHash&&eq(await a.get('source','source'),p.source),'stage conflict');return existing}
-    await a.add('source',p.source);for(const c of p.cards)await a.add('cards',c);const meta=d.newMeta(p.sourceHash);await a.add('meta',meta);return meta});
-   checkSource(p.source);return m});
+    await a.add('source',p.source);await a.add('source',{id:'guard',input:p.source.input,sourceHash:p.sourceHash,unfinished:p.source.legacyData.session!==null});for(const c of p.cards)await a.add('cards',c);const meta=d.newMeta(p.sourceHash);await a.add('meta',meta);return meta});
+   checkSource(p.source);await validateSnapshot(await snapshot());ready=true;return m});
  }
- async function intent(expected){return operation(async()=>{const {m,s}=await tx(['meta','source'],'readwrite',async a=>{const m=await readMeta(a),s=await a.get('source','source');sourceGuard(s);assert(m.phase==='staged'&&m.revision===expected&&s.legacyData.session===null,'activation blocked');const n={...m,phase:'intent',revision:1};await a.put('meta',n);return {m:n,s}});sourceGuard(s);return m})}
- async function activate(expected,at){return operation(async()=>{assert(d.time(at),'activation time');const {m,s}=await tx(['meta','source'],'readwrite',async a=>{const m=await readMeta(a),s=await a.get('source','source');sourceGuard(s);assert(m.revision===expected&&['intent','restore-staged'].includes(m.phase)&&s.legacyData.session===null,'activation state');const n={...m,phase:'active',revision:2+m.seq,activationAt:m.phase==='restore-staged'?m.activationAt:at};verifyMeta(n);await a.put('meta',n);return {m:n,s}});sourceGuard(s);return m})}
+ async function intent(expected){return operation(async()=>{const {m,s}=await tx(['meta','source'],'readwrite',async a=>{assert(ready,'validate first');const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='staged'&&m.revision===expected&&!s.unfinished,'activation blocked');const n={...m,phase:'intent',revision:1};await a.put('meta',n);return {m:n,s}});sourceGuard(s);return m})}
+ async function activate(expected,at){return operation(async()=>{assert(d.time(at),'activation time');const {m,s}=await tx(['meta','source'],'readwrite',async a=>{assert(ready,'validate first');const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.revision===expected&&['intent','restore-staged'].includes(m.phase)&&!s.unfinished,'activation state');const n={...m,phase:'active',revision:2+m.seq,activationAt:m.phase==='restore-staged'?m.activationAt:at};verifyMeta(n);await a.put('meta',n);return {m:n,s}});sourceGuard(s);return m})}
  async function apply(expected,input,{fault=null}={}){
-  return operation(async()=>{const e=d.normalize(input);
-   const out=await tx(allNames,'readwrite',async a=>{const m=await readMeta(a),s=await a.get('source','source');sourceGuard(s);assert(m.phase==='active','not active');
+  return operation(async()=>{assert(ready,'validate first');const e=d.normalize(input);assert([null,'abort','quota','lost-ack'].includes(fault),'fault');
+   const out=await tx(allNames,'readwrite',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='active','not active');
     const previous=await a.get('events',e.eventId);if(previous){assert(eq(previous.payload,e),'event ID conflict');return {meta:m,duplicate:true,source:s}}
     assert(expected===m.revision,'stale revision');const next=d.advance(m,e),session=await a.get('sessions',e.sessionId);
     let card=null,prior=null,count=null;
@@ -71,8 +73,9 @@ function connection(db,{readSource,isFenced}){
    return {meta:out.meta,duplicate:out.duplicate,durability};
   })
  }
- async function snapshot(){return tx(allNames,'readonly',async a=>{const m=await readMeta(a),source=await a.get('source','source');const out={meta:m,source,events:await a.events()};for(const [n,k] of Object.entries(STORES))if(!['meta','source','events'].includes(n))out[n]=d.ordered(await a.all(n),k);return out})}
- async function status(){return operation(async()=>{const v=await tx(['meta','source'],'readonly',async a=>({meta:await readMeta(a),source:await a.get('source','source')}));checkSource(v.source);if(v.meta.phase==='active')sourceGuard(v.source);return v.meta})}
+ async function snapshot(){return tx(allNames,'readonly',async a=>{const m=await readMeta(a),source=await a.get('source','source');const guard=await readGuard(a,m);assert(eq(guard.input,source.input)&&guard.unfinished===(source.legacyData.session!==null),'guard/source mismatch');const out={meta:m,source,events:await a.events()};for(const [n,k] of Object.entries(STORES))if(!['meta','source','events'].includes(n))out[n]=d.ordered(await a.all(n),k);return out})}
+ async function status(){return operation(async()=>{const snap=await snapshot();await validateSnapshot(snap);checkSource(snap.source);if(snap.meta.phase==='active')sourceGuard(snap.source);ready=true;return snap.meta})}
+ async function queryDue(at,limit=100){return operation(async()=>{assert(ready&&d.time(at)&&Number.isSafeInteger(limit)&&limit>=1&&limit<=1000,'due query');return tx(['meta','source','cards','memory'],'readonly',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='active','not active');const rows=(await a.due('memory','due',at,limit)).map(x=>({cardId:x.cardId,due:x.state.due,kind:'fsrs'}));for(const c of await a.due('cards','legacyDue',at,24))if(!await a.get('memory',c.cardId))rows.push({cardId:c.cardId,due:c.legacyDue,kind:'legacy'});return rows.sort((x,y)=>x.due-y.due||x.cardId.localeCompare(y.cardId)).slice(0,limit)})})}
  async function exportBackup(){
   // Rescue export is read-only and permitted on a blocked handle. No source mutation.
   const snap=await snapshot();await validateSnapshot(snap);const payload=canonical(snap);
@@ -83,9 +86,9 @@ function connection(db,{readSource,isFenced}){
   const v=b.payload;await validateSnapshot(v);checkSource(v.source);assert(['active','restore-staged'].includes(v.meta.phase),'restore active backups only');
   const next={...v.meta,phase:'restore-staged'};
   await tx(allNames,'readwrite',async a=>{const existing=await a.get('meta','meta');if(existing){assert(eq(existing,next),'restore target not empty');const src=await a.get('source','source');assert(eq(src,v.source),'restore conflict');for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n))){const rows=n==='events'?await a.events():d.ordered(await a.all(n),STORES[n]);assert(eq(rows,v[n]),'restore conflict '+n)}return}
-   await a.add('source',v.source);for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n)))for(const row of v[n])await a.add(n,row);await a.add('meta',next)});
-  checkSource(v.source);return next})}
- return {stage,intent,activate,apply,status,snapshot,exportBackup,restoreBackup,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
+   await a.add('source',v.source);await a.add('source',{id:'guard',input:v.source.input,sourceHash:v.meta.sourceHash,unfinished:v.source.legacyData.session!==null});for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n)))for(const row of v[n])await a.add(n,row);await a.add('meta',next)});
+  checkSource(v.source);await validateSnapshot(await snapshot());ready=true;return next})}
+ return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
 }
 async function validateSnapshot(v){
  fields(v,['meta','source','cards','events','sessions','memory','daily','claims']);verifyMeta(v.meta);
