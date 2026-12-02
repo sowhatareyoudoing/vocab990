@@ -1,0 +1,356 @@
+{
+  "version": "voc03-audit-0.1.1",
+  "class": "synthetic",
+  "annotation": "AI authored challenge cases after baseline implementation; not independent human gold, not a random sample, not TOEIC; baseline not tuned",
+  "sensePolicy": "Only explicit non-null sense targets scored; other nulls unannotated. Distinct accounting/arranging/coverage meanings intentionally test absent rules.",
+  "lexical": [
+    {
+      "id": "l01",
+      "text": "Please book a hall for Friday.",
+      "target": "book",
+      "lemma": "book",
+      "pos": "VERB",
+      "sense": "book.reserve",
+      "senseScored": true
+    },
+    {
+      "id": "l02",
+      "text": "They will book the expense this month.",
+      "target": "book",
+      "lemma": "book",
+      "pos": "VERB",
+      "sense": "book.account",
+      "senseScored": true
+    },
+    {
+      "id": "l03",
+      "text": "A book arrived at the office.",
+      "target": "book",
+      "lemma": "book",
+      "pos": "NOUN",
+      "sense": "book.volume",
+      "senseScored": true
+    },
+    {
+      "id": "l04",
+      "text": "Records show a payment last week.",
+      "target": "Records",
+      "lemma": "record",
+      "pos": "NOUN",
+      "sense": "record.entry",
+      "senseScored": true
+    },
+    {
+      "id": "l05",
+      "text": "The clerk will record the payment.",
+      "target": "record",
+      "lemma": "record",
+      "pos": "VERB",
+      "sense": "record.document",
+      "senseScored": true
+    },
+    {
+      "id": "l06",
+      "text": "Please record the meeting.",
+      "target": "record",
+      "lemma": "record",
+      "pos": "VERB",
+      "sense": "record.document",
+      "senseScored": true
+    },
+    {
+      "id": "l07",
+      "text": "The record contains a date.",
+      "target": "record",
+      "lemma": "record",
+      "pos": "NOUN",
+      "sense": "record.entry",
+      "senseScored": true
+    },
+    {
+      "id": "l08",
+      "text": "Customers order supplies online.",
+      "target": "order",
+      "lemma": "order",
+      "pos": "VERB",
+      "sense": "order.request",
+      "senseScored": true
+    },
+    {
+      "id": "l09",
+      "text": "The order arrived yesterday.",
+      "target": "order",
+      "lemma": "order",
+      "pos": "NOUN",
+      "sense": "order.request_noun",
+      "senseScored": true
+    },
+    {
+      "id": "l10",
+      "text": "We will order the files by date.",
+      "target": "order",
+      "lemma": "order",
+      "pos": "VERB",
+      "sense": "order.arrange",
+      "senseScored": true
+    },
+    {
+      "id": "l11",
+      "text": "The protective cover is missing.",
+      "target": "cover",
+      "lemma": "cover",
+      "pos": "NOUN",
+      "sense": "cover.protection",
+      "senseScored": true
+    },
+    {
+      "id": "l12",
+      "text": "They will cover the charge.",
+      "target": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.pay",
+      "senseScored": true
+    },
+    {
+      "id": "l13",
+      "text": "Please cover the table before painting.",
+      "target": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.overlay",
+      "senseScored": true
+    },
+    {
+      "id": "l14",
+      "text": "She will cover a shift on Tuesday.",
+      "target": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.substitute",
+      "senseScored": true
+    },
+    {
+      "id": "l15",
+      "text": "The report will cover the issue.",
+      "target": "cover",
+      "lemma": "cover",
+      "pos": "VERB",
+      "sense": "cover.discuss",
+      "senseScored": true
+    },
+    {
+      "id": "l16",
+      "text": "The board approved the request.",
+      "target": "approved",
+      "lemma": "approve",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l17",
+      "text": "Two employees went to the office.",
+      "target": "went",
+      "lemma": "go",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l18",
+      "text": "The shipment contained boxes.",
+      "target": "boxes",
+      "lemma": "box",
+      "pos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l19",
+      "text": "The team requested a refund.",
+      "target": "requested",
+      "lemma": "request",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l20",
+      "text": "The department managers met yesterday.",
+      "target": "managers",
+      "lemma": "manager",
+      "pos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l21",
+      "text": "The assistant is preparing a report.",
+      "target": "preparing",
+      "lemma": "prepare",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l22",
+      "text": "The courier delivered the parcel.",
+      "target": "delivered",
+      "lemma": "deliver",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l23",
+      "text": "The invoice lists the shipping fee.",
+      "target": "lists",
+      "lemma": "list",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l24",
+      "text": "The trainee reads the handbook.",
+      "target": "reads",
+      "lemma": "read",
+      "pos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l25",
+      "text": "The new schedule is available.",
+      "target": "available",
+      "lemma": "available",
+      "pos": "ADJ",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l26",
+      "text": "The customer ordered another package.",
+      "target": "ordered",
+      "lemma": "order",
+      "pos": "VERB",
+      "sense": "order.request",
+      "senseScored": true
+    },
+    {
+      "id": "l27",
+      "text": "The clerk's desk is near the door.",
+      "target": "clerk's",
+      "lemma": "clerk",
+      "pos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "l28",
+      "text": "The managers' meeting starts soon.",
+      "target": "managers'",
+      "lemma": "manager",
+      "pos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    }
+  ],
+  "normalization": [
+    {
+      "id": "n01",
+      "text": "CAN'T attend.",
+      "expected": [
+        "can",
+        "not",
+        "attend"
+      ]
+    },
+    {
+      "id": "n02",
+      "text": "Won't attend.",
+      "expected": [
+        "will",
+        "not",
+        "attend"
+      ]
+    },
+    {
+      "id": "n03",
+      "text": "I cannot attend.",
+      "expected": [
+        "i",
+        "can",
+        "not",
+        "attend"
+      ]
+    },
+    {
+      "id": "n04",
+      "text": "The café opens.",
+      "expected": [
+        "the",
+        "café",
+        "opens"
+      ]
+    },
+    {
+      "id": "n05",
+      "text": "A well-known brand.",
+      "expected": [
+        "a",
+        "well-known",
+        "brand"
+      ]
+    },
+    {
+      "id": "n06",
+      "text": "A 2.5 percent increase.",
+      "expected": [
+        "a",
+        "2.5",
+        "percent",
+        "increase"
+      ]
+    },
+    {
+      "id": "n07",
+      "text": "Use the client’s file.",
+      "expected": [
+        "use",
+        "the",
+        "client's",
+        "file"
+      ]
+    },
+    {
+      "id": "n08",
+      "text": "Please re-enter.",
+      "expected": [
+        "please",
+        "re-enter"
+      ]
+    },
+    {
+      "id": "n09",
+      "text": "We shouldn’t leave.",
+      "expected": [
+        "we",
+        "should",
+        "not",
+        "leave"
+      ]
+    },
+    {
+      "id": "n10",
+      "text": "The office—closed early.",
+      "expected": [
+        "the",
+        "office",
+        "closed",
+        "early"
+      ]
+    }
+  ]
+}
