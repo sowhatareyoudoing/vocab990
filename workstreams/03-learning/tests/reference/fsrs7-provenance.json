@@ -1,0 +1,12 @@
+{
+  "commit": "40d46835e2b96d1e92c097d5f21342ff56605f26",
+  "version": "6.0.1",
+  "license": "MIT (existing tests/reference/LICENSE.upstream)",
+  "blobs": {
+    "algorithm": "752ed764ea12f2f003b82d129b9325c58820c686",
+    "constants": "b36eb1517a5c46b1e63658711e97384cde4b7a9e",
+    "helper": "d11e99aa6b57635d75b2bca269821c538367a4ce",
+    "rating": "3d7f5458d424a233f96f7fdaf8fb0db6ade02440"
+  },
+  "transformation": "mechanical TypeScript erasure and import wiring; remove unused parameter bounds and interface; default rounding; substitute Error. Source-derived core; no independent numeric oracle, npm build, parameter clipper or scheduler."
+}
