@@ -1,6 +1,6 @@
 {
-  "execution": "GitHub refetched source in isolated V8; no device benchmark",
-  "wallMs": 13925,
+  "execution": "isolated V8; candidate source before commit; no device benchmark",
+  "wallMs": 15924,
   "testGroups": [
     "first recall and duplicate",
     "conflicting duplicate",
@@ -19,6 +19,7 @@
     "forecast congestion reduces new",
     "duration adjustment and inputs",
     "time capacity and exam cutoff",
+    "intraday lapse does not deadlock new admission",
     "zero and repeat simulation"
   ],
   "regression": {
@@ -45,6 +46,156 @@
     },
     "study2": 7
   },
+  "initialRejectedPolicy": {
+    "commit": "d193d42302cbe76e7da91c93de27b83189764459",
+    "reason": "intraday lapse mistaken for hard morning backlog, suppressing admission",
+    "groups": [
+      {
+        "budgetSeconds": 1800,
+        "truth": "power",
+        "policy": "due-first",
+        "n": 3,
+        "coverage": 0.29091666666666666,
+        "attemptedCoverage": 0.29091666666666666,
+        "recall": 0.2497423263465085,
+        "backlog": 68.33333333333333,
+        "minutes": 3526.5666666666666,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 1800,
+        "truth": "power",
+        "policy": "adaptive",
+        "n": 3,
+        "coverage": 0.2145,
+        "attemptedCoverage": 0.2145,
+        "recall": 0.18796856780107563,
+        "backlog": 17.666666666666668,
+        "minutes": 1661.3555555555554,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 1800,
+        "truth": "exponential",
+        "policy": "due-first",
+        "n": 3,
+        "coverage": 0.25,
+        "attemptedCoverage": 0.25,
+        "recall": 0.12676163924943476,
+        "backlog": 483.3333333333333,
+        "minutes": 3543.472222222222,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 1800,
+        "truth": "exponential",
+        "policy": "adaptive",
+        "n": 3,
+        "coverage": 0.2145,
+        "attemptedCoverage": 0.2145,
+        "recall": 0.18605510728700844,
+        "backlog": 32.333333333333336,
+        "minutes": 2718.244444444444,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 3600,
+        "truth": "power",
+        "policy": "due-first",
+        "n": 3,
+        "coverage": 0.4935,
+        "attemptedCoverage": 0.4935,
+        "recall": 0.4184004153418454,
+        "backlog": 155,
+        "minutes": 6862.1611111111115,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 3600,
+        "truth": "power",
+        "policy": "adaptive",
+        "n": 3,
+        "coverage": 0.2145,
+        "attemptedCoverage": 0.2145,
+        "recall": 0.18786100524110239,
+        "backlog": 16.333333333333332,
+        "minutes": 1658.9388888888889,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 3600,
+        "truth": "exponential",
+        "policy": "due-first",
+        "n": 3,
+        "coverage": 0.3336666666666666,
+        "attemptedCoverage": 0.3336666666666666,
+        "recall": 0.2681251722968342,
+        "backlog": 153,
+        "minutes": 6911.083333333333,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 3600,
+        "truth": "exponential",
+        "policy": "adaptive",
+        "n": 3,
+        "coverage": 0.2145,
+        "attemptedCoverage": 0.2145,
+        "recall": 0.18464888949110558,
+        "backlog": 28,
+        "minutes": 2384.8166666666666,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 7200,
+        "truth": "power",
+        "policy": "due-first",
+        "n": 3,
+        "coverage": 0.8180833333333334,
+        "attemptedCoverage": 0.8180833333333334,
+        "recall": 0.6863290266391685,
+        "backlog": 328.6666666666667,
+        "minutes": 12447.377777777778,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 7200,
+        "truth": "power",
+        "policy": "adaptive",
+        "n": 3,
+        "coverage": 0.2145,
+        "attemptedCoverage": 0.2145,
+        "recall": 0.18786100524110239,
+        "backlog": 16.333333333333332,
+        "minutes": 1658.9388888888889,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 7200,
+        "truth": "exponential",
+        "policy": "due-first",
+        "n": 3,
+        "coverage": 0.5815,
+        "attemptedCoverage": 0.5815,
+        "recall": 0.46188825835540986,
+        "backlog": 302.6666666666667,
+        "minutes": 13166.355555555556,
+        "shortfallDays": 118
+      },
+      {
+        "budgetSeconds": 7200,
+        "truth": "exponential",
+        "policy": "adaptive",
+        "n": 3,
+        "coverage": 0.2145,
+        "attemptedCoverage": 0.2145,
+        "recall": 0.18464888949110558,
+        "backlog": 28,
+        "minutes": 2384.8166666666666,
+        "shortfallDays": 118
+      }
+    ]
+  },
   "version": "0.3.0",
   "assumptions": {
     "count": 4000,
@@ -55,7 +206,7 @@
     "retention": 0.9,
     "sessionTimes": "morning 70% cap; evening 6h later remaining budget; new morning only",
     "cost": "synthetic 18-32s new or 4-10s review plus 5s failure; not measured",
-    "forecast": "heuristic 7-day known due histogram + assumed 3 future reviews, not calibrated"
+    "forecast": "heuristic 7-day future calendar bins + assumed 3 future reviews; morning backlog separate from intraday retries; not calibrated"
   },
   "runs": [
     {
@@ -77,7 +228,7 @@
       "peakSeconds": 1800,
       "backlogPeak": 389,
       "preExamBacklog": 66,
-      "shortfallDays": 118
+      "shortfallDays": 116
     },
     {
       "policy": "adaptive",
@@ -87,18 +238,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 314,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18817684522711886,
-      "reviewAccuracy": 0.7386315342116447,
-      "total": 11823,
-      "spentSeconds": 99252,
+      "coverage": 0.2785,
+      "attemptedCoverage": 0.2785,
+      "meanExpectedRecall": 0.24242850926090842,
+      "reviewAccuracy": 0.6458803033408486,
+      "total": 19830,
+      "spentSeconds": 179870,
       "peakSeconds": 1800,
-      "backlogPeak": 129,
-      "preExamBacklog": 20,
-      "shortfallDays": 118
+      "backlogPeak": 376,
+      "preExamBacklog": 49,
+      "shortfallDays": 116
     },
     {
       "policy": "due-first",
@@ -119,7 +270,7 @@
       "peakSeconds": 1800,
       "backlogPeak": 415,
       "preExamBacklog": 54,
-      "shortfallDays": 118
+      "shortfallDays": 115
     },
     {
       "policy": "adaptive",
@@ -129,18 +280,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 307,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.1874876312571734,
-      "reviewAccuracy": 0.7192552670259676,
-      "total": 12304,
-      "spentSeconds": 104467,
+      "coverage": 0.27675,
+      "attemptedCoverage": 0.27675,
+      "meanExpectedRecall": 0.24183626532294866,
+      "reviewAccuracy": 0.6343189284811726,
+      "total": 20092,
+      "spentSeconds": 182873,
       "peakSeconds": 1800,
-      "backlogPeak": 173,
-      "preExamBacklog": 17,
-      "shortfallDays": 118
+      "backlogPeak": 363,
+      "preExamBacklog": 50,
+      "shortfallDays": 115
     },
     {
       "policy": "due-first",
@@ -161,7 +312,7 @@
       "peakSeconds": 1800,
       "backlogPeak": 392,
       "preExamBacklog": 85,
-      "shortfallDays": 118
+      "shortfallDays": 116
     },
     {
       "policy": "adaptive",
@@ -171,18 +322,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 329,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.1882412269189346,
-      "reviewAccuracy": 0.7439239168721381,
-      "total": 11414,
-      "spentSeconds": 95325,
+      "coverage": 0.28225,
+      "attemptedCoverage": 0.28225,
+      "meanExpectedRecall": 0.24649410297914798,
+      "reviewAccuracy": 0.6529405716635821,
+      "total": 19781,
+      "spentSeconds": 178092,
       "peakSeconds": 1800,
-      "backlogPeak": 140,
-      "preExamBacklog": 16,
-      "shortfallDays": 118
+      "backlogPeak": 356,
+      "preExamBacklog": 44,
+      "shortfallDays": 116
     },
     {
       "policy": "due-first",
@@ -203,7 +354,7 @@
       "peakSeconds": 1800,
       "backlogPeak": 526,
       "preExamBacklog": 473,
-      "shortfallDays": 118
+      "shortfallDays": 116
     },
     {
       "policy": "adaptive",
@@ -213,18 +364,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 146,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18579848780513697,
-      "reviewAccuracy": 0.5590455049944506,
-      "total": 18078,
-      "spentSeconds": 167515,
+      "coverage": 0.2365,
+      "attemptedCoverage": 0.2365,
+      "meanExpectedRecall": 0.1349823080319378,
+      "reviewAccuracy": 0.21961755254701576,
+      "total": 19129,
+      "spentSeconds": 210834,
       "peakSeconds": 1800,
-      "backlogPeak": 290,
-      "preExamBacklog": 34,
-      "shortfallDays": 118
+      "backlogPeak": 431,
+      "preExamBacklog": 357,
+      "shortfallDays": 116
     },
     {
       "policy": "due-first",
@@ -245,7 +396,7 @@
       "peakSeconds": 1800,
       "backlogPeak": 534,
       "preExamBacklog": 509,
-      "shortfallDays": 118
+      "shortfallDays": 117
     },
     {
       "policy": "adaptive",
@@ -255,18 +406,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 157,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.1858051356818429,
-      "reviewAccuracy": 0.5592353856412536,
-      "total": 18054,
-      "spentSeconds": 167224,
+      "coverage": 0.23925,
+      "attemptedCoverage": 0.23925,
+      "meanExpectedRecall": 0.13165776991171282,
+      "reviewAccuracy": 0.2138358122055788,
+      "total": 19050,
+      "spentSeconds": 210639,
       "peakSeconds": 1800,
-      "backlogPeak": 301,
-      "preExamBacklog": 35,
-      "shortfallDays": 118
+      "backlogPeak": 457,
+      "preExamBacklog": 396,
+      "shortfallDays": 117
     },
     {
       "policy": "due-first",
@@ -287,7 +438,7 @@
       "peakSeconds": 1800,
       "backlogPeak": 520,
       "preExamBacklog": 468,
-      "shortfallDays": 118
+      "shortfallDays": 116
     },
     {
       "policy": "adaptive",
@@ -297,18 +448,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 144,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18656169837404543,
-      "reviewAccuracy": 0.5774924201890494,
-      "total": 16879,
-      "spentSeconds": 154545,
+      "coverage": 0.236,
+      "attemptedCoverage": 0.236,
+      "meanExpectedRecall": 0.1412535536954068,
+      "reviewAccuracy": 0.23217655693017403,
+      "total": 19220,
+      "spentSeconds": 210390,
       "peakSeconds": 1800,
-      "backlogPeak": 284,
-      "preExamBacklog": 28,
-      "shortfallDays": 118
+      "backlogPeak": 426,
+      "preExamBacklog": 313,
+      "shortfallDays": 116
     },
     {
       "policy": "due-first",
@@ -329,7 +480,7 @@
       "peakSeconds": 3600,
       "backlogPeak": 316,
       "preExamBacklog": 185,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "policy": "adaptive",
@@ -339,18 +490,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 763,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18760044328387993,
-      "reviewAccuracy": 0.7336031023436183,
-      "total": 11920,
-      "spentSeconds": 100320,
-      "peakSeconds": 1973,
-      "backlogPeak": 118,
-      "preExamBacklog": 19,
-      "shortfallDays": 118
+      "coverage": 0.39075,
+      "attemptedCoverage": 0.39075,
+      "meanExpectedRecall": 0.33474143802859607,
+      "reviewAccuracy": 0.6648879745411296,
+      "total": 31872,
+      "spentSeconds": 290458,
+      "peakSeconds": 3222,
+      "backlogPeak": 195,
+      "preExamBacklog": 89,
+      "shortfallDays": 111
     },
     {
       "policy": "due-first",
@@ -371,7 +522,7 @@
       "peakSeconds": 3600,
       "backlogPeak": 341,
       "preExamBacklog": 135,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "policy": "adaptive",
@@ -381,18 +532,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 789,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18763935725456798,
-      "reviewAccuracy": 0.7276303674562652,
-      "total": 12005,
-      "spentSeconds": 101368,
-      "peakSeconds": 2154,
-      "backlogPeak": 116,
-      "preExamBacklog": 14,
-      "shortfallDays": 118
+      "coverage": 0.39725,
+      "attemptedCoverage": 0.39725,
+      "meanExpectedRecall": 0.34211161592135364,
+      "reviewAccuracy": 0.6637055433502086,
+      "total": 32196,
+      "spentSeconds": 293514,
+      "peakSeconds": 3416,
+      "backlogPeak": 186,
+      "preExamBacklog": 87,
+      "shortfallDays": 111
     },
     {
       "policy": "due-first",
@@ -413,7 +564,7 @@
       "peakSeconds": 3600,
       "backlogPeak": 319,
       "preExamBacklog": 145,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "policy": "adaptive",
@@ -423,18 +574,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 741,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18834321518485928,
-      "reviewAccuracy": 0.741367343397536,
-      "total": 11584,
-      "spentSeconds": 96921,
-      "peakSeconds": 2073,
-      "backlogPeak": 113,
-      "preExamBacklog": 16,
-      "shortfallDays": 118
+      "coverage": 0.38525,
+      "attemptedCoverage": 0.38525,
+      "meanExpectedRecall": 0.3306649793511625,
+      "reviewAccuracy": 0.6601178781925344,
+      "total": 31790,
+      "spentSeconds": 289940,
+      "peakSeconds": 3348,
+      "backlogPeak": 188,
+      "preExamBacklog": 84,
+      "shortfallDays": 111
     },
     {
       "policy": "due-first",
@@ -455,7 +606,7 @@
       "peakSeconds": 3600,
       "backlogPeak": 404,
       "preExamBacklog": 136,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "policy": "adaptive",
@@ -465,18 +616,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 445,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18490994488586726,
-      "reviewAccuracy": 0.625761421319797,
-      "total": 15818,
-      "spentSeconds": 141309,
-      "peakSeconds": 2523,
-      "backlogPeak": 134,
-      "preExamBacklog": 29,
-      "shortfallDays": 118
+      "coverage": 0.31125,
+      "attemptedCoverage": 0.31125,
+      "meanExpectedRecall": 0.26128776006530174,
+      "reviewAccuracy": 0.564548845122031,
+      "total": 31011,
+      "spentSeconds": 292273,
+      "peakSeconds": 3600,
+      "backlogPeak": 259,
+      "preExamBacklog": 76,
+      "shortfallDays": 111
     },
     {
       "policy": "due-first",
@@ -497,7 +648,7 @@
       "peakSeconds": 3600,
       "backlogPeak": 461,
       "preExamBacklog": 133,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "policy": "adaptive",
@@ -507,18 +658,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 430,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18452152920610204,
-      "reviewAccuracy": 0.6168155672500306,
-      "total": 16400,
-      "spentSeconds": 146999,
-      "peakSeconds": 2671,
-      "backlogPeak": 135,
-      "preExamBacklog": 30,
-      "shortfallDays": 118
+      "coverage": 0.3075,
+      "attemptedCoverage": 0.3075,
+      "meanExpectedRecall": 0.2581694967343793,
+      "reviewAccuracy": 0.5634651476737678,
+      "total": 30801,
+      "spentSeconds": 289988,
+      "peakSeconds": 3599,
+      "backlogPeak": 263,
+      "preExamBacklog": 65,
+      "shortfallDays": 111
     },
     {
       "policy": "due-first",
@@ -539,7 +690,7 @@
       "peakSeconds": 3600,
       "backlogPeak": 442,
       "preExamBacklog": 190,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "policy": "adaptive",
@@ -549,18 +700,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 401,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.1845151943813475,
-      "reviewAccuracy": 0.6218316138071583,
-      "total": 15760,
-      "spentSeconds": 140959,
-      "peakSeconds": 2492,
-      "backlogPeak": 131,
-      "preExamBacklog": 25,
-      "shortfallDays": 118
+      "coverage": 0.30025,
+      "attemptedCoverage": 0.30025,
+      "meanExpectedRecall": 0.24842739365997416,
+      "reviewAccuracy": 0.5563982303828626,
+      "total": 30464,
+      "spentSeconds": 287607,
+      "peakSeconds": 3600,
+      "backlogPeak": 217,
+      "preExamBacklog": 87,
+      "shortfallDays": 111
     },
     {
       "policy": "due-first",
@@ -581,7 +732,7 @@
       "peakSeconds": 7200,
       "backlogPeak": 549,
       "preExamBacklog": 335,
-      "shortfallDays": 118
+      "shortfallDays": 99
     },
     {
       "policy": "adaptive",
@@ -591,18 +742,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 1663,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18760044328387993,
-      "reviewAccuracy": 0.7336031023436183,
-      "total": 11920,
-      "spentSeconds": 100320,
-      "peakSeconds": 1973,
-      "backlogPeak": 118,
-      "preExamBacklog": 19,
-      "shortfallDays": 118
+      "coverage": 0.61575,
+      "attemptedCoverage": 0.61575,
+      "meanExpectedRecall": 0.5226963231869126,
+      "reviewAccuracy": 0.6458295242622591,
+      "total": 56357,
+      "spentSeconds": 524451,
+      "peakSeconds": 5344,
+      "backlogPeak": 265,
+      "preExamBacklog": 213,
+      "shortfallDays": 94
     },
     {
       "policy": "due-first",
@@ -623,7 +774,7 @@
       "peakSeconds": 7200,
       "backlogPeak": 516,
       "preExamBacklog": 311,
-      "shortfallDays": 118
+      "shortfallDays": 100
     },
     {
       "policy": "adaptive",
@@ -633,18 +784,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 1693,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18763935725456798,
-      "reviewAccuracy": 0.7276303674562652,
-      "total": 12005,
-      "spentSeconds": 101368,
-      "peakSeconds": 2154,
-      "backlogPeak": 116,
-      "preExamBacklog": 14,
-      "shortfallDays": 118
+      "coverage": 0.62325,
+      "attemptedCoverage": 0.62325,
+      "meanExpectedRecall": 0.5304698082033398,
+      "reviewAccuracy": 0.6463045381584708,
+      "total": 56517,
+      "spentSeconds": 526671,
+      "peakSeconds": 5488,
+      "backlogPeak": 252,
+      "preExamBacklog": 194,
+      "shortfallDays": 94
     },
     {
       "policy": "due-first",
@@ -665,7 +816,7 @@
       "peakSeconds": 7200,
       "backlogPeak": 533,
       "preExamBacklog": 340,
-      "shortfallDays": 118
+      "shortfallDays": 100
     },
     {
       "policy": "adaptive",
@@ -675,18 +826,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 1605,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18834321518485928,
-      "reviewAccuracy": 0.741367343397536,
-      "total": 11584,
-      "spentSeconds": 96921,
-      "peakSeconds": 2073,
-      "backlogPeak": 113,
-      "preExamBacklog": 16,
-      "shortfallDays": 118
+      "coverage": 0.60125,
+      "attemptedCoverage": 0.60125,
+      "meanExpectedRecall": 0.5082877095215199,
+      "reviewAccuracy": 0.6416843027074364,
+      "total": 56417,
+      "spentSeconds": 524968,
+      "peakSeconds": 5539,
+      "backlogPeak": 262,
+      "preExamBacklog": 180,
+      "shortfallDays": 95
     },
     {
       "policy": "due-first",
@@ -707,7 +858,7 @@
       "peakSeconds": 7200,
       "backlogPeak": 508,
       "preExamBacklog": 319,
-      "shortfallDays": 118
+      "shortfallDays": 104
     },
     {
       "policy": "adaptive",
@@ -717,18 +868,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 973,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18490994488586726,
-      "reviewAccuracy": 0.625761421319797,
-      "total": 15818,
-      "spentSeconds": 141309,
-      "peakSeconds": 2523,
-      "backlogPeak": 134,
-      "preExamBacklog": 29,
-      "shortfallDays": 118
+      "coverage": 0.44325,
+      "attemptedCoverage": 0.44325,
+      "meanExpectedRecall": 0.36446081371130185,
+      "reviewAccuracy": 0.5379678107426799,
+      "total": 52543,
+      "spentSeconds": 506336,
+      "peakSeconds": 5770,
+      "backlogPeak": 296,
+      "preExamBacklog": 174,
+      "shortfallDays": 104
     },
     {
       "policy": "due-first",
@@ -749,7 +900,7 @@
       "peakSeconds": 7200,
       "backlogPeak": 486,
       "preExamBacklog": 297,
-      "shortfallDays": 118
+      "shortfallDays": 105
     },
     {
       "policy": "adaptive",
@@ -759,18 +910,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 945,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.18452152920610204,
-      "reviewAccuracy": 0.6168155672500306,
-      "total": 16400,
-      "spentSeconds": 146999,
-      "peakSeconds": 2671,
-      "backlogPeak": 135,
-      "preExamBacklog": 30,
-      "shortfallDays": 118
+      "coverage": 0.43625,
+      "attemptedCoverage": 0.43625,
+      "meanExpectedRecall": 0.3575178170452181,
+      "reviewAccuracy": 0.536117513771145,
+      "total": 52139,
+      "spentSeconds": 502153,
+      "peakSeconds": 5628,
+      "backlogPeak": 293,
+      "preExamBacklog": 176,
+      "shortfallDays": 104
     },
     {
       "policy": "due-first",
@@ -791,7 +942,7 @@
       "peakSeconds": 7200,
       "backlogPeak": 491,
       "preExamBacklog": 292,
-      "shortfallDays": 118
+      "shortfallDays": 104
     },
     {
       "policy": "adaptive",
@@ -801,18 +952,18 @@
       "count": 4000,
       "days": 120,
       "retention": 0.9,
-      "newCount": 58,
+      "newCount": 958,
       "rechecks": 800,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "meanExpectedRecall": 0.1845151943813475,
-      "reviewAccuracy": 0.6218316138071583,
-      "total": 15760,
-      "spentSeconds": 140959,
-      "peakSeconds": 2492,
-      "backlogPeak": 131,
-      "preExamBacklog": 25,
-      "shortfallDays": 118
+      "coverage": 0.4395,
+      "attemptedCoverage": 0.4395,
+      "meanExpectedRecall": 0.3534397319657661,
+      "reviewAccuracy": 0.5301466275659824,
+      "total": 52108,
+      "spentSeconds": 503963,
+      "peakSeconds": 5615,
+      "backlogPeak": 287,
+      "preExamBacklog": 173,
+      "shortfallDays": 104
     }
   ],
   "groups": [
@@ -826,19 +977,19 @@
       "recall": 0.2497423263465085,
       "backlog": 68.33333333333333,
       "minutes": 3526.5666666666666,
-      "shortfallDays": 118
+      "shortfallDays": 115.66666666666667
     },
     {
       "budgetSeconds": 1800,
       "truth": "power",
       "policy": "adaptive",
       "n": 3,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "recall": 0.18796856780107563,
-      "backlog": 17.666666666666668,
-      "minutes": 1661.3555555555554,
-      "shortfallDays": 118
+      "coverage": 0.2791666666666667,
+      "attemptedCoverage": 0.2791666666666667,
+      "recall": 0.2435862925210017,
+      "backlog": 47.666666666666664,
+      "minutes": 3004.638888888889,
+      "shortfallDays": 115.66666666666667
     },
     {
       "budgetSeconds": 1800,
@@ -850,19 +1001,19 @@
       "recall": 0.12676163924943476,
       "backlog": 483.3333333333333,
       "minutes": 3543.472222222222,
-      "shortfallDays": 118
+      "shortfallDays": 116.33333333333333
     },
     {
       "budgetSeconds": 1800,
       "truth": "exponential",
       "policy": "adaptive",
       "n": 3,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "recall": 0.18605510728700844,
-      "backlog": 32.333333333333336,
-      "minutes": 2718.244444444444,
-      "shortfallDays": 118
+      "coverage": 0.23725,
+      "attemptedCoverage": 0.23725,
+      "recall": 0.13596454387968582,
+      "backlog": 355.3333333333333,
+      "minutes": 3510.35,
+      "shortfallDays": 116.33333333333333
     },
     {
       "budgetSeconds": 3600,
@@ -874,19 +1025,19 @@
       "recall": 0.4184004153418454,
       "backlog": 155,
       "minutes": 6862.1611111111115,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "budgetSeconds": 3600,
       "truth": "power",
       "policy": "adaptive",
       "n": 3,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "recall": 0.18786100524110239,
-      "backlog": 16.333333333333332,
-      "minutes": 1658.9388888888889,
-      "shortfallDays": 118
+      "coverage": 0.3910833333333333,
+      "attemptedCoverage": 0.3910833333333333,
+      "recall": 0.33583934443370406,
+      "backlog": 86.66666666666667,
+      "minutes": 4855.066666666667,
+      "shortfallDays": 111
     },
     {
       "budgetSeconds": 3600,
@@ -898,19 +1049,19 @@
       "recall": 0.2681251722968342,
       "backlog": 153,
       "minutes": 6911.083333333333,
-      "shortfallDays": 118
+      "shortfallDays": 111
     },
     {
       "budgetSeconds": 3600,
       "truth": "exponential",
       "policy": "adaptive",
       "n": 3,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "recall": 0.18464888949110558,
-      "backlog": 28,
-      "minutes": 2384.8166666666666,
-      "shortfallDays": 118
+      "coverage": 0.30633333333333335,
+      "attemptedCoverage": 0.30633333333333335,
+      "recall": 0.25596155015321836,
+      "backlog": 76,
+      "minutes": 4832.6,
+      "shortfallDays": 111
     },
     {
       "budgetSeconds": 7200,
@@ -922,19 +1073,19 @@
       "recall": 0.6863290266391685,
       "backlog": 328.6666666666667,
       "minutes": 12447.377777777778,
-      "shortfallDays": 118
+      "shortfallDays": 99.66666666666667
     },
     {
       "budgetSeconds": 7200,
       "truth": "power",
       "policy": "adaptive",
       "n": 3,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "recall": 0.18786100524110239,
-      "backlog": 16.333333333333332,
-      "minutes": 1658.9388888888889,
-      "shortfallDays": 118
+      "coverage": 0.6134166666666666,
+      "attemptedCoverage": 0.6134166666666666,
+      "recall": 0.5204846136372575,
+      "backlog": 195.66666666666666,
+      "minutes": 8756.055555555557,
+      "shortfallDays": 94.33333333333333
     },
     {
       "budgetSeconds": 7200,
@@ -946,19 +1097,19 @@
       "recall": 0.46188825835540986,
       "backlog": 302.6666666666667,
       "minutes": 13166.355555555556,
-      "shortfallDays": 118
+      "shortfallDays": 104.33333333333333
     },
     {
       "budgetSeconds": 7200,
       "truth": "exponential",
       "policy": "adaptive",
       "n": 3,
-      "coverage": 0.2145,
-      "attemptedCoverage": 0.2145,
-      "recall": 0.18464888949110558,
-      "backlog": 28,
-      "minutes": 2384.8166666666666,
-      "shortfallDays": 118
+      "coverage": 0.43966666666666665,
+      "attemptedCoverage": 0.43966666666666665,
+      "recall": 0.35847278757409534,
+      "backlog": 174.33333333333334,
+      "minutes": 8402.511111111111,
+      "shortfallDays": 104
     }
   ]
 }
