@@ -1714,7 +1714,15 @@
         "assessment": "supports"
       },
       "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
-      "recommendedTReview": "scope check required before retaining T in next approved revision"
+      "recommendedTReview": "scope check required before retaining T in next approved revision",
+      "officialContextRechecked": {
+        "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+        "page": 16,
+        "role": "passage",
+        "assessment": "supports person/recipient availability to perform requested work; not proof of meeting schedule alone",
+        "suggestedExample": "Are you available to review the draft this afternoon?",
+        "access": "page image"
+      }
     },
     {
       "proposalId": "pilot-005",
@@ -1807,7 +1815,14 @@
         "assessment": "supports"
       },
       "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
-      "recommendedTReview": "scope check required before retaining T in next approved revision"
+      "recommendedTReview": "scope check required before retaining T in next approved revision",
+      "officialContextRechecked": {
+        "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+        "page": 11,
+        "role": "passage",
+        "assessment": "intransitive benefit occurs without from complement; T supports benefit verb but not exact benefit from pattern",
+        "access": "page image"
+      }
     },
     {
       "proposalId": "pilot-009",
@@ -1986,7 +2001,14 @@
         "access": "body",
         "assessment": "supports"
       },
-      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
+      "officialContextRechecked": {
+        "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+        "page": 15,
+        "role": "passage",
+        "assessment": "meet requirements directly observed; deadline collocation independent lexical review",
+        "access": "page image"
+      }
     },
     {
       "proposalId": "pilot-017",
@@ -2056,7 +2078,14 @@
         "assessment": "supports"
       },
       "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
-      "recommendedTReview": "scope check required before retaining T in next approved revision"
+      "recommendedTReview": "scope check required before retaining T in next approved revision",
+      "officialContextRechecked": {
+        "url": "https://www.kr.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
+        "page": 14,
+        "role": "passage",
+        "assessment": "passive delayed flight directly observed; active verb example separate editorial task",
+        "access": "page image"
+      }
     },
     {
       "proposalId": "v03-020",
@@ -2215,6 +2244,35 @@
       "pos": "preposition",
       "note": "prepositions outside WordNet four POS categories",
       "url": "https://www.collinsdictionary.com/dictionary/english/despite"
+    }
+  ],
+  "semanticBoundaryNotes": [
+    {
+      "headword": "outstanding",
+      "source": "https://www.collinsdictionary.com/dictionary/english/outstanding",
+      "locator": "COBUILD 1–3",
+      "additionalMeaning": "미해결의; outstanding issue",
+      "recommendation": "review as contextual branch, no new ID"
+    },
+    {
+      "headword": "issue",
+      "source": "https://www.collinsdictionary.com/dictionary/english/issue",
+      "locator": "British noun 2, verb 22/27; American noun 8",
+      "additionalMeaning": "간행물의 호; 문서 발급과 환불 지급의 공통 제공 의미",
+      "recommendation": "retain two collocations but review shared sense; no duplicate card"
+    },
+    {
+      "headword": "meet",
+      "source": "https://www.collinsdictionary.com/dictionary/english/meet",
+      "locator": "COBUILD 1,9",
+      "recommendation": "만나다 vs 요건/기한 충족; two fulfillment collocations, one semantic cluster"
+    },
+    {
+      "headword": "cover",
+      "source": "https://www.collinsdictionary.com/dictionary/english/cover",
+      "locator": "COBUILD 1,20; British verb 13–15",
+      "additionalMeaning": "범위에 포함하다; 보증하다; 비용 부담하다; 업무 대행하다",
+      "recommendation": "distinguish meaning by object/context; do not automatically merge"
     }
   ]
 }
