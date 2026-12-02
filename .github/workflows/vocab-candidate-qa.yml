@@ -78,3 +78,8 @@ jobs:
           node workstreams/04-vocab/validate-qc-direct-v056.cjs
           node --test workstreams/04-vocab/validate-qc-direct-v056.test.cjs
           if node workstreams/04-vocab/validate-qc-direct-v056.cjs --release; then exit 1; fi
+      - name: ADR014 v057 first100 portable regression
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v057.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v057.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v057.cjs --release; then exit 1; fi
