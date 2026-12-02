@@ -1,0 +1,25 @@
+{
+  "format": "VOCAB990_BETA_GIT_BLOB_LOCK",
+  "sourceCommit": "fbfa99d0c8eb8cba18142d375ed443a91b4d57e9",
+  "category": "core and historical regression",
+  "entries": {
+    "simulator/engine.cjs": "a9ca8561b03b45ffac837ae5b6caac5f729a7229",
+    "simulator/run.cjs": "671796235b4fcaadbb064ce6ddc8f12189bfa0c5",
+    "simulator/model-v2.cjs": "22164f2884c37603d5df1bc07bcfe3f3c07138ab",
+    "simulator/study-v2.cjs": "206633f0de8f1716d056a520c8e7425092a14f50",
+    "simulator/journal-v3.cjs": "d1db670b2d69b742f014d1aa4613c22ff42654b8",
+    "simulator/planner-v3.cjs": "297258cd2fd1ed2a4d33e66e4df92720a3142fef",
+    "simulator/study-v3.cjs": "8fd2abbf542d3fc4f0b339e5d45498a0c09390f7",
+    "simulator/research-journal-v4.cjs": "66f2cfa05bfbf1f85f989f9b7d21b7bf1becf08b",
+    "simulator/utility-v4.cjs": "9b1d97234b1112b1abddbc27bb74b70bc97aac02",
+    "tests/engine.test.cjs": "ee85ec6cbc35bd70284c431662d79f033a2e61df",
+    "tests/node-smoke-v2.cjs": "cd65b5a61ee3c34aa5299491e8f68146d5df0c25",
+    "tests/reference-v2.test.cjs": "32d1f170d3a0e4dad7829b7a6a9e6529e42398b9",
+    "tests/study-v2.test.cjs": "349542b6aceab2afd427b25f4d8866ef911c4ae0",
+    "tests/learning-v3.test.cjs": "945c49d7392c08930df64f4bba8b4c257f60ccd7",
+    "tests/research-v4.test.cjs": "4574d374242833471220e78ab85902a0b2bbad94",
+    "tests/reference/fsrs6-oracle.cjs": "7631d1fdc45cdc76c082158c95ce994e827420dc",
+    "tests/reference/LICENSE.upstream": "ba030f520ac6576497f8d43424108f9f4eaf05d6",
+    "tests/reference/provenance.json": "836a0d672588244c57829856fd075e6a7e6c7264"
+  }
+}
