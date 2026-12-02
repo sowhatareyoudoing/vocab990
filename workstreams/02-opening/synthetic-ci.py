@@ -2,7 +2,7 @@
 import hashlib,json,shutil,subprocess,sys
 from pathlib import Path
 root=Path(__file__).resolve().parent; dst=Path(sys.argv[1]).resolve(); dst.mkdir(parents=True,exist_ok=True); (dst/'assets').mkdir(exist_ok=True)
-for name in ['gate.mjs','gate-test.mjs','gate-v2.mjs','gate-v2-test.mjs','mock.html','optional-media.mjs','adr021-http.py','adr021-http-v2.py','adr021-sw.mjs']:
+for name in ['gate.mjs','gate-test.mjs','gate-v2.mjs','gate-v2-test.mjs','mock.html','optional-media.mjs','adr021-http.py','adr021-http-v2.py','adr021-sw.mjs','adr021-sw-v2.mjs']:
  shutil.copyfile(root/name,dst/name)
 manifest=[]
 for id,w,h in [('4K',2160,3840),('FHD',1080,1920)]:

@@ -114,10 +114,12 @@ with sync_playwright() as p:
   q=page()
   try:
    persist(q,'4K')
-   q.evaluate("""async()=>{await navigator.serviceWorker.register('./adr021-sw.mjs',{type:'module'});await navigator.serviceWorker.ready}""")
+   q.evaluate("""async()=>{await navigator.serviceWorker.register('./adr021-sw-v2.mjs',{type:'module'});await navigator.serviceWorker.ready}""")
    q.reload();q.wait_for_function('!!navigator.serviceWorker.controller && !!window.media',timeout=10000)
+   persisted=q.evaluate("""async()=>{try{const a=media.ASSETS[0],c=await caches.open(media.CACHE),hit=await c.match(media.assetURL(a));const b=await media.verify(hit,a);return {ok:true,bytes:b.byteLength}}catch(e){return {ok:false,error:String(e)}}}""")
+   assert persisted['ok'],{'cacheAfterReload':persisted}
    network_down(q);before=outage['requests']
-   result=q.evaluate("""async()=>{const a=media.ASSETS[0],u=media.assetURL(a);return Promise.all([null,'bytes=0-1','bytes=999999999-'].map(async x=>{const r=await fetch(u,x?{headers:{Range:x},cache:'no-store'}:{cache:'no-store'});return [r.status,(await r.arrayBuffer()).byteLength,r.headers.get('Content-Range')]}))}""")
+   result=q.evaluate("""async()=>{const a=media.ASSETS[0],u=media.assetURL(a);return Promise.all([null,'bytes=0-1','bytes=999999999-'].map(async x=>{const r=await fetch(u,x?{headers:{Range:x},cache:'no-store'}:{cache:'no-store'});return [r.status,(await r.arrayBuffer()).byteLength,r.headers.get('Content-Range'),r.headers.get('X-UX02-QA-Cache'),r.headers.get('X-UX02-QA-Detail')]}))}""")
    assert [x[0] for x in result]==[200,206,416],result;assert result[1][1]==2;assert outage['requests']==before,{'unexpectedNetworkRequests':outage['requests']-before}
    # A corrupt cache must not be served; verified full response only, network unavailable.
    q.evaluate("""async()=>{const a=media.ASSETS[0],c=await caches.open(media.CACHE);await c.put(media.assetURL(a),new Response(new Uint8Array(a.bytes)))}""")

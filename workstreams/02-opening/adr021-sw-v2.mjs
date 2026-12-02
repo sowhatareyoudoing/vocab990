@@ -1,0 +1,5 @@
+// ADR-021 isolated diagnostic worker. No production shell or learner storage access.
+import {ASSETS,assetURL,CACHE,verify,rangeResponse} from './optional-media.mjs';
+const safe=e=>String(e?.message||e).replace(/[^\x20-\x7e]/g,'?').slice(0,120);
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const a=ASSETS.find(a=>assetURL(a,self.location.href)===r.url);if(!a)return;
+ e.respondWith((async()=>{let stage='open',detail='';try{const c=await caches.open(CACHE);stage='match';const hit=await c.match(r.url);if(hit){stage='verify';try{const b=await verify(hit,a);stage='range';const out=rangeResponse(b,r.headers.get('Range'));out.headers.set('X-UX02-QA-Cache','verified');return out}catch(err){detail=safe(err);if(stage==='verify')try{await c.delete(r.url)}catch{}}}else{stage='miss';detail='keys='+String((await c.keys()).length)}}catch(err){detail=safe(err)}try{return await fetch(r)}catch{return new Response(null,{status:503,headers:{'X-UX02-QA-Cache':stage,'X-UX02-QA-Detail':detail}})}})());});
