@@ -44,6 +44,41 @@ async function main(){
    const other=await browser.newContext();try{const p=await other.newPage();await go(p);await p.evaluate(()=>fixture.open('faults'));await reject(()=>p.evaluate(()=>fixture.h('faults').status()))}finally{await other.close()}
   });
   await test('future IDB schema rejected',async()=>{await page.evaluate(()=>new Promise((ok,bad)=>{const r=indexedDB.open('vocab990-adr017-fixture-future',2);r.onsuccess=()=>{r.result.close();ok()};r.onerror=()=>bad(r.error)}));await reject(()=>page.evaluate(()=>fixture.open('future')))});
+  await test('activation intent survives page close; no recall before activation',async()=>{
+   let p=await ctx.newPage();await go(p);
+   await p.evaluate(async()=>{const f=fixture;await f.seed('intent-reopen');await f.open('intent-reopen');await f.h('intent-reopen').stage(f.words(24));await f.installFence('intent-reopen');await f.h('intent-reopen').intent(0)});
+   await p.close();
+   await page.evaluate(async()=>{await fixture.open('intent-reopen');await fixture.h('intent-reopen').status()});
+   const before=await page.evaluate(()=>fixture.stats('intent-reopen'));assert.equal(before.phase,'intent');assert.equal(before.events,0);
+   await reject(()=>page.evaluate(()=>fixture.apply('intent-reopen',1,fixture.start('early','s',fixture.T,[fixture.card(0)]))));
+   assert.equal((await page.evaluate(()=>fixture.stats('intent-reopen'))).events,0);
+   await page.evaluate(async()=>{const f=fixture;await f.open('intent-reopen');await f.h('intent-reopen').status();await f.h('intent-reopen').activate(1,f.T)});
+   assert.equal((await page.evaluate(()=>fixture.stats('intent-reopen'))).phase,'active')
+  });
+  await test('noncooperative writer between activation intent and commit',async()=>{
+   await page.evaluate(async()=>{const f=fixture;await f.seed('intent-drift');await f.open('intent-drift');await f.h('intent-drift').stage(f.words(24));await f.installFence('intent-drift');await f.h('intent-drift').intent(0)});
+   assert.equal(await peer.evaluate(()=>fixture.oldWrite('intent-drift',false)),true);
+   await reject(()=>page.evaluate(()=>fixture.h('intent-drift').activate(1,fixture.T)));
+   const before=await page.evaluate(()=>fixture.stats('intent-drift'));assert.equal(before.phase,'intent');assert.equal(before.events,0);assert.equal(before.sourceRevision,7);
+   assert.equal(await page.evaluate(()=>JSON.parse(fixture.read('intent-drift').raw).revision),8);
+   await page.evaluate(()=>fixture.open('intent-drift'));await reject(()=>page.evaluate(()=>fixture.h('intent-drift').status()))
+  });
+  await test('backup replay rejects altered session with recomputed valid SHA256',async()=>{
+   const raw=await page.evaluate(async()=>{const f=fixture,b=JSON.parse(await f.h('faults').exportBackup());b.payload.sessions[0].cursor=0;b.digest=await f.sha(JSON.stringify(b.payload));f.copySource('faults','replay-corrupt');await f.open('replay-corrupt');return JSON.stringify(b)});
+   let message='';try{await page.evaluate(raw=>fixture.h('replay-corrupt').restoreBackup(raw),raw)}catch(e){message=String(e)}
+   assert.match(message,/replay mismatch sessions/);await page.evaluate(()=>fixture.open('replay-corrupt'));await reject(()=>page.evaluate(()=>fixture.h('replay-corrupt').status()))
+  });
+  await test('versionchange closes stale connection and aborted upgrade preserves data',async()=>{
+   await page.evaluate(()=>fixture.create('upgrade-abort'));await page.evaluate(()=>fixture.apply('upgrade-abort',2,fixture.start('s','s',fixture.T,[fixture.card(0)])));
+   const before=await page.evaluate(()=>fixture.stats('upgrade-abort'));
+   const aborted=await peer.evaluate(()=>new Promise((ok,bad)=>{const r=indexedDB.open('vocab990-adr017-fixture-upgrade-abort',2);r.onblocked=()=>bad(Error('unexpected blocked upgrade'));r.onupgradeneeded=()=>r.transaction.abort();r.onerror=()=>ok(r.error.name);r.onsuccess=()=>{r.result.close();bad(Error('unexpected upgrade success'))}}));
+   assert.equal(aborted,'AbortError');await reject(()=>page.evaluate(()=>fixture.apply('upgrade-abort',3,fixture.recall('a','s',fixture.T+1,fixture.card(0)))));
+   await page.evaluate(async()=>{await fixture.open('upgrade-abort');await fixture.h('upgrade-abort').status()});assert.deepEqual(await page.evaluate(()=>fixture.stats('upgrade-abort')),before)
+  });
+  await test('raw IDB blocked upgrade signal, release, and abort',async()=>{
+   const trace=await page.evaluate(()=>new Promise((ok,bad)=>{const name='vocab990-adr017-fixture-blocked-raw',first=indexedDB.open(name,1),seen=[];first.onerror=()=>bad(first.error);first.onupgradeneeded=()=>first.result.createObjectStore('only');first.onsuccess=()=>{const held=first.result;held.onversionchange=()=>seen.push('versionchange');const r=indexedDB.open(name,2);r.onblocked=()=>{seen.push('blocked');held.close()};r.onupgradeneeded=()=>{seen.push('upgrade');r.transaction.abort()};r.onerror=()=>{seen.push(r.error.name);ok(seen)};r.onsuccess=()=>{r.result.close();bad(Error('unexpected success'))}}}));
+   assert.deepEqual(trace,['versionchange','blocked','upgrade','AbortError'])
+  });
   let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);console.log('STRESS '+JSON.stringify(load))}
   const result={engine,version:browser.version(),groups,stress:load,actualBrowser:true,quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
   fs.writeFileSync('persistence-'+engine+'-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
