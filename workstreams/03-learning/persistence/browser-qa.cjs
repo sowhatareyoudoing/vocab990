@@ -126,9 +126,18 @@ async function main(){
    await page.evaluate(()=>new Promise((ok,bad)=>{const r=indexedDB.open('vocab990-adr017-fixture-checkpoint-bad',1);r.onerror=()=>bad(r.error);r.onsuccess=()=>{const db=r.result,t=db.transaction(['meta'],'readwrite'),s=t.objectStore('meta'),g=s.get('verified-checkpoint');g.onsuccess=()=>{const cp=g.result;cp.parts.memory='b'.repeat(64);s.put(cp)};t.oncomplete=()=>{db.close();ok()};t.onabort=()=>{db.close();bad(t.error)}}}));
    await page.evaluate(()=>fixture.open('checkpoint-bad'));await reject(()=>page.evaluate(()=>fixture.h('checkpoint-bad').status()))
   });
-  let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);console.log('STRESS '+JSON.stringify(load))}
-  const result={engine,version:browser.version(),groups,stress:load,actualBrowser:true,quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
-  fs.writeFileSync('persistence-'+engine+'-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
+  let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);assert.equal(load.originalBackupHash,load.restoredBackupHash);console.log('STRESS '+JSON.stringify(load))}
+  const path='persistence-'+engine+'-result.json',result={engine,version:browser.version(),commit:process.env.GITHUB_SHA??null,groups,stress:load,actualBrowser:true,integrityStatus:'PASS',storageTelemetry:{status:'NOT_RUN'},quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
+  const save=()=>fs.writeFileSync(path,JSON.stringify(result,null,2)+'\n');
+  save();console.log('INTEGRITY '+JSON.stringify({status:result.integrityStatus,groups:groups.length,stress:load!==null}));
+  if(stress){
+   // Evidence survives a failed metric. Preserve a failed CI gate for incomplete measurements.
+   try{result.storageTelemetry=await page.evaluate(()=>fixture.storageTelemetry())}
+   catch(e){result.storageTelemetry={status:'INCOMPLETE',errorName:e.name,errorMessage:e.message}}
+   save();console.log('STORAGE_TELEMETRY '+JSON.stringify(result.storageTelemetry));
+   if(result.storageTelemetry.status!=='COMPLETE')process.exitCode=1;
+  }
+  console.log(JSON.stringify(result));
  }finally{await ctx.close();await browser.close();await host.close()}
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
