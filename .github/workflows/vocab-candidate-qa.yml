@@ -58,3 +58,8 @@ jobs:
           node --expose-gc workstreams/04-vocab/benchmark-qc-release.cjs
       - name: Verify ADR014 four lexical review batches
         run: node --test workstreams/04-vocab/validate-qc-batches.test.cjs
+      - name: ADR014 direct lexical follow-up gate
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v051.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v051.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v051.cjs --release; then exit 1; fi
