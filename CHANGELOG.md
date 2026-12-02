@@ -172,3 +172,7 @@
 
 ## ADR-021 반복 재생 및 캐시 수명 검증 (2026-12-02)
 - 순차 CI 및 확대 실제 HTTP: Chromium30/30, WebKit25/30(저장/재로드 실패5), 양쪽 Node47/47. 원본 추가14/14 standalone. Optional-only IndexedDB 저장 대체 실험 및 7개 HTTP 시험 등록, CI 결과 미확정. 기존 원본/재생 gate/실패 이력 및 통합 HOLD 유지.
+
+
+## ADR-021 최종 독립 IDB 후보 (2026-12-02)
+- 독립 IDB adapter/worker/gate HTTP 회귀 완료. 최종 CI 46844455274 양 엔진 83/83 PASS; 기존 CacheStorage 실패 및 초기 Python 문법 실패 기록 보존. 실제 원본 최신2/4 실패 포함, 5초/4K/원본 동결 유지. 최종 통합 계약 및 총괄 인계 보고서 등록. INTEGRATION HOLD.

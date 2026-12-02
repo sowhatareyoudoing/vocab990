@@ -386,3 +386,19 @@
 | 양 엔진 반복 4K/FHD | PASS 각3/3 | native ended under 5s |
 | 별도 IDB candidate HTTP | PENDING | 46834721550, 7 cases, 미확인 |
 | 실제 iPhone/rights/operation | NOT RUN | 별도 승인 |
+
+
+## ADR-021 최종 독립 후보 (2026-12-02)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 최종 CI 양 엔진 Node | PASS 47/47 각각 | 46844455274 synthetic |
+| 최종 CI 양 엔진 실제 HTTP gate | PASS 29/29 각각 | jobs143333173431/143333173808 |
+| 최종 CI 양 엔진 IDB reload/offline/Range | PASS 7/7 각각 | synthetic, origin outage |
+| 최종 CI 총 실행 | PASS 166/166 | 동일 Node 세트 반복 포함 |
+| 실제 원본 최신 Node | PASS 41/41 | 기존+v2 gate, real digest |
+| 실제 원본 최신 standalone | FAIL 2/4 | 4K/FHD deadline, muted retry/skip PASS |
+| 실제 원본 FHD 경과시간 | 5007.3ms | strict real-time 5s 보장 아님 |
+| 증거 ZIP CRC 및 3파일 SHA256 | PASS | 최신 ZIP 재확인 |
+| 이전 CacheStorage 실패 | OPEN / 보존 | IDB 독립 대체 후보, 원인 미확정 |
+| 실제 iPhone/PWA cold offline/권리/운영 회귀 | NOT RUN | 별도 승인 |
+| 총괄 인계 | 보고서 등록 | ADR021_FINAL_REPORT.md, INTEGRATION HOLD |
