@@ -105,6 +105,27 @@ async function main(){
    const recovered=await page.evaluate(async()=>{const f=fixture;await f.open('byte-resume');const m=await f.h('byte-resume').restoreFile(window.byteFixture);await f.installFence('byte-resume');await f.h('byte-resume').activate(m.revision,f.T);return f.stats('byte-resume')});
    assert.deepEqual(recovered,result.source)
   });
+  await test('supplement events, checkpoint persistence and both backup formats',async()=>{
+   const out=await page.evaluate(async()=>{const f=fixture;await f.create('profile-check');const h=f.h('profile-check'),initial=await h.preferences(),before=await h.snapshot();
+    const setting={eventId:'settings',type:'settings',at:f.T,patch:{goal:55,visuals:true}},bookmark={eventId:'bookmark',type:'bookmark',at:f.T,cardId:f.card(0),star:false};
+    let m=(await h.apply(2,setting)).meta;m=(await h.apply(m.revision,bookmark)).meta;m=(await h.apply(m.revision,f.start('start','s',f.T,[f.card(0)]))).meta;
+    m=(await h.apply(m.revision,{eventId:'observe',type:'observe',sessionId:'s',at:f.T+1,cardId:f.card(0),kind:'hinted',correct:true,hintUsed:true,revealedBeforeResponse:false})).meta;
+    const snap=await h.snapshot();if(snap.memory.length||snap.daily.length||snap.sessions[0].cursor!==0)throw Error('observation changed learning state');
+    const cp=await h.saveCheckpoint(m.revision);await f.open('profile-check');await f.h('profile-check').status();
+    const pref=await f.h('profile-check').preferences();if(pref.settings.goal!==55||pref.bookmarks[f.word(0)])throw Error('preferences mismatch');
+    const raw=await f.h('profile-check').exportBackup(),frames=[];for await(const x of f.h('profile-check').exportFrames())frames.push(x);
+    for(const n of ['profile-json','profile-frames']){f.copySource('profile-check',n);await f.open(n);const dst=f.h(n),staged=n==='profile-json'?await dst.restoreBackup(raw):await dst.restoreFrames(frames);await f.installFence(n);await dst.activate(staged.revision,f.T);if(JSON.stringify(await dst.preferences())!==JSON.stringify(pref))throw Error('restore preferences')}
+    const after=await f.h('profile-check').snapshot();if(JSON.stringify(before.source)!==JSON.stringify(after.source))throw Error('source changed');
+    return {initial,pref,cp,rev:m.revision,seq:m.seq}
+   });assert.equal(out.seq,4);assert.equal(out.cp.meta.revision,out.rev);
+   await page.evaluate(async()=>{const f=fixture,h=f.h('profile-check');await h.apply(6,f.recall('answer','s',f.T+2,f.card(0)));await f.open('profile-check');await f.h('profile-check').status()});
+   assert.equal((await page.evaluate(()=>fixture.stats('profile-check'))).count,1)
+  });
+  await test('checkpoint corruption blocks startup; checkpoint never bypasses event replay',async()=>{
+   await page.evaluate(async()=>{const f=fixture;await f.create('checkpoint-bad');await f.h('checkpoint-bad').saveCheckpoint(2);f.h('checkpoint-bad').close()});
+   await page.evaluate(()=>new Promise((ok,bad)=>{const r=indexedDB.open('vocab990-adr017-fixture-checkpoint-bad',1);r.onerror=()=>bad(r.error);r.onsuccess=()=>{const db=r.result,t=db.transaction(['meta'],'readwrite'),s=t.objectStore('meta'),g=s.get('verified-checkpoint');g.onsuccess=()=>{const cp=g.result;cp.parts.memory='b'.repeat(64);s.put(cp)};t.oncomplete=()=>{db.close();ok()};t.onabort=()=>{db.close();bad(t.error)}}}));
+   await page.evaluate(()=>fixture.open('checkpoint-bad'));await reject(()=>page.evaluate(()=>fixture.h('checkpoint-bad').status()))
+  });
   let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);console.log('STRESS '+JSON.stringify(load))}
   const result={engine,version:browser.version(),groups,stress:load,actualBrowser:true,quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
   fs.writeFileSync('persistence-'+engine+'-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
