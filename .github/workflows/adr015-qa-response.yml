@@ -1,4 +1,4 @@
-name: ADR-020 pre-redeployment ui-2 QA response verification
+name: ADR-020 post-redeployment ui-3 QA response verification
 on:
   push:
     branches: [qa/adr015-response-hash]
@@ -15,7 +15,7 @@ jobs:
           python3 - <<'PY'
           import urllib.request, urllib.parse, hashlib, struct
           base='https://vocab990-qa.pages.dev/'
-          expected={"index.html":"fb9ec241dfa1013a81e537ab0f34e1afc1580f113b91949e810115ad10ec1e2d","data-safety.js?release=v3.5.0-ui-2":"d412f752b42a29c5d4acd3df71bf6403e776297c0c4c05c9b13f60668f5c84fa","sw.js":"0df72a0c5d90f975e089ac2adfbb2b1310c227d7b202c1f4302590ac05a02e99","manifest.webmanifest":"b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png?v=1":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png?v=1":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png?v=1":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png?v=1":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"}
+          expected={"index.html":"79fe09aa0b50dced3a988785250495ae2c7b563f8664e91d4650b430d3ca33a2","data-safety.js?release=v3.5.0-ui-3":"801ffebfb69fb649a2dc493529b2a4e1da03f8241b6f3f3675a54b7ad41b2613","manifest.webmanifest":"b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png?v=1":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png?v=1":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png?v=1":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png?v=1":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33","sw.js":"234ab6bc8eddfadb92a1fe0a07d6adbe3255a388c35000257ae0792ff3f0399c"}
           sizes={'engram-xv-icon-512.png?v=1':512,'engram-xv-icon-192.png?v=1':192,'engram-xv-apple-touch-icon-180.png?v=1':180,'engram-xv-icon-maskable-512.png?v=1':512}
           def read(url,allowed,digest,png=None):
               req=urllib.request.Request(url,headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','User-Agent':'VOCAB990-ADR020-QA'})
@@ -35,5 +35,5 @@ jobs:
               read(url,{url},digest,sizes.get(path))
           read(base.rstrip('/'),{base.rstrip('/'),base},expected['index.html'])
           read(base+'index.html',{base,base.rstrip('/'),base+'index.html'},expected['index.html'])
-          print('PASS: V3.5.0-ui-2 9/9 exact HTTPS hashes; 4/4 PNG MIME, query and dimensions; 2/2 aliases',flush=True)
+          print('PASS: V3.5.0-ui-3 9/9 exact HTTPS hashes; 4/4 PNG MIME, query and dimensions; 2/2 aliases',flush=True)
           PY
