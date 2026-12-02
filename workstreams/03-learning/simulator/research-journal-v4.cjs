@@ -14,7 +14,7 @@ function createJournal(catalog,{retention=.9,auditDelayDays=1}={}){
  assert(Array.isArray(catalog)&&catalog.length>0&&catalog.length<=20000&&catalog.every(x=>typeof x==='string'&&/^fixture-[0-9]{6}-s[0-9]{2}$/.test(x))&&new Set(catalog).size===catalog.length,'synthetic sense catalog');
  assert(Number.isFinite(retention)&&retention>=.8&&retention<=.97&&int(auditDelayDays,1,30),'configuration');
  const ids=new Set(catalog),config={version:VERSION,model:'fsrs6-core-v0.2.0',policy:'research-only-v1',retention,auditDelayDays,catalog:[...catalog].sort()};
- const entries=[],seen=new Map(),states=new Map(),known=new Map(),undo=new Map();let last=-1;
+ const entries=[],seen=new Map(),states=new Map(),known=new Map(),observed=new Map(),undo=new Map();let last=-1;
  const current=k=>states.get(k)??null;
  function normalize(e){
   const base=['eventId','kind','at','sessionId'];assert(plain(e)&&id(e.eventId)&&id(e.sessionId)&&time(e.at),'event identity');
@@ -49,11 +49,11 @@ function createJournal(catalog,{retention=.9,auditDelayDays=1}={}){
   if(e.kind==='undo'){
    const target=entries[entries.length-1];assert(target&&target.event.kind!=='undo'&&target.event.eventId===e.targetId&&target.event.sessionId===e.sessionId,'only last action same session');
    const prev=undo.get(e.targetId);
-   if(prev.k!==null){if(prev.state===null)states.delete(prev.k);else states.set(prev.k,prev.state)}
+   if(prev.k!==null){if(prev.state===null)states.delete(prev.k);else states.set(prev.k,prev.state);if(prev.observed===null)observed.delete(prev.k);else observed.set(prev.k,prev.observed)}
    if(prev.known===null)known.delete(prev.sense);else known.set(prev.sense,prev.known);
   }else{
    const k=e.kind==='observation'?key(e.senseId,e.modality):null,prev=k===null?null:current(k),prior=known.get(e.senseId)??null;
-   let next=prev,kn=prior;
+   let next=prev,kn=prior;const lastObserved=k===null?null:observed.get(k)??null;
    if(e.kind==='known_claim'){
     // Claim never creates memory evidence or erases prior observed state.
     if(prior===null||prior.status==='unverified')kn={status:'unverified',firstPass:null,verifiedAt:null};
@@ -70,18 +70,19 @@ function createJournal(catalog,{retention=.9,auditDelayDays=1}={}){
     if(prior&&e.modality==='orthographic_semantic'&&eligible&&e.assessment==='objective'&&e.reason==='known_audit'){
       if(!e.correct)kn={status:'needs_learning',firstPass:null,verifiedAt:null};
       else if(prior.firstPass===null)kn={status:'diagnostic_pass',firstPass:e.at,verifiedAt:null};
-      else if(e.at-prior.firstPass>=auditDelayDays*DAY)kn={status:'verified_orthographic',firstPass:prior.firstPass,verifiedAt:e.at};
+      else if(lastObserved!==null&&e.at-prior.firstPass>=auditDelayDays*DAY&&e.at-lastObserved>=auditDelayDays*DAY)kn={status:'verified_orthographic',firstPass:prior.firstPass,verifiedAt:e.at};
     }
     if(prior&&e.modality==='orthographic_semantic'&&eligible&&!e.correct&&e.reason!=='delayed_test')kn={status:'needs_learning',firstPass:null,verifiedAt:null};
    }
-   undo.set(e.eventId,{k,state:prev,sense:e.senseId,known:prior});
+   undo.set(e.eventId,{k,state:prev,sense:e.senseId,known:prior,observed:lastObserved});
+   if(k!==null)observed.set(k,e.at);
    if(k!==null&&next!==prev)states.set(k,Object.freeze(next));
    if(kn!==prior&&kn!==null)known.set(e.senseId,Object.freeze(kn));
   }
   entries.push({event:e,derived});seen.set(e.eventId,raw);last=e.at;return {duplicate:false,revision:entries.length,derived:copy(derived)};
  }
  const exportLog=()=>({format:FORMAT,config:copy(config),revision:entries.length,events:entries.map(x=>copy(x.event))});
- return {append,export:exportLog,revision:()=>entries.length,get:(s,m)=>copy(current(key(s,m))),known:s=>copy(known.get(s)??null),records:()=>copy(entries),state:()=>({memory:Object.fromEntries([...states].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,copy(v)])),known:Object.fromEntries([...known].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,copy(v)]))})};
+ return {append,export:exportLog,revision:()=>entries.length,get:(s,m)=>copy(current(key(s,m))),known:s=>copy(known.get(s)??null),records:()=>copy(entries),state:()=>({lastObserved:Object.fromEntries([...observed].sort(([a],[b])=>a.localeCompare(b))),memory:Object.fromEntries([...states].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,copy(v)])),known:Object.fromEntries([...known].sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,copy(v)]))})};
 }
 function restore(snapshot,catalog,options){
  fields(snapshot,['format','config','revision','events']);assert(snapshot.format===FORMAT&&Array.isArray(snapshot.events)&&snapshot.events.length<=200000&&snapshot.revision===snapshot.events.length,'snapshot');
