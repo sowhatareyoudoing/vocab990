@@ -343,3 +343,18 @@
 | iPhone/PWA/실제 SW Range/메모리/운영 회귀/권리 | NOT RUN | 별도 승인 및 실기기 필요 |
 | 코드·로그 GitHub 원문 일치 | PASS | 16개 fetch, Git blob SHA1 일치 |
 | 공개 바이너리/main/운영 코드/06 변경 | 없음 | 독립 workstream 및 관리 문서만 변경 |
+
+
+## UX-02 ADR-021 검증 (2026-12-02)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 승인 ZIP/5개 파일 | PASS | SHA256/CRC/manifest/ffprobe 기존 일치 |
+| 기존+신규 Node | PASS 41/41 | 실제 승인 MP4 hash, 모형 DOM/decoder/cache, 실제 digest/Response |
+| Chromium 원본 standalone | PASS 8/8 | 2회 4K/FHD/muted retry/skip, 4K ended 4961.4ms 양회 |
+| Synthetic local | PASS 41/41 Node | FFmpeg synthetic generation/ffprobe/decode, 별도 증거 |
+| 실제 HTTP Chromium | BLOCKED | 관리자 navigation 정책 |
+| 실제 WebKit | NOT RUN | 로컬 실행 파일 없음 |
+| 독립 Actions | 등록 완료/실행 미확인 | push run ID/jobs/log 접근 불가, 실제 CI count 없음 |
+| 실제 HTTP CacheStorage/offline/SW Range | NOT RUN | 독립 시험 코드만 등록 |
+| 실제 iPhone/PWA/메모리/권리/운영 회귀 | NOT RUN | 별도 승인 필요 |
+| 운영/main/06/공개 media | 변경 없음 | HOLD 유지 |
