@@ -372,3 +372,17 @@
 | 동작 줄이기/4K/FHD origin-offline cache 재생 | PASS 양 엔진 | 최종 실제 HTTP synthetic |
 | Chromium SW Range/손상 | PASS | 200/206/416 및 503 |
 | 실제 iPhone/PWA cold offline/권리/운영 통합 | NOT RUN | 별도 승인 |
+
+
+## ADR-021 확대 반복/캐시 수명 (2026-12-02)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 승인 ZIP 및 5파일 | PASS | SHA256/CRC/manifest/ffprobe |
+| 로컬 원본 Node | PASS 47/47 | mock storage/decoder + 실제 digest |
+| 원본 standalone 추가 | PASS 14/14 | 3×4+유음2 |
+| CI Node | PASS 47/47 각각 | 46833823789 synthetic |
+| Chromium HTTP | PASS 30/30 | job143297203828 |
+| WebKit HTTP | FAIL 25/30 | job143297204299, CacheStorage lifecycle5 |
+| 양 엔진 반복 4K/FHD | PASS 각3/3 | native ended under 5s |
+| 별도 IDB candidate HTTP | PENDING | 46834721550, 7 cases, 미확인 |
+| 실제 iPhone/rights/operation | NOT RUN | 별도 승인 |

@@ -269,3 +269,8 @@ DATA-01 및 DATA-02 설계와 QA-01 기준 테스트를 우선. 기존 24 ID 매
 ## UX-02 ADR-021 후속 실제 HTTP QA (2026-12-02) / HOLD
 - push Actions 직접 조회 및 job 원본 로그 확보. Run 46830959078 Chromium Node41/41 HTTP19/19, WebKit Node41/41 HTTP16/19. 후속 실제 origin socket outage 및 native reduced preference 시험으로 WebKit 동작 줄이기/FHD/4K 캐시 재생 PASS, worker 문제 잔존. 최종 candidate ffc5b5d30d5d537b546fa9179bfbedcb47333208 / run 46832518657 양 엔진 Node47/47 HTTP19/20 각각. Chromium FHD deadline 4999.4ms/mediaTime4.878885/35 dropped FAIL; WebKit after-reload cache not-full-200 FAIL, 정확 원인 미확정. Chromium SW Range 200/206/416/손상503 PASS. 합성 영상 실제 HTTP CI이며 승인 원본/iOS 아님.
 - 실제 원본 ZIP·두 MP4 해시 재확인, 로컬 Node47/47, 기존 standalone 실제 원본 8/8은 역사적 증거. 신규 idle-only optional-cache-qa, 6 tests, independent diagnostic worker/HTTP v2, workflow source-only trigger. gate-v2 및 원본 manifest 변경 없음. 기존 시험/실패 기록 유지. ADR021_FOLLOWUP_REPORT.md 및 두 CI evidence log 참조. 운영 파일/main/06/자산/배포 변경 없음, 실제 iPhone/권리/통합 HOLD.
+
+
+## UX-02 ADR-021 반복 재생·캐시 수명 진단 (2026-12-02) / HOLD
+- 승인 ZIP/5파일 SHA256·CRC·manifest 재검증, 실제 원본 Node47/47, 추가 standalone Chromium 14/14(3×4 및 사용자 제스처 유음2; actual iOS/청취 아님). 원본/5초/4K 우선 동결. 실제 HTTP synthetic run 46833823789 SHA 043e1a2cf2d4f98d571c232ad49a2c1ce2871099: Chromium Node47/47 HTTP30/30, WebKit Node47/47 HTTP25/30. 양 엔진 반복 4K/FHD 각각3/3. WebKit 일반 reload에서 SW 없이 cache name은 남고 keys=[], hit=false 관측; controlled reload 재현, persistent prime 실패. 정확 원인/실기기 미확정. 5 실패 보존.
+- 독립 IDB optional video candidate 94e3aa68de710bc10f5e44ddc6ce101d39ce91ae 별도 구현, learner DB 접근 없음. 7개 신규 실제 HTTP 시험, CI 46834721550 진행 중/결과 미확인. 기존 CacheStorage suite 유지. ADR021_REPEAT_REPORT.md 및 CI 로그 참조. 운영/main/06/공개 media/배포 변경 없음.

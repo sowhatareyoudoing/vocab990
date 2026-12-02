@@ -168,3 +168,7 @@
 
 ## ADR-021 후속 HTTP QA (2026-12-02)
 - 실제 Actions 로그 확보, 동작 줄이기 및 origin outage cache 재생 시험 개선, idle-only cache priming 및 readback 시험 6개, 진단 worker 추가. 최종 synthetic CI Node47/47 양쪽, HTTP19/20 양쪽. Chromium FHD timeout 및 WebKit reload cache validation FAIL 보존. 운영/영상/음원 미변경.
+
+
+## ADR-021 반복 재생 및 캐시 수명 검증 (2026-12-02)
+- 순차 CI 및 확대 실제 HTTP: Chromium30/30, WebKit25/30(저장/재로드 실패5), 양쪽 Node47/47. 원본 추가14/14 standalone. Optional-only IndexedDB 저장 대체 실험 및 7개 HTTP 시험 등록, CI 결과 미확정. 기존 원본/재생 gate/실패 이력 및 통합 HOLD 유지.
