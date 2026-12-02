@@ -49,7 +49,8 @@ async function stress(n,cycles=25){
  const q=performance.now(),raw=await h(n).exportBackup(),backupMs=performance.now()-q;
  copySource(n,n+'-restore');await open(n+'-restore');const r=performance.now();await h(n+'-restore').restoreBackup(raw);const restoreMs=performance.now()-r;
  await installFence(n+'-restore');await h(n+'-restore').activate(revision,T);const restored=await stats(n+'-restore');d.assert(d.eq(restored,post),'restore accounting');
- const estimate=await navigator.storage.estimate?.();const persisted=await navigator.storage.persisted?.();let persistRequest=null;try{if(navigator.storage.persist)persistRequest=await navigator.storage.persist()}catch(e){persistRequest='rejected: '+e.name}
- return {post,restored,recallCommits:seq,totalCommands:post.events,elapsedMs:elapsed,appendMs:summary(durations),queryMs:summary(queryDurations),coldReplayMs,backupMs,restoreMs,backupBytes:new TextEncoder().encode(raw).length,heartbeat,maxObservedTimerGapMs:maxGap,estimate,persisted,persistRequest,durability:h(n+'-restore').durability()};
+ const originalBackupHash=await db.sha(raw),restoredBackupHash=await db.sha(await h(n+'-restore').exportBackup());d.assert(originalBackupHash===restoredBackupHash&&d.eq(original,read(n+'-restore')),'exact backup/source mismatch');
+ return {post,restored,recallCommits:seq,totalCommands:post.events,elapsedMs:elapsed,appendMs:summary(durations),queryMs:summary(queryDurations),coldReplayMs,backupMs,restoreMs,backupBytes:new TextEncoder().encode(raw).length,heartbeat,maxObservedTimerGapMs:maxGap,originalBackupHash,restoredBackupHash,durability:h(n+'-restore').durability()};
 }
-module.exports={T,word,sense,card,words,seed,read,copySource,installFence,oldWrite,open,h,create,start,recall,close,stats,apply,stress,sha:db.sha,validateSnapshot:db.validateSnapshot,strictParse:d.strictParse};
+async function storageTelemetry(){return require('./storage-telemetry.cjs').collect(()=>navigator.storage)}
+module.exports={storageTelemetry,T,word,sense,card,words,seed,read,copySource,installFence,oldWrite,open,h,create,start,recall,close,stats,apply,stress,sha:db.sha,validateSnapshot:db.validateSnapshot,strictParse:d.strictParse};
