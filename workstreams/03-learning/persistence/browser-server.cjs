@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
 const root=path.resolve(__dirname,'..');
-const files=['persistence/browser-fixture.cjs','persistence/database.cjs','persistence/idb-kernel.cjs','persistence/paged-replay.cjs','persistence/frame-backup.cjs','persistence/frame-restore.cjs','persistence/byte-transport.cjs','persistence/domain.cjs','persistence/reference/safety-v350.cjs','migration/migration-proof.cjs','migration/reference/safety-v341.cjs','simulator/model-v2.cjs','simulator/research-journal-v4.cjs'];
+const files=['persistence/browser-fixture.cjs','persistence/database.cjs','persistence/idb-kernel.cjs','persistence/paged-replay.cjs','persistence/frame-backup.cjs','persistence/frame-restore.cjs','persistence/byte-transport.cjs','persistence/domain.cjs','persistence/supplement.cjs','persistence/verified-checkpoint.cjs','persistence/reference/safety-v350.cjs','migration/migration-proof.cjs','migration/reference/safety-v341.cjs','simulator/model-v2.cjs','simulator/research-journal-v4.cjs'];
 function source(){
  const entries=files.map(f=>JSON.stringify(f)+':function(module,require){\n'+fs.readFileSync(path.join(root,f),'utf8')+'\n}');
  return '(function(){const files={'+entries.join(',')+'},cache={};function load(p){if(cache[p])return cache[p].exports;if(!files[p])throw Error("module "+p);const m={exports:{}};cache[p]=m;files[p](m,s=>{const out=[];for(const q of (p.split("/").slice(0,-1).join("/")+"/"+s).split("/")){if(q==="..")out.pop();else if(q!==".")out.push(q)}return load(out.join("/"))});return m.exports}window.fixture=load("persistence/browser-fixture.cjs")})()';
