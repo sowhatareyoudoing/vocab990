@@ -1,0 +1,5062 @@
+{
+  "format": "VOCAB990_ADR014_QC_LEDGER",
+  "version": "qc500-v0.5.0",
+  "baselineSha256": "c89e84573543c05b3de18cc7feacb25d3298274c34702ae35f83d50b92edd9c6",
+  "status": "release-hold",
+  "releaseReadyCount": 0,
+  "humanReviewedCount": 0,
+  "batches": [
+    {
+      "batch": 0,
+      "words": 100,
+      "senses": 104,
+      "ipaHeadwordMatches": 100,
+      "wordnetPosSlots": 104,
+      "generalDrafts": 0,
+      "releaseReady": 0,
+      "held": 100
+    },
+    {
+      "batch": 1,
+      "words": 100,
+      "senses": 168,
+      "ipaHeadwordMatches": 100,
+      "wordnetPosSlots": 168,
+      "generalDrafts": 68,
+      "releaseReady": 0,
+      "held": 100
+    },
+    {
+      "batch": 2,
+      "words": 100,
+      "senses": 115,
+      "ipaHeadwordMatches": 100,
+      "wordnetPosSlots": 115,
+      "generalDrafts": 15,
+      "releaseReady": 0,
+      "held": 100
+    },
+    {
+      "batch": 3,
+      "words": 100,
+      "senses": 119,
+      "ipaHeadwordMatches": 100,
+      "wordnetPosSlots": 117,
+      "generalDrafts": 19,
+      "releaseReady": 0,
+      "held": 100
+    },
+    {
+      "batch": 4,
+      "words": 100,
+      "senses": 110,
+      "ipaHeadwordMatches": 100,
+      "wordnetPosSlots": 109,
+      "generalDrafts": 10,
+      "releaseReady": 0,
+      "held": 100
+    }
+  ],
+  "rows": [
+    {
+      "id": "v000001",
+      "word": "confirm",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000002",
+      "word": "attend",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000003",
+      "word": "purchase",
+      "batch": 0,
+      "senses": 2,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000004",
+      "word": "available",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000005",
+      "word": "receipt",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000006",
+      "word": "deliver",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000007",
+      "word": "eligible",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000008",
+      "word": "complimentary",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000009",
+      "word": "mandatory",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000010",
+      "word": "inventory",
+      "batch": 0,
+      "senses": 2,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000011",
+      "word": "reimburse",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000012",
+      "word": "renovate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000013",
+      "word": "allocate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000014",
+      "word": "waive",
+      "batch": 0,
+      "senses": 2,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000015",
+      "word": "expedite",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000016",
+      "word": "adhere",
+      "batch": 0,
+      "senses": 2,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000017",
+      "word": "prospective",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000018",
+      "word": "discrepancy",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000019",
+      "word": "contingent",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000020",
+      "word": "stipulate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000021",
+      "word": "commensurate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000022",
+      "word": "rectify",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000023",
+      "word": "mitigate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000024",
+      "word": "prerequisite",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000025",
+      "word": "schedule",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000026",
+      "word": "appointment",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000027",
+      "word": "reservation",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000028",
+      "word": "customer",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000029",
+      "word": "employee",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000030",
+      "word": "manager",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000031",
+      "word": "meeting",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000032",
+      "word": "notice",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000033",
+      "word": "submit",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000034",
+      "word": "request",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000035",
+      "word": "approve",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000036",
+      "word": "cancel",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000037",
+      "word": "delay",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000038",
+      "word": "discount",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000039",
+      "word": "refund",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000040",
+      "word": "invoice",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000041",
+      "word": "supplier",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000042",
+      "word": "shipment",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000043",
+      "word": "warehouse",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000044",
+      "word": "deadline",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000045",
+      "word": "contract",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000046",
+      "word": "agreement",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000047",
+      "word": "policy",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000048",
+      "word": "procedure",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000049",
+      "word": "requirement",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000050",
+      "word": "qualify",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000051",
+      "word": "application",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000052",
+      "word": "candidate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000053",
+      "word": "vacancy",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000054",
+      "word": "recruit",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000055",
+      "word": "orientation",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000056",
+      "word": "training",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000057",
+      "word": "performance",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000058",
+      "word": "promotion",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000059",
+      "word": "salary",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000060",
+      "word": "benefit",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000061",
+      "word": "expense",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000062",
+      "word": "budget",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000063",
+      "word": "revenue",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000064",
+      "word": "profit",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000065",
+      "word": "estimate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000066",
+      "word": "quotation",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000067",
+      "word": "payment",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000068",
+      "word": "balance",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000069",
+      "word": "deposit",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000070",
+      "word": "transaction",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000071",
+      "word": "audit",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000072",
+      "word": "expenditure",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000073",
+      "word": "forecast",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000074",
+      "word": "merger",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000075",
+      "word": "acquisition",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000076",
+      "word": "facility",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000077",
+      "word": "maintenance",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000078",
+      "word": "equipment",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000079",
+      "word": "inspection",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000080",
+      "word": "defect",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000081",
+      "word": "warranty",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000082",
+      "word": "replacement",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000083",
+      "word": "installation",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000084",
+      "word": "operate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000085",
+      "word": "efficient",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000086",
+      "word": "implement",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000087",
+      "word": "comply",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000088",
+      "word": "regulation",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000089",
+      "word": "authorize",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000090",
+      "word": "confidential",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000091",
+      "word": "disclose",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000092",
+      "word": "negotiate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000093",
+      "word": "renew",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000094",
+      "word": "terminate",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000095",
+      "word": "amend",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000096",
+      "word": "provision",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000097",
+      "word": "obligation",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000098",
+      "word": "exempt",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000099",
+      "word": "feasible",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000100",
+      "word": "substantial",
+      "batch": 0,
+      "senses": 1,
+      "stage": "AI-editorial-and-lexical-comparison; direct source partial",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-001",
+      "word": "outstanding",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-002",
+      "word": "issue",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-003",
+      "word": "meet",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-004",
+      "word": "cover",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-005",
+      "word": "address",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-006",
+      "word": "account",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-007",
+      "word": "board",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-008",
+      "word": "charge",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-009",
+      "word": "conduct",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-010",
+      "word": "draw",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-011",
+      "word": "honor",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-012",
+      "word": "observe",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-013",
+      "word": "party",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-014",
+      "word": "present",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-015",
+      "word": "rate",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-016",
+      "word": "regular",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-017",
+      "word": "run",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-018",
+      "word": "secure",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-019",
+      "word": "serve",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-020",
+      "word": "subject",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-021",
+      "word": "term",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-022",
+      "word": "extend",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-023",
+      "word": "accommodate",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-024",
+      "word": "resume",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-025",
+      "word": "access",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-026",
+      "word": "advance",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-027",
+      "word": "apply",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-028",
+      "word": "assign",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-029",
+      "word": "assume",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-030",
+      "word": "attain",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-031",
+      "word": "attitude",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-032",
+      "word": "authority",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-033",
+      "word": "brief",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-034",
+      "word": "capacity",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-035",
+      "word": "certificate",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-036",
+      "word": "claim",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-037",
+      "word": "commission",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-038",
+      "word": "commit",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-039",
+      "word": "compensation",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-040",
+      "word": "competitive",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-041",
+      "word": "concession",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-042",
+      "word": "condition",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-043",
+      "word": "consider",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-044",
+      "word": "consent",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-045",
+      "word": "consult",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-046",
+      "word": "contact",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-047",
+      "word": "credit",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-048",
+      "word": "deduct",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-049",
+      "word": "designate",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-050",
+      "word": "discharge",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-051",
+      "word": "dispatch",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-052",
+      "word": "distribution",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-053",
+      "word": "document",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-054",
+      "word": "draft",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-055",
+      "word": "due",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-056",
+      "word": "enclose",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-057",
+      "word": "endorse",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-058",
+      "word": "engage",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-059",
+      "word": "enroll",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-060",
+      "word": "entitle",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-061",
+      "word": "evaluate",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-062",
+      "word": "execute",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-063",
+      "word": "exhibit",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-064",
+      "word": "expire",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-065",
+      "word": "express",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-066",
+      "word": "file",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-067",
+      "word": "fine",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-068",
+      "word": "firm",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-069",
+      "word": "forward",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-070",
+      "word": "grant",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-071",
+      "word": "handle",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-072",
+      "word": "hold",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-073",
+      "word": "impose",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-074",
+      "word": "inquiry",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-075",
+      "word": "installment",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-076",
+      "word": "instruction",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-077",
+      "word": "interest",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-078",
+      "word": "introduce",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-079",
+      "word": "license",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-080",
+      "word": "maintain",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-081",
+      "word": "market",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-082",
+      "word": "motion",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-083",
+      "word": "notify",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-084",
+      "word": "obtain",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-085",
+      "word": "occupy",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-086",
+      "word": "offer",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-087",
+      "word": "order",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-088",
+      "word": "outlet",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-089",
+      "word": "partner",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-090",
+      "word": "permit",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-091",
+      "word": "post",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-092",
+      "word": "process",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-093",
+      "word": "prompt",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-094",
+      "word": "property",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-095",
+      "word": "quote",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-096",
+      "word": "raise",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-097",
+      "word": "record",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-098",
+      "word": "refer",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-099",
+      "word": "release",
+      "batch": 1,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-100",
+      "word": "resolve",
+      "batch": 1,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-001",
+      "word": "accept",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-002",
+      "word": "achieve",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-003",
+      "word": "administer",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-004",
+      "word": "advertise",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-005",
+      "word": "applicant",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-006",
+      "word": "arrange",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-007",
+      "word": "assist",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-008",
+      "word": "associate",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-009",
+      "word": "assurance",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-010",
+      "word": "attendance",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-011",
+      "word": "attorney",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-012",
+      "word": "authorization",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-013",
+      "word": "awareness",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-014",
+      "word": "award",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-015",
+      "word": "branch",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-016",
+      "word": "brochure",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-017",
+      "word": "bulletin",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-018",
+      "word": "campaign",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-019",
+      "word": "career",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-020",
+      "word": "casual",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-021",
+      "word": "circulate",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-022",
+      "word": "client",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-023",
+      "word": "colleague",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-024",
+      "word": "collaborate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-025",
+      "word": "committee",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-026",
+      "word": "communicate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-027",
+      "word": "compare",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-028",
+      "word": "complaint",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-029",
+      "word": "complete",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-030",
+      "word": "comprehensive",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-031",
+      "word": "conference",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-032",
+      "word": "congratulate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-033",
+      "word": "consolidate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-034",
+      "word": "consultant",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-035",
+      "word": "consumer",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-036",
+      "word": "contribute",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-037",
+      "word": "convenient",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-038",
+      "word": "coordinate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-039",
+      "word": "corporate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-040",
+      "word": "correspondence",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-041",
+      "word": "courteous",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-042",
+      "word": "credential",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-043",
+      "word": "criterion",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-044",
+      "word": "delegate",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-045",
+      "word": "department",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-046",
+      "word": "dependable",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-047",
+      "word": "director",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-048",
+      "word": "discuss",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-049",
+      "word": "dismiss",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-050",
+      "word": "diversify",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-051",
+      "word": "division",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-052",
+      "word": "earn",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-053",
+      "word": "encourage",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-054",
+      "word": "enhance",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-055",
+      "word": "enterprise",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-056",
+      "word": "enthusiasm",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-057",
+      "word": "equivalent",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-058",
+      "word": "event",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-059",
+      "word": "executive",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-060",
+      "word": "expertise",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-061",
+      "word": "feedback",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-062",
+      "word": "flexible",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-063",
+      "word": "franchise",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-064",
+      "word": "frequent",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-065",
+      "word": "function",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-066",
+      "word": "guideline",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-067",
+      "word": "hire",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-068",
+      "word": "incentive",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-069",
+      "word": "independent",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-070",
+      "word": "inform",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-071",
+      "word": "initiative",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-072",
+      "word": "intern",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-073",
+      "word": "interview",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-074",
+      "word": "involve",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-075",
+      "word": "labor",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-076",
+      "word": "leadership",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-077",
+      "word": "leave",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-078",
+      "word": "managerial",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-079",
+      "word": "mentor",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-080",
+      "word": "minimum",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-081",
+      "word": "motivate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-082",
+      "word": "nominate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-083",
+      "word": "objective",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-084",
+      "word": "opportunity",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-085",
+      "word": "outcome",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-086",
+      "word": "participate",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-087",
+      "word": "personnel",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-088",
+      "word": "position",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-089",
+      "word": "productivity",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-090",
+      "word": "profession",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-091",
+      "word": "propose",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-092",
+      "word": "qualification",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-093",
+      "word": "recognition",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-094",
+      "word": "recommend",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-095",
+      "word": "reference",
+      "batch": 2,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-096",
+      "word": "retire",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-097",
+      "word": "retain",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-098",
+      "word": "satisfaction",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-099",
+      "word": "supervisor",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-100",
+      "word": "workforce",
+      "batch": 2,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-001",
+      "word": "asset",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-002",
+      "word": "bankruptcy",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-003",
+      "word": "borrow",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-004",
+      "word": "capital",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-005",
+      "word": "cashier",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-006",
+      "word": "collateral",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-007",
+      "word": "commodity",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-008",
+      "word": "consumption",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-009",
+      "word": "currency",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-010",
+      "word": "customs",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-011",
+      "word": "debt",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-012",
+      "word": "deficit",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-013",
+      "word": "demand",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-014",
+      "word": "depreciation",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-015",
+      "word": "dividend",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-016",
+      "word": "domestic",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-017",
+      "word": "economical",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-018",
+      "word": "economy",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-019",
+      "word": "exchange",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-020",
+      "word": "export",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-021",
+      "word": "factor",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-022",
+      "word": "finance",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-023",
+      "word": "fiscal",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-024",
+      "word": "fluctuate",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-025",
+      "word": "fund",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-026",
+      "word": "growth",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-027",
+      "word": "import",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-028",
+      "word": "income",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-029",
+      "word": "increase",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-030",
+      "word": "inflation",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-031",
+      "word": "insurance",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-032",
+      "word": "invest",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-033",
+      "word": "investor",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-034",
+      "word": "lend",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-035",
+      "word": "liability",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-036",
+      "word": "loan",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-037",
+      "word": "loss",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-038",
+      "word": "margin",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-039",
+      "word": "mortgage",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-040",
+      "word": "overdue",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-041",
+      "word": "overhead",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-042",
+      "word": "portfolio",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-043",
+      "word": "premium",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-044",
+      "word": "proceeds",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-045",
+      "word": "projection",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-046",
+      "word": "recession",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-047",
+      "word": "remit",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-048",
+      "word": "repay",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-049",
+      "word": "reserve",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-050",
+      "word": "return",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-051",
+      "word": "saving",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-052",
+      "word": "shareholder",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-053",
+      "word": "shortage",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-054",
+      "word": "statement",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-055",
+      "word": "stock",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-056",
+      "word": "subsidy",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-057",
+      "word": "surplus",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-058",
+      "word": "tax",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-059",
+      "word": "transfer",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-060",
+      "word": "turnover",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-061",
+      "word": "wholesale",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-062",
+      "word": "withdraw",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-063",
+      "word": "assemble",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-064",
+      "word": "batch",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-065",
+      "word": "cargo",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-066",
+      "word": "carrier",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-067",
+      "word": "carton",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-068",
+      "word": "component",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-069",
+      "word": "container",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-070",
+      "word": "conveyor",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-071",
+      "word": "courier",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-072",
+      "word": "damage",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-073",
+      "word": "distribute",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-074",
+      "word": "durable",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-075",
+      "word": "freight",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-076",
+      "word": "fragile",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-077",
+      "word": "fulfill",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-078",
+      "word": "goods",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-079",
+      "word": "inspect",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-080",
+      "word": "label",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-081",
+      "word": "logistics",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-082",
+      "word": "manufacture",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-083",
+      "word": "material",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-084",
+      "word": "merchandise",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-085",
+      "word": "output",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-086",
+      "word": "packaging",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-087",
+      "word": "pallet",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-088",
+      "word": "parcel",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-089",
+      "word": "produce",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-090",
+      "word": "prototype",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-091",
+      "word": "recall",
+      "batch": 3,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-092",
+      "word": "recycle",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-093",
+      "word": "reject",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-094",
+      "word": "repair",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-095",
+      "word": "retail",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-096",
+      "word": "retrieve",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-097",
+      "word": "specification",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-098",
+      "word": "storage",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-099",
+      "word": "supply",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b03-100",
+      "word": "vendor",
+      "batch": 3,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-001",
+      "word": "aboard",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-002",
+      "word": "accommodation",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-003",
+      "word": "arrival",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-004",
+      "word": "baggage",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-005",
+      "word": "boarding",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-006",
+      "word": "cabin",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-007",
+      "word": "commute",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-008",
+      "word": "connection",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-009",
+      "word": "departure",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-010",
+      "word": "destination",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-011",
+      "word": "detour",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-012",
+      "word": "fare",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-013",
+      "word": "itinerary",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-014",
+      "word": "luggage",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-015",
+      "word": "passenger",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-016",
+      "word": "pedestrian",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-017",
+      "word": "platform",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-018",
+      "word": "route",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-019",
+      "word": "shuttle",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-020",
+      "word": "terminal",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-021",
+      "word": "admission",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-022",
+      "word": "amenity",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-023",
+      "word": "banquet",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-024",
+      "word": "buffet",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-025",
+      "word": "catering",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-026",
+      "word": "concierge",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-027",
+      "word": "cuisine",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-028",
+      "word": "dine",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-029",
+      "word": "hospitality",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-030",
+      "word": "occupancy",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-031",
+      "word": "patron",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-032",
+      "word": "reception",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-033",
+      "word": "refreshment",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-034",
+      "word": "resort",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-035",
+      "word": "suite",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-036",
+      "word": "vacant",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-037",
+      "word": "venue",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-038",
+      "word": "voucher",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-039",
+      "word": "attire",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-040",
+      "word": "compliment",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-041",
+      "word": "adjacent",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-042",
+      "word": "aisle",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-043",
+      "word": "architect",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-044",
+      "word": "basement",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-045",
+      "word": "ceiling",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-046",
+      "word": "construction",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-047",
+      "word": "corridor",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-048",
+      "word": "elevator",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-049",
+      "word": "entrance",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-050",
+      "word": "exit",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-051",
+      "word": "fixture",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-052",
+      "word": "furnish",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-053",
+      "word": "landlord",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-054",
+      "word": "lease",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-055",
+      "word": "lobby",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-056",
+      "word": "premises",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-057",
+      "word": "relocate",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-058",
+      "word": "renovation",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-059",
+      "word": "tenant",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-060",
+      "word": "utility",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-061",
+      "word": "accessible",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-062",
+      "word": "appliance",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-063",
+      "word": "automatic",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-064",
+      "word": "battery",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-065",
+      "word": "calibrate",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-066",
+      "word": "device",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-067",
+      "word": "disconnect",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-068",
+      "word": "electrician",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-069",
+      "word": "emergency",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-070",
+      "word": "hazard",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-071",
+      "word": "malfunction",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-072",
+      "word": "manual",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-073",
+      "word": "monitor",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-074",
+      "word": "network",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-075",
+      "word": "prevent",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-076",
+      "word": "sensor",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-077",
+      "word": "shutdown",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-078",
+      "word": "technician",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-079",
+      "word": "troubleshoot",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-080",
+      "word": "upgrade",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-081",
+      "word": "adequate",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-082",
+      "word": "alternative",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-083",
+      "word": "approximate",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-084",
+      "word": "consecutive",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-085",
+      "word": "considerable",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-086",
+      "word": "convenience",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-087",
+      "word": "essential",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-088",
+      "word": "exception",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-089",
+      "word": "immediate",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-090",
+      "word": "initial",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-091",
+      "word": "annual",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-092",
+      "word": "appropriate",
+      "batch": 4,
+      "senses": 2,
+      "stage": "source-screen; general-fields-drafted",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-093",
+      "word": "approximately",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-094",
+      "word": "consequently",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-095",
+      "word": "despite",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-096",
+      "word": "otherwise",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-097",
+      "word": "prior",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-098",
+      "word": "respectively",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-099",
+      "word": "temporary",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b04-100",
+      "word": "urgent",
+      "batch": 4,
+      "senses": 1,
+      "stage": "source-screen; target-review-pending",
+      "ready": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
