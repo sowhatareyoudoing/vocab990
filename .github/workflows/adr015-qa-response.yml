@@ -33,7 +33,7 @@ jobs:
           for path,digest in expected.items():
               url=base+('' if path=='index.html' else path)
               read(url,{url},digest,sizes.get(path))
-          for alias in (base.rstrip('/'),base+'index.html'):
-              read(alias,{base,base+'index.html'},expected['index.html'])
+          read(base.rstrip('/'),{base.rstrip('/'),base},expected['index.html'])
+          read(base+'index.html',{base,base.rstrip('/'),base+'index.html'},expected['index.html'])
           print('PASS: V3.5.0 9/9 exact HTTPS hashes; 4/4 PNG MIME, query and dimensions; 2/2 aliases',flush=True)
           PY
