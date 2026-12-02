@@ -13,27 +13,27 @@ jobs:
       - name: Read exact QA HTTPS response bytes (no deploy)
         run: |
           python3 - <<'PY'
-          import urllib.request, hashlib, json
+          import urllib.request, urllib.parse, hashlib, struct
           base='https://vocab990-qa.pages.dev/'
-          hashes={
-            'V3.4.0':{'index.html':'2f3cb963735317f2e79a2fc3ffcbb8fc8ae06c050beeddbe905c261ee684cff5','data-safety.js':'9bdeb63bae56a93b6a8850ab4a0a2b03a115108e5a0f07fe3e533a98b31709aa','sw.js':'0350fbffd3ae3bd79d9eb742b0e7aea344a8ab381b9b7ad7c334823540108712','manifest.webmanifest':'24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7','icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8'},
-            'V3.4.1':{'index.html':'d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952','data-safety.js':'dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89','sw.js':'13cc5418010bf9aff5f005a0f08b6a59d08c356f78cab856a03301bb4ea09577','manifest.webmanifest':'24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7','icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8'}}
-          releases={'V3.4.0':'v3.4.0-data-safety-5','V3.4.1':'v3.4.1-stability-1'}
-          def read(path):
-              url=base+path
+          expected={"index.html":"917398fc084160748b794df0f281787cdf4b09afe1314e9300425ab4eab17d96","data-safety.js?release=v3.5.0-ui-1":"d4001149a417db2ef741a59b0493b8989cbcbb087174f477c28f0f046855a7dd","sw.js":"4cd12de331063c10c6c0e933578557c63336a9f1053e652fba70c0e16aaec4c6","manifest.webmanifest":"b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8","engram-xv-icon-512.png?v=1":"df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a","engram-xv-icon-192.png?v=1":"790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97","engram-xv-apple-touch-icon-180.png?v=1":"f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1","engram-xv-icon-maskable-512.png?v=1":"95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33"}
+          sizes={'engram-xv-icon-512.png?v=1':512,'engram-xv-icon-192.png?v=1':192,'engram-xv-apple-touch-icon-180.png?v=1':180,'engram-xv-icon-maskable-512.png?v=1':512}
+          def read(url,allowed,digest,png=None):
               req=urllib.request.Request(url,headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','User-Agent':'VOCAB990-ADR015-QA'})
-              with urllib.request.urlopen(req,timeout=15) as r:
-                  assert r.status==200 and r.geturl()==url,(r.status,r.geturl())
-                  result=hashlib.sha256(r.read()).hexdigest()
-                  print('HTTP 200',url,result,flush=True)
-                  return result
-          actual={'index.html':read('')}
-          matches=[v for v,h in hashes.items() if actual['index.html']==h['index.html']]
-          assert len(matches)==1,'Unknown QA baseline or candidate; STOP'
-          version=matches[0]
-          assert version=='V3.4.1','Expected V3.4.1 baseline absent; STOP'
-          for f in ('data-safety.js','sw.js','manifest.webmanifest','icon.svg'):
-              actual[f]=read(f+('?release='+releases[version] if f=='data-safety.js' else ''))
-          assert actual==hashes[version],'QA asset mismatch; STOP'
-          print('PASS: '+version+' 5/5 exact public HTTPS response hashes',flush=True)
+              with urllib.request.urlopen(req,timeout=20) as r:
+                  body=r.read()
+                  sha=hashlib.sha256(body).hexdigest()
+                  mime=r.headers.get_content_type()
+                  print('HTTP',r.status,url,'FINAL',r.geturl(),'MIME',mime,'SHA256',sha,flush=True)
+                  assert r.status==200 and r.geturl() in allowed,'Unexpected status or redirect'
+                  assert sha==digest,'SHA256 mismatch: '+url
+                  if png is not None:
+                      assert mime=='image/png','PNG MIME mismatch'
+                      assert body[:8]==bytes.fromhex('89504e470d0a1a0a') and body[12:16]==b'IHDR','Invalid PNG header'
+                      assert struct.unpack('>II',body[16:24])==(png,png),'PNG dimension mismatch'
+          for path,digest in expected.items():
+              url=base+('' if path=='index.html' else path)
+              read(url,{url},digest,sizes.get(path))
+          for alias in (base.rstrip('/'),base+'index.html'):
+              read(alias,{base,base+'index.html'},expected['index.html'])
+          print('PASS: V3.5.0 9/9 exact HTTPS hashes; 4/4 PNG MIME, query and dimensions; 2/2 aliases',flush=True)
           PY
