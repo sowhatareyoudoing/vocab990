@@ -1,0 +1,586 @@
+{
+  "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP_V056",
+  "version": "qc500-v0.5.6",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousFollowupBlob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+  "previousHead": "5651f55d462a8c3f3278bd16c126436d0fa9e0fc",
+  "scope": "Seven first100 legacy entries/seven original sense slots. Fourteen dictionary pages, 11 contextual records (one SEC document reused across two senses); source definitions not copied. Army University Press 403 excluded; prerequisite D only. NASA NTRS abstract scope only. No grade changes or audio/human/separate full AI review. HOLD.",
+  "records": [
+    {
+      "id": "v000018",
+      "word": "discrepancy",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/discrepancy",
+          "locator": "noun 1–2; pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/discrepancy",
+          "locator": "COBUILD variable noun; US WNW noun; Random House 1–2",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Office of Personnel Management",
+          "url": "https://www.opm.gov/policy-data-oversight/classification-qualifications/appeal-decisions/decisions/claims/0500-accounting-and-budget/0525-accounting-technician/c-0525-09-01/",
+          "locator": "Position information; invoice processing paragraph",
+          "scope": "구매 주문서와 청구서의 수량·가격 등 불일치",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "OPM-C-0525-09-01"
+        },
+        {
+          "publisher": "Commonwealth of Pennsylvania",
+          "url": "https://careers.employment.pa.gov/pd/PD_NEOGOV.asp?p=00170136",
+          "locator": "Position Description, invoice reconciler duties",
+          "scope": "구매 및 청구서 불일치의 해결",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "PA-PD-00170136"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/dɪˈskrɛpənsi/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000018:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "불일치; 차이",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "resolve a discrepancy",
+                "ko": "불일치를 해결하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Our accountant resolved a discrepancy between two invoices.",
+                "ko": "우리 회계 담당자는 두 청구서 사이의 불일치를 해결했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "OPM-C-0525-09-01",
+            "PA-PD-00170136"
+          ],
+          "proposedMeaningKo": "불일치; (일치해야 할 수치·정보 사이의) 차이",
+          "fieldReviewNote": "일치해야 하는 수치·정보 사이 불일치라는 의미를 명시. 단순 차이 전반과 구분. 기존 resolve a discrepancy / between two invoices 예문 및 번역 적합. 두 기관의 회계 업무 문서에서 동일 의미 확인.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000019",
+      "word": "contingent",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/contingent",
+          "locator": "adjective 1; pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/contingent",
+          "locator": "US WNW adjective 5; Random House adjective 1",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Moderna SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000150/R12.htm",
+          "locator": "Blackstone funding arrangement paragraph",
+          "scope": "규제 승인에 따른 조건부 지급",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "SEC-1682852-2026-R12"
+        },
+        {
+          "publisher": "DIRTT SEC Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1340476/000119312526001564/drttf-20251230.htm",
+          "locator": "Item 1.02, lease termination agreement paragraph",
+          "scope": "부동산 매매 종결을 조건으로 한 임대차 종료",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "SEC-1340476-2025-8K"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/kənˈtɪndʒənt/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000019:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "~에 달려 있는",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "contingent upon approval",
+                "ko": "승인 여부에 달린"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The purchase is contingent upon approval from the board.",
+                "ko": "구매는 이사회의 승인 여부에 달려 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "SEC-1682852-2026-R12",
+            "SEC-1340476-2025-8K"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "조건 의존 의미, on/upon + 명사·동명사 문형. 기존 이사회 승인 예문과 해석 적합. 실제 SEC 문서는 규제 승인 또는 거래 종결 조건이며 해당 이사회 승인 자체는 입증하지 않음. 집단을 의미하는 명사는 분리 후보.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000020",
+      "word": "stipulate",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/stipulate",
+          "locator": "transitive verb 1; pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/stipulate",
+          "locator": "COBUILD noun/that-clause; US WNW transitive 1",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "DIRTT SEC Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1340476/000119312526001564/drttf-20251230.htm",
+          "locator": "Footnote 1",
+          "scope": "임대차 계약의 임대료 인상 조건 명시",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "SEC-1340476-2025-8K"
+        },
+        {
+          "publisher": "New York Court of Appeals",
+          "url": "https://www.nycourts.gov/reporter/3dseries/2025/2025_05782.shtml",
+          "locator": "Singas dissent, section I, guaranty notice paragraph",
+          "scope": "보증서상 사전 통지 조건 명시; 반대의견의 표현으로만 인용 근거",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "NY-2025-05782"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈstɪpjəˌleɪt/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000020:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "명시하다; 규정하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "stipulate a condition",
+                "ko": "조건을 명시하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The lease stipulates a condition for early termination.",
+                "ko": "임대차 계약서는 조기 해지에 관한 조건을 명시한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "SEC-1340476-2025-8K",
+            "NY-2025-05782"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "계약이나 합의에서 조건을 명시하는 타동사. stipulate + 명사 또는 that절. 기존 조건 명시 연어 및 조기 해지 예문 번역 적합. DIRTT 문서의 임대료 인상 규정 및 NY 법원 반대의견의 보증서 사전 통지 조건은 언어 용례만 사용하며 법적 판단이나 실제 계약 조항으로 일반화하지 않음.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000021",
+      "word": "commensurate",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/commensurate",
+          "locator": "adjective 1; s/sh and optional t pronunciation variants",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/commensurate",
+          "locator": "COBUILD with; US WNW adjective 2; Random House 2–3",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "University of Washington",
+          "url": "https://ap.washington.edu/ahr/policies/recruitment/planning/salary-disclosure-in-uw-academic-job-postings/",
+          "locator": "Wage scale or salary range requirement, template language",
+          "scope": "경력·자격에 따른 급여 책정 문구",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "UW-SALARY-DISCLOSURE"
+        },
+        {
+          "publisher": "University of Maryland ESSIC",
+          "url": "https://essic.umd.edu/about/employment/",
+          "locator": "November 30, 2026 posting, starting salary field",
+          "scope": "채용 공고의 경력에 따른 급여",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "UMD-ESSIC-2026-11-30"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/kəˈmɛnsərɪt/",
+        "variantCandidate": "/kəˈmɛnʃʊrɪt/"
+      },
+      "senses": [
+        {
+          "senseId": "v000021:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "~에 상응하는",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "commensurate with experience",
+                "ko": "경력에 상응하는"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The starting salary is commensurate with relevant experience.",
+                "ko": "초봉은 관련 경력에 상응한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "UW-SALARY-DISCLOSURE",
+            "UMD-ESSIC-2026-11-30"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "비례하거나 상응하는 형용사, with 문형. 기존 초봉 예문·번역 적합하나 한국어 문장 자연스러움 보완. 미국식 s/sh 변이와 축약 발음 가능성을 별도 후보로 기록. UW 채용 문구와 UMD 실제 채용 공고의 별도 문서.",
+          "proposedFieldPatch": {
+            "exampleKo": "초봉은 관련 경력에 따라 책정된다."
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000022",
+      "word": "rectify",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/rectify",
+          "locator": "transitive verb 1 and 3; pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/rectify",
+          "locator": "COBUILD; US WNW transitive 1; Random House 1",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Olmsted County",
+          "url": "https://www.olmstedcounty.gov/government/county-news-events/press-releases/olmsted-county-approves-action-address-property-tax-levy-error",
+          "locator": "2026-04-23, board meeting options paragraph",
+          "scope": "행정상 잘못된 세금 부과를 시정하는 표현",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "OLMSTED-2026-04-23"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈrɛktəˌfaɪ/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000022:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "시정하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "rectify an error",
+                "ko": "오류를 바로잡다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The technician returned to rectify an error in the installation.",
+                "ko": "기술자는 설치 오류를 바로잡기 위해 돌아왔다."
+              }
+            ]
+          },
+          "priorGrade": "D",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "OLMSTED-2026-04-23"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "오류나 잘못된 상태를 바로잡는 타동사. 기존 설치 오류 예문·번역 적합. 실제 카운티 문서는 세금 부과 오류를 바로잡는 용례로, 설치 문맥 자체의 독립 확인은 아님. 전기 정류·증류 정제 의미 제외.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000023",
+      "word": "mitigate",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/mitigate",
+          "locator": "transitive verb; pronunciation; kids definition",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/mitigate",
+          "locator": "COBUILD; US WNW 1; Random House 1–2 and pronunciation",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FDA",
+          "url": "https://www.fda.gov/drugs/risk-evaluation-and-mitigation-strategies-rems/rems-compliance-program",
+          "locator": "REMS Compliance Program, enforcement paragraph",
+          "scope": "환자 위험을 줄이는 규제 조치",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "FDA-REMS-COMPLIANCE"
+        },
+        {
+          "publisher": "Phillip O. Greenhalgh / ATK-Thiokol via NASA NTRS",
+          "url": "https://ntrs.nasa.gov/citations/20040120900",
+          "locator": "Document 20040120900, abstract (not full paper)",
+          "scope": "점검 관련 위험 완화의 기술 문맥; 초록에 실제 용례 확인",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced",
+          "documentGroup": "NTRS-20040120900"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈmɪtəˌɡeɪt/",
+        "variantCandidate": "/ˈmɪtɪˌɡeɪt/"
+      },
+      "senses": [
+        {
+          "senseId": "v000023:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "완화하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "mitigate risk",
+                "ko": "위험을 완화하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Regular inspections can help mitigate risk at the facility.",
+                "ko": "정기 점검은 시설의 위험을 줄이는 데 도움이 될 수 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "FDA-REMS-COMPLIANCE",
+            "NTRS-20040120900"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "위험 또는 악영향의 정도를 줄이는 의미. 완전히 제거한다는 뜻 아님. mitigate risk 연어 및 기존 예문 해석 적합. NASA NTRS의 초록만 직접 검토(전문 PDF 미검토), FDA 규제 준수 안내 본문과 별도 출처. militate against 혼동 주의.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000024",
+      "word": "prerequisite",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/prerequisite",
+          "locator": "noun; headword pronunciation",
+          "scope": "listed POS, meaning and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/prerequisite",
+          "locator": "COBUILD countable noun + for/of; US WNW noun 2, Random House 2",
+          "scope": "listed POS, meaning and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; original paraphrase; no source examples or definitions reproduced"
+        }
+      ],
+      "contexts": [],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˌpriˈrɛkwəzɪt/",
+        "variantCandidate": "/prɪˈrɛkwəzɪt/"
+      },
+      "senses": [
+        {
+          "senseId": "v000024:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "선행 필수 조건",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "a prerequisite for promotion",
+                "ko": "승진의 선행 필수 조건"
+              }
+            ],
+            "examples": [
+              {
+                "en": "A safety certificate is a prerequisite for promotion to supervisor.",
+                "ko": "안전 자격증은 감독자로 승진하기 위한 선행 필수 조건이다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "D",
+          "contextRefs": [],
+          "proposedMeaningKo": "필수 선행 조건",
+          "fieldReviewNote": "선행하여 충족해야 하는 필요조건, 가산 명사. prerequisite for/to 문형과 기존 승진 예문·해석 적합. 실제 승진 정책 근거는 확보하지 못함(Army University Press 403); 안전 자격증은 자체 예문 설정, 일반 승진 규칙으로 해석 금지. 형용사 의미는 현재 슬롯에 포함하지 않음.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; prior grades unchanged",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
