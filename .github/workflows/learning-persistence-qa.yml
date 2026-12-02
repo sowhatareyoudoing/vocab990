@@ -11,7 +11,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   beta:
-    if: github.ref == 'refs/heads/feature/learn-fsrs' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only'))
+    if: >-
+      ${{ github.ref == 'refs/heads/feature/learn-fsrs' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -57,7 +58,8 @@ jobs:
             persistence-telemetry-result.json
 
   browser:
-    if: github.ref == 'refs/heads/feature/learn-fsrs' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only'))
+    if: >-
+      ${{ github.ref == 'refs/heads/feature/learn-fsrs' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only')) }}
     needs: beta
     runs-on: ubuntu-24.04
     timeout-minutes: 180
@@ -92,7 +94,8 @@ jobs:
             persistence-${{ matrix.engine }}-result.json
 
   remaining:
-    if: github.ref == 'refs/heads/feature/learn-fsrs' && (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only'))
+    if: >-
+      ${{ github.ref == 'refs/heads/feature/learn-fsrs' && (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
