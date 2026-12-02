@@ -33,6 +33,7 @@ jobs:
           node workstreams/03-learning/persistence/paged-replay.test.cjs | tee persistence-paged-result.json
           node workstreams/03-learning/persistence/frame-backup.test.cjs | tee persistence-frame-result.json
           node workstreams/03-learning/persistence/byte-transport.test.cjs | tee persistence-byte-result.json
+          node workstreams/03-learning/persistence/supplement-checkpoint.test.cjs | tee persistence-supplement-result.json
       - name: Negative lock check in disposable copy
         run: |
           cp -a workstreams/03-learning "${RUNNER_TEMP}/learn-negative"
@@ -51,6 +52,7 @@ jobs:
             persistence-paged-result.json
             persistence-frame-result.json
             persistence-byte-result.json
+            persistence-supplement-result.json
 
   browser:
     if: github.ref == 'refs/heads/feature/learn-fsrs'
