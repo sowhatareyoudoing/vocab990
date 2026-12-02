@@ -4,10 +4,10 @@
 const {DAY,assert}=require('./model-v2.cjs');
 const capacity=require('./capacity-v4.cjs');
 const AUDIT_LAG=7;
-function auditService({cap,reviewSeconds,pending,daysLeft}){
- assert(Number.isFinite(cap)&&cap>=0&&Number.isFinite(reviewSeconds)&&reviewSeconds>0&&Number.isSafeInteger(pending)&&pending>=0&&Number.isSafeInteger(daysLeft)&&daysLeft>=1,'audit budget');
- // Target initial diagnostics by exam; no more than 25% of today's capacity for this dedicated lane.
- return Math.min(cap*.25,Math.ceil(pending/daysLeft)*reviewSeconds*1.25);
+function auditService({cap,reviewSeconds,pending,daysLeft,dueCount=0,lateCount=0}){
+ assert(Number.isFinite(cap)&&cap>=0&&Number.isFinite(reviewSeconds)&&reviewSeconds>0&&Number.isSafeInteger(pending)&&pending>=0&&Number.isSafeInteger(daysLeft)&&daysLeft>=1&&Number.isSafeInteger(dueCount)&&dueCount>=0&&dueCount<=pending&&Number.isSafeInteger(lateCount)&&lateCount>=0&&lateCount<=dueCount,'audit budget');
+ // Use actual due demand; escalate lane when the delay threshold is breached.
+ return Math.min(cap*(lateCount>0?.5:.25),Math.max(Math.ceil(pending/daysLeft),dueCount)*reviewSeconds*1.25);
 }
 function overdue(cards,now){
  let count=0,oldest=0,late=0,activeLate=0;
@@ -44,7 +44,7 @@ function forecast(cards,cfg,remainingAuditSeconds){
   if(day>=cfg.horizon){unplaced++;if(deadline<=end)deadlineMiss++;continue}
   const at=Math.max(cfg.now,c.due,cfg.dayStart+day*DAY);
   if(at>=end){unplaced++;if(deadline<=end)deadlineMiss++;continue}
-  if(at>deadline)deadlineMiss++;
+  if(at>=deadline)deadlineMiss++;
   assigned[day]++;
   load=capacity.add(load,capacity.project({...c,due:at},cfg));
  }
