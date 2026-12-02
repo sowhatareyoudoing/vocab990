@@ -1,8 +1,16 @@
 import {VERSION,anchor,indexAssets,resolvePreview,RecallSession} from './core.mjs';
 import {AssetManager,hashBytes} from './assets.mjs';
 const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
-let entries=[],assets=new Map(),idx=0,epoch=0,abort=null,objectUrl=null;
+let entries=[],assets=null,idx=0,epoch=0,abort=null,objectUrl=null;
 const session=new RecallSession(),manager=new AssetManager();
+async function readJson(path,signal){const response=await fetch(path,{signal,cache:'no-store',redirect:'error'});if(!response.ok)throw Error('load');return response.json()}
+async function bounded(controller,operation,ms=8000){
+ const signal=controller.signal;if(signal.aborted)throw Error('aborted');
+ let stop,timer;
+ const aborted=new Promise((_,reject)=>{stop=()=>reject(Error('aborted'));signal.addEventListener('abort',stop,{once:true});timer=setTimeout(()=>controller.abort(),ms)});
+ try{return await Promise.race([aborted,Promise.resolve().then(operation)])}
+ finally{clearTimeout(timer);signal.removeEventListener('abort',stop)}
+}
 function invalidate(){epoch++;abort?.abort();abort=null;if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=null}}
 async function render(){
  invalidate();const gen=epoch,w=entries[idx],c=$('card'),state=session.current;if(!w||!state)return;
@@ -16,22 +24,23 @@ async function render(){
  c.append(el('h3',w.meaning),el('p',w.collocation),el('p',w.example),el('p',w.translation));
  if(!$('enabled').checked||!w.asset)return;
  const controller=new AbortController();abort=controller;let a;
- try{const digest=await hashBytes(new TextEncoder().encode(anchor(w)));if(!live())return;a=resolvePreview(w,assets.get(w.id),digest);if(!a){c.append(el('p',w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';return;}
+ try{const result=await bounded(controller,async()=>{
+ if(!assets){const candidate=indexAssets(await readJson('manifest.json',controller.signal));if(controller.signal.aborted)throw Error('aborted');assets=candidate}
+ const digest=await hashBytes(new TextEncoder().encode(anchor(w)));if(!live()||controller.signal.aborted)throw Error('aborted');a=resolvePreview(w,assets.get(w.id),digest);if(!a){c.append(el('p',w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';return null;}
  const f=el('figure'),status=el('p','시각 자료 불러오는 중');f.append(status,el('figcaption',a.caption));c.append(f);
- const timer=setTimeout(()=>controller.abort(),8000);let result;try{result=await manager.load(a,{permitted:true,signal:controller.signal,cache:$('cache').checked});}finally{clearTimeout(timer);}if(!live())return;
+ return {data:await manager.load(a,{permitted:true,signal:controller.signal,cache:$('cache').checked}),status};});if(!live()||!result)return;
+ const {data,status}=result;
  const img=el('img');img.alt=a.alt;img.width=360;img.height=224;
- objectUrl=URL.createObjectURL(new Blob([result.bytes],{type:'image/svg+xml'}));
+ objectUrl=URL.createObjectURL(new Blob([data.bytes],{type:'image/svg+xml'}));
  img.addEventListener('error',()=>{if(live()&&img.isConnected){img.replaceWith(el('p',a.alt,'fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}},{once:true});
- img.addEventListener('load',()=>{if(live())$('status').textContent='정답 공개 · 시각 자료 '+(result.source==='cache'?'캐시':'로드')},{once:true});
+ img.addEventListener('load',()=>{if(live())$('status').textContent='정답 공개 · 시각 자료 '+(data.source==='cache'?'캐시':'로드')},{once:true});
  status.replaceWith(img);img.src=objectUrl;
  }catch{if(live()){const existing=c.querySelector('figure');if(existing)existing.remove();c.append(el('p',a?.alt||w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}}
 }
 function select(i){idx=(i+entries.length)%entries.length;session.select(entries[idx].id);void render();}
 async function boot(){
- try{const read=async path=>{const r=await fetch(path,{cache:'no-store',redirect:'error'});if(!r.ok)throw Error('load');return r.json()};
- const [m,a]=await Promise.all([read('map.json'),read('manifest.json').catch(()=>null)]);
+ try{const controller=new AbortController();const m=await bounded(controller,()=>readJson('map.json',controller.signal));
  if(m.version!==VERSION||m.entries.length!==24||new Set(m.entries.map(e=>e.id)).size!==24)throw Error('catalog');entries=m.entries;
- try{assets=indexAssets(a)}catch{assets=new Map()}
  entries.forEach((w,i)=>{const n=el('option',w.word);n.value=String(i);$('pick').append(n)});
  for(const id of ['pick','prev','next','learn'])$(id).disabled=false;
  $('pick').onchange=()=>select(Number($('pick').value));$('prev').onclick=()=>select(idx-1);$('next').onclick=()=>select(idx+1);

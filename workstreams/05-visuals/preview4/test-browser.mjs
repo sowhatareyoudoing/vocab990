@@ -6,16 +6,16 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 const root=path.dirname(fileURLToPath(import.meta.url)), out=path.join(root,'qa-results');fs.mkdirSync(out,{recursive:true});
 const entries=JSON.parse(fs.readFileSync(path.join(root,'map.json'),'utf8')).entries;
-let fault=null,requests=[];
+let fault=null,requests=[],manifestRequests=0;
 const server=http.createServer((req,res)=>{
  try{const u=new URL(req.url,'http://localhost'),name=u.pathname.replace(/^\/lab\//,'/').slice(1);
  if(!/^[a-zA-Z0-9._/-]+$/.test(name)||name.split('/').includes('..')){res.writeHead(400).end();return}
  const full=path.resolve(root,name);if(!full.startsWith(root+path.sep)||!fs.statSync(full).isFile()){res.writeHead(404).end();return}
- if(name==='manifest.json'&&fault==='manifest-missing'){res.writeHead(404).end();return}
+ if(name==='manifest.json'){manifestRequests++;if(fault==='manifest-missing'){res.writeHead(404).end();return}}
  const ext=path.extname(full),type={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml'}[ext];if(!type){res.writeHead(403).end();return}
  if(ext==='.svg'){requests.push(u.pathname);if(fault==='missing'){res.writeHead(404).end();return}if(fault==='corrupt'){res.writeHead(200,{'content-type':type}).end('<svg/>');return}if(fault==='oversize'){res.writeHead(200,{'content-type':type}).end('x'.repeat(8193));return}}
  const send=()=>{if(!res.destroyed)res.writeHead(200,{'content-type':type,'cache-control':'no-store'}).end(fs.readFileSync(full))};
- if(ext==='.svg'&&fault==='slow')setTimeout(send,650);else if(ext==='.svg'&&fault==='timeout')setTimeout(send,9000);else send();
+ if(ext==='.svg'&&fault==='slow')setTimeout(send,650);else if(ext==='.svg'&&fault==='timeout'||name==='manifest.json'&&fault==='manifest-slow')setTimeout(send,9000);else send();
  }catch{res.writeHead(404).end()}
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const origin='http://127.0.0.1:'+server.address().port;
@@ -33,8 +33,8 @@ try{
     const loaded=async()=>wait(page,()=>{const im=document.querySelector('#card img');return im&&im.complete&&im.naturalWidth>0&&/시각 자료 (캐시|로드)/.test(document.querySelector('#status').textContent)});
     const overflow=async()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
     try{
-     requests=[];const response=await page.goto(origin+prefix+'/gallery.html');check(label+' exact HTTP 200',response.status()===200);await page.locator('#pick:not([disabled])').waitFor();
-     check(label+' no startup SVG',requests.length===0);
+     requests=[];manifestRequests=0;const response=await page.goto(origin+prefix+'/gallery.html');check(label+' exact HTTP 200',response.status()===200);await page.locator('#pick:not([disabled])').waitFor();
+     check(label+' no startup SVG',requests.length===0);check(label+' optional manifest lazy',manifestRequests===0);
      for(const [i,e] of entries.entries()){
       await select(i);const start=requests.length;const card=page.locator('#card');
       check(label+' '+e.id+' no pre-reveal DOM',await card.locator('figure,img,figcaption').count()===0&&!(await card.innerText()).includes(e.meaning)&&!(await card.innerText()).includes(e.collocation));
@@ -74,7 +74,8 @@ try{
      check(label+' unsafe XML rejected',unsafe);
      const scale=await page.evaluate(async()=>{const {syntheticScale,indexSynthetic}=await import('./core.mjs');const raw=JSON.stringify(syntheticScale(4000)),a=performance.now(),rows=JSON.parse(raw),b=performance.now(),m=indexSynthetic(rows),d=performance.now();return {size:m.size,bytes:new TextEncoder().encode(raw).length,parseMs:b-a,indexMs:d-b,heap:performance.memory?.usedJSHeapSize??null,paint:performance.getEntriesByType('paint').map(p=>({name:p.name,startTime:p.startTime}))}});
      check(label+' browser 4000 synthetic mappings',scale.size===4000);console.log(JSON.stringify({label,scale}));
-     fault='manifest-missing';await page.goto(origin+prefix+'/gallery.html');await page.locator('#pick:not([disabled])').waitFor();await select(4);await revealed();await page.locator('#card .fallback').waitFor();check(label+' missing manifest never blocks text',(await page.locator('#card').innerText()).includes(entries[4].meaning)&&await page.locator('#card img').count()===0);fault=null;
+     fault='manifest-missing';await page.goto(origin+prefix+'/gallery.html');await page.locator('#pick:not([disabled])').waitFor();await select(4);await revealed();await page.locator('#card .fallback').waitFor();check(label+' missing manifest never blocks text',(await page.locator('#card').innerText()).includes(entries[4].meaning)&&await page.locator('#card img').count()===0);fault=null;await page.locator('#enabled').uncheck();await page.locator('#enabled').check();await loaded();check(label+' restored manifest retries',await page.locator('#card img').count()===1);
+     fault='manifest-slow';await page.goto(origin+prefix+'/gallery.html');await page.locator('#pick:not([disabled])').waitFor({timeout:5000});await select(4);await revealed();check(label+' slow manifest text immediately',(await page.locator('#card').innerText()).includes(entries[4].meaning));await page.locator('#card .fallback').waitFor({timeout:15000});check(label+' slow manifest bounded fallback',await page.locator('#card img').count()===0);fault=null;
      await page.goto(origin+prefix+'/experiment.html');await page.locator('#simulate').click();check(label+' synthetic UI only',(await page.locator('#output').innerText()).includes('"syntheticOnly": true'));
      check(label+' no page errors',errors.length===0);
     }catch(e){failed++;console.error('FAIL',label,e.stack);await page.screenshot({path:path.join(out,name+(prefix?'-sub':'-root')+'-FAIL.png')}).catch(()=>{});}finally{fault=null;await c.close()}
