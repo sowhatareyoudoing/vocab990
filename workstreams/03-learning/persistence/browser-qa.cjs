@@ -8,8 +8,10 @@ assert(['chromium','webkit'].includes(engine),'engine');
 async function main(){
  const host=await server(),browser=await ({chromium,webkit})[engine].launch({headless:true}),groups=[];
  const ctx=await browser.newContext(),page=await ctx.newPage(),peer=await ctx.newPage();
+ let phase='navigation',integrityPassed=false;
+ const resultPath='persistence-'+engine+'-result.json';
  const go=async p=>{await p.goto(host.url);await p.waitForFunction(()=>!!window.fixture)};
- const test=async(name,fn)=>{await fn();groups.push(name);console.log('PASS '+name)};
+ const test=async(name,fn)=>{phase=name;await fn();groups.push(name);console.log('PASS '+name)};
  const reject=async f=>{let failed=false;try{await f()}catch{failed=true}assert(failed,'expected rejection')};
  try{
   await go(page);await go(peer);
@@ -126,10 +128,10 @@ async function main(){
    await page.evaluate(()=>new Promise((ok,bad)=>{const r=indexedDB.open('vocab990-adr017-fixture-checkpoint-bad',1);r.onerror=()=>bad(r.error);r.onsuccess=()=>{const db=r.result,t=db.transaction(['meta'],'readwrite'),s=t.objectStore('meta'),g=s.get('verified-checkpoint');g.onsuccess=()=>{const cp=g.result;cp.parts.memory='b'.repeat(64);s.put(cp)};t.oncomplete=()=>{db.close();ok()};t.onabort=()=>{db.close();bad(t.error)}}}));
    await page.evaluate(()=>fixture.open('checkpoint-bad'));await reject(()=>page.evaluate(()=>fixture.h('checkpoint-bad').status()))
   });
-  let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);assert.equal(load.originalBackupHash,load.restoredBackupHash);console.log('STRESS '+JSON.stringify(load))}
-  const path='persistence-'+engine+'-result.json',result={engine,version:browser.version(),commit:process.env.GITHUB_SHA??null,groups,stress:load,actualBrowser:true,integrityStatus:'PASS',storageTelemetry:{status:'NOT_RUN'},quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
-  const save=()=>fs.writeFileSync(path,JSON.stringify(result,null,2)+'\n');
-  save();console.log('INTEGRITY '+JSON.stringify({status:result.integrityStatus,groups:groups.length,stress:load!==null}));
+  let load=null;if(stress){phase='100k persistence and restore';await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);assert.equal(load.originalBackupHash,load.restoredBackupHash);console.log('STRESS '+JSON.stringify(load))}
+  const result={engine,version:browser.version(),commit:process.env.GITHUB_SHA??null,groups,stress:load,actualBrowser:true,integrityStatus:'PASS',stressStatus:stress?'PASS':'NOT_RUN',storageTelemetry:{status:'NOT_RUN'},quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
+  const save=()=>fs.writeFileSync(resultPath,JSON.stringify(result,null,2)+'\n');
+  save();integrityPassed=true;phase='storage telemetry';console.log('INTEGRITY '+JSON.stringify({status:result.integrityStatus,groups:groups.length,stress:load!==null}));
   if(stress){
    // Evidence survives a failed metric. Preserve a failed CI gate for incomplete measurements.
    try{result.storageTelemetry=await page.evaluate(()=>fixture.storageTelemetry())}
@@ -138,6 +140,9 @@ async function main(){
    if(result.storageTelemetry.status!=='COMPLETE')process.exitCode=1;
   }
   console.log(JSON.stringify(result));
+ }catch(e){
+  if(!integrityPassed)fs.writeFileSync(resultPath,JSON.stringify({engine,version:browser.version(),commit:process.env.GITHUB_SHA??null,actualBrowser:true,groups,integrityStatus:'FAIL',stressStatus:stress?'UNVERIFIED':'NOT_RUN',storageTelemetry:{status:'NOT_RUN'},failedPhase:phase,errorName:e.name,errorMessage:e.message,node:process.version},null,2)+'\n');
+  throw e;
  }finally{await ctx.close();await browser.close();await host.close()}
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
