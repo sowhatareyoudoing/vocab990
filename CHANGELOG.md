@@ -164,3 +164,7 @@
 
 ## UX-02 ADR-021 (2026-12-02)
 - 신규 독립 gate-v2: 충분한 준비 데이터, 4K 준비 시간 분배, 취소/이벤트 정리 및 5초 deadline 강화. 실제 원본 Node 41/41, standalone Chromium 8/8, synthetic local Node 41/41 PASS. 독립 HTTP/WebKit workflow 및 worker 시험 추가, 실제 CI/HTTP/WebKit 결과 미확보. 기존 기록/미디어 동결, 운영 통합 HOLD.
+
+
+## ADR-021 후속 HTTP QA (2026-12-02)
+- 실제 Actions 로그 확보, 동작 줄이기 및 origin outage cache 재생 시험 개선, idle-only cache priming 및 readback 시험 6개, 진단 worker 추가. 최종 synthetic CI Node47/47 양쪽, HTTP19/20 양쪽. Chromium FHD timeout 및 WebKit reload cache validation FAIL 보존. 운영/영상/음원 미변경.

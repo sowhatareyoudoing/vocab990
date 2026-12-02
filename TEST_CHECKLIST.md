@@ -358,3 +358,17 @@
 | 실제 HTTP CacheStorage/offline/SW Range | NOT RUN | 독립 시험 코드만 등록 |
 | 실제 iPhone/PWA/메모리/권리/운영 회귀 | NOT RUN | 별도 승인 필요 |
 | 운영/main/06/공개 media | 변경 없음 | HOLD 유지 |
+
+
+## ADR-021 후속 QA (2026-12-02)
+| 항목 | 결과 | 근거 |
+|---|---|---|
+| 승인 ZIP/MP4 SHA256 | PASS | 이전 동결 해시 일치 |
+| 실제 원본 Node | PASS 47/47 | 기존41+prime6; mock DOM/cache, real digest |
+| 실제 HTTP baseline Chromium/WebKit | 19/19 · 16/19 | CI 46830959078 synthetic |
+| 최종 CI 양 엔진 Node | PASS 47/47 각각 | 46832518657 synthetic |
+| 최종 Chromium HTTP | FAIL 19/20 | FHD deadline, mediaTime4.878885, dropped35 |
+| 최종 WebKit HTTP | FAIL 19/20 | cacheAfterReload not-full-200 |
+| 동작 줄이기/4K/FHD origin-offline cache 재생 | PASS 양 엔진 | 최종 실제 HTTP synthetic |
+| Chromium SW Range/손상 | PASS | 200/206/416 및 503 |
+| 실제 iPhone/PWA cold offline/권리/운영 통합 | NOT RUN | 별도 승인 |
