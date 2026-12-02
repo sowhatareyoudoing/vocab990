@@ -102,6 +102,7 @@ jobs:
       - run: npm run test:baseline:browser
       - run: npm run test:browser
       - run: npm run test:pwa
+        if: success() || failure()
       - name: Candidate startup and UI fault injection
         if: success() || failure()
         run: node --test tests/adr008-browser.cjs

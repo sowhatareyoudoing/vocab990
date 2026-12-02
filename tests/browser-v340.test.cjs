@@ -12,10 +12,10 @@ async function setup(engine,fn){
  const server=http.createServer((req,res)=>{const f=routes[new URL(req.url,'http://localhost').pathname];if(!f){res.writeHead(404).end();return}res.writeHead(200,{'Content-Type':f[1]+'; charset=utf-8','Cache-Control':'no-store'}).end(fs.readFileSync(f[0]))});
  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
  let browser;
- try{browser=await engine.launch({headless:true});const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce',timezoneId:'Asia/Seoul'});const url='http://127.0.0.1:'+server.address().port;await fn(context,url);await context.close()}finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}
+ try{browser=await engine.launch({headless:true});const context=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce',timezoneId:'Asia/Seoul'});await context.addInitScript(()=>{window.__qaErrors=[];window.addEventListener('error',e=>window.__qaErrors.push({message:e.message||'',filename:e.filename||'',target:e.target?.tagName||'',line:e.lineno||0}),true);window.addEventListener('unhandledrejection',e=>window.__qaErrors.push({message:String(e.reason)}))});const url='http://127.0.0.1:'+server.address().port;await fn(context,url);await context.close()}finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}
 }
 function dialogs(p){p.on('dialog',d=>d.accept())}
-const wait=p=>p.waitForFunction(()=>typeof busy!=='undefined'&&!busy&&ready&&!store.blocked());
+const wait=async p=>{try{await p.waitForFunction(()=>typeof busy!=='undefined'&&!busy&&ready&&!store.blocked())}catch(e){console.error('QA readiness diagnostic',JSON.stringify(await p.evaluate(()=>({url:location.href,boot:window.VocabBoot?.diagnostic(),ready:typeof ready==='undefined'?null:ready,busy:typeof busy==='undefined'?null:busy,blocked:typeof store==='undefined'?null:store.blocked(),pending:typeof store==='undefined'?null:store.pending(),message:document.getElementById('bootMessage')?.textContent,app:document.getElementById('app')?.innerText.slice(0,400),visibility:document.visibilityState,errors:window.__qaErrors||[]})).catch(e=>({diagnosticError:String(e)}))));throw e}};
 const state=p=>p.evaluate(key=>JSON.parse(localStorage.getItem(key)),A.KEY);
 for(const [name,engine] of Object.entries({chromium,webkit})){
  test(name+' V3.4.0 migration, learning, undo, resume, settings, bookmark and restore',{timeout:90000},()=>setup(engine,async(ctx,url)=>{
