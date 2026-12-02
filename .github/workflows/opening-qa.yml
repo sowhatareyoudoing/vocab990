@@ -40,7 +40,7 @@ jobs:
         run: python3 workstreams/02-opening/synthetic-ci.py "$RUNNER_TEMP/ux02"
       - name: Historical and candidate Node tests (synthetic fixture)
         working-directory: ${{ runner.temp }}/ux02
-        run: node --test gate-test.mjs gate-v2-test.mjs
+        run: node --test gate-test.mjs gate-v2-test.mjs cache-prime-test.mjs
       - name: Real HTTP media, CacheStorage, offline and range tests (synthetic fixture)
         working-directory: ${{ runner.temp }}/ux02
         env:

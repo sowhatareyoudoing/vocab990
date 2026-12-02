@@ -111,9 +111,12 @@ with sync_playwright() as p:
   q=page();ready(q,network=True,allow4K=False);q.evaluate('''()=>{const v=document.querySelector('video');v.play=()=>new Promise((_,rej)=>window.late=rej);gate.launch({sound:true});gate.stop();late(new DOMException('blocked','NotAllowedError'));gate.launch()}''');f=finish(q,'host-stop');q.wait_for_timeout(50);assert q.evaluate('gate.report().finishCount')==1;q.close();return f
  test('late rejected play / duplicate launch',stale)
  def worker_range():
-  q=page()
+  # Independent fresh context prevents unrelated prior case storage state from masking a worker test.
+  worker_ctx=b.new_context(viewport={'width':390,'height':844});q=worker_ctx.new_page();q.on('pageerror',lambda e:errors.append(str(e)))
   try:
-   persist(q,'4K')
+   q.goto(url);q.wait_for_function('!!window.media')
+   primed=q.evaluate("""async()=>{const {primeOptional}=await import('./optional-cache-qa.mjs');return primeOptional(media.ASSETS[0])}""")
+   assert primed['verified'] and primed['asset']=='4K',primed
    q.evaluate("""async()=>{await navigator.serviceWorker.register('./adr021-sw-v2.mjs',{type:'module'});await navigator.serviceWorker.ready}""")
    q.reload();q.wait_for_function('!!navigator.serviceWorker.controller && !!window.media',timeout=10000)
    persisted=q.evaluate("""async()=>{try{const a=media.ASSETS[0],c=await caches.open(media.CACHE),hit=await c.match(media.assetURL(a));const b=await media.verify(hit,a);return {ok:true,bytes:b.byteLength}}catch(e){return {ok:false,error:String(e)}}}""")
@@ -128,7 +131,8 @@ with sync_playwright() as p:
    return {'originSocketOutage':True,'ranges':result,'corruptFallback':corrupt}
   finally:
    outage['active']=False
-   q.evaluate('async()=>{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister()}');q.close()
+   try:q.evaluate('async()=>{for(const r of await navigator.serviceWorker.getRegistrations())await r.unregister()}')
+   finally:worker_ctx.close()
  test('actual optional worker origin-offline HTTP range and corrupt fallback',worker_range)
  test('page errors',lambda: (errors if not errors else (_ for _ in ()).throw(AssertionError(errors))))
  b.close()
