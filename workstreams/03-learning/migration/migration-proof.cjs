@@ -74,8 +74,8 @@ function validateRecord(r,digest){
 function memoryBackend(){
  let value=null,fault=null;
  return {read(){if(fault==='read'){fault=null;throw Error('read failure')}return clone(value)},
-  cas(expected,next){assert(same(value,expected),'CAS conflict');if(fault==='before'){fault=null;throw Error('aborted before commit')}value=clone(next);if(fault==='after'){fault=null;throw Error('acknowledgement lost')}if(fault==='readback')fault='read';return true},
-  failNext(x){assert(['read','before','after','readback'].includes(x),'fault');fault=x},
+  cas(expected,next){assert(same(value,expected),'CAS conflict');if(fault==='before'||fault==='quota'){const reason=fault;fault=null;throw Error(reason==='quota'?'simulated quota exceeded':'aborted before commit')}value=clone(next);if(fault==='after'){fault=null;throw Error('acknowledgement lost')}if(fault==='readback')fault='read';return true},
+  failNext(x){assert(['read','before','quota','after','readback'].includes(x),'fault');fault=x},
   inspect:()=>clone(value),corruptForTest(fn){value=fn(clone(value))}};
 }
 // One staged/active record, one synthetic session; no rollback/delete API.
