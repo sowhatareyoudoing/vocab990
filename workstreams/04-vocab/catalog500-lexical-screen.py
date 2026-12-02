@@ -40,11 +40,11 @@ def run():
         for r in b["records"]:
             entries.append((r["temporaryId"],r["headword"],sorted({s["pos"] for s in [r["general"],r["target"]] if s})))
     source={"wordnet":{"url":WN_URL,"version":"3.0","expectedSha256":WN_SHA,"status":"not-run"},"cmudict":{"url":CMU_URL,"revision":"74790861f652b15e4ac49015a90074ad62a27690","status":"not-run"}}
-    wn=None; cp=None
+    wn=None; cp=None; wn_data=None
     try:
         data=get(WN_URL,20_000_000)
         if sha(data)!=WN_SHA:raise ValueError("WordNet checksum mismatch")
-        wn=index(data);source["wordnet"].update(status="retrieved",sha256=sha(data))
+        wn_data=data; wn=index(data);source["wordnet"].update(status="retrieved",sha256=sha(data))
     except Exception as e: source["wordnet"].update(status="unavailable",error=str(e)[:200])
     try:
         data=get(CMU_URL,10_000_000);cp=cmu(data);source["cmudict"].update(status="retrieved",sha256=sha(data))
@@ -61,4 +61,20 @@ def run():
         if variants:totals["cmuHeadwords"]+=1
         print("LEXICAL_ROW "+json.dumps({"id":rid,"word":w,"wordnetPOSOffsets":matches,"cmuARPAbet":variants,"ipaUS":None,"senseVerified":False},separators=(",",":")))
     print("LEXICAL_SUMMARY "+json.dumps(totals,separators=(",",":")))
+    if wn_data is not None:
+        with zipfile.ZipFile(io.BytesIO(wn_data)) as z:
+            license_name=next(n for n in z.namelist() if n.upper().endswith("/LICENSE"))
+            print("WORDNET_LICENSE "+json.dumps(z.read(license_name).decode("utf-8")))
+            gloss={}
+            for p in ["noun","verb","adj","adv"]:
+                filename=next(n for n in z.namelist() if n.endswith("/data."+p))
+                for line in z.read(filename).decode("utf-8").splitlines():
+                    if not line or line.startswith(" "):continue
+                    pre,sep,definition=line.partition("|")
+                    if sep:gloss[(p,pre.split()[0])]=definition.strip()
+            requests=[(s["id"],r["headword"],s["pos"]) for r in base["entries"] for s in r["senses"] if s["toeic"]["grade"]=="U"]
+            requests += [(r["proposalId"],r["headword"],r["pos"]) for r in base["proposedSenses"]]
+            for key,w,p in requests:
+                offsets=wn.get((w,p),[])
+                print("GLOSS_ROW "+json.dumps({"id":key,"word":w,"pos":p,"matches":[[off,gloss.get(({"adjective":"adj","adverb":"adv"}.get(p,p),off))] for off in offsets]},separators=(",",":")))
 if __name__=="__main__":run()
