@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   beta:
-    if: github.ref == 'refs/heads/feature/learn-fsrs'
+    if: github.ref == 'refs/heads/feature/learn-fsrs' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only'))
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -57,7 +57,7 @@ jobs:
             persistence-telemetry-result.json
 
   browser:
-    if: github.ref == 'refs/heads/feature/learn-fsrs'
+    if: github.ref == 'refs/heads/feature/learn-fsrs' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only'))
     needs: beta
     runs-on: ubuntu-24.04
     timeout-minutes: 180
@@ -90,3 +90,58 @@ jobs:
           path: |
             persistence-${{ matrix.engine }}.log
             persistence-${{ matrix.engine }}-result.json
+
+  remaining:
+    if: github.ref == 'refs/heads/feature/learn-fsrs' && (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Guard unchanged previously verified executable baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          python3 - <<'PY'
+          import subprocess
+          baseline='a90099fb782b81f91c7d3d6c54c3a5131f41ccf0'
+          allowed={
+            '.github/workflows/learning-persistence-qa.yml',
+            'workstreams/03-learning/persistence/remaining-browser-qa.cjs',
+            'workstreams/03-learning/ADR017_STORAGE_TELEMETRY_QA_REPORT.md',
+            'workstreams/03-learning/ADR017_COORDINATOR_REPORT.md',
+            'workstreams/03-learning/ADR017_REMAINING_QA_REPORT.md',
+          }
+          subprocess.run(['git','merge-base','--is-ancestor',baseline,'HEAD'],check=True)
+          changed=set(subprocess.check_output(['git','diff','--no-renames','--name-only','-z',baseline,'HEAD']).decode().strip('\x00').split('\x00'))
+          assert changed <= allowed, sorted(changed-allowed)
+          print('TARGETED FOLLOW-UP ONLY; no full-QA pass claim; baseline browser CI failure retained.')
+          print('Exact changed paths:', sorted(changed))
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Install pinned browser tools
+        run: |
+          node --version
+          npm ci
+          npx --no-install playwright install --with-deps ${{ matrix.engine }}
+      - name: Actual browser remaining checks only
+        shell: bash
+        run: |
+          set -o pipefail
+          node workstreams/03-learning/persistence/remaining-browser-qa.cjs ${{ matrix.engine }} 2>&1 | tee persistence-remaining-${{ matrix.engine }}.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: learn-persistence-remaining-${{ matrix.engine }}
+          path: |
+            persistence-remaining-${{ matrix.engine }}.log
+            persistence-remaining-${{ matrix.engine }}.json

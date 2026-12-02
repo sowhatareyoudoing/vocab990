@@ -1,0 +1,100 @@
+'use strict';
+// ADR-017 follow-up only: isolated synthetic browser profiles. No application/runtime changes.
+const assert=require('node:assert/strict'),fs=require('node:fs'),fsp=require('node:fs/promises'),os=require('node:os'),path=require('node:path'),http=require('node:http');
+const {fork,execFileSync}=require('node:child_process'),{chromium,webkit}=require('playwright'),{source}=require('./browser-server.cjs');
+const engine=process.argv[2],types={chromium,webkit};
+assert(Object.hasOwn(types,engine),'engine');
+const error=e=>({name:String(e?.name??'Error'),message:String(e?.message??e)});
+const bounded=(p,ms,label)=>{let t;return Promise.race([p,new Promise((_,bad)=>{t=setTimeout(()=>bad(Error(label+' timeout')),ms)})]).finally(()=>clearTimeout(t))};
+const skip=(reason,details={})=>({status:'NOT_RUN',reason,...details});
+const pass=details=>({status:'PASS',...details});
+const sw=`const KEY='adr017-remaining-shell-v1';
+self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(KEY);await c.addAll(['/','/bundle.js']);await self.skipWaiting()})()));
+self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&['/','/bundle.js'].includes(u.pathname))e.respondWith((async()=>{const c=await caches.open(KEY);const r=await c.match(e.request);return r||Response.error()})())});`;
+async function server(){
+ const bundle=source(),html='<!doctype html><meta charset="utf-8"><title>ADR017 synthetic recovery QA</title><script src="/bundle.js"></script>';
+ const s=http.createServer((req,res)=>{const body={'/':html,'/bundle.js':bundle,'/sw.js':sw}[req.url];if(typeof body!=='string'){res.writeHead(404);res.end();return}res.writeHead(200,{'Content-Type':req.url==='/'?'text/html; charset=utf-8':'application/javascript; charset=utf-8','Cache-Control':'no-store'});res.end(body)});
+ await new Promise((ok,bad)=>{s.once('error',bad);s.listen(0,'127.0.0.1',ok)});
+ let closed=false;return {url:'http://127.0.0.1:'+s.address().port+'/',close:async()=>{if(closed)return;closed=true;await new Promise((ok,bad)=>{s.close(e=>e?bad(e):ok());s.closeAllConnections()})}};
+}
+async function launch(dir){return types[engine].launchPersistentContext(dir,{headless:true,serviceWorkers:'allow',timeout:60000})}
+async function page(ctx,url){const p=await ctx.newPage();await p.goto(url,{timeout:30000});await p.waitForFunction(()=>!!window.fixture,{},{timeout:30000});return p}
+async function seed(p,n){return p.evaluate(async n=>{const f=fixture;await f.create(n);let m=(await f.apply(n,2,f.start('start','s',f.T,[f.card(0),f.card(1)]))).meta;m=(await f.apply(n,m.revision,f.recall('first','s',f.T+1,f.card(0)))).meta;return {meta:m,hash:await f.sha(await f.h(n).exportBackup()),stats:await f.stats(n)}},n)}
+async function recover(p,n,before){const r=await p.evaluate(async n=>{const f=fixture;await f.open(n);const m=await f.h(n).status(),prior=await f.sha(await f.h(n).exportBackup());const dup=await f.apply(n,m.revision,f.recall('first','s',f.T+1,f.card(0)));return {meta:m,prior,duplicate:dup.duplicate,after:await f.sha(await f.h(n).exportBackup()),stats:await f.stats(n)}},n);assert.deepEqual(r.meta,before.meta);assert.equal(r.prior,before.hash);assert.equal(r.after,before.hash);assert.equal(r.duplicate,true);assert.deepEqual(r.stats,before.stats);return r}
+async function append(p,n){return p.evaluate(async n=>{const f=fixture;const m=await f.h(n).status(),r=await f.apply(n,m.revision,f.recall('second','s',f.T+2,f.card(1)));return {revision:r.meta.revision,stats:await f.stats(n),hash:await f.sha(await f.h(n).exportBackup())}},n)}
+async function capability(p){return p.evaluate(async()=>({secureContext:isSecureContext,userAgent:navigator.userAgent,storagePresent:typeof navigator.storage!=='undefined',estimate:typeof navigator.storage?.estimate,persisted:typeof navigator.storage?.persisted,persist:typeof navigator.storage?.persist,serviceWorker:typeof navigator.serviceWorker,cache:typeof caches,measurement:await fixture.storageTelemetry()}))}
+async function quota(dir,host){
+ let ctx,cdp;const origin=new URL(host.url).origin,n='quota',cap=1024*1024;let override=false,overrideError=null;
+ try{
+  ctx=await launch(dir);const p=await page(ctx,host.url),before=await seed(p,n);
+  if(engine==='chromium'){try{cdp=await ctx.newCDPSession(p);await cdp.send('Storage.overrideQuotaForOrigin',{origin,quotaSize:cap});override=true}catch(e){overrideError=error(e)}}
+  // Bounded actual IDB requests, never fill host disk. Override is a simulated quota limit, not an injected JS exception.
+  const fill=await p.evaluate(async()=>{const db=await new Promise((ok,bad)=>{const q=indexedDB.open('adr017-quota-filler',1);q.onupgradeneeded=()=>q.result.createObjectStore('chunks');q.onsuccess=()=>ok(q.result);q.onerror=()=>bad(q.error)});let bytes=0,failure=null;try{for(let i=0;i<32;i++){const value=new Uint8Array(1024*1024);for(let off=0;off<value.length;off+=65536)crypto.getRandomValues(value.subarray(off,off+65536));try{await new Promise((ok,bad)=>{const t=db.transaction('chunks','readwrite');t.objectStore('chunks').add(value,i);t.oncomplete=ok;t.onabort=()=>bad(t.error||Error('aborted'));t.onerror=()=>{}});bytes+=value.length}catch(e){failure={name:e.name,message:e.message};break}}}finally{db.close()}return {bytes,failure}});
+  const attempt=await p.evaluate(async n=>{const f=fixture;try{const m=await f.h(n).status();const r=await f.apply(n,m.revision,f.recall('second','s',f.T+2,f.card(1)));return {committed:true,meta:r.meta}}catch(e){return {committed:false,error:{name:e.name,message:e.message}}}},n);
+  // Reopen after the fault; original history must be intact and the whole event either committed or absent.
+  if(override)await cdp.send('Storage.overrideQuotaForOrigin',{origin});
+  override=false;
+  await p.evaluate(()=>new Promise((ok,bad)=>{const q=indexedDB.deleteDatabase('adr017-quota-filler');q.onsuccess=ok;q.onerror=()=>bad(q.error);q.onblocked=()=>bad(Error('filler delete blocked'))}));
+  await p.evaluate(n=>fixture.open(n),n);const state=await p.evaluate(async n=>{const f=fixture;const m=await f.h(n).status();return {meta:m,hash:await f.sha(await f.h(n).exportBackup()),stats:await f.stats(n)}},n);
+  assert.equal(state.stats.sourceHash,before.stats.sourceHash);
+  if(attempt.committed){assert.equal(state.meta.revision,before.meta.revision+1);assert.equal(state.stats.count,2)}
+  else{assert.equal(state.hash,before.hash);assert.deepEqual(state.stats,before.stats)}
+  const retry=await p.evaluate(async n=>{const f=fixture,m=await f.h(n).status(),r=await f.apply(n,m.revision,f.recall('second','s',f.T+2,f.card(1)));return {duplicate:r.duplicate,stats:await f.stats(n)}},n);
+  assert.equal(retry.stats.count,2);assert.equal(retry.stats.events,3);assert.equal(retry.duplicate,attempt.committed);
+  const details={mode:cdp&&!overrideError?'CDP_QUOTA_OVERRIDE':'BOUNDED_NATURAL_ORIGIN_PROBE',capBytes:cdp&&!overrideError?cap:null,overrideError,fill,attempt,retry,physicalDiskExhaustion:'NOT_RUN'};
+  if(fill.failure&&fill.failure.name!=='QuotaExceededError')throw Error('unexpected filler failure '+JSON.stringify(details));
+  if(!attempt.committed&&attempt.error.name!=='QuotaExceededError')throw Error('unexpected learning write error '+JSON.stringify(details));
+  return !attempt.committed&&attempt.error.name==='QuotaExceededError'?pass(details):skip('No browser-generated QuotaExceededError on learning transaction within safe bound',details);
+ }finally{if(override&&cdp)await cdp.send('Storage.overrideQuotaForOrigin',{origin}).catch(()=>{});if(ctx)await ctx.close()}
+}
+async function offline(dir,host){
+ let ctx;try{
+  ctx=await launch(dir);let p=await page(ctx,host.url);const before=await seed(p,'offline');
+  const supported=await p.evaluate(()=>({secure:isSecureContext,worker:!!navigator.serviceWorker,cache:typeof caches!=='undefined'}));if(!supported.secure||!supported.worker||!supported.cache)return skip('isolated offline shell APIs unavailable',supported);
+  await p.evaluate(async()=>{await navigator.serviceWorker.register('/sw.js');await navigator.serviceWorker.ready});
+  await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:30000});
+  const cached=await p.evaluate(async()=>{const c=await caches.open('adr017-remaining-shell-v1');return !!await c.match('/')&&!!await c.match('/bundle.js')});assert(cached);
+  await ctx.close();ctx=null;await host.close();
+  ctx=await launch(dir);await ctx.setOffline(true);p=await page(ctx,host.url);
+  assert(await p.evaluate(()=>!!navigator.serviceWorker.controller));
+  const restored=await recover(p,'offline',before),next=await append(p,'offline');assert.equal(next.stats.count,2);assert.equal(next.stats.events,3);
+  return pass({serverStopped:true,offline:true,persistentProfileRestart:true,cachedShell:true,restored,next});
+ }finally{if(ctx)await ctx.close()}
+}
+async function worker(){
+ const ctx=await launch(process.argv[4]);try{const p=await page(ctx,process.argv[5]),before=await seed(p,'kill');process.send({type:'ready',before});await new Promise(ok=>process.once('message',ok))}finally{await ctx.close().catch(()=>{})}
+}
+async function killRecovery(dir,host){
+ if(process.platform!=='linux')return skip('Linux process ownership verification unavailable');
+ const child=fork(__filename,[engine,'--kill-worker',dir,host.url],{env:{...process.env,DEBUG:'pw:browser'},stdio:['ignore','pipe','pipe','ipc']});
+ let output='',ctx,pid=null,signalSent=false;
+ child.stderr.on('data',b=>{output=(output+b.toString()).slice(-100000);const m=output.match(/<launched> pid=(\d+)/);if(m)pid=Number(m[1])});
+ child.stdout.resume();
+ const done=new Promise(ok=>child.once('exit',(code,signal)=>ok({code,signal})));
+ const ready=new Promise((ok,bad)=>{child.on('message',m=>{if(m.type==='ready')ok(m.before)});child.once('error',bad);child.once('exit',()=>bad(Error('worker exited before acknowledged commit')))});
+ try{
+  const before=await bounded(ready,90000,'worker ready');
+  if(!Number.isSafeInteger(pid)||pid<=1)return skip('Playwright browser PID not observed');
+  let ps;try{ps=execFileSync('ps',['-o','pid=,ppid=,pgid=','-p',String(pid)],{encoding:'utf8'}).trim().split(/\s+/).map(Number)}catch(e){return skip('browser process ownership could not be verified',error(e))}
+  // Only the detached group created by this disposable child, never other browsers/processes.
+  if(ps.length!==3||ps[0]!==pid||ps[1]!==child.pid||ps[2]!==pid)return skip('browser PID/group ownership not proven',{pid,ps,worker:child.pid});
+  process.kill(-pid,'SIGKILL');signalSent=true;
+  child.send('finish');await bounded(done,20000,'killed browser worker exit');
+  // Browser group was killed; reopen the same physical synthetic profile.
+  ctx=await launch(dir);const p=await page(ctx,host.url),restored=await recover(p,'kill',before),next=await append(p,'kill');assert.equal(next.stats.count,2);assert.equal(next.stats.events,3);
+  return pass({signal:'SIGKILL',browserPid:pid,processGroup:pid,workerPid:child.pid,acknowledgedCommit:before,restored,next,physicalPowerLoss:'NOT_RUN',exactInFlightKill:'NOT_RUN'});
+ }finally{if(ctx)await ctx.close();if(child.exitCode===null&&child.signalCode===null){if(child.connected)child.send('finish');try{await bounded(done,10000,'worker cleanup')}catch{child.kill('SIGKILL');await done}}}
+}
+async function main(){
+ const out={commit:process.env.GITHUB_SHA??null,engine,node:process.version,scope:'targeted follow-up only; full CI not rerun',physicalDiskExhaustion:'NOT_RUN',osEviction:'NOT_RUN',physicalPowerLoss:'NOT_RUN',exactInFlightKill:'NOT_RUN',groups:[]};
+ const root=await fsp.mkdtemp(path.join(os.tmpdir(),'adr017-remaining-'));
+ const resultPath='persistence-remaining-'+engine+'.json',save=()=>fs.writeFileSync(resultPath,JSON.stringify(out,null,2)+'\n');
+ async function group(name,fn){let host;try{host=await server();const dir=path.join(root,name);await fsp.mkdir(dir);out.groups.push({name,...await fn(dir,host)})}catch(e){out.groups.push({name,status:'FAIL',error:error(e)})}finally{if(host)await host.close().catch(()=>{});save();console.log('REMAINING '+JSON.stringify(out.groups.at(-1)))}}
+ try{
+  await group('storage-capability',async(dir,host)=>{const browser=await types[engine].launch({headless:true});let ephemeral,persistent,ctx;try{const e=await browser.newContext();try{ephemeral=await capability(await page(e,host.url))}finally{await e.close()}}finally{await browser.close()}try{ctx=await launch(dir);persistent=await capability(await page(ctx,host.url))}finally{if(ctx)await ctx.close()}return {status:ephemeral.measurement.status==='COMPLETE'&&persistent.measurement.status==='COMPLETE'?'PASS':'INCOMPLETE',ephemeral,persistent}});
+  await group('quota',quota);await group('process-kill',killRecovery);await group('offline-cold-start',offline);
+  out.status=out.groups.some(x=>x.status==='FAIL')?'FAIL':out.groups.every(x=>x.status==='PASS')?'PASS':'INCOMPLETE';save();console.log(JSON.stringify(out));if(out.status!=='PASS')process.exitCode=1;
+ }finally{await fsp.rm(root,{recursive:true,force:true})}
+}
+(process.argv[3]==='--kill-worker'?worker():main()).catch(e=>{console.error(e);process.exitCode=1});
