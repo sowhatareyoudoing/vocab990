@@ -1,5 +1,22 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-017 — 종료 로그 재확인 및 잔여 게이트 (2026-12-03 KST)
+담당: 00-2. [CI 46909308501](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46909308501), 실행 a90099fb782b81f91c7d3d6c54c3a5131f41ccf0, 담당 보고서 SHA 3b4904e31478bc749759b6d444170a4520c388be. 전체 FAILURE; Beta SUCCESS, Chromium SUCCESS, WebKit FAILURE.
+| 지표 (합성 기록의 실제 엔진 실행) | Chromium 141 | WebKit 26 |
+|---|---|---|
+| 기능 그룹 | 19/19 | 19/19 |
+| 정합성/부하 | PASS/PASS | PASS/PASS |
+| 회상/명령/기억/세션 | 100000/102000/4000/1000 | 동일 |
+| 백업 바이트 | 45140335 | 45140335 |
+| 저장 median / p95 ms | 2.3 / 13.6 | 3 / 4 |
+| cold replay ms | 2241.7 | 2244 |
+| 복원 ms | 51312.6 | 20150 |
+| StorageManager | COMPLETE, persisted=false, persist=false | INCOMPLETE, 세 API UNSUPPORTED |
+원본·복원 해시 두 엔진 동일: 12a595fb9ef6eb4df459f64df3d657d3ade724c8dfc49a271b8dc771e25f1b14. strict durability 요청/기록은 물리 전원 장애 보장 아님. quota는 injected abort only, powerLoss NOT RUN. 동일 호스트 성능 수치는 iPhone 성능 추정 또는 브라우저 일반 성능 비교 근거 아님. 실제 quota, OS eviction, 프로세스 강제 종료, 완전 오프라인 shell 재실행, 실제 iPhone 및 운영 이관 잔여. 기존 CI 실패 및 게이트 보존; 상세 후속 판정 [DECISION_LOG](DECISION_LOG.md). 이번 총괄 작업은 원본 로그 조회이며 시험 재실행 아님.
+
+---
+
+
 ## 2026-12-03 KST — 00-2 최신 검증 증거 색인 (문서 전용)
 작성·갱신: 2026-12-03 KST | 담당: 00-2 개발 총괄 | 승인 상태: 사용자 지침 23–27에 따른 문서 관리 구현, 운영 통합·main 병합 미승인.
 
