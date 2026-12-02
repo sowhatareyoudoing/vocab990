@@ -38,7 +38,7 @@ function simulate({policy='fsrs6-due',truth='power',seed=101,count=4000,days=120
   ability:.5+uniform(seed,id,0,0),strength:id<knownCount?15+30*uniform(seed,id,0,1):0,
   fast:id<knownCount?.6+uniform(seed,id,0,4):0,last:id<knownCount?start:null,
   due:id<knownCount?start+(7+id%14)*DAY:Infinity,state:null,firstPass:null,verified:false,dayAttempts:0}));
- let spent=0,newCount=0,audits=0,verifiedCount=0,total=0,peak=0,missed=0,availableTotal=0,peakBacklog=0,reviewed=0,correct=0,logLoss=0,brier=0,predN=0;
+ let unsupportedHorizonFallbacks=0,spent=0,newCount=0,audits=0,verifiedCount=0,total=0,peak=0,missed=0,availableTotal=0,peakBacklog=0,reviewed=0,correct=0,logLoss=0,brier=0,predN=0;
  const bins=Array.from({length:10},()=>({n:0,p:0,y:0}));
  const daily=[],recent={new:[],review:[]};
  function probability(c,at){if(c.last===null)return 0;const t=Math.max(0,at-c.last)/DAY;
@@ -56,17 +56,18 @@ function simulate({policy='fsrs6-due',truth='power',seed=101,count=4000,days=120
   for(let session=0;session<2;session++){
    const base=now+session*6*3600000,sessionCap=session===0?Math.floor(cap*.7):cap-used;
    let sessionSpent=0;
-   const candidates=[];
-   const coldNew=value(null,0,Math.max(1,(exam-base)/DAY),{lookahead:policy==='lookahead',cold:'new'});
+   const candidates=[],horizon=(exam-base)/DAY,rankUtility=utility&&horizon>=1;
+   if(utility&&!rankUtility)unsupportedHorizonFallbacks++;
+   const coldNew=rankUtility?value(null,0,horizon,{lookahead:policy==='lookahead',cold:'new'}):null;
    for(const c of cards){
     const isNew=!c.seen,isAudit=c.known&&!c.state;
     if(isNew&&(session!==0||days-day<2||newMax===0))continue;
-    if(!isNew&&c.due>base&&(!utility||c.state===null||base-c.last<DAY||c.due>base+7*DAY))continue;
+    if(!isNew&&c.due>base&&(!rankUtility||c.state===null||base-c.last<DAY||c.due>base+7*DAY))continue;
     const mandatory=!isNew&&c.due<=base&&(c.state===null||base-c.due>=7*DAY||base-c.last<DAY);
     const kind=isNew?'new':'review',cost=costEstimate(kind);
     let score=0;
-    if(utility&&!mandatory){
-     const h=Math.max(1,(exam-base)/DAY),elapsed=c.last===null?0:Math.max(0,(base-c.last)/DAY);
+    if(rankUtility&&!mandatory){
+     const h=horizon,elapsed=c.last===null?0:Math.max(0,(base-c.last)/DAY);
      // Do not pretend the day-floor model forecasts intraday retrieval.
      if(isNew)score=coldNew/cost;
      else if(c.state&&elapsed>=1)score=value(c.state,elapsed,h,{lookahead:policy==='lookahead'})/cost;
@@ -76,7 +77,7 @@ function simulate({policy='fsrs6-due',truth='power',seed=101,count=4000,days=120
     }
     candidates.push({c,isNew,isAudit,mandatory,score});
    }
-   candidates.sort((a,b)=>utility?(Number(b.mandatory)-Number(a.mandatory)||(a.mandatory?a.c.due-b.c.due:0)||b.score-a.score||a.c.id-b.c.id):(Number(a.isNew)-Number(b.isNew)||a.c.due-b.c.due||a.c.id-b.c.id));
+   candidates.sort((a,b)=>rankUtility?(Number(b.mandatory)-Number(a.mandatory)||(a.mandatory?a.c.due-b.c.due:0)||b.score-a.score||a.c.id-b.c.id):(Number(a.isNew)-Number(b.isNew)||a.c.due-b.c.due||a.c.id-b.c.id));
    for(const x of candidates){
     const c=x.c;if(x.isNew&&added>=newMax)continue;
     const at=base+sessionSpent*1000,pr=x.isNew?.65:probability(c,at);
@@ -108,7 +109,7 @@ function simulate({policy='fsrs6-due',truth='power',seed=101,count=4000,days=120
  const expected=cards.reduce((s,c)=>s+probability(c,exam),0);
  const overdue=cards.filter(c=>c.due<=exam),ages=overdue.map(c=>(exam-c.due)/DAY).sort((a,b)=>a-b);
  const cal=predN?bins.reduce((s,b)=>s+(b.n?b.n*Math.abs(b.p/b.n-b.y/b.n):0),0)/predN:null;
- return {version:VERSION,policy,truth,seed,count,days,budgetSeconds,attendance,availableSeconds:availableTotal,spentSeconds:spent,peakSeconds:peak,total,newCount,audits,verifiedCount,attemptedCoverage:(newCount+audits)/count,coverage:(knownCount+newCount)/count,recall:expected/count,expectedPerHour:spent?expected/(spent/3600):null,reviewAccuracy:reviewed?correct/reviewed:null,missed,backlog:overdue.length,peakBacklog,overdueP95:ages.length?ages[Math.ceil(.95*ages.length)-1]:0,predN,logLoss:predN?logLoss/predN:null,brier:predN?brier/predN:null,calibrationECE:cal,daily};
+ return {version:VERSION,policy,truth,seed,count,days,budgetSeconds,attendance,availableSeconds:availableTotal,spentSeconds:spent,peakSeconds:peak,total,newCount,audits,verifiedCount,attemptedCoverage:(newCount+audits)/count,coverage:(knownCount+newCount)/count,recall:expected/count,expectedPerHour:spent?expected/(spent/3600):null,reviewAccuracy:reviewed?correct/reviewed:null,missed,unsupportedHorizonFallbacks,backlog:overdue.length,peakBacklog,overdueP95:ages.length?ages[Math.ceil(.95*ages.length)-1]:0,predN,logLoss:predN?logLoss/predN:null,brier:predN?brier/predN:null,calibrationECE:cal,daily};
 }
 function benchmark({seeds=[101,102],budgets=[1800,3600],truths=['power','mixture'],days=120,count=4000,policies=POLICIES,attendance=.9}={}){
  const runs=[];
@@ -118,7 +119,7 @@ function benchmark({seeds=[101,102],budgets=[1800,3600],truths=['power','mixture
   const a=runs.filter(x=>x.budgetSeconds===budgetSeconds&&x.truth===truth&&x.policy===policy),mean=k=>a.reduce((s,x)=>s+x[k],0)/a.length;
   groups.push({budgetSeconds,truth,policy,n:a.length,recall:mean('recall'),coverage:mean('coverage'),verified:mean('verifiedCount')/count,backlog:mean('backlog'),overdueP95:mean('overdueP95'),minutes:mean('spentSeconds')/60,expectedPerHour:mean('expectedPerHour'),logLoss:mean('logLoss'),brier:mean('brier')});
  }
- return {version:VERSION,assumptions:{seeds,budgets,truths,days,count,attendance,policies,retention:.9,knownFraction:.2,newMax:40,session:'same 2/day, morning 70%, evening remaining; no new last day',cost:'hypothetical durations, within-day fatigue, missed sessions and reduced daily capacity',lookahead:'one hypothetical shared 7d followup, 50% mixture with one-step gain; not global optimizer',forecast:'cold priors explicit, truth not used for ranking, no empirical calibration',evaluation:'model prediction metrics on policy-selected observations, not held-out comparison'},runs,groups};
+ return {version:VERSION,assumptions:{seeds,budgets,truths,days,count,attendance,policies,retention:.9,knownFraction:.2,newMax:40,session:'same 2/day, morning 70%, evening remaining; no new last day',cost:'hypothetical durations, within-day fatigue, missed sessions and reduced daily capacity',lookahead:'one hypothetical shared 7d followup, 50% mixture with one-step gain; not global optimizer',forecast:'cold priors explicit, truth not used for ranking, no empirical calibration; under 24h to exam, due-first fallback',evaluation:'model prediction metrics on policy-selected observations, not held-out comparison'},runs,groups};
 }
 if(require.main===module)console.log(JSON.stringify(benchmark(),null,2));
 module.exports={simulate,benchmark,value,POLICIES};
