@@ -1,5 +1,22 @@
 # ROADMAP — 개발 순서 및 완료 기준
 
+## 최신 목표 — TOEIC 전용 App Store 출시
+2026-12-03 KST | 00-2 개발 총괄 | 사용자 명시 방향 승인, 세부 기술 설계 제안·구현/비용/병합/배포 미승인.
+수능·TOEFL 개발 제외(이전 장기 확장 방향은 이력). Android 신규 범위 아님. 기존 V3.4.1 운영, V3.5.0 HOLD 유지. 아래는 순서 및 게이트, 확정 출시일 아님.
+1. V3.5.0 안정화: ADR-025, 날짜 입력, PWA/아이콘 위험, exact candidate 회귀. 기존 승인 범위 유지.
+2. 병행: FSRS-6/IndexedDB 정합성·잔여 검증, Catalog 500 언어 품질 및 권리, 필요한 삽화. 합성 결과를 실사용 효과로 과장하지 않는다. 승인 원본 영상은 별도 게이트; 출시 필수 범위에 강제 포함하지 않음.
+3. V3.6~3.7: 검증된 학습 엔진/콘텐츠 단계 통합, 기존 기록 보호, 오프라인/접근성/실제 기기. 4,000개 장기 목표이며 최초 제출 수량 미확정.
+4. iOS 기술 사전 검토(문서 설계만 우선): 기존 PWA 자산 재사용/Capacitor 등과 네이티브 대안 비교; 단순 원격 웹사이트 포장 지양(Apple 4.2). Xcode/macOS 빌드·서명 환경 확보 방안(호환 Mac 또는 macOS CI), 기존 Windows 도구 최대 활용. 앱과 기존 Safari/PWA의 저장소가 동일하다고 가정 금지; 명시적 백업/이관/복원 설계. 승인 후 별도 브랜치 시제품.
+5. 핵심 앱 안정화 후 계정 및 보안: Apple/Google/Kakao 로그인, 가입·로그아웃·탈퇴·연결해제·재인증, 공급자 고유 subject 기반 내부 ID, 이메일만으로 자동 연결 금지. 게스트 학습과 선택적 동기화는 총괄 제안. 동기화 채택 시 계정별 권한·충돌·오프라인 이벤트·삭제 전파·이관 동의·복원 시험. 서버/SDK/비용 별도 선택 승인.
+6. 출시 준비: TestFlight, 개인정보 처리방침·App Privacy·필요 privacy manifest/SDK·연령 등급·지원 URL·심사 접근·상표 및 콘텐츠 권리 확인, 보안/성능/실제 기기 시험, App Store Connect 제출. Apple Developer Program 연 US$99(현지 가격 확인), 결제 별도 승인. 심사 결과·기간 보장 금지.
+
+### 출시 보안/심사 설계 기준 (총괄 제안, 구현 미완료)
+Apple 4.8 제3자 로그인 사용 시 규정에 부합하는 동등 로그인 제공(Apple 로그인 채택 방향), 5.1.1(v) 불필요한 로그인 강제 금지 및 앱 내 계정 삭제, 4.2 최소 기능성. Apple 토큰 취소 및 각 공급자 연결해제/서비스 데이터 삭제. 공식 SDK 및 지원되는 OAuth/OIDC 흐름(공용 네이티브 OAuth 클라이언트 PKCE, state/nonce 지원에 따라 적용, redirect 검증), 백엔드 ID 토큰 서명/issuer/audience/expiry 검증. 자격증명 Keychain/서버 비밀 저장소, 공개 저장소·localStorage 토큰/서버 키 금지, HTTPS, 최소 권한/계정별 접근 제어, 토큰 만료·폐기·재사용 방지, 세션 관리·rate limit, 민감 로그 제거, 의존성/권한/백업 복원 감사, 타계정 접근·토큰 위조·계정 탈취·삭제·복구·공급자 장애 테스트. 개인정보 최소 수집, 보유/삭제 정책, 적용 법률 및 국외 이전 여부는 실제 서비스/출시 지역 확정 후 검토. 출시 직전 최신 심사/SDK 요건 재확인.
+공식 근거(2026-12-03 확인): [Apple 심사](https://developer.apple.com/app-store/review/guidelines/), [계정 삭제](https://developer.apple.com/kr/help/app-review/guideline-reference/5-1-1-account-deletion), [개인정보](https://developer.apple.com/app-store/app-privacy-details/), [멤버십](https://developer.apple.com/help/account/membership/program-enrollment), [Xcode](https://developer.apple.com/xcode/system-requirements), [제출](https://developer.apple.com/app-store/submitting/), [Google 백엔드 인증](https://developers.google.com/identity/sign-in/ios/backend-auth), [Kakao iOS](https://developers.kakao.com/docs/ko/kakaologin/ios), [RFC 8252](https://datatracker.ietf.org/doc/rfc8252/). 세부 요구의 실제 적합성은 구현 후 검증.
+
+---
+
+
 ## 2026-12-03 KST — 현재 총괄 로드맵 (문서 전용)
 작성·갱신: 2026-12-03 KST | 담당: 00-2 개발 총괄 | 승인 상태: 사용자 지침 23–27에 따른 문서 관리 구현, 운영 통합·main 병합 미승인.
 
