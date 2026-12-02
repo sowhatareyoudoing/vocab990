@@ -79,6 +79,21 @@ async function main(){
    const trace=await page.evaluate(()=>new Promise((ok,bad)=>{const name='vocab990-adr017-fixture-blocked-raw',first=indexedDB.open(name,1),seen=[];first.onerror=()=>bad(first.error);first.onupgradeneeded=()=>first.result.createObjectStore('only');first.onsuccess=()=>{const held=first.result;held.onversionchange=()=>seen.push('versionchange');const r=indexedDB.open(name,2);r.onblocked=()=>{seen.push('blocked');held.close()};r.onupgradeneeded=()=>{seen.push('upgrade');r.transaction.abort()};r.onerror=()=>{seen.push(r.error.name);ok(seen)};r.onsuccess=()=>{r.result.close();bad(Error('unexpected success'))}}}));
    assert.deepEqual(trace,['versionchange','blocked','upgrade','AbortError'])
   });
+  await test('frame backup interruption and exact staged resume',async()=>{
+   const result=await page.evaluate(async()=>{const f=fixture,frames=[];for await(const s of f.h('faults').exportFrames())frames.push(s);f.copySource('faults','frame-resume');await f.open('frame-resume');return {frames,source:await f.stats('faults'),legacy:await f.h('faults').exportBackup()}});
+   await reject(()=>page.evaluate(frames=>fixture.h('frame-resume').restoreFrames(frames.slice(0,2)),result.frames));
+   await page.evaluate(()=>fixture.open('frame-resume'));await reject(()=>page.evaluate(()=>fixture.h('frame-resume').status()));
+   await page.evaluate(()=>fixture.open('frame-resume'));await reject(()=>page.evaluate(raw=>fixture.h('frame-resume').restoreBackup(raw),result.legacy));
+   await page.evaluate(()=>fixture.open('frame-resume'));await reject(()=>page.evaluate(()=>fixture.h('frame-resume').stage(fixture.words(24))));
+   const restored=await page.evaluate(async frames=>{const f=fixture;await f.open('frame-resume');const m=await f.h('frame-resume').restoreFrames(frames);if(m.phase!=='restore-staged')throw Error('phase');await f.h('frame-resume').restoreFrames(frames);await f.installFence('frame-resume');await f.h('frame-resume').activate(m.revision,f.T);return f.stats('frame-resume')},result.frames);
+   assert.deepEqual(restored,result.source)
+  });
+  await test('frame export rejects concurrent revision change',async()=>{
+   await page.evaluate(()=>fixture.create('frame-race'));
+   await page.evaluate(async()=>{window.frameIterator=fixture.h('frame-race').exportFrames();await window.frameIterator.next()});
+   await peer.evaluate(async()=>{const f=fixture;await f.open('frame-race');await f.h('frame-race').status();await f.apply('frame-race',2,f.start('s','s',f.T,[f.card(0)]))});
+   await reject(()=>page.evaluate(()=>window.frameIterator.next()));assert.equal((await page.evaluate(()=>fixture.stats('frame-race'))).events,1)
+  });
   let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);console.log('STRESS '+JSON.stringify(load))}
   const result={engine,version:browser.version(),groups,stress:load,actualBrowser:true,quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
   fs.writeFileSync('persistence-'+engine+'-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
