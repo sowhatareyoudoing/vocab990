@@ -1,0 +1,47 @@
+name: UX-02 ADR-021 isolated opening QA
+on:
+  push:
+    branches: [feature/ux-02-cinematic-opening]
+    paths:
+      - 'workstreams/02-opening/**'
+      - '.github/workflows/opening-qa.yml'
+permissions:
+  contents: read
+jobs:
+  opening-qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22.16.0'
+      - name: Exact source and test environment
+        run: |
+          git rev-parse HEAD
+          node --version
+          python3 --version
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version
+          dpkg-query -W ffmpeg
+          python3 -m venv "$RUNNER_TEMP/ux02-venv"
+          "$RUNNER_TEMP/ux02-venv/bin/pip" install playwright==1.57.0 greenlet==3.2.4 pyee==13.0.0 typing-extensions==4.15.0
+          "$RUNNER_TEMP/ux02-venv/bin/python" -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Generate and verify self-authored synthetic fixtures only
+        run: python3 workstreams/02-opening/synthetic-ci.py "$RUNNER_TEMP/ux02"
+      - name: Historical and candidate Node tests (synthetic fixture)
+        working-directory: ${{ runner.temp }}/ux02
+        run: node --test gate-test.mjs gate-v2-test.mjs
+      - name: Real HTTP media, CacheStorage, offline and range tests (synthetic fixture)
+        working-directory: ${{ runner.temp }}/ux02
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http.py
