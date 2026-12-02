@@ -1,0 +1,3152 @@
+{
+  "format": "VOCAB990_CATALOG500_BATCH",
+  "batch": 2,
+  "version": "candidate500-v0.4.0",
+  "records": [
+    {
+      "temporaryId": "c500-b02-001",
+      "headword": "accept",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "수락하다",
+        "collocation": {
+          "en": "accept an invitation",
+          "ko": "초대를 수락하다"
+        },
+        "example": {
+          "en": "We accepted the invitation to the reception.",
+          "ko": "우리는 환영 행사 초대를 수락했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-002",
+      "headword": "achieve",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "달성하다",
+        "collocation": {
+          "en": "achieve a goal",
+          "ko": "목표를 달성하다"
+        },
+        "example": {
+          "en": "The team achieved its quarterly goal.",
+          "ko": "팀은 분기 목표를 달성했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-003",
+      "headword": "administer",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "관리하다; 집행하다",
+        "collocation": {
+          "en": "administer a program",
+          "ko": "프로그램을 관리하다"
+        },
+        "example": {
+          "en": "The agency administers the training program.",
+          "ko": "기관은 교육 프로그램을 관리한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-004",
+      "headword": "advertise",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "광고하다",
+        "collocation": {
+          "en": "advertise a vacancy",
+          "ko": "공석을 광고하다"
+        },
+        "example": {
+          "en": "The hotel advertised a vacancy online.",
+          "ko": "호텔은 공석을 온라인에 광고했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-005",
+      "headword": "applicant",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "지원자; 신청자",
+        "collocation": {
+          "en": "job applicant",
+          "ko": "구직 지원자"
+        },
+        "example": {
+          "en": "Each applicant must submit two references.",
+          "ko": "각 지원자는 추천인 두 명의 정보를 제출해야 한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-006",
+      "headword": "arrange",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "준비하다; 주선하다",
+        "collocation": {
+          "en": "arrange transportation",
+          "ko": "교통편을 마련하다"
+        },
+        "example": {
+          "en": "We arranged transportation for the speakers.",
+          "ko": "우리는 발표자들의 교통편을 마련했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-007",
+      "headword": "assist",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "돕다",
+        "collocation": {
+          "en": "assist a customer",
+          "ko": "고객을 돕다"
+        },
+        "example": {
+          "en": "A clerk will assist you at the counter.",
+          "ko": "직원이 카운터에서 도와드릴 것이다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-008",
+      "headword": "associate",
+      "general": {
+        "pos": "verb",
+        "meaningKo": "연관시키다"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "동료; 관계자",
+        "collocation": {
+          "en": "business associate",
+          "ko": "사업 관계자"
+        },
+        "example": {
+          "en": "I met a business associate at the conference.",
+          "ko": "나는 회의에서 사업 관계자를 만났다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-009",
+      "headword": "assurance",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "확약; 보장",
+        "collocation": {
+          "en": "quality assurance",
+          "ko": "품질 보증"
+        },
+        "example": {
+          "en": "The factory strengthened its quality assurance procedures.",
+          "ko": "공장은 품질 보증 절차를 강화했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-010",
+      "headword": "attendance",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "출석; 참석",
+        "collocation": {
+          "en": "record attendance",
+          "ko": "출석을 기록하다"
+        },
+        "example": {
+          "en": "The instructor records attendance every morning.",
+          "ko": "강사는 매일 아침 출석을 기록한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-011",
+      "headword": "attorney",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "변호사",
+        "collocation": {
+          "en": "consult an attorney",
+          "ko": "변호사와 상담하다"
+        },
+        "example": {
+          "en": "The owner consulted an attorney about the lease.",
+          "ko": "소유주는 임대차 계약에 대해 변호사와 상담했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-012",
+      "headword": "authorization",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "승인; 권한 부여",
+        "collocation": {
+          "en": "written authorization",
+          "ko": "서면 승인"
+        },
+        "example": {
+          "en": "You need written authorization to enter.",
+          "ko": "들어가려면 서면 승인이 필요하다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-013",
+      "headword": "awareness",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "인지; 인식",
+        "collocation": {
+          "en": "brand awareness",
+          "ko": "브랜드 인지도"
+        },
+        "example": {
+          "en": "The campaign aims to increase brand awareness.",
+          "ko": "캠페인은 브랜드 인지도를 높이는 것을 목표로 한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-014",
+      "headword": "award",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "상"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "수여하다; 계약을 맡기다",
+        "collocation": {
+          "en": "award a contract",
+          "ko": "계약을 맡기다"
+        },
+        "example": {
+          "en": "The committee awarded the contract to a local firm.",
+          "ko": "위원회는 현지 업체에 계약을 맡겼다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-015",
+      "headword": "branch",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "나뭇가지"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "지점",
+        "collocation": {
+          "en": "regional branch",
+          "ko": "지역 지점"
+        },
+        "example": {
+          "en": "The bank opened a regional branch in April.",
+          "ko": "은행은 4월에 지역 지점을 열었다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-016",
+      "headword": "brochure",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "안내 책자",
+        "collocation": {
+          "en": "product brochure",
+          "ko": "제품 안내 책자"
+        },
+        "example": {
+          "en": "Pick up a product brochure at the entrance.",
+          "ko": "입구에서 제품 안내 책자를 가져가세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-017",
+      "headword": "bulletin",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "게시물; 소식지",
+        "collocation": {
+          "en": "staff bulletin",
+          "ko": "직원 소식지"
+        },
+        "example": {
+          "en": "The staff bulletin lists this month's events.",
+          "ko": "직원 소식지에는 이번 달 행사가 나와 있다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-018",
+      "headword": "campaign",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "캠페인; 홍보 활동",
+        "collocation": {
+          "en": "marketing campaign",
+          "ko": "마케팅 캠페인"
+        },
+        "example": {
+          "en": "The marketing campaign begins next week.",
+          "ko": "마케팅 캠페인은 다음 주에 시작한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-019",
+      "headword": "career",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "직업 경력",
+        "collocation": {
+          "en": "career development",
+          "ko": "경력 개발"
+        },
+        "example": {
+          "en": "The workshop focuses on career development.",
+          "ko": "워크숍은 경력 개발에 초점을 맞춘다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-020",
+      "headword": "casual",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "격식을 차리지 않는",
+        "collocation": {
+          "en": "casual attire",
+          "ko": "편한 복장"
+        },
+        "example": {
+          "en": "Casual attire is permitted on Fridays.",
+          "ko": "금요일에는 편한 복장이 허용된다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-021",
+      "headword": "circulate",
+      "general": {
+        "pos": "verb",
+        "meaningKo": "순환하다"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "회람하다; 배포하다",
+        "collocation": {
+          "en": "circulate a memo",
+          "ko": "메모를 회람하다"
+        },
+        "example": {
+          "en": "Please circulate the memo to all departments.",
+          "ko": "메모를 모든 부서에 회람해 주세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-022",
+      "headword": "client",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "고객; 의뢰인",
+        "collocation": {
+          "en": "client satisfaction",
+          "ko": "고객 만족"
+        },
+        "example": {
+          "en": "The survey measures client satisfaction.",
+          "ko": "설문조사는 고객 만족도를 측정한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-023",
+      "headword": "colleague",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "동료",
+        "collocation": {
+          "en": "former colleague",
+          "ko": "이전 직장 동료"
+        },
+        "example": {
+          "en": "I spoke with a former colleague at lunch.",
+          "ko": "점심때 이전 직장 동료와 이야기했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-024",
+      "headword": "collaborate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "협력하다",
+        "collocation": {
+          "en": "collaborate on a project",
+          "ko": "프로젝트를 협력하여 수행하다"
+        },
+        "example": {
+          "en": "The two offices will collaborate on the project.",
+          "ko": "두 사무소는 그 프로젝트를 함께 수행할 것이다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-025",
+      "headword": "committee",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "위원회",
+        "collocation": {
+          "en": "selection committee",
+          "ko": "선정 위원회"
+        },
+        "example": {
+          "en": "The selection committee will review the applications.",
+          "ko": "선정 위원회는 지원서를 검토할 것이다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-026",
+      "headword": "communicate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "전달하다; 소통하다",
+        "collocation": {
+          "en": "communicate a change",
+          "ko": "변경 사항을 전달하다"
+        },
+        "example": {
+          "en": "The manager communicated the change to staff.",
+          "ko": "관리자는 직원에게 변경 사항을 전달했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-027",
+      "headword": "compare",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "비교하다",
+        "collocation": {
+          "en": "compare prices",
+          "ko": "가격을 비교하다"
+        },
+        "example": {
+          "en": "Compare prices before choosing a supplier.",
+          "ko": "공급업체를 선택하기 전에 가격을 비교하세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-028",
+      "headword": "complaint",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "불만; 항의",
+        "collocation": {
+          "en": "handle a complaint",
+          "ko": "불만을 처리하다"
+        },
+        "example": {
+          "en": "The supervisor handled the complaint promptly.",
+          "ko": "감독자는 불만을 신속히 처리했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-029",
+      "headword": "complete",
+      "general": {
+        "pos": "adjective",
+        "meaningKo": "완전한"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "완료하다",
+        "collocation": {
+          "en": "complete a form",
+          "ko": "양식을 작성 완료하다"
+        },
+        "example": {
+          "en": "Please complete the form in black ink.",
+          "ko": "검은색 잉크로 양식을 작성해 주세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-030",
+      "headword": "comprehensive",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "포괄적인",
+        "collocation": {
+          "en": "comprehensive review",
+          "ko": "종합적인 검토"
+        },
+        "example": {
+          "en": "The audit involved a comprehensive review of records.",
+          "ko": "감사는 기록의 종합적인 검토를 포함했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-031",
+      "headword": "conference",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "회의; 학회",
+        "collocation": {
+          "en": "annual conference",
+          "ko": "연례 회의"
+        },
+        "example": {
+          "en": "The annual conference attracts many specialists.",
+          "ko": "연례 회의는 많은 전문가를 끌어모은다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-032",
+      "headword": "congratulate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "축하하다",
+        "collocation": {
+          "en": "congratulate someone on a promotion",
+          "ko": "누군가의 승진을 축하하다"
+        },
+        "example": {
+          "en": "We congratulated Omar on his promotion.",
+          "ko": "우리는 오마르의 승진을 축하했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-033",
+      "headword": "consolidate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "통합하다",
+        "collocation": {
+          "en": "consolidate departments",
+          "ko": "부서를 통합하다"
+        },
+        "example": {
+          "en": "The company consolidated two departments.",
+          "ko": "회사는 두 부서를 통합했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-034",
+      "headword": "consultant",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "컨설턴트; 자문가",
+        "collocation": {
+          "en": "external consultant",
+          "ko": "외부 자문가"
+        },
+        "example": {
+          "en": "An external consultant assessed the project.",
+          "ko": "외부 자문가가 프로젝트를 평가했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-035",
+      "headword": "consumer",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "소비자",
+        "collocation": {
+          "en": "consumer demand",
+          "ko": "소비자 수요"
+        },
+        "example": {
+          "en": "Consumer demand increased in the summer.",
+          "ko": "여름에 소비자 수요가 증가했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-036",
+      "headword": "contribute",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "기여하다; 기부하다",
+        "collocation": {
+          "en": "contribute to growth",
+          "ko": "성장에 기여하다"
+        },
+        "example": {
+          "en": "The new service contributed to growth.",
+          "ko": "새 서비스는 성장에 기여했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-037",
+      "headword": "convenient",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "편리한",
+        "collocation": {
+          "en": "convenient location",
+          "ko": "편리한 위치"
+        },
+        "example": {
+          "en": "The office has a convenient location.",
+          "ko": "사무실은 편리한 위치에 있다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-038",
+      "headword": "coordinate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "조정하다",
+        "collocation": {
+          "en": "coordinate an event",
+          "ko": "행사를 조율하다"
+        },
+        "example": {
+          "en": "The assistant coordinated the event with volunteers.",
+          "ko": "보조 직원은 자원봉사자들과 행사를 조율했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-039",
+      "headword": "corporate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "기업의",
+        "collocation": {
+          "en": "corporate policy",
+          "ko": "기업 방침"
+        },
+        "example": {
+          "en": "The handbook explains corporate policy.",
+          "ko": "안내서는 기업 방침을 설명한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-040",
+      "headword": "correspondence",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "서신; 연락",
+        "collocation": {
+          "en": "business correspondence",
+          "ko": "업무 서신"
+        },
+        "example": {
+          "en": "She handles all business correspondence.",
+          "ko": "그녀는 모든 업무 서신을 처리한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-041",
+      "headword": "courteous",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "정중한",
+        "collocation": {
+          "en": "courteous service",
+          "ko": "정중한 서비스"
+        },
+        "example": {
+          "en": "Guests praised the courteous service.",
+          "ko": "손님들은 정중한 서비스를 칭찬했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-042",
+      "headword": "credential",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "자격 증명",
+        "collocation": {
+          "en": "professional credentials",
+          "ko": "전문 자격 증명"
+        },
+        "example": {
+          "en": "Applicants must verify their professional credentials.",
+          "ko": "지원자는 전문 자격을 입증해야 한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-043",
+      "headword": "criterion",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "기준",
+        "collocation": {
+          "en": "selection criteria",
+          "ko": "선정 기준"
+        },
+        "example": {
+          "en": "The panel revised its selection criteria.",
+          "ko": "심사위원회는 선정 기준을 개정했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-044",
+      "headword": "delegate",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "대표자"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "위임하다",
+        "collocation": {
+          "en": "delegate tasks",
+          "ko": "업무를 위임하다"
+        },
+        "example": {
+          "en": "The director delegated tasks to supervisors.",
+          "ko": "이사는 감독자들에게 업무를 위임했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-045",
+      "headword": "department",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "부서",
+        "collocation": {
+          "en": "personnel department",
+          "ko": "인사부"
+        },
+        "example": {
+          "en": "Contact the personnel department for assistance.",
+          "ko": "도움이 필요하면 인사부에 연락하세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-046",
+      "headword": "dependable",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "믿을 만한",
+        "collocation": {
+          "en": "dependable supplier",
+          "ko": "믿을 만한 공급업체"
+        },
+        "example": {
+          "en": "We need a dependable supplier for parts.",
+          "ko": "부품을 공급할 믿을 만한 업체가 필요하다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-047",
+      "headword": "director",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "이사; 책임자",
+        "collocation": {
+          "en": "regional director",
+          "ko": "지역 책임자"
+        },
+        "example": {
+          "en": "The regional director visited our branch.",
+          "ko": "지역 책임자가 우리 지점을 방문했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-048",
+      "headword": "discuss",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "논의하다",
+        "collocation": {
+          "en": "discuss a proposal",
+          "ko": "제안을 논의하다"
+        },
+        "example": {
+          "en": "The teams discussed the proposal after lunch.",
+          "ko": "팀들은 점심 후 제안을 논의했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-049",
+      "headword": "dismiss",
+      "general": {
+        "pos": "verb",
+        "meaningKo": "일축하다"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "해고하다",
+        "collocation": {
+          "en": "dismiss an employee",
+          "ko": "직원을 해고하다"
+        },
+        "example": {
+          "en": "The employer dismissed an employee for misconduct.",
+          "ko": "고용주는 비위 행위로 직원을 해고했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-050",
+      "headword": "diversify",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "다각화하다",
+        "collocation": {
+          "en": "diversify investments",
+          "ko": "투자를 다각화하다"
+        },
+        "example": {
+          "en": "The fund diversified its investments.",
+          "ko": "펀드는 투자를 다각화했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-051",
+      "headword": "division",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "분할"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "사업 부문; 부서",
+        "collocation": {
+          "en": "sales division",
+          "ko": "영업 부문"
+        },
+        "example": {
+          "en": "The sales division hired three assistants.",
+          "ko": "영업 부문은 보조 직원 세 명을 채용했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-052",
+      "headword": "earn",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "벌다; 얻다",
+        "collocation": {
+          "en": "earn a salary",
+          "ko": "급여를 벌다"
+        },
+        "example": {
+          "en": "Interns earn a modest salary.",
+          "ko": "인턴들은 많지 않은 급여를 받는다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-053",
+      "headword": "encourage",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "장려하다",
+        "collocation": {
+          "en": "encourage participation",
+          "ko": "참여를 장려하다"
+        },
+        "example": {
+          "en": "The organizers encouraged staff participation.",
+          "ko": "주최 측은 직원 참여를 장려했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-054",
+      "headword": "enhance",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "향상시키다",
+        "collocation": {
+          "en": "enhance productivity",
+          "ko": "생산성을 향상시키다"
+        },
+        "example": {
+          "en": "The new software enhanced productivity.",
+          "ko": "새 소프트웨어는 생산성을 향상시켰다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-055",
+      "headword": "enterprise",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "기업; 사업",
+        "collocation": {
+          "en": "small enterprise",
+          "ko": "소기업"
+        },
+        "example": {
+          "en": "The program supports small enterprises.",
+          "ko": "프로그램은 소기업을 지원한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-056",
+      "headword": "enthusiasm",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "열의",
+        "collocation": {
+          "en": "show enthusiasm",
+          "ko": "열의를 보이다"
+        },
+        "example": {
+          "en": "The trainee showed enthusiasm for the project.",
+          "ko": "연수생은 프로젝트에 열의를 보였다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-057",
+      "headword": "equivalent",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "동등한",
+        "collocation": {
+          "en": "equivalent qualification",
+          "ko": "동등한 자격"
+        },
+        "example": {
+          "en": "An equivalent qualification is acceptable.",
+          "ko": "동등한 자격도 인정된다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-058",
+      "headword": "event",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "행사; 사건",
+        "collocation": {
+          "en": "charity event",
+          "ko": "자선 행사"
+        },
+        "example": {
+          "en": "The staff organized a charity event.",
+          "ko": "직원들은 자선 행사를 기획했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-059",
+      "headword": "executive",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "임원",
+        "collocation": {
+          "en": "senior executive",
+          "ko": "고위 임원"
+        },
+        "example": {
+          "en": "A senior executive chaired the meeting.",
+          "ko": "고위 임원이 회의를 주재했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-060",
+      "headword": "expertise",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "전문 지식",
+        "collocation": {
+          "en": "technical expertise",
+          "ko": "기술 전문 지식"
+        },
+        "example": {
+          "en": "The project requires technical expertise.",
+          "ko": "프로젝트에는 기술 전문 지식이 필요하다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-061",
+      "headword": "feedback",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "의견; 피드백",
+        "collocation": {
+          "en": "customer feedback",
+          "ko": "고객 의견"
+        },
+        "example": {
+          "en": "We collected customer feedback after the launch.",
+          "ko": "출시 후 고객 의견을 수집했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-062",
+      "headword": "flexible",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "유연한",
+        "collocation": {
+          "en": "flexible hours",
+          "ko": "유연한 근무 시간"
+        },
+        "example": {
+          "en": "The position offers flexible hours.",
+          "ko": "그 직책은 유연한 근무 시간을 제공한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-063",
+      "headword": "franchise",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "가맹점 운영권; 가맹 사업",
+        "collocation": {
+          "en": "restaurant franchise",
+          "ko": "식당 가맹 사업"
+        },
+        "example": {
+          "en": "They operate a restaurant franchise.",
+          "ko": "그들은 식당 가맹 사업을 운영한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-064",
+      "headword": "frequent",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "잦은",
+        "collocation": {
+          "en": "frequent updates",
+          "ko": "잦은 업데이트"
+        },
+        "example": {
+          "en": "Subscribers receive frequent updates.",
+          "ko": "구독자는 잦은 업데이트를 받는다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-065",
+      "headword": "function",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "기능"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "공식 행사",
+        "collocation": {
+          "en": "corporate function",
+          "ko": "기업 공식 행사"
+        },
+        "example": {
+          "en": "The hotel hosted a corporate function.",
+          "ko": "호텔은 기업 공식 행사를 개최했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-066",
+      "headword": "guideline",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "지침",
+        "collocation": {
+          "en": "safety guidelines",
+          "ko": "안전 지침"
+        },
+        "example": {
+          "en": "Staff reviewed the safety guidelines.",
+          "ko": "직원들은 안전 지침을 검토했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-067",
+      "headword": "hire",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "고용하다",
+        "collocation": {
+          "en": "hire an assistant",
+          "ko": "보조 직원을 고용하다"
+        },
+        "example": {
+          "en": "We plan to hire an assistant in June.",
+          "ko": "6월에 보조 직원을 고용할 계획이다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-068",
+      "headword": "incentive",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "장려책; 유인",
+        "collocation": {
+          "en": "sales incentive",
+          "ko": "판매 장려책"
+        },
+        "example": {
+          "en": "The firm introduced a new sales incentive.",
+          "ko": "회사는 새로운 판매 장려책을 도입했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-069",
+      "headword": "independent",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "독립적인",
+        "collocation": {
+          "en": "independent contractor",
+          "ko": "독립 계약자"
+        },
+        "example": {
+          "en": "The work was completed by an independent contractor.",
+          "ko": "업무는 독립 계약자가 완료했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-070",
+      "headword": "inform",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "알리다",
+        "collocation": {
+          "en": "inform staff of a change",
+          "ko": "직원에게 변경을 알리다"
+        },
+        "example": {
+          "en": "Please inform staff of the new policy.",
+          "ko": "직원에게 새 방침을 알려 주세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-071",
+      "headword": "initiative",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "주도권"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "새로운 계획; 사업",
+        "collocation": {
+          "en": "training initiative",
+          "ko": "교육 계획"
+        },
+        "example": {
+          "en": "The company announced a training initiative.",
+          "ko": "회사는 새로운 교육 계획을 발표했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-072",
+      "headword": "intern",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "인턴; 실습생",
+        "collocation": {
+          "en": "summer intern",
+          "ko": "여름 인턴"
+        },
+        "example": {
+          "en": "A summer intern joined our research team.",
+          "ko": "여름 인턴이 연구팀에 합류했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-073",
+      "headword": "interview",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "면접; 인터뷰",
+        "collocation": {
+          "en": "job interview",
+          "ko": "채용 면접"
+        },
+        "example": {
+          "en": "Her job interview is scheduled for Thursday.",
+          "ko": "그녀의 채용 면접은 목요일로 예정되어 있다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-074",
+      "headword": "involve",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "포함하다; 참여시키다",
+        "collocation": {
+          "en": "involve several departments",
+          "ko": "여러 부서를 참여시키다"
+        },
+        "example": {
+          "en": "The review involves several departments.",
+          "ko": "검토에는 여러 부서가 참여한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-075",
+      "headword": "labor",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "노동; 인력",
+        "collocation": {
+          "en": "labor costs",
+          "ko": "인건비"
+        },
+        "example": {
+          "en": "The factory reduced its labor costs.",
+          "ko": "공장은 인건비를 줄였다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-076",
+      "headword": "leadership",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "지도력; 경영진",
+        "collocation": {
+          "en": "leadership training",
+          "ko": "리더십 교육"
+        },
+        "example": {
+          "en": "Supervisors attended leadership training.",
+          "ko": "감독자들은 리더십 교육에 참석했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-077",
+      "headword": "leave",
+      "general": {
+        "pos": "verb",
+        "meaningKo": "떠나다"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "휴가",
+        "collocation": {
+          "en": "annual leave",
+          "ko": "연차 휴가"
+        },
+        "example": {
+          "en": "She requested annual leave for August.",
+          "ko": "그녀는 8월 연차 휴가를 요청했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-078",
+      "headword": "managerial",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "관리직의",
+        "collocation": {
+          "en": "managerial experience",
+          "ko": "관리직 경력"
+        },
+        "example": {
+          "en": "The role requires managerial experience.",
+          "ko": "그 직책에는 관리직 경력이 필요하다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-079",
+      "headword": "mentor",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "멘토; 조언자",
+        "collocation": {
+          "en": "career mentor",
+          "ko": "경력 멘토"
+        },
+        "example": {
+          "en": "Each trainee is assigned a career mentor.",
+          "ko": "각 연수생에게 경력 멘토가 배정된다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-080",
+      "headword": "minimum",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "adjective",
+        "meaningKo": "최소의",
+        "collocation": {
+          "en": "minimum wage",
+          "ko": "최저임금"
+        },
+        "example": {
+          "en": "The regulation establishes a minimum wage.",
+          "ko": "규정은 최저임금을 정한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-081",
+      "headword": "motivate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "동기를 부여하다",
+        "collocation": {
+          "en": "motivate employees",
+          "ko": "직원에게 동기를 부여하다"
+        },
+        "example": {
+          "en": "The award motivates employees to improve.",
+          "ko": "그 상은 직원들이 발전하도록 동기를 부여한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-082",
+      "headword": "nominate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "지명하다; 추천하다",
+        "collocation": {
+          "en": "nominate a candidate",
+          "ko": "후보자를 추천하다"
+        },
+        "example": {
+          "en": "Members nominated a candidate for chair.",
+          "ko": "회원들은 의장 후보를 추천했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-083",
+      "headword": "objective",
+      "general": {
+        "pos": "adjective",
+        "meaningKo": "객관적인"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "목표",
+        "collocation": {
+          "en": "project objective",
+          "ko": "프로젝트 목표"
+        },
+        "example": {
+          "en": "The report states the main project objective.",
+          "ko": "보고서는 프로젝트의 주된 목표를 명시한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-084",
+      "headword": "opportunity",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "기회",
+        "collocation": {
+          "en": "career opportunity",
+          "ko": "경력 기회"
+        },
+        "example": {
+          "en": "The program offers valuable career opportunities.",
+          "ko": "프로그램은 가치 있는 경력 기회를 제공한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-085",
+      "headword": "outcome",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "결과",
+        "collocation": {
+          "en": "expected outcome",
+          "ko": "예상 결과"
+        },
+        "example": {
+          "en": "The proposal describes the expected outcome.",
+          "ko": "제안서는 예상 결과를 설명한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-086",
+      "headword": "participate",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "참여하다",
+        "collocation": {
+          "en": "participate in a workshop",
+          "ko": "워크숍에 참여하다"
+        },
+        "example": {
+          "en": "Thirty employees participated in the workshop.",
+          "ko": "직원 30명이 워크숍에 참여했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-087",
+      "headword": "personnel",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "직원; 인력",
+        "collocation": {
+          "en": "personnel records",
+          "ko": "인사 기록"
+        },
+        "example": {
+          "en": "Personnel records are stored securely.",
+          "ko": "인사 기록은 안전하게 보관된다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-088",
+      "headword": "position",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "위치"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "직책",
+        "collocation": {
+          "en": "vacant position",
+          "ko": "공석인 직책"
+        },
+        "example": {
+          "en": "The firm advertised a vacant position.",
+          "ko": "회사는 공석인 직책을 광고했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-089",
+      "headword": "productivity",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "생산성",
+        "collocation": {
+          "en": "improve productivity",
+          "ko": "생산성을 높이다"
+        },
+        "example": {
+          "en": "Automation can improve productivity.",
+          "ko": "자동화는 생산성을 높일 수 있다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-090",
+      "headword": "profession",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "직업; 전문직",
+        "collocation": {
+          "en": "legal profession",
+          "ko": "법률 전문직"
+        },
+        "example": {
+          "en": "She entered the legal profession after graduation.",
+          "ko": "그녀는 졸업 후 법률 전문직에 종사했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-091",
+      "headword": "propose",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "제안하다",
+        "collocation": {
+          "en": "propose a solution",
+          "ko": "해결책을 제안하다"
+        },
+        "example": {
+          "en": "The engineer proposed a practical solution.",
+          "ko": "기술자는 실용적인 해결책을 제안했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-092",
+      "headword": "qualification",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "자격; 요건",
+        "collocation": {
+          "en": "required qualifications",
+          "ko": "필요 자격"
+        },
+        "example": {
+          "en": "The advertisement lists the required qualifications.",
+          "ko": "광고에는 필요 자격이 나와 있다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-093",
+      "headword": "recognition",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "알아봄"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "인정; 공로 표창",
+        "collocation": {
+          "en": "employee recognition",
+          "ko": "직원 공로 인정"
+        },
+        "example": {
+          "en": "The event celebrates employee recognition.",
+          "ko": "그 행사는 직원들의 공로를 기리는 행사다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-094",
+      "headword": "recommend",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "추천하다; 권고하다",
+        "collocation": {
+          "en": "recommend a course",
+          "ko": "강좌를 추천하다"
+        },
+        "example": {
+          "en": "The manager recommended a course in accounting.",
+          "ko": "관리자는 회계 강좌를 추천했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-095",
+      "headword": "reference",
+      "general": {
+        "pos": "noun",
+        "meaningKo": "참조"
+      },
+      "usageRelation": "distinct-sense-candidate",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "추천인; 추천 정보",
+        "collocation": {
+          "en": "provide a reference",
+          "ko": "추천 정보를 제공하다"
+        },
+        "example": {
+          "en": "A former supervisor provided a reference.",
+          "ko": "이전 감독자가 추천 정보를 제공했다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-096",
+      "headword": "retire",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "은퇴하다",
+        "collocation": {
+          "en": "retire next year",
+          "ko": "내년에 은퇴하다"
+        },
+        "example": {
+          "en": "The director plans to retire next year.",
+          "ko": "이사는 내년에 은퇴할 계획이다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-097",
+      "headword": "retain",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "verb",
+        "meaningKo": "유지하다; 보유하다",
+        "collocation": {
+          "en": "retain skilled staff",
+          "ko": "숙련된 인력을 유지하다"
+        },
+        "example": {
+          "en": "The firm seeks to retain skilled staff.",
+          "ko": "회사는 숙련된 인력을 유지하려 한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-098",
+      "headword": "satisfaction",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "만족",
+        "collocation": {
+          "en": "customer satisfaction",
+          "ko": "고객 만족"
+        },
+        "example": {
+          "en": "The new survey tracks customer satisfaction.",
+          "ko": "새 설문조사는 고객 만족도를 추적한다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-099",
+      "headword": "supervisor",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "감독자; 상사",
+        "collocation": {
+          "en": "immediate supervisor",
+          "ko": "직속 상사"
+        },
+        "example": {
+          "en": "Discuss the schedule with your immediate supervisor.",
+          "ko": "직속 상사와 일정을 논의하세요.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    },
+    {
+      "temporaryId": "c500-b02-100",
+      "headword": "workforce",
+      "general": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "target": {
+        "pos": "noun",
+        "meaningKo": "노동 인력",
+        "collocation": {
+          "en": "skilled workforce",
+          "ko": "숙련된 인력"
+        },
+        "example": {
+          "en": "The factory needs a skilled workforce.",
+          "ko": "공장에는 숙련된 인력이 필요하다.",
+          "rights": "original-editorial"
+        }
+      },
+      "ipaUS": null,
+      "pronunciationStatus": "machine-source lookup pending; POS-specific review pending",
+      "grade": "U",
+      "priority": "pending",
+      "qc": "review-needed",
+      "humanReviewed": false,
+      "frequency": null,
+      "ngslRank": null,
+      "tslRank": null,
+      "assignedWordId": null,
+      "assignedSenseId": null,
+      "sourceStatus": "editorial candidate; lexical screen pending; external sense evidence separate"
+    }
+  ]
+}
