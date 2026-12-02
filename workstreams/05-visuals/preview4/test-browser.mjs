@@ -30,7 +30,7 @@ try{
     const c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,reducedMotion:'reduce',colorScheme:'light'});const page=await c.newPage();
     const label=name+(prefix?' subpath':' root'),errors=[];page.on('pageerror',e=>errors.push(e.message));const select=async i=>{await page.locator('#pick').selectOption(String(i));await page.locator('#card h2').waitFor();};
     const revealed=async()=>{await page.locator('#correct').click();await page.locator('#reveal').click()};
-    const loaded=async()=>wait(page,()=>{const im=document.querySelector('#card img');return im&&im.complete&&im.naturalWidth>0});
+    const loaded=async()=>wait(page,()=>{const im=document.querySelector('#card img');return im&&im.complete&&im.naturalWidth>0&&/시각 자료 (캐시|로드)/.test(document.querySelector('#status').textContent)});
     const overflow=async()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
     try{
      requests=[];const response=await page.goto(origin+prefix+'/gallery.html');check(label+' exact HTTP 200',response.status()===200);await page.locator('#pick:not([disabled])').waitFor();
@@ -63,8 +63,13 @@ try{
      fault='timeout';await select(4);await page.locator('#learn').click();await page.locator('#card .fallback').waitFor({timeout:15000});check(label+' timeout text fallback',(await page.locator('#card').innerText()).includes(entries[4].meaning));fault=null;
      fault='slow';await select(4);await page.locator('#learn').click();await page.locator('#next').click();await page.waitForTimeout(800);check(label+' stale response cannot reveal current card',await page.locator('#card').locator('img,figure,.fallback').count()===0);fault=null;
      // Cache quota failure is injected, not real quota exhaustion.
-     await page.evaluate(()=>{Cache.prototype.put=async()=>{throw new DOMException('fixture','QuotaExceededError')}});
-     await page.locator('#cache').check();await select(5);await page.locator('#learn').click();await loaded();check(label+' injected quota failure nonblocking',await page.locator('#card img').count()===1);
+     await page.evaluate(async()=>{const store=await caches.open('vocab990-visual-lab-preview4-only');for(const k of await store.keys())if(new URL(k.url).pathname.endsWith('/v000006.svg'))await store.delete(k);window.__quotaAttempts=0;window.__originalCachePut=Cache.prototype.put;Cache.prototype.put=async()=>{window.__quotaAttempts++;throw new DOMException('fixture','QuotaExceededError')}});
+     
+     await page.locator('#cache').check();await select(5);await page.locator('#learn').click();await loaded();check(label+' injected quota failure nonblocking',await page.locator('#card img').count()===1);check(label+' quota fault actually invoked',await page.evaluate(()=>window.__quotaAttempts>0));
+     // Old-version cache is a separate key; it must not satisfy a new digest.
+     await page.evaluate(async()=>{Cache.prototype.put=window.__originalCachePut;const store=await caches.open('vocab990-visual-lab-preview4-only');for(const k of await store.keys())if(new URL(k.url).pathname.endsWith('/v000005.svg'))await store.delete(k);const u=new URL('assets/phase4/v000005.svg',location.href);u.searchParams.set('sha256','0'.repeat(64));await store.put(u.href,new Response('old-revision',{headers:{'content-type':'image/svg+xml','x-visual-bytes':'12'}}));});
+     await c.setOffline(true);await select(4);await page.locator('#learn').click();await page.locator('#card .fallback').waitFor();check(label+' old digest offline never reused',(await page.locator('#card').innerText()).includes(entries[4].meaning)&&await page.locator('#card img').count()===0);
+     await c.setOffline(false);await page.locator('#cache').uncheck();await loaded();check(label+' reconnect restores correct revision',(await page.locator('#status').innerText()).includes('로드'));
      const unsafe=await page.evaluate(async()=>{const {safeSvg}=await import('./assets.mjs');return ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 224"><script/></svg>','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 224"><rect onclick="x"/></svg>','<!DOCTYPE svg><svg/>','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 224"><foreignObject/></svg>'].every(x=>{try{safeSvg(x);return false}catch{return true}})});
      check(label+' unsafe XML rejected',unsafe);
      const scale=await page.evaluate(async()=>{const {syntheticScale,indexSynthetic}=await import('./core.mjs');const raw=JSON.stringify(syntheticScale(4000)),a=performance.now(),rows=JSON.parse(raw),b=performance.now(),m=indexSynthetic(rows),d=performance.now();return {size:m.size,bytes:new TextEncoder().encode(raw).length,parseMs:b-a,indexMs:d-b,heap:performance.memory?.usedJSHeapSize??null,paint:performance.getEntriesByType('paint').map(p=>({name:p.name,startTime:p.startTime}))}});
