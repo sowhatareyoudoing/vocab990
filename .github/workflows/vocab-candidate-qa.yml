@@ -68,3 +68,8 @@ jobs:
           node workstreams/04-vocab/validate-qc-direct-v053.cjs
           node --test workstreams/04-vocab/validate-qc-direct-v053.test.cjs
           if node workstreams/04-vocab/validate-qc-direct-v053.cjs --release; then exit 1; fi
+      - name: ADR014 v054-v055 cumulative QC and HOLD
+        run: |
+          node workstreams/04-vocab/validate-qc-direct-v055.cjs
+          node --test workstreams/04-vocab/validate-qc-direct-v055.test.cjs
+          if node workstreams/04-vocab/validate-qc-direct-v055.cjs --release; then exit 1; fi
