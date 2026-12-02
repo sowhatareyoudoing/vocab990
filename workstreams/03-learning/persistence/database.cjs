@@ -21,7 +21,7 @@ async function prepare(input,words){
 function openDatabase(name){
  isolated();assert(safeName(name),'fixture database name');
  return new Promise((ok,bad)=>{let done=false;const r=indexedDB.open(name,1);const timer=setTimeout(()=>{done=true;bad(Error('open timeout'))},15000);
-  r.onupgradeneeded=e=>{if(e.oldVersion!==0){r.transaction.abort();return}for(const [n,keyPath] of Object.entries(STORES)){const s=r.result.createObjectStore(n,{keyPath});if(n==='events')s.createIndex('seq','seq',{unique:true});if(n==='memory')s.createIndex('due','state.due');if(n==='cards')s.createIndex('legacyDue','legacyDue')}};
+  r.onupgradeneeded=e=>{if(done||e.oldVersion!==0){r.transaction.abort();return}for(const [n,keyPath] of Object.entries(STORES)){const s=r.result.createObjectStore(n,{keyPath});if(n==='events')s.createIndex('seq','seq',{unique:true});if(n==='memory')s.createIndex('due','state.due');if(n==='cards')s.createIndex('legacyDue','legacyDue')}};
   r.onblocked=()=>{clearTimeout(timer);done=true;bad(Error('open blocked'))};r.onerror=()=>{clearTimeout(timer);done=true;bad(r.error)};
   r.onsuccess=()=>{clearTimeout(timer);if(done){r.result.close();return}const db=r.result;db.onversionchange=()=>db.close();try{assert(db.version===1&&eq(Array.from(db.objectStoreNames).sort(),Object.keys(STORES).sort()),'schema');ok(db)}catch(e){db.close();bad(e)}};
  });
