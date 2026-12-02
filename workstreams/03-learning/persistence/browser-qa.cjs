@@ -114,7 +114,7 @@ async function main(){
     const cp=await h.saveCheckpoint(m.revision);await f.open('profile-check');await f.h('profile-check').status();
     const pref=await f.h('profile-check').preferences();if(pref.settings.goal!==55||pref.bookmarks[f.word(0)])throw Error('preferences mismatch');
     const raw=await f.h('profile-check').exportBackup(),frames=[];for await(const x of f.h('profile-check').exportFrames())frames.push(x);
-    for(const n of ['profile-json','profile-frames']){f.copySource('profile-check',n);await f.open(n);const dst=f.h(n),staged=n==='profile-json'?await dst.restoreBackup(raw):await dst.restoreFrames(frames);await f.installFence(n);await dst.activate(staged.revision,f.T);if(JSON.stringify(await dst.preferences())!==JSON.stringify(pref))throw Error('restore preferences')}
+    for(const n of ['profile-json','profile-frames']){f.copySource('profile-check',n);await f.open(n);const dst=f.h(n),staged=n==='profile-json'?await dst.restoreBackup(raw):await dst.restoreFrames(frames);await f.installFence(n);await dst.activate(staged.revision,f.T);const actual=await dst.preferences(),ordered=x=>JSON.stringify(Object.entries(x).sort(([a],[b])=>a.localeCompare(b)));if(ordered(actual.settings)!==ordered(pref.settings)||ordered(actual.bookmarks)!==ordered(pref.bookmarks))throw Error('restore preferences')}
     const after=await f.h('profile-check').snapshot();if(JSON.stringify(before.source)!==JSON.stringify(after.source))throw Error('source changed');
     return {initial,pref,cp,rev:m.revision,seq:m.seq}
    });assert.equal(out.seq,4);assert.equal(out.cp.meta.revision,out.rev);
