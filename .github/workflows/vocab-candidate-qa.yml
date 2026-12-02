@@ -42,3 +42,8 @@ jobs:
           node --expose-gc workstreams/04-vocab/benchmark-catalog500.cjs
       - name: Retrieve pinned lexical sources and record scope
         run: python3 workstreams/04-vocab/catalog500-lexical-screen.py
+
+      - name: Verify persisted Catalog 500 artifacts and review ledger
+        run: node workstreams/04-vocab/validate-catalog500-artifacts.cjs
+      - name: Probe official list CSV access
+        run: python3 workstreams/04-vocab/catalog500-source-probe.py
