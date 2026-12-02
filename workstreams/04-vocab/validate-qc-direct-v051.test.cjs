@@ -1,0 +1,18 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict');const {inputs,check,csv}=require('./validate-qc-direct-v051.cjs');
+test('direct follow-up coverage',()=>{const r=check(inputs());assert.equal(r.words,30);assert.equal(r.senses,40)});
+const bad=(name,mut,re)=>test(name,()=>{const a=inputs();mut(a);a.csv=csv(a.follow);assert.throws(()=>check(a),re)});
+bad('reject duplicate word',a=>a.follow.records[1]=a.follow.records[0],/duplicate/);
+bad('reject changed identity',a=>a.follow.records[0].word='changed',/word identity/);
+bad('reject changed sense',a=>a.follow.records[0].senses[0].meaningKo='changed',/sense changed/);
+bad('reject release promotion',a=>a.follow.records[0].releaseReady=true,/false/);
+bad('reject false human QC',a=>a.follow.records[0].humanReviewed=true,/false/);
+bad('reject permanent ID allocation',a=>a.follow.records[0].permanentIdAllocated=true,/false/);
+bad('reject word-level grade',a=>a.follow.records[0].proposedGrade='W2',/word-level/);
+bad('reject fake W2',a=>a.follow.records[0].senses[0].evidenceGradeProposal='W2',/grade scope/);
+bad('reject fake context',a=>a.follow.records[0].senses[0].contextRefs=['missing'],/unknown context/);
+bad('reject same context twice',a=>a.follow.records[0].senses[0].contextRefs=['TILT-2024-ex10d3','TILT-2024-ex10d3'],/strictly equal/);
+bad('reject missing source locator',a=>a.follow.records[0].sources[0].locator='',/source record/);
+bad('reject IPA approval',a=>a.follow.records[0].pronunciation.status='approved',/falsy|assert/);
+bad('reject proposal ID allocation',a=>a.follow.proposalLinks[0].assignedSenseId='v999999:s01',/null/);
+test('reject CSV change',()=>{const a=inputs();a.csv+='tamper';assert.throws(()=>check(a),/CSV parity/)});
