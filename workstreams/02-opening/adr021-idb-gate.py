@@ -45,7 +45,7 @@ with sync_playwright() as p:
   q=page('?resume');ready(q,network=True,allow4K=False);q.check('#sound');q.click('#launch');f=finish(q,'ended');assert f['asset']=='FHD' and not f['muted'];assert q.locator('#route').inner_text()=='기존 세션 복귀';q.close();return f
  run_clean('FHD actual full playback sound state',playfhd)
  def fallback():
-  q=page();q.evaluate('async()=>{await new Promise((res,rej)=>{const r=indexedDB.deleteDatabase(idb.DB);r.onsuccess=res;r.onerror=()=>rej(r.error);r.onblocked=()=>rej(Error('blocked'))})}');q.route('**/*4K.mp4*',lambda r:r.fulfill(status=404));ready(q,network=True);assert q.evaluate('gate.report().chosen')=='FHD';q.click('#launch');q.click('#skip');f=finish(q,'skip');q.close();return f
+  q=page();q.evaluate('async()=>{await new Promise((res,rej)=>{const r=indexedDB.deleteDatabase(idb.DB);r.onsuccess=res;r.onerror=()=>rej(r.error);r.onblocked=()=>rej(Error("blocked"))})}');q.route('**/*4K.mp4*',lambda r:r.fulfill(status=404));ready(q,network=True);assert q.evaluate('gate.report().chosen')=='FHD';q.click('#launch');q.click('#skip');f=finish(q,'skip');q.close();return f
  test('4K 404 then FHD before playback / skip',fallback)
  def cold():
   q=page();q.evaluate('window.prep({network:true});gate.launch()');f=finish(q,'not-ready');q.wait_for_timeout(250);assert q.evaluate('gate.report().finishCount')==1;q.close();return f
