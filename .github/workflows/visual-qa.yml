@@ -1,0 +1,89 @@
+name: VISUAL ADR-019 isolated QA
+on:
+  push:
+    branches: ['feature/visual-05']
+    paths: ['workstreams/05-visuals/**', '.github/workflows/visual-qa.yml']
+permissions:
+  contents: read
+concurrency:
+  group: visual-qa-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  native:
+    if: github.ref == 'refs/heads/feature/visual-05'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Scope and frozen historical sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          node --version
+          p=workstreams/05-visuals
+          git diff --name-only 81862295b1ef96ea54321881f488bb2588b3998a HEAD | while read -r f; do
+            case "$f" in "$p"/*|.github/workflows/visual-qa.yml) ;; *) echo "unapproved path $f"; exit 1;; esac
+          done
+          for f in "$p/gallery.html" "$p/test-gallery.mjs" "$p/visual-map.json" "$p"/assets/v*.svg "$p"/assets/phase3/v*.svg; do
+            git show da101fb27767a8ad753d79841e8a8efb6e7bcdce:"$f" | cmp - "$f"
+          done
+          git diff --exit-code 81862295b1ef96ea54321881f488bb2588b3998a HEAD -- index.html data-safety.js sw.js manifest.webmanifest icon.svg
+      - name: Frozen native Node tests
+        run: |
+          set -o pipefail
+          node workstreams/05-visuals/test-gallery.mjs | tee frozen-node.log
+      - name: Candidate native Node tests
+        run: |
+          set -o pipefail
+          node workstreams/05-visuals/preview4/test-native.mjs | tee candidate-node.log
+          python3 workstreams/05-visuals/preview4/test-svg.py | tee svg.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: visual-native-${{ github.sha }}
+          path: |
+            frozen-node.log
+            candidate-node.log
+            svg.log
+          retention-days: 7
+  browser:
+    if: github.ref == 'refs/heads/feature/visual-05'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: workstreams/05-visuals/preview4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Exact source loopback browser QA
+        run: |
+          set -o pipefail
+          git rev-parse HEAD
+          node test-browser.mjs | tee browser.log
+      - name: Evidence checksums
+        if: always()
+        run: |
+          if [ -d qa-results ]; then find qa-results -type f -print0 | sort -z | xargs -0 -r sha256sum > screenshot-sha256.txt; fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: visual-browser-${{ github.sha }}
+          path: |
+            workstreams/05-visuals/preview4/browser.log
+            workstreams/05-visuals/preview4/qa-results/
+            workstreams/05-visuals/preview4/screenshot-sha256.txt
+          retention-days: 7
