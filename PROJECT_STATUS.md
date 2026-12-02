@@ -1,5 +1,12 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## 04-2 최신 상태 — ADR-018/026 (2026-12-03 KST)
+2026-12-03 KST | 00-2 총괄 | ADR-018 초기 독립 시제품/감사 인정, ADR-026 독립 NLP 개선 승인, 실제 기출 BLOCKED, RELEASE HOLD.
+feature/vocab-corpus-voc03 c37bec684ac4c46fafe459817a1cd9f56b31a828 동결. 기존 278/278 CI 성공, v0.1.1 V8 통계 20/20 별도; exact head CI 없음 조회. AI 합성 진단 lemma19/28, POS13/28, sense precision7/10 recall7/16, norm6/10. 실제 기출 확보/분석/허가 0, 실제 빈도·순위·커버리지 null. 새 독립 브랜치 feature/vocab-corpus-nlp-adr026, 승인 문서 SHA 37f4c3afdde991b1a366667efcbd3d59d84c6e6c, 목표 v0.2.0-alpha.1; [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/37f4c3afdde991b1a366667efcbd3d59d84c6e6c/workstreams/04-vocab/ADR026_NLP_TASK.md). 아직 구현/시험 미실시. 기존 Catalog500/ADR014 유지, 출시 적격 0, 신규 ID 없음. 현재 사용자 추가 작업 없음.
+
+---
+
+
 ## ADR-025 최종 상태 — 이전 ui-3 사전 상태 대체
 2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
 독립 QA 서버 마지막 확인 ui-4 (2026-12-03 01:16 KST, [HTTPS attempt 2](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224/attempts/2)); 기존 설치 iPhone PWA ui-4 MATCH/activated 및 북마크·세션/진도·설정·재실행·경고 없음 5/5 사용자 확인. 9개 단계 8 PASS/1 FAIL, 상단 흐림 기존과 동일, 학습·조작 지장 없음(최신 관찰). 기존 부정적 관찰 보존. 신규 설치 NOT RUN, 독립 이미지 분석/전체 저장 바이트 비교 NOT RUN. 기존 740/740 승인 실행 증거 유지. 최신 담당 브랜치의 추가 CI 46913912161 CANCELLED 및 46914088786 FAILURE는 ADR-025 워크플로 경로 제한 위반. 총괄이 승인 실행 SHA 대비 최종 HEAD 변경 경로 4개(워크플로 1·보고서 3), 런타임 차이 없음 확인. [최종 보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md). 운영 V3.4.1 및 main 9fbe2a2f51086868a487c9c2c51f43db53cfbd63 유지, V3.5.0 HOLD. 현재 QA ui-4 유지, 추가 배포/업데이트/삭제/초기화/강제 롤백 금지. Codex Phase3 일시 중지; 독립 학습·어휘 QA 승인 범위 유지.

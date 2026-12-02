@@ -1,5 +1,12 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-026 — 오프라인 NLP 고도화 승인
+2026-12-03 KST | 00-2 총괄 | ADR-018 초기 독립 시제품/감사 인정, ADR-026 독립 NLP 개선 승인, 실제 기출 BLOCKED, RELEASE HOLD.
+기준 c37bec684ac4c46fafe459817a1cd9f56b31a828, 목표 VOC-03 v0.2.0-alpha.1, feature/vocab-corpus-nlp-adr026. 기존 corpus/어휘 브랜치 동결. 원본 CI 278/278 인정, 추가 V8 20/20 별도, 최신 Node/CI 미확인. 38개 AI 진단 오류 확인. spaCy/Stanza CPU 비교 및 모델별 권리·버전 고정, 별도 sense/abstain, 고정 진단/새 holdout, 합성 4000표제어 및 10k/100k/1M tokens 규모 검증 승인. 운영 NLP 의존성 채택 아님. 실제 기출 처리·외부 문의 발송·구매/계약 미승인. ADR014 동결 유지, 단계 보고 후 재개 판단(기출 확보 필수 전제 아님). 상세 [ADR-026 업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/37f4c3afdde991b1a366667efcbd3d59d84c6e6c/workstreams/04-vocab/ADR026_NLP_TASK.md). TOEIC 전용 App Store 목표 및 정확성 유지, main/운영 미변경.
+
+---
+
+
 ## ADR-025 종료 — 총괄 후속 결정
 2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
 승인 업무의 종료와 기존 실기기 업데이트·보존 증거 인정. BUG-UI-003 해결/출시 예외는 승인하지 않음. 기존 설치에서 black-translucent 제거 단독으로 개선하지 못했으므로 동일 접근 반복 및 근거 없는 CSS 수정은 중단. WebKit 자체 결함, 설치 시점 설정의 영향 및 신규 설치 결과는 미확정. PWA와 향후 App Store iOS 패키지의 결함 양상이 동일하다고 가정하지 않으며, 네이티브 전환이 해결을 보장하지 않음.

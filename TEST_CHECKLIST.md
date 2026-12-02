@@ -1,5 +1,12 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-018 추가 감사 및 ADR-026 검증 조건 (2026-12-03 KST)
+2026-12-03 KST | 00-2 총괄 | ADR-018 초기 독립 시제품/감사 인정, ADR-026 독립 NLP 개선 승인, 실제 기출 BLOCKED, RELEASE HOLD.
+CI 46826790563 (17fe3480cd4b7412011046c996148a7618fbcba4) 원본 로그: 기존 232 TAP + 13 별도 PASS 및 corpus 33 TAP = 278 PASS. CI 46827332135 (20b624d675ecd4e6f0c2e2dcc6a525a219f965c4) SUCCESS. 최신 c37bec6 exact head 조회 실행 없음; 20/20 V8 추가 산술 감사 보고, 별도 Node/CI 미확인. 진단 38개 AI 작성, 평가 대표성 및 독립 인간 주석 없음. lemma19/28, POS13/28, sense correct7/wrong3/abstain6, norm6/10. 최종 holdout 분리 및 권리/고정 모델/합성 부하 검증 요구. [ADR-026](https://github.com/sowhatareyoudoing/vocab990/blob/37f4c3afdde991b1a366667efcbd3d59d84c6e6c/workstreams/04-vocab/ADR026_NLP_TASK.md). 총괄 조회·판정이며 시험 재실행 아님.
+
+---
+
+
 ## ADR-025 최종 검증 — ui-4 (2026-12-03 KST)
 2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
 9/9 단계 수행(8 PASS, 시각 1 FAIL). 기존 740/740 승계(재실행 아님). Artifact 15622495011 외부 SHA256 c6a30f94225ec139cf92e163c86d8e8e2a980941c94b82b00568a55b029d81a7, 후보 ZIP 3eced315eadc4e47219f7e40a2c669b6fdcf70a0799a8064f357de6ebae49e5a; 담당 재검증 내부 ZIP 7/7·파일 50/50(54/54 과거 표기 정정). 총괄 바이너리 재검증 미실시. 외부 합성 백업/단일 쓰기 4/4 사용자 확인, 배포 사용자 보고. [HTTPS attempt 2](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224/attempts/2) job 143613391876 원본 로그: 9/9 승인 실행 해시, PNG 4/4, alias 2/2 및 root 재검증 PASS; 서버 ui-4. 첫 attempt ui-3는 역사적 사전 결과. 기존 iPhone PWA ui-4 MATCH/activated, 기록·설정·재실행 5/5 사용자 확인. 전체 바이트/독립 이미지 분석·신규 설치·별도 학습 쓰기 NOT RUN. 상단 흐림 개선 FAIL. 46913912161 CANCELLED 및 46914088786 FAILURE(ADR-025 신규 워크플로 경로 제한) 보존, 기존 동결 기준 유지. 총괄 원본 로그·변경 경로 검토, 시험 재실행 없음. [최종 보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md).
