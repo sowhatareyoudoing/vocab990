@@ -6,7 +6,7 @@ const session=new RecallSession(),manager=new AssetManager();
 function invalidate(){epoch++;abort?.abort();abort=null;if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=null}}
 async function render(){
  invalidate();const gen=epoch,w=entries[idx],c=$('card'),state=session.current;if(!w||!state)return;
- const live=()=>gen===epoch&&!abort?.signal.aborted;
+ const live=()=>gen===epoch;
  c.replaceChildren(el('h2',w.word,'word'),el('p',w.ipa+' · '+w.pos));$('pick').value=String(idx);
  $('correct').disabled=state.shown||!!state.attempt;$('wrong').disabled=$('correct').disabled;
  $('reveal').disabled=!state.shown&&!state.attempt;$('reveal').textContent=state.shown?'다시 숨기기':'정답 확인';
@@ -16,19 +16,20 @@ async function render(){
  c.append(el('h3',w.meaning),el('p',w.collocation),el('p',w.example),el('p',w.translation));
  if(!$('enabled').checked||!w.asset)return;
  const controller=new AbortController();abort=controller;let a;
- try{const digest=await hashBytes(new TextEncoder().encode(anchor(w)));if(!live())return;a=resolvePreview(w,assets.get(w.id),digest);if(!a)return;
+ try{const digest=await hashBytes(new TextEncoder().encode(anchor(w)));if(!live())return;a=resolvePreview(w,assets.get(w.id),digest);if(!a){c.append(el('p',w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';return;}
  const f=el('figure'),status=el('p','시각 자료 불러오는 중');f.append(status,el('figcaption',a.caption));c.append(f);
- const result=await manager.load(a,{permitted:true,signal:controller.signal,cache:$('cache').checked});if(!live())return;
+ const timer=setTimeout(()=>controller.abort(),8000);let result;try{result=await manager.load(a,{permitted:true,signal:controller.signal,cache:$('cache').checked});}finally{clearTimeout(timer);}if(!live())return;
  const img=el('img');img.alt=a.alt;img.width=360;img.height=224;
  objectUrl=URL.createObjectURL(new Blob([result.bytes],{type:'image/svg+xml'}));
- img.addEventListener('error',()=>{if(live()&&img.isConnected)img.replaceWith(el('p',a.alt,'fallback'))},{once:true});
+ img.addEventListener('error',()=>{if(live()&&img.isConnected){img.replaceWith(el('p',a.alt,'fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}},{once:true});
  img.addEventListener('load',()=>{if(live())$('status').textContent='정답 공개 · 시각 자료 '+(result.source==='cache'?'캐시':'로드')},{once:true});
  status.replaceWith(img);img.src=objectUrl;
  }catch{if(live()){const existing=c.querySelector('figure');if(existing)existing.remove();c.append(el('p',a?.alt||w.alt||'시각 자료를 사용할 수 없습니다.','fallback'));$('status').textContent='정답 공개 · 텍스트 대체';}}
 }
 function select(i){idx=(i+entries.length)%entries.length;session.select(entries[idx].id);void render();}
 async function boot(){
- try{const [m,a]=await Promise.all(['map.json','manifest.json'].map(async path=>{const r=await fetch(path,{cache:'no-store',redirect:'error'});if(!r.ok)throw Error('load');return r.json()}));
+ try{const read=async path=>{const r=await fetch(path,{cache:'no-store',redirect:'error'});if(!r.ok)throw Error('load');return r.json()};
+ const [m,a]=await Promise.all([read('map.json'),read('manifest.json').catch(()=>null)]);
  if(m.version!==VERSION||m.entries.length!==24||new Set(m.entries.map(e=>e.id)).size!==24)throw Error('catalog');entries=m.entries;
  try{assets=indexAssets(a)}catch{assets=new Map()}
  entries.forEach((w,i)=>{const n=el('option',w.word);n.value=String(i);$('pick').append(n)});
