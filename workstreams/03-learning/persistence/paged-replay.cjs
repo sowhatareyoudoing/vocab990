@@ -1,7 +1,7 @@
 'use strict';
 // ADR-017: bounded event-page replay, not a trusted persistent checkpoint.
 // All pages and projection must be read from one consistent readonly snapshot.
-const d=require('./domain.cjs');
+const d=require('./domain.cjs'),supplemental=require('./supplement.cjs');
 const {assert,fields,normalize,transition,ordered,verifyMeta,eq}=d;
 const PAGE=256,MAX=250000;
 function createReplay(cards,meta,pageSize=PAGE){
@@ -11,7 +11,7 @@ function createReplay(cards,meta,pageSize=PAGE){
  const cardMap=new Map(cards.map(c=>[c.cardId,c]));
  assert(cardMap.size===cards.length,'duplicate card');
  const sessions=new Map(),memory=new Map(),daily=new Map(),claims=new Map(),ids=new Set();
- let seq=0,last=meta.activationAt,failed=false,finished=false,pages=0,peakPage=0;
+ let seq=0,last=meta.activationAt,profile=null,failed=false,finished=false,pages=0,peakPage=0;
  function guard(){assert(!failed&&!finished,'replay closed')}
  function push(rows){
   guard();
@@ -23,6 +23,7 @@ function createReplay(cards,meta,pageSize=PAGE){
     const e=normalize(row.payload);
     assert(row.eventId===e.eventId&&!ids.has(e.eventId)&&row.seq===seq+1&&e.at>=last,'event sequence');
     const s=sessions.get(e.sessionId);
+    if(supplemental.TYPES.includes(e.type)){profile=supplemental.apply(e,profile,cardMap.get(e.cardId),s,claims.get(e.cardId));ids.add(e.eventId);seq++;last=e.at;continue}
     if(e.type==='start'){
      for(const id of e.cardIds)assert(cardMap.has(id)&&!claims.has(id),'card unavailable');
      for(const id of e.cardIds)claims.set(id,e.sessionId);
@@ -41,7 +42,7 @@ function createReplay(cards,meta,pageSize=PAGE){
   guard();
   try{
    assert(seq===meta.seq&&(seq?last:null)===meta.lastAt,'sequence mismatch');
-   const projection={sessions:ordered([...sessions.values()],'id'),memory:ordered([...memory.values()],'cardId'),daily:ordered([...daily.values()],'id'),claims:ordered([...claims].map(([cardId,sessionId])=>({cardId,sessionId})),'cardId'),lastAt:seq?last:null,seq};
+   const projection={sessions:ordered([...sessions.values()],'id'),memory:ordered([...memory.values()],'cardId'),daily:ordered([...daily.values()],'id'),claims:ordered([...claims].map(([cardId,sessionId])=>({cardId,sessionId})),'cardId'),lastAt:seq?last:null,seq,...(profile?{profile}:{})};
    finished=true;return {projection,pages,peakPage};
   }catch(e){failed=true;throw e}
  }
@@ -62,6 +63,7 @@ async function scan(cards,meta,{readPage,count,pageSize=PAGE}){
 }
 function compareProjection(actual,expected){
  for(const n of ['sessions','memory','daily','claims'])assert(eq(actual[n],expected[n]),'replay mismatch '+n);
+ assert(eq(actual.profile??null,expected.profile??null),'replay mismatch profile');
  return true;
 }
 module.exports={PAGE,createReplay,scan,compareProjection};
