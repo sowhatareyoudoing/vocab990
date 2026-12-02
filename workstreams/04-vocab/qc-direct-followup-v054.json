@@ -1,0 +1,414 @@
+{
+  "format": "VOCAB990_ADR014_DIRECT_FOLLOWUP_V054",
+  "version": "qc500-v0.5.4",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousFollowupBlob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+  "previousHead": "fb30cf12f6723eba1b78640cb0acb2f68659bf41",
+  "scope": "Five first100 words, five existing senses. MW and Collins direct sense and printed US pronunciation, AI review original fields and exact workplace contexts; no audio or separate full reviewer, no approval. Collins US eligible, complimentary, mandatory initial pages lacked visible definitions; global pages used instead. No grade changes.",
+  "records": [
+    {
+      "id": "v000004",
+      "word": "available",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/available",
+          "locator": "adjective 1, 2a/b; headword pronunciation",
+          "scope": "specified POS and sense, printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/available",
+          "locator": "COBUILD 1/2; US adjective 1/2",
+          "scope": "specified POS and sense, printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Amtrak",
+          "url": "https://www.amtrak.com/deals-discounts/everyday-discounts/kids-n-trains",
+          "locator": "FAQ: Why is the wait up to seven business days ...?",
+          "scope": "단체 운송 할인 프로그램의 남은 예약 가능 좌석; 셔틀의 좌석 수 근거 아님",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "AMTRAK-KIDS-N-TRAINS"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/əˈveɪləbəl/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000004:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "이용 가능한",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "available seats",
+                "ko": "이용 가능한 좌석"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Only three seats are available on the morning shuttle.",
+                "ko": "오전 셔틀에는 이용 가능한 좌석이 세 개뿐이다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "AMTRAK-KIDS-N-TRAINS"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "좌석이 이용 가능하다는 의미와 사람에게 시간이 있다는 의미는 별개 용례. available seats는 빈 좌석 또는 예약 가능 좌석; 기존 연어·예문은 적합. 한국어는 자연스럽게 '오전 셔틀에는 이용할 수 있는 좌석이 세 개뿐이다.' 제안. 기존 ETS T는 재검증하지 않음.",
+          "proposedFieldPatch": {
+            "exampleKo": "오전 셔틀에는 이용할 수 있는 좌석이 세 개뿐이다."
+          },
+          "sourceComparison": "AI direct lexical comparison; no independent human review; no prior grade change",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000006",
+      "word": "deliver",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/deliver",
+          "locator": "transitive verb 2a; headword di-/dē-",
+          "scope": "specified POS and sense, printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/deliver",
+          "locator": "US WNW transitive 5; Random House transitive 1; US pronunciation",
+          "scope": "specified POS and sense, printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Postal Service",
+          "url": "https://about.usps.com/newsroom/national-releases/2022/0901-2-4-days-on-average-to-deliver-a-mailpiece-or-package-across-postal-network.htm",
+          "locator": "2022-09-01, service performance paragraph",
+          "scope": "우편물·소포 배달 과정; 과거 서비스 통계는 학습 카드에 사용하지 않음",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "USPS-2022-09-01-DELIVERY"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/dɪˈlɪvər/",
+        "variantCandidate": "/diˈlɪvər/"
+      },
+      "senses": [
+        {
+          "senseId": "v000006:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "배송하다",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "deliver a package",
+                "ko": "소포를 배송하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The courier will deliver the package to reception.",
+                "ko": "배송 기사가 소포를 안내 데스크로 배송할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "USPS-2022-09-01-DELIVERY"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "deliver a package to reception: 물건을 목적지에 전달하는 타동사. 기존 연어·예문·번역 적합. reception은 안내/접수 데스크로 해석 가능. 연설하다, 결과를 내다, 분만하다 의미는 현재 슬롯과 분리. MW의 첫 음절 변이는 후보로만 기록.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; no prior grade change",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000007",
+      "word": "eligible",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/eligible",
+          "locator": "adjective 1a; headword pronunciation",
+          "scope": "specified POS and sense, printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/eligible",
+          "locator": "COBUILD 1 and +for; US WNW adjective 1; Random House adjective 2",
+          "scope": "specified POS and sense, printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Recreation.gov",
+          "url": "https://www.recreation.gov/rules-reservation-policies",
+          "locator": "Early Departures",
+          "scope": "조기 퇴실 시 환불 자격; 조건부 문맥",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "RECREATION-EARLY-DEPARTURE"
+        },
+        {
+          "publisher": "US Department of Transportation",
+          "url": "https://www.transportation.gov/regulations/federal-register-documents/2025-22140",
+          "locator": "Summary, notification of enforcement discretion",
+          "scope": "항공권 환불 자격 표현; 실제 규정의 현재 효력 해석이나 권리 안내가 아님",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "USDOT-2025-22140"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈɛlɪdʒəbəl/",
+        "variantCandidate": "/ˈɛlədʒəbəl/"
+      },
+      "senses": [
+        {
+          "senseId": "v000007:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "자격이 있는",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "eligible for a refund",
+                "ko": "환불 자격이 있다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Customers are eligible for a refund within thirty days.",
+                "ko": "고객은 30일 이내에 환불을 받을 자격이 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "RECREATION-EARLY-DEPARTURE",
+            "USDOT-2025-22140"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "eligible for + 명사, eligible to + 동사원형. 환불 받을 자격/조건 충족이라는 의미; 실제 환불 승인/지급과 구별. 기존 연어의 한국어는 형용사구의 번역으로 수용 가능. 예문 30일은 창작 조건으로 실제 소비자법·반품 정책 주장 아님. MW와 Collins 중간 모음 표기 차이는 후보이며 음성 미확인.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; no prior grade change",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000008",
+      "word": "complimentary",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/complimentary",
+          "locator": "adjective 2 versus 1; headword pronunciation",
+          "scope": "specified POS and sense, printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/complimentary",
+          "locator": "US WNW adjective 2; Random House adjective 2, optional reduced syllable",
+          "scope": "specified POS and sense, printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Hilton",
+          "url": "https://www.hilton.com/en/hotels/dcasogi-hilton-garden-inn-solomons/offers/breakfast-included-2000000048/",
+          "locator": "Terms and Conditions, children breakfast benefit",
+          "scope": "특정 조건의 아동 무료 조식; 전체 숙박객 무료 조식 정책으로 확대 금지",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "HILTON-BREAKFAST-PACKAGE"
+        },
+        {
+          "publisher": "National Cancer Institute EDRN",
+          "url": "https://edrn.cancer.gov/news-and-events/meeting-reports/15-sci/15th-edrn-scientific-workshop-agenda-main-1/",
+          "locator": "2026-09-23, agenda breakfast row",
+          "scope": "학술 행사 투숙객 식사 무료 제공; 동일 문서의 반복 일자 및 점심은 별개 출처로 계산하지 않음",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "NCI-EDRN-15TH-AGENDA"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˌkɑmpləˈmɛntəri/",
+        "variantCandidate": "/ˌkɑmpləˈmɛntri/"
+      },
+      "senses": [
+        {
+          "senseId": "v000008:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "무료로 제공되는",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "complimentary breakfast",
+                "ko": "무료 아침 식사"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Guests receive a complimentary breakfast on weekdays.",
+                "ko": "투숙객은 평일에 무료 아침 식사를 제공받는다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W2",
+          "contextRefs": [
+            "HILTON-BREAKFAST-PACKAGE",
+            "NCI-EDRN-15TH-AGENDA"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "무료로 제공되는 형용사 의미 및 complimentary breakfast 연어 적합. 기존 예문·번역 적합. 칭찬하는 의미와 complementary(상호 보완적인) 철자/의미를 별개로 유지. 조식 제공 요일은 창작 설정이며 실제 호텔 정책 주장 아님. 축약형 발음 후보 기록.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; no prior grade change",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000009",
+      "word": "mandatory",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/mandatory",
+          "locator": "adjective 1; headword pronunciation",
+          "scope": "specified POS and sense, printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/mandatory",
+          "locator": "COBUILD 1; US WNW adjective 2; Random House adjective 1",
+          "scope": "specified POS and sense, printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Office of Personnel Management",
+          "url": "https://www.opm.gov/telework/supervisors-managing-teleworkers/telework-basics/",
+          "locator": "Step 3: Successfully complete mandatory training",
+          "scope": "기관의 재택근무 의무 교육; 한 문서만 계산",
+          "access": "body",
+          "accessed": "2026-12-02",
+          "rights": "reference only; no reproduced dictionary definition or source sentence",
+          "documentGroup": "OPM-TELEWORK-BASICS"
+        }
+      ],
+      "pronunciation": {
+        "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+        "ipaCandidate": "/ˈmændəˌtɔri/",
+        "variantCandidate": null
+      },
+      "senses": [
+        {
+          "senseId": "v000009:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "의무적인",
+          "reviewedOriginalFields": {
+            "collocations": [
+              {
+                "en": "mandatory training",
+                "ko": "의무 교육"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The mandatory training begins at nine.",
+                "ko": "의무 교육은 9시에 시작한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "gradeProposal": "W1",
+          "contextRefs": [
+            "OPM-TELEWORK-BASICS"
+          ],
+          "proposedMeaningKo": null,
+          "fieldReviewNote": "규칙·권한에 의해 반드시 이행하는 형용사. mandatory training 연어 및 기존 예문·번역 적합. recommended(권장)와 구분. 기존 표기에 2차 강세 후보 추가; 음성 검증 미실시.",
+          "proposedFieldPatch": null,
+          "sourceComparison": "AI direct lexical comparison; no independent human review; no prior grade change",
+          "releaseReady": false
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
