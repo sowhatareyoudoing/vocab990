@@ -3,7 +3,9 @@ on:
   push:
     branches: [feature/ux-02-cinematic-opening]
     paths:
-      - 'workstreams/02-opening/**'
+      - 'workstreams/02-opening/*.mjs'
+      - 'workstreams/02-opening/*.py'
+      - 'workstreams/02-opening/mock.html'
       - '.github/workflows/opening-qa.yml'
 permissions:
   contents: read
@@ -44,4 +46,4 @@ jobs:
         env:
           ENGINE: ${{ matrix.engine }}
         run: |
-          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http.py
+          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http-v2.py
