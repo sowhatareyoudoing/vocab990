@@ -3,7 +3,7 @@
 const d=require('./domain.cjs'),old=require('../migration/migration-proof.cjs'),s341=require('../migration/reference/safety-v341.cjs'),s350=require('./reference/safety-v350.cjs');
 const {assert,eq,canonical,verifyMeta,fields}=d;
 const STORES={meta:'id',source:'id',cards:'cardId',events:'eventId',memory:'cardId',sessions:'id',claims:'cardId',daily:'id'};
-const request=r=>new Promise((ok,bad)=>{r.onsuccess=()=>ok(r.result);r.onerror=()=>bad(r.error)});
+const {transaction}=require('./idb-kernel.cjs');
 const sha=async raw=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw))),x=>x.toString(16).padStart(2,'0')).join('');
 const safeName=n=>typeof n==='string'&&/^vocab990-adr017-fixture-[a-z0-9-]{1,60}$/.test(n);
 function isolated(){assert(typeof location!=='undefined'&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)&&location.protocol==='http:','isolated localhost only')}
@@ -31,15 +31,7 @@ function connection(db,{readSource,isFenced}){
  let blocked=false,durability='unknown',pending=false,ready=false;
  const sourceGuard=s=>{assert(eq(readSource(),s.input)&&isFenced()===true,'source drift or fence missing')};
  const checkSource=s=>assert(eq(readSource(),s.input),'source drift');
- async function tx(names,mode,fn){
-  let t;if(mode==='readwrite'){try{t=db.transaction(names,mode,{durability:'strict'})}catch(e){if(!(e instanceof TypeError))throw e;t=db.transaction(names,mode)}durability=t.durability??'unsupported'}else t=db.transaction(names,mode);
-  let timedOut=false;const timer=setTimeout(()=>{timedOut=true;try{t.abort()}catch{}},120000);
-  const finished=new Promise((ok,bad)=>{t.oncomplete=()=>{clearTimeout(timer);timedOut?bad(Error('unknown commit after timeout')):ok()};t.onabort=()=>{clearTimeout(timer);bad(t.error||Error('transaction aborted'))};t.onerror=()=>{}});
-  // Install a rejection handler immediately; requests below can reject before completion.
-  finished.catch(()=>{});
-  const api={get:(s,k)=>request(t.objectStore(s).get(k)),put:(s,v)=>request(t.objectStore(s).put(v)),add:(s,v)=>request(t.objectStore(s).add(v)),del:(s,k)=>request(t.objectStore(s).delete(k)),all:s=>request(t.objectStore(s).getAll()),events:()=>request(t.objectStore('events').index('seq').getAll()),due:(s,i,at,limit)=>request(t.objectStore(s).index(i).getAll(IDBKeyRange.upperBound(at),limit)),abort:()=>t.abort()};
-  try{if(mode==='readwrite')assert(durability==='strict','strict durability unavailable');const result=await fn(api);await finished;return result}catch(e){try{t.abort()}catch{}try{await finished}catch{}throw e}
- }
+ const tx=(names,mode,fn)=>transaction(db,names,mode,fn,v=>{durability=v});
  async function operation(fn){assert(!blocked&&!pending,'blocked or busy; reopen');pending=true;try{return await fn()}catch(e){blocked=true;throw e}finally{pending=false}}
  async function readMeta(a){const m=await a.get('meta','meta');assert(m,'not staged');verifyMeta(m);return m}
  async function readGuard(a,m){const s=await a.get('source','guard');assert(s&&s.sourceHash===m.sourceHash,'guard metadata');return s}
