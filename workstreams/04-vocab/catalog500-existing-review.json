@@ -1,7 +1,7 @@
 {
   "version": "candidate500-v0.4.0",
   "sourceCi": 46803820244,
-  "scope": "AI sense-level gloss comparison and editorial review; original grade and IDs unchanged. D is a proposed dictionary-evidence grade, not a release pass. No W1/W2 upgrade from inherited context alone.",
+  "scope": "AI sense-level gloss comparison and editorial review; original grade and IDs unchanged. D is a proposed dictionary-evidence grade, not a release pass. No W1/W2 upgrade from inherited context alone. All 25 proposal definitions compared against Collins; 24 have WordNet indexed gloss candidates, discount adjective covered by Collins. No original grades changed.",
   "existing": [
     {
       "id": "v000001:s01",
@@ -1637,7 +1637,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/refund",
+        "locator": "COBUILD 2; pronunciation note",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-002",
@@ -1653,7 +1660,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/operate",
+        "locator": "COBUILD 1",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-003",
@@ -1666,10 +1680,17 @@
         "source": "WordNet 3.0"
       },
       "editorialNote": "승진과 판매 촉진 구분; 판촉 캠페인 문맥 확인",
-      "proposedGrade": "U",
+      "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/promotion",
+        "locator": "COBUILD 2",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-004",
@@ -1685,7 +1706,15 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/available",
+        "locator": "COBUILD 2",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
+      "recommendedTReview": "scope check required before retaining T in next approved revision"
     },
     {
       "proposalId": "pilot-005",
@@ -1701,7 +1730,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/contract",
+        "locator": "COBUILD 2; pronunciation note",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-006",
@@ -1717,7 +1753,14 @@
       "proposedGrade": "W1",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/receipt",
+        "locator": "COBUILD 3",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-007",
@@ -1733,7 +1776,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/estimate",
+        "locator": "COBUILD 1; pronunciation note",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-008",
@@ -1749,7 +1799,15 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+        "locator": "COBUILD 3",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
+      "recommendedTReview": "scope check required before retaining T in next approved revision"
     },
     {
       "proposalId": "pilot-009",
@@ -1765,7 +1823,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/provision",
+        "locator": "COBUILD 1",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-010",
@@ -1781,7 +1846,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/balance",
+        "locator": "COBUILD balance verb; balancing demands",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-011",
@@ -1789,10 +1861,17 @@
       "originalGrade": "U",
       "wordnet": null,
       "editorialNote": "attributive discount는 사전별 품사 처리 차이; 독립 카드 보류",
-      "proposedGrade": "U",
+      "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/discount",
+        "locator": "American English adjective 17–18; British modifier 12",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-012",
@@ -1808,7 +1887,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/request",
+        "locator": "COBUILD 1–2",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-013",
@@ -1824,7 +1910,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/schedule",
+        "locator": "COBUILD 3",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-014",
@@ -1840,7 +1933,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/issue",
+        "locator": "verb distribution/provision; refund object requires context",
+        "access": "body",
+        "assessment": "partial"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-015",
@@ -1856,7 +1956,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/issue",
+        "locator": "COBUILD verb official document; American English verb",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-016",
@@ -1872,7 +1979,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/meet",
+        "locator": "COBUILD 9",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-017",
@@ -1888,7 +2002,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/cover",
+        "locator": "Insurance and British verb 13–15",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "pilot-018",
@@ -1904,7 +2025,14 @@
       "proposedGrade": "D",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/outstanding",
+        "locator": "COBUILD 2; Finance; Accounting",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "v03-019",
@@ -1920,7 +2048,15 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/delay",
+        "locator": "COBUILD 2",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release",
+      "recommendedTReview": "scope check required before retaining T in next approved revision"
     },
     {
       "proposalId": "v03-020",
@@ -1936,7 +2072,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/replacement",
+        "locator": "COBUILD 3",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "v03-021",
@@ -1952,7 +2095,14 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/performance",
+        "locator": "COBUILD 1",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "v03-022",
@@ -1968,7 +2118,14 @@
       "proposedGrade": "W1",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/invoice",
+        "locator": "COBUILD 2",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "v03-023",
@@ -1984,7 +2141,14 @@
       "proposedGrade": "W1",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/appointment",
+        "locator": "COBUILD 1",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "v03-024",
@@ -2000,7 +2164,14 @@
       "proposedGrade": "W1",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/deposit",
+        "locator": "COBUILD bank deposit verb",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
     },
     {
       "proposalId": "v03-025",
@@ -2016,7 +2187,34 @@
       "proposedGrade": "T",
       "decision": "retain candidate; resolve overlap and exact source context before release",
       "qc": "review-needed",
-      "humanReviewed": false
+      "humanReviewed": false,
+      "additionalDictionary": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/cover",
+        "locator": "COBUILD 20",
+        "access": "body",
+        "assessment": "supports"
+      },
+      "toeicContextReverification": "existing evidence retained; independently recheck exact official passage or workplace use before release"
+    }
+  ],
+  "newWordReview": [
+    {
+      "word": "goods",
+      "pos": "noun",
+      "note": "plural-only commercial noun; exact lemma lookup misses inflected form",
+      "url": "https://www.collinsdictionary.com/dictionary/english/goods"
+    },
+    {
+      "word": "retail",
+      "pos": "adjective",
+      "note": "attributive use; dictionary POS conventions differ; do not force WordNet label",
+      "url": "https://www.collinsdictionary.com/dictionary/english/retail"
+    },
+    {
+      "word": "despite",
+      "pos": "preposition",
+      "note": "prepositions outside WordNet four POS categories",
+      "url": "https://www.collinsdictionary.com/dictionary/english/despite"
     }
   ]
 }
