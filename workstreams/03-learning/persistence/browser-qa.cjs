@@ -1,0 +1,52 @@
+'use strict';
+const {chromium,webkit}=require('playwright');
+const {server}=require('./browser-server.cjs');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const engine=process.argv[2],stress=process.argv.includes('--stress');
+assert(['chromium','webkit'].includes(engine),'engine');
+async function main(){
+ const host=await server(),browser=await ({chromium,webkit})[engine].launch({headless:true}),groups=[];
+ const ctx=await browser.newContext(),page=await ctx.newPage(),peer=await ctx.newPage();
+ const go=async p=>{await p.goto(host.url);await p.waitForFunction(()=>!!window.fixture)};
+ const test=async(name,fn)=>{await fn();groups.push(name);console.log('PASS '+name)};
+ const reject=async f=>{let failed=false;try{await f()}catch{failed=true}assert(failed,'expected rejection')};
+ try{
+  await go(page);await go(peer);
+  await test('actual migration and activation 3.4.1; 3.5.0 reference',async()=>{for(const [n,v] of [['small','3.4.1'],['v350','3.5.0']])await page.evaluate(async([n,v])=>{const f=fixture,source=await f.seed(n,v);await f.open(n);await f.h(n).stage(f.words(24));await f.installFence(n);await f.h(n).intent(0);await f.h(n).activate(1,f.T);if(JSON.stringify(f.read(n))!==JSON.stringify(source))throw Error('source changed')},[n,v]);const x=await page.evaluate(()=>fixture.stats('small'));assert.equal(x.cards,72);assert.equal(x.events,0)});
+  await test('interrupted legacy session blocked',async()=>{await page.evaluate(async()=>{const f=fixture;await f.seed('unfinished','3.4.1',true);await f.open('unfinished');await f.h('unfinished').stage(f.words(24));await f.installFence('unfinished')});await reject(()=>page.evaluate(()=>fixture.h('unfinished').intent(0)));assert.equal((await page.evaluate(()=>fixture.stats('unfinished'))).phase,'staged')});
+  await test('cooperative old writer fenced; disjoint concurrent tabs with stale CAS',async()=>{assert.equal(await peer.evaluate(()=>fixture.oldWrite('small',true)),false);await peer.evaluate(async()=>{await fixture.open('small');await fixture.h('small').status()});
+   const calls=[page,peer].map((p,i)=>p.evaluate(i=>fixture.apply('small',2,fixture.start('start'+i,'s'+i,fixture.T,[fixture.card(i)])),i));const out=await Promise.allSettled(calls);assert.equal(out.filter(x=>x.status==='fulfilled').length,1);
+   for(const p of [page,peer])await p.evaluate(async()=>{await fixture.open('small');await fixture.h('small').status()});
+   const snap=await page.evaluate(()=>fixture.h('small').snapshot());assert.equal(snap.events.length,1);const owner=snap.sessions[0];const other=owner.id==='s0'?1:0;
+   await page.evaluate(({other,rev})=>fixture.apply('small',rev,fixture.start('start-other','other',fixture.T,[fixture.card(other)])),{other,rev:snap.meta.revision});
+   await peer.evaluate(async()=>{await fixture.open('small');await fixture.h('small').status()});
+   await reject(()=>peer.evaluate(({id})=>fixture.apply('small',4,fixture.start('overlap','overlap',fixture.T,[id])),{id:owner.cardIds[0]}));
+   await peer.evaluate(async()=>{await fixture.open('small');await fixture.h('small').status()});
+   await page.evaluate(({id,sid})=>fixture.apply('small',4,fixture.recall('answer',sid,fixture.T+100,id)),{id:owner.cardIds[0],sid:owner.id});
+   const dup=await peer.evaluate(({id,sid})=>fixture.apply('small',4,fixture.recall('answer',sid,fixture.T+100,id)),{id:owner.cardIds[0],sid:owner.id});assert.equal(dup.duplicate,true);
+   const r=await page.evaluate(()=>fixture.stats('small'));assert.equal(r.count,1);assert.equal(r.memory,1);assert.equal(r.events,3)
+  });
+  await test('actual IDB abort injection and lost acknowledgement',async()=>{await page.evaluate(async()=>{const f=fixture;await f.create('faults');await f.apply('faults',2,f.start('start','s',f.T,[f.card(0),f.card(1)]))});
+   for(const fault of ['abort','quota']){await reject(()=>page.evaluate(fault=>fixture.apply('faults',3,fixture.recall('a','s',fixture.T+1,fixture.card(0)),{fault}),fault));const before=await page.evaluate(()=>fixture.stats('faults'));assert.equal(before.count,0);assert.equal(before.events,1);await page.evaluate(async()=>{await fixture.open('faults');await fixture.h('faults').status()})}
+   await reject(()=>page.evaluate(()=>fixture.apply('faults',3,fixture.recall('a','s',fixture.T+1,fixture.card(0)),{fault:'lost-ack'})));
+   const after=await page.evaluate(()=>fixture.stats('faults'));assert.equal(after.count,1);await page.evaluate(async()=>{await fixture.open('faults');await fixture.h('faults').status()});assert.equal((await page.evaluate(()=>fixture.apply('faults',3,fixture.recall('a','s',fixture.T+1,fixture.card(0))))).duplicate,true)
+  });
+  await test('page close during request, reopen and verify atomicity',async()=>{let p=await ctx.newPage();await go(p);await p.evaluate(async()=>{await fixture.create('close-test');await fixture.apply('close-test',2,fixture.start('start','s',fixture.T,[fixture.card(0)]))});
+   const pending=p.evaluate(()=>fixture.apply('close-test',3,fixture.recall('a','s',fixture.T+1,fixture.card(0)))).catch(()=>null);await p.close();await pending;await page.evaluate(async()=>{await fixture.open('close-test');await fixture.h('close-test').status()});const x=await page.evaluate(()=>fixture.stats('close-test'));assert([0,1].includes(x.count));assert.equal(x.memory,x.count);assert.equal(x.events,1+x.count)
+  });
+  await test('backup hash, corruption, duplicate key, restore staging and idempotence',async()=>{const x=await page.evaluate(async()=>{const f=fixture,raw=await f.h('faults').exportBackup();f.copySource('faults','restore');await f.open('restore');await f.h('restore').restoreBackup(raw);await f.h('restore').restoreBackup(raw);await f.installFence('restore');await f.h('restore').activate(4,f.T);return [await f.stats('faults'),await f.stats('restore'),raw]});assert.deepEqual(x[0],x[1]);await page.evaluate(async()=>{fixture.copySource('faults','bad');await fixture.open('bad')});
+   await reject(()=>page.evaluate(raw=>fixture.h('bad').restoreBackup(raw.slice(0,-1)),x[2]));await page.evaluate(()=>fixture.open('bad'));await reject(()=>page.evaluate(raw=>fixture.h('bad').restoreBackup(raw.replace('"digest":','"digest":"bad","digest":')),x[2]));
+   await page.evaluate(()=>fixture.open('bad'));await reject(()=>page.evaluate(raw=>fixture.h('bad').restoreBackup(raw.replace(/"digest":"[a-f0-9]{64}"/,'"digest":"'+'0'.repeat(64)+'"')),x[2]));
+  });
+  await test('noncooperative old writer drift blocks new writes, rescue export retained',async()=>{await page.evaluate(()=>fixture.create('drift'));await page.evaluate(()=>fixture.apply('drift',2,fixture.start('s','s',fixture.T,[fixture.card(0)])));assert.equal(await peer.evaluate(()=>fixture.oldWrite('drift',false)),true);await reject(()=>page.evaluate(()=>fixture.apply('drift',3,fixture.recall('a','s',fixture.T+1,fixture.card(0)))));assert.equal((await page.evaluate(()=>fixture.stats('drift'))).events,1);assert((await page.evaluate(()=>fixture.h('drift').exportBackup())).length>100);await page.evaluate(()=>fixture.open('drift'));await reject(()=>page.evaluate(()=>fixture.h('drift').status()))});
+  await test('offline existing page transactions; separate context isolation',async()=>{await ctx.setOffline(true);try{await page.evaluate(async()=>{const f=fixture;await f.h('faults').queryDue(f.T+100*86400000);await f.apply('faults',4,f.recall('b','s',f.T+2,f.card(1),false))});assert.equal((await page.evaluate(()=>fixture.stats('faults'))).count,2)}finally{await ctx.setOffline(false)}
+   const other=await browser.newContext();try{const p=await other.newPage();await go(p);await p.evaluate(()=>fixture.open('faults'));await reject(()=>p.evaluate(()=>fixture.h('faults').status()))}finally{await other.close()}
+  });
+  await test('future IDB schema rejected',async()=>{await page.evaluate(()=>new Promise((ok,bad)=>{const r=indexedDB.open('vocab990-adr017-fixture-future',2);r.onsuccess=()=>{r.result.close();ok()};r.onerror=()=>bad(r.error)}));await reject(()=>page.evaluate(()=>fixture.open('future')))});
+  let load=null;if(stress){await page.evaluate(()=>fixture.create('large',4000));load=await page.evaluate(()=>fixture.stress('large',25));assert.equal(load.recallCommits,100000);assert.equal(load.post.memory,4000);assert.equal(load.post.events,102000);console.log('STRESS '+JSON.stringify(load))}
+  const result={engine,version:browser.version(),groups,stress:load,actualBrowser:true,quota:'injected abort only',powerLoss:'NOT RUN',node:process.version};
+  fs.writeFileSync('persistence-'+engine+'-result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
+ }finally{await ctx.close();await browser.close();await host.close()}
+}
+main().catch(e=>{console.error(e);process.exitCode=1});
