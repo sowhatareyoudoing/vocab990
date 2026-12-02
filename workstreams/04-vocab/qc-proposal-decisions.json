@@ -32,7 +32,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02284951",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-002",
@@ -56,7 +63,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02443849",
+        "pos": "verb",
+        "assessment": "partial; direct dictionary or exact usage required",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-003",
@@ -69,7 +83,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "07247071",
+        "pos": "noun",
+        "assessment": "partial; direct dictionary or exact usage required",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-004",
@@ -100,7 +121,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "01062631",
+        "pos": "adjective",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-005",
@@ -120,7 +148,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00888786",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-006",
@@ -133,7 +168,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00090253",
+        "pos": "noun",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-007",
@@ -153,7 +195,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00672433",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-008",
@@ -184,7 +233,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02290461",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-009",
@@ -197,7 +253,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "01057200",
+        "pos": "noun",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-010",
@@ -210,7 +273,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02673134",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-011",
@@ -230,7 +300,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": null,
+        "pos": "adjective",
+        "assessment": "no indexed gloss",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-012",
@@ -254,7 +331,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00752764",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-013",
@@ -267,7 +351,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00794981",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-014",
@@ -298,7 +389,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02479323",
+        "pos": "verb",
+        "assessment": "partial; direct dictionary or exact usage required",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-015",
@@ -318,7 +416,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "01063049",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-016",
@@ -359,7 +464,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02667900",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-017",
@@ -400,7 +512,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00891216",
+        "pos": "verb",
+        "assessment": "partial; direct dictionary or exact usage required",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "pilot-018",
@@ -431,7 +550,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "01710543",
+        "pos": "adjective",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-019",
@@ -455,7 +581,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00459776",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-020",
@@ -479,7 +612,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "10680153",
+        "pos": "noun",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-021",
@@ -503,7 +643,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "06891493",
+        "pos": "noun",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-022",
@@ -516,7 +663,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02320903",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-023",
@@ -529,7 +683,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "00163779",
+        "pos": "noun",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-024",
@@ -542,7 +703,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02310855",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     },
     {
       "proposalId": "v03-025",
@@ -573,7 +741,14 @@
       "assignedSenseId": null,
       "releaseReady": false,
       "humanReviewed": false,
-      "qc": "review-needed"
+      "qc": "review-needed",
+      "wordnetReview": {
+        "offset": "02395194",
+        "pos": "verb",
+        "assessment": "selected lexical gloss supports candidate meaning",
+        "actor": "AI",
+        "sourceRun": 46809456463
+      }
     }
   ],
   "overlap": [
