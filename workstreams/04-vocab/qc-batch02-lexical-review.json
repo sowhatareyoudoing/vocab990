@@ -1,0 +1,1598 @@
+{
+  "version": "qc500-v0.5.0",
+  "batch": 2,
+  "sourceRun": 46809456463,
+  "scope": "AI manually compared candidate glosses to general/target meaning; no independent external context or IPA completion; no grade promotion.",
+  "rows": [
+    {
+      "id": "c500-b02-001",
+      "word": "accept",
+      "senses": [
+        {
+          "id": "c500-b02-001:t",
+          "pos": "verb",
+          "offset": "02236124",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-002",
+      "word": "achieve",
+      "senses": [
+        {
+          "id": "c500-b02-002:t",
+          "pos": "verb",
+          "offset": "02526085",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-003",
+      "word": "administer",
+      "senses": [
+        {
+          "id": "c500-b02-003:t",
+          "pos": "verb",
+          "offset": "02431971",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-004",
+      "word": "advertise",
+      "senses": [
+        {
+          "id": "c500-b02-004:t",
+          "pos": "verb",
+          "offset": "00976653",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-005",
+      "word": "applicant",
+      "senses": [
+        {
+          "id": "c500-b02-005:t",
+          "pos": "noun",
+          "offset": "09607280",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-006",
+      "word": "arrange",
+      "senses": [
+        {
+          "id": "c500-b02-006:t",
+          "pos": "verb",
+          "offset": "01021629",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-007",
+      "word": "assist",
+      "senses": [
+        {
+          "id": "c500-b02-007:t",
+          "pos": "verb",
+          "offset": "02547586",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-008",
+      "word": "associate",
+      "senses": [
+        {
+          "id": "c500-b02-008:g",
+          "pos": "verb",
+          "offset": "00713167",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-008:t",
+          "pos": "noun",
+          "offset": "09816771",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-009",
+      "word": "assurance",
+      "senses": [
+        {
+          "id": "c500-b02-009:t",
+          "pos": "noun",
+          "offset": "07227772",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-010",
+      "word": "attendance",
+      "senses": [
+        {
+          "id": "c500-b02-010:t",
+          "pos": "noun",
+          "offset": "01233397",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-011",
+      "word": "attorney",
+      "senses": [
+        {
+          "id": "c500-b02-011:t",
+          "pos": "noun",
+          "offset": "10249950",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-012",
+      "word": "authorization",
+      "senses": [
+        {
+          "id": "c500-b02-012:t",
+          "pos": "noun",
+          "offset": "05176607",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-013",
+      "word": "awareness",
+      "senses": [
+        {
+          "id": "c500-b02-013:t",
+          "pos": "noun",
+          "offset": "05675905",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-014",
+      "word": "award",
+      "senses": [
+        {
+          "id": "c500-b02-014:g",
+          "pos": "noun",
+          "offset": "13268146",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b02-014:t",
+          "pos": "verb",
+          "offset": "02262278",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-015",
+      "word": "branch",
+      "senses": [
+        {
+          "id": "c500-b02-015:g",
+          "pos": "noun",
+          "offset": "13163250",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-015:t",
+          "pos": "noun",
+          "offset": "08401248",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-016",
+      "word": "brochure",
+      "senses": [
+        {
+          "id": "c500-b02-016:t",
+          "pos": "noun",
+          "offset": "06413889",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-017",
+      "word": "bulletin",
+      "senses": [
+        {
+          "id": "c500-b02-017:t",
+          "pos": "noun",
+          "offset": "06682290",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-018",
+      "word": "campaign",
+      "senses": [
+        {
+          "id": "c500-b02-018:t",
+          "pos": "noun",
+          "offset": "00798245",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-019",
+      "word": "career",
+      "senses": [
+        {
+          "id": "c500-b02-019:t",
+          "pos": "noun",
+          "offset": "00282613",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-020",
+      "word": "casual",
+      "senses": [
+        {
+          "id": "c500-b02-020:t",
+          "pos": "adjective",
+          "offset": "01044557",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-021",
+      "word": "circulate",
+      "senses": [
+        {
+          "id": "c500-b02-021:g",
+          "pos": "verb",
+          "offset": "02042404",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-021:t",
+          "pos": "verb",
+          "offset": "00968211",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-022",
+      "word": "client",
+      "senses": [
+        {
+          "id": "c500-b02-022:t",
+          "pos": "noun",
+          "offset": "09984659",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-023",
+      "word": "colleague",
+      "senses": [
+        {
+          "id": "c500-b02-023:t",
+          "pos": "noun",
+          "offset": "09936215",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-024",
+      "word": "collaborate",
+      "senses": [
+        {
+          "id": "c500-b02-024:t",
+          "pos": "verb",
+          "offset": "02416278",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-025",
+      "word": "committee",
+      "senses": [
+        {
+          "id": "c500-b02-025:t",
+          "pos": "noun",
+          "offset": "08324514",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-026",
+      "word": "communicate",
+      "senses": [
+        {
+          "id": "c500-b02-026:t",
+          "pos": "verb",
+          "offset": "00742320",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-027",
+      "word": "compare",
+      "senses": [
+        {
+          "id": "c500-b02-027:t",
+          "pos": "verb",
+          "offset": "00652900",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-028",
+      "word": "complaint",
+      "senses": [
+        {
+          "id": "c500-b02-028:t",
+          "pos": "noun",
+          "offset": "07208708",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-029",
+      "word": "complete",
+      "senses": [
+        {
+          "id": "c500-b02-029:g",
+          "pos": "adjective",
+          "offset": "00520214",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-029:t",
+          "pos": "verb",
+          "offset": "00484166",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-030",
+      "word": "comprehensive",
+      "senses": [
+        {
+          "id": "c500-b02-030:t",
+          "pos": "adjective",
+          "offset": "00525453",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-031",
+      "word": "conference",
+      "senses": [
+        {
+          "id": "c500-b02-031:t",
+          "pos": "noun",
+          "offset": "08308497",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-032",
+      "word": "congratulate",
+      "senses": [
+        {
+          "id": "c500-b02-032:t",
+          "pos": "verb",
+          "offset": "00881998",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-033",
+      "word": "consolidate",
+      "senses": [
+        {
+          "id": "c500-b02-033:t",
+          "pos": "verb",
+          "offset": "00242747",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-034",
+      "word": "consultant",
+      "senses": [
+        {
+          "id": "c500-b02-034:t",
+          "pos": "noun",
+          "offset": "09774266",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-035",
+      "word": "consumer",
+      "senses": [
+        {
+          "id": "c500-b02-035:t",
+          "pos": "noun",
+          "offset": "09612848",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-036",
+      "word": "contribute",
+      "senses": [
+        {
+          "id": "c500-b02-036:t",
+          "pos": "verb",
+          "offset": "02308741",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-037",
+      "word": "convenient",
+      "senses": [
+        {
+          "id": "c500-b02-037:t",
+          "pos": "adjective",
+          "offset": "00604617",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-038",
+      "word": "coordinate",
+      "senses": [
+        {
+          "id": "c500-b02-038:t",
+          "pos": "verb",
+          "offset": "02437905",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-039",
+      "word": "corporate",
+      "senses": [
+        {
+          "id": "c500-b02-039:t",
+          "pos": "adjective",
+          "offset": "02984781",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-040",
+      "word": "correspondence",
+      "senses": [
+        {
+          "id": "c500-b02-040:t",
+          "pos": "noun",
+          "offset": "06623614",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-041",
+      "word": "courteous",
+      "senses": [
+        {
+          "id": "c500-b02-041:t",
+          "pos": "adjective",
+          "offset": "00641460",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-042",
+      "word": "credential",
+      "senses": [
+        {
+          "id": "c500-b02-042:t",
+          "pos": "noun",
+          "offset": "06471345",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-043",
+      "word": "criterion",
+      "senses": [
+        {
+          "id": "c500-b02-043:t",
+          "pos": "noun",
+          "offset": "07260623",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-044",
+      "word": "delegate",
+      "senses": [
+        {
+          "id": "c500-b02-044:g",
+          "pos": "noun",
+          "offset": "10000787",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-044:t",
+          "pos": "verb",
+          "offset": "02395395",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-045",
+      "word": "department",
+      "senses": [
+        {
+          "id": "c500-b02-045:t",
+          "pos": "noun",
+          "offset": "08114861",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-046",
+      "word": "dependable",
+      "senses": [
+        {
+          "id": "c500-b02-046:t",
+          "pos": "adjective",
+          "offset": "00724081",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-047",
+      "word": "director",
+      "senses": [
+        {
+          "id": "c500-b02-047:t",
+          "pos": "noun",
+          "offset": "10015485",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-048",
+      "word": "discuss",
+      "senses": [
+        {
+          "id": "c500-b02-048:t",
+          "pos": "verb",
+          "offset": "00813978",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-049",
+      "word": "dismiss",
+      "senses": [
+        {
+          "id": "c500-b02-049:g",
+          "pos": "verb",
+          "offset": "00800930",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-049:t",
+          "pos": "verb",
+          "offset": "02402825",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-050",
+      "word": "diversify",
+      "senses": [
+        {
+          "id": "c500-b02-050:t",
+          "pos": "verb",
+          "offset": "00436404",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-051",
+      "word": "division",
+      "senses": [
+        {
+          "id": "c500-b02-051:g",
+          "pos": "noun",
+          "offset": "00385791",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-051:t",
+          "pos": "noun",
+          "offset": "08220714",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-052",
+      "word": "earn",
+      "senses": [
+        {
+          "id": "c500-b02-052:t",
+          "pos": "verb",
+          "offset": "02289295",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-053",
+      "word": "encourage",
+      "senses": [
+        {
+          "id": "c500-b02-053:t",
+          "pos": "verb",
+          "offset": "02554922",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-054",
+      "word": "enhance",
+      "senses": [
+        {
+          "id": "c500-b02-054:t",
+          "pos": "verb",
+          "offset": "00230033",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-055",
+      "word": "enterprise",
+      "senses": [
+        {
+          "id": "c500-b02-055:t",
+          "pos": "noun",
+          "offset": "08056231",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-056",
+      "word": "enthusiasm",
+      "senses": [
+        {
+          "id": "c500-b02-056:t",
+          "pos": "noun",
+          "offset": "05670343",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-057",
+      "word": "equivalent",
+      "senses": [
+        {
+          "id": "c500-b02-057:t",
+          "pos": "adjective",
+          "offset": "00890351",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-058",
+      "word": "event",
+      "senses": [
+        {
+          "id": "c500-b02-058:t",
+          "pos": "noun",
+          "offset": "00029378",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-059",
+      "word": "executive",
+      "senses": [
+        {
+          "id": "c500-b02-059:t",
+          "pos": "noun",
+          "offset": "10069645",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-060",
+      "word": "expertise",
+      "senses": [
+        {
+          "id": "c500-b02-060:t",
+          "pos": "noun",
+          "offset": "05640729",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-061",
+      "word": "feedback",
+      "senses": [
+        {
+          "id": "c500-b02-061:t",
+          "pos": "noun",
+          "offset": "06746471",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-062",
+      "word": "flexible",
+      "senses": [
+        {
+          "id": "c500-b02-062:t",
+          "pos": "adjective",
+          "offset": "01028163",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-063",
+      "word": "franchise",
+      "senses": [
+        {
+          "id": "c500-b02-063:t",
+          "pos": "noun",
+          "offset": "08060193",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-064",
+      "word": "frequent",
+      "senses": [
+        {
+          "id": "c500-b02-064:t",
+          "pos": "adjective",
+          "offset": "01066542",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-065",
+      "word": "function",
+      "senses": [
+        {
+          "id": "c500-b02-065:g",
+          "pos": "noun",
+          "offset": "05149325",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-065:t",
+          "pos": "noun",
+          "offset": "08252467",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-066",
+      "word": "guideline",
+      "senses": [
+        {
+          "id": "c500-b02-066:t",
+          "pos": "noun",
+          "offset": "05848541",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-067",
+      "word": "hire",
+      "senses": [
+        {
+          "id": "c500-b02-067:t",
+          "pos": "verb",
+          "offset": "02409412",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-068",
+      "word": "incentive",
+      "senses": [
+        {
+          "id": "c500-b02-068:t",
+          "pos": "noun",
+          "offset": "09179776",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-069",
+      "word": "independent",
+      "senses": [
+        {
+          "id": "c500-b02-069:t",
+          "pos": "adjective",
+          "offset": "00727564",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-070",
+      "word": "inform",
+      "senses": [
+        {
+          "id": "c500-b02-070:t",
+          "pos": "verb",
+          "offset": "00831651",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-071",
+      "word": "initiative",
+      "senses": [
+        {
+          "id": "c500-b02-071:g",
+          "pos": "noun",
+          "offset": "00239230",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b02-071:t",
+          "pos": "noun",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-072",
+      "word": "intern",
+      "senses": [
+        {
+          "id": "c500-b02-072:t",
+          "pos": "noun",
+          "offset": null,
+          "assessment": "no adequate gloss selected"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-073",
+      "word": "interview",
+      "senses": [
+        {
+          "id": "c500-b02-073:t",
+          "pos": "noun",
+          "offset": "07196075",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-074",
+      "word": "involve",
+      "senses": [
+        {
+          "id": "c500-b02-074:t",
+          "pos": "verb",
+          "offset": "02636132",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-075",
+      "word": "labor",
+      "senses": [
+        {
+          "id": "c500-b02-075:t",
+          "pos": "noun",
+          "offset": "00620752",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-076",
+      "word": "leadership",
+      "senses": [
+        {
+          "id": "c500-b02-076:t",
+          "pos": "noun",
+          "offset": "08381436",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-077",
+      "word": "leave",
+      "senses": [
+        {
+          "id": "c500-b02-077:g",
+          "pos": "verb",
+          "offset": "02009433",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-077:t",
+          "pos": "noun",
+          "offset": "15139130",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-078",
+      "word": "managerial",
+      "senses": [
+        {
+          "id": "c500-b02-078:t",
+          "pos": "adjective",
+          "offset": "02904223",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-079",
+      "word": "mentor",
+      "senses": [
+        {
+          "id": "c500-b02-079:t",
+          "pos": "noun",
+          "offset": "10309496",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-080",
+      "word": "minimum",
+      "senses": [
+        {
+          "id": "c500-b02-080:t",
+          "pos": "adjective",
+          "offset": "01496021",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-081",
+      "word": "motivate",
+      "senses": [
+        {
+          "id": "c500-b02-081:t",
+          "pos": "verb",
+          "offset": "01649999",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-082",
+      "word": "nominate",
+      "senses": [
+        {
+          "id": "c500-b02-082:t",
+          "pos": "verb",
+          "offset": "02401523",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-083",
+      "word": "objective",
+      "senses": [
+        {
+          "id": "c500-b02-083:g",
+          "pos": "adjective",
+          "offset": "01615180",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-083:t",
+          "pos": "noun",
+          "offset": "05981230",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-084",
+      "word": "opportunity",
+      "senses": [
+        {
+          "id": "c500-b02-084:t",
+          "pos": "noun",
+          "offset": "14483917",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-085",
+      "word": "outcome",
+      "senses": [
+        {
+          "id": "c500-b02-085:t",
+          "pos": "noun",
+          "offset": "07292694",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-086",
+      "word": "participate",
+      "senses": [
+        {
+          "id": "c500-b02-086:t",
+          "pos": "verb",
+          "offset": "01082606",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-087",
+      "word": "personnel",
+      "senses": [
+        {
+          "id": "c500-b02-087:t",
+          "pos": "noun",
+          "offset": "08208016",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-088",
+      "word": "position",
+      "senses": [
+        {
+          "id": "c500-b02-088:g",
+          "pos": "noun",
+          "offset": "08621598",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        },
+        {
+          "id": "c500-b02-088:t",
+          "pos": "noun",
+          "offset": "00586262",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-089",
+      "word": "productivity",
+      "senses": [
+        {
+          "id": "c500-b02-089:t",
+          "pos": "noun",
+          "offset": "13824500",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-090",
+      "word": "profession",
+      "senses": [
+        {
+          "id": "c500-b02-090:t",
+          "pos": "noun",
+          "offset": "00609953",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-091",
+      "word": "propose",
+      "senses": [
+        {
+          "id": "c500-b02-091:t",
+          "pos": "verb",
+          "offset": "00875394",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-092",
+      "word": "qualification",
+      "senses": [
+        {
+          "id": "c500-b02-092:t",
+          "pos": "noun",
+          "offset": "04717139",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-093",
+      "word": "recognition",
+      "senses": [
+        {
+          "id": "c500-b02-093:g",
+          "pos": "noun",
+          "offset": "05762998",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b02-093:t",
+          "pos": "noun",
+          "offset": "06688274",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-094",
+      "word": "recommend",
+      "senses": [
+        {
+          "id": "c500-b02-094:t",
+          "pos": "verb",
+          "offset": "00882948",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-095",
+      "word": "reference",
+      "senses": [
+        {
+          "id": "c500-b02-095:g",
+          "pos": "noun",
+          "offset": "01264050",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        },
+        {
+          "id": "c500-b02-095:t",
+          "pos": "noun",
+          "offset": "06694796",
+          "assessment": "partial or scope overlap; direct dictionary needed"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-096",
+      "word": "retire",
+      "senses": [
+        {
+          "id": "c500-b02-096:t",
+          "pos": "verb",
+          "offset": "02379753",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-097",
+      "word": "retain",
+      "senses": [
+        {
+          "id": "c500-b02-097:t",
+          "pos": "verb",
+          "offset": "02283324",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-098",
+      "word": "satisfaction",
+      "senses": [
+        {
+          "id": "c500-b02-098:t",
+          "pos": "noun",
+          "offset": "07531255",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-099",
+      "word": "supervisor",
+      "senses": [
+        {
+          "id": "c500-b02-099:t",
+          "pos": "noun",
+          "offset": "10676877",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    },
+    {
+      "id": "c500-b02-100",
+      "word": "workforce",
+      "senses": [
+        {
+          "id": "c500-b02-100:t",
+          "pos": "noun",
+          "offset": "08212347",
+          "assessment": "selected lexical gloss supports editorial sense; independent contextual review pending"
+        }
+      ],
+      "qc": "review-needed",
+      "releaseReady": false,
+      "humanReviewed": false
+    }
+  ]
+}
