@@ -1,0 +1,1 @@
+import {simulate,summarize} from './experiment.mjs';document.getElementById('simulate').onclick=()=>{const rows=Array.from({length:12},(_,i)=>simulate(i)).flat();document.getElementById('output').textContent=JSON.stringify({syntheticOnly:true,count:rows.length,primary:summarize(rows),interpretation:'검정이나 효과 추정이 아닌 합성 데이터 처리 검증'},null,2)};
