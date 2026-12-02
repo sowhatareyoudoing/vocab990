@@ -31,7 +31,7 @@ async function quota(dir,host){
   if(engine==='chromium'){try{cdp=await ctx.newCDPSession(p);await cdp.send('Storage.overrideQuotaForOrigin',{origin,quotaSize:cap});override=true}catch(e){overrideError=error(e)}}
   // Bounded actual IDB requests, never fill host disk. Override is a simulated quota limit, not an injected JS exception.
   const fill=await p.evaluate(async()=>{const db=await new Promise((ok,bad)=>{const q=indexedDB.open('adr017-quota-filler',1);q.onupgradeneeded=()=>q.result.createObjectStore('chunks');q.onsuccess=()=>ok(q.result);q.onerror=()=>bad(q.error)});let bytes=0,failure=null;try{for(let i=0;i<32;i++){const value=new Uint8Array(1024*1024);for(let off=0;off<value.length;off+=65536)crypto.getRandomValues(value.subarray(off,off+65536));try{await new Promise((ok,bad)=>{const t=db.transaction('chunks','readwrite');t.objectStore('chunks').add(value,i);t.oncomplete=ok;t.onabort=()=>bad(t.error||Error('aborted'));t.onerror=()=>{}});bytes+=value.length}catch(e){failure={name:e.name,message:e.message};break}}}finally{db.close()}return {bytes,failure}});
-  const attempt=await p.evaluate(async n=>{const f=fixture;try{const m=await f.h(n).status();const r=await f.apply(n,m.revision,f.recall('second','s',f.T+2,f.card(1)));return {committed:true,meta:r.meta}}catch(e){return {committed:false,error:{name:e.name,message:e.message}}}},n);
+  const attempt=await p.evaluate(async ({n,revision})=>{const f=fixture;try{const r=await f.apply(n,revision,f.recall('second','s',f.T+2,f.card(1)));return {committed:true,meta:r.meta}}catch(e){return {committed:false,error:{name:e.name,message:e.message}}}},{n,revision:before.meta.revision});
   // Reopen after the fault; original history must be intact and the whole event either committed or absent.
   if(override)await cdp.send('Storage.overrideQuotaForOrigin',{origin});
   override=false;
@@ -42,7 +42,7 @@ async function quota(dir,host){
   else{assert.equal(state.hash,before.hash);assert.deepEqual(state.stats,before.stats)}
   const retry=await p.evaluate(async n=>{const f=fixture,m=await f.h(n).status(),r=await f.apply(n,m.revision,f.recall('second','s',f.T+2,f.card(1)));return {duplicate:r.duplicate,stats:await f.stats(n)}},n);
   assert.equal(retry.stats.count,2);assert.equal(retry.stats.events,3);assert.equal(retry.duplicate,attempt.committed);
-  const details={mode:cdp&&!overrideError?'CDP_QUOTA_OVERRIDE':'BOUNDED_NATURAL_ORIGIN_PROBE',capBytes:cdp&&!overrideError?cap:null,overrideError,fill,attempt,retry,physicalDiskExhaustion:'NOT_RUN'};
+  const details={mode:cdp&&!overrideError?'CDP_QUOTA_OVERRIDE':'BOUNDED_NATURAL_ORIGIN_PROBE',capBytes:cdp&&!overrideError?cap:null,overrideError,fill,attempt,before,afterPressureReleased:state,retry,physicalDiskExhaustion:'NOT_RUN'};
   if(fill.failure&&fill.failure.name!=='QuotaExceededError')throw Error('unexpected filler failure '+JSON.stringify(details));
   if(!attempt.committed&&attempt.error.name!=='QuotaExceededError')throw Error('unexpected learning write error '+JSON.stringify(details));
   return !attempt.committed&&attempt.error.name==='QuotaExceededError'?pass(details):skip('No browser-generated QuotaExceededError on learning transaction within safe bound',details);
@@ -52,9 +52,9 @@ async function offline(dir,host){
  let ctx;try{
   ctx=await launch(dir);let p=await page(ctx,host.url);const before=await seed(p,'offline');
   const supported=await p.evaluate(()=>({secure:isSecureContext,worker:!!navigator.serviceWorker,cache:typeof caches!=='undefined'}));if(!supported.secure||!supported.worker||!supported.cache)return skip('isolated offline shell APIs unavailable',supported);
-  await p.evaluate(async()=>{await navigator.serviceWorker.register('/sw.js');await navigator.serviceWorker.ready});
+  await bounded(p.evaluate(async()=>{await navigator.serviceWorker.register('/sw.js');await navigator.serviceWorker.ready}),45000,'offline shell service worker readiness');
   await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:30000});
-  const cached=await p.evaluate(async()=>{const c=await caches.open('adr017-remaining-shell-v1');return !!await c.match('/')&&!!await c.match('/bundle.js')});assert(cached);
+  const cached=await bounded(p.evaluate(async()=>{const c=await caches.open('adr017-remaining-shell-v1');return !!await c.match('/')&&!!await c.match('/bundle.js')}),15000,'offline shell cache verification');assert(cached);
   await ctx.close();ctx=null;await host.close();
   ctx=await launch(dir);await ctx.setOffline(true);p=await page(ctx,host.url);
   assert(await p.evaluate(()=>!!navigator.serviceWorker.controller));
