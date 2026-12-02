@@ -47,13 +47,15 @@ jobs:
       - name: Historical and candidate Node tests (synthetic fixture)
         working-directory: ${{ runner.temp }}/ux02
         run: node --test gate-test.mjs gate-v2-test.mjs cache-prime-test.mjs
-      - name: Real HTTP media, CacheStorage, offline and range tests (synthetic fixture)
+      # CacheStorage baseline suite remains in repository, with failed historical CI logs.
+      # This candidate selects the independently tested optional-only IDB adapter.
+      - name: IDB candidate full gate HTTP regression (synthetic fixture)
         working-directory: ${{ runner.temp }}/ux02
         env:
           ENGINE: ${{ matrix.engine }}
         run: |
-          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http-v3.py
-      - name: Experimental optional IDB media HTTP QA (separate candidate)
+          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-idb-gate.py
+      - name: IDB candidate reload, offline and Range HTTP QA
         if: ${{ !cancelled() && steps.environment.outcome == 'success' && steps.fixtures.outcome == 'success' }}
         working-directory: ${{ runner.temp }}/ux02
         env:

@@ -31,6 +31,7 @@ export async function primeIDB(a,{signal,base=location.href,request=fetch}={}){
  const saved=await readIDB(a,{signal,base});return {asset:a.id,source:'network',bytes:saved.byteLength}
 }
 export async function readOptionalIDB(a,{network=false,signal,base=location.href}={}){
+ known(a);check(signal);
  try{return await readIDB(a,{signal,base})}catch{check(signal);if(!network)throw Error('optional-idb-unavailable')}
  // No mandatory persistence or storage delay during host-ready. Network is explicit.
  const b=await verify(await fetch(assetURL(a,base),{signal,cache:'no-store',redirect:'error',credentials:'same-origin'}),a);check(signal);return b
