@@ -1,0 +1,412 @@
+{
+  "version": "adr026-final-1",
+  "class": "synthetic",
+  "annotation": "AI-authored after candidate/evaluator freeze f9f80b78b6d8cfcc5cf303986a68dac38abed4d8; single evaluation, not human/blinded/random or authentic TOEIC; known rule inventory can bias cases; h24 intentionally ambiguous coordination, gold first object only",
+  "lexical": [
+    {
+      "id": "h01",
+      "text": "A guest can book two tickets at the terminal.",
+      "target": "book",
+      "start": 12,
+      "end": 16,
+      "lemma": "book",
+      "upos": "VERB",
+      "sense": "book.reserve",
+      "senseScored": true
+    },
+    {
+      "id": "h02",
+      "text": "The finance team will book a payment tomorrow.",
+      "target": "book",
+      "start": 22,
+      "end": 26,
+      "lemma": "book",
+      "upos": "VERB",
+      "sense": "book.account",
+      "senseScored": true
+    },
+    {
+      "id": "h03",
+      "text": "An old book lay beside the printer.",
+      "target": "book",
+      "start": 7,
+      "end": 11,
+      "lemma": "book",
+      "upos": "NOUN",
+      "sense": "book.volume",
+      "senseScored": true
+    },
+    {
+      "id": "h04",
+      "text": "The supervisor records every interview.",
+      "target": "records",
+      "start": 15,
+      "end": 22,
+      "lemma": "record",
+      "upos": "VERB",
+      "sense": "record.document",
+      "senseScored": true
+    },
+    {
+      "id": "h05",
+      "text": "The record was archived last spring.",
+      "target": "record",
+      "start": 4,
+      "end": 10,
+      "lemma": "record",
+      "upos": "NOUN",
+      "sense": "record.entry",
+      "senseScored": true
+    },
+    {
+      "id": "h06",
+      "text": "Please order new material for the workshop.",
+      "target": "order",
+      "start": 7,
+      "end": 12,
+      "lemma": "order",
+      "upos": "VERB",
+      "sense": "order.request",
+      "senseScored": true
+    },
+    {
+      "id": "h07",
+      "text": "The assistant will order each document by date.",
+      "target": "order",
+      "start": 19,
+      "end": 24,
+      "lemma": "order",
+      "upos": "VERB",
+      "sense": "order.arrange",
+      "senseScored": true
+    },
+    {
+      "id": "h08",
+      "text": "Our order includes replacement screens.",
+      "target": "order",
+      "start": 4,
+      "end": 9,
+      "lemma": "order",
+      "upos": "NOUN",
+      "sense": "order.request_noun",
+      "senseScored": true
+    },
+    {
+      "id": "h09",
+      "text": "The cover protects sensitive equipment.",
+      "target": "cover",
+      "start": 4,
+      "end": 9,
+      "lemma": "cover",
+      "upos": "NOUN",
+      "sense": "cover.protection",
+      "senseScored": true
+    },
+    {
+      "id": "h10",
+      "text": "The company may cover the expense.",
+      "target": "cover",
+      "start": 16,
+      "end": 21,
+      "lemma": "cover",
+      "upos": "VERB",
+      "sense": "cover.pay",
+      "senseScored": true
+    },
+    {
+      "id": "h11",
+      "text": "We should cover the surface with paper.",
+      "target": "cover",
+      "start": 10,
+      "end": 15,
+      "lemma": "cover",
+      "upos": "VERB",
+      "sense": "cover.overlay",
+      "senseScored": true
+    },
+    {
+      "id": "h12",
+      "text": "The director will cover the policy during orientation.",
+      "target": "cover",
+      "start": 18,
+      "end": 23,
+      "lemma": "cover",
+      "upos": "VERB",
+      "sense": "cover.discuss",
+      "senseScored": true
+    },
+    {
+      "id": "h13",
+      "text": "Please charge the battery before departure.",
+      "target": "charge",
+      "start": 7,
+      "end": 13,
+      "lemma": "charge",
+      "upos": "VERB",
+      "sense": "charge.power",
+      "senseScored": true
+    },
+    {
+      "id": "h14",
+      "text": "They will charge the customer a fee.",
+      "target": "charge",
+      "start": 10,
+      "end": 16,
+      "lemma": "charge",
+      "upos": "VERB",
+      "sense": "charge.bill",
+      "senseScored": true
+    },
+    {
+      "id": "h15",
+      "text": "We must file a report immediately.",
+      "target": "file",
+      "start": 8,
+      "end": 12,
+      "lemma": "file",
+      "upos": "VERB",
+      "sense": "file.submit",
+      "senseScored": true
+    },
+    {
+      "id": "h16",
+      "text": "The staff sent the forms yesterday.",
+      "target": "sent",
+      "start": 10,
+      "end": 14,
+      "lemma": "send",
+      "upos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h17",
+      "text": "Several boxes arrived at noon.",
+      "target": "boxes",
+      "start": 8,
+      "end": 13,
+      "lemma": "box",
+      "upos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h18",
+      "text": "The supervisor approved our application.",
+      "target": "approved",
+      "start": 15,
+      "end": 23,
+      "lemma": "approve",
+      "upos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h19",
+      "text": "The assistant is preparing the meeting room.",
+      "target": "preparing",
+      "start": 17,
+      "end": 26,
+      "lemma": "prepare",
+      "upos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h20",
+      "text": "The vendor's office opens at nine.",
+      "target": "vendor's",
+      "start": 4,
+      "end": 12,
+      "lemma": "vendor",
+      "upos": "NOUN",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h21",
+      "text": "The representatives spoke with a guest.",
+      "target": "spoke",
+      "start": 20,
+      "end": 25,
+      "lemma": "speak",
+      "upos": "VERB",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h22",
+      "text": "A new warehouse is available.",
+      "target": "available",
+      "start": 19,
+      "end": 28,
+      "lemma": "available",
+      "upos": "ADJ",
+      "sense": null,
+      "senseScored": false
+    },
+    {
+      "id": "h23",
+      "text": "A book describes how to book a session.",
+      "target": "book",
+      "start": 24,
+      "end": 28,
+      "lemma": "book",
+      "upos": "VERB",
+      "sense": "book.reserve",
+      "senseScored": true
+    },
+    {
+      "id": "h24",
+      "text": "Please cover the cost and the table.",
+      "target": "cover",
+      "start": 7,
+      "end": 12,
+      "lemma": "cover",
+      "upos": "VERB",
+      "sense": "cover.pay",
+      "senseScored": true
+    }
+  ],
+  "normalization": [
+    {
+      "id": "n01",
+      "text": "WE CAN’T go.",
+      "expected": [
+        "we",
+        "can",
+        "not",
+        "go"
+      ]
+    },
+    {
+      "id": "n02",
+      "text": "She WON'T sign.",
+      "expected": [
+        "she",
+        "will",
+        "not",
+        "sign"
+      ]
+    },
+    {
+      "id": "n03",
+      "text": "The résumé arrived.",
+      "expected": [
+        "the",
+        "résumé",
+        "arrived"
+      ]
+    },
+    {
+      "id": "n04",
+      "text": "A full-width ＡＢＣ label.",
+      "expected": [
+        "a",
+        "full-width",
+        "abc",
+        "label"
+      ]
+    },
+    {
+      "id": "n05",
+      "text": "They re‑enter the hall.",
+      "expected": [
+        "they",
+        "re-enter",
+        "the",
+        "hall"
+      ]
+    },
+    {
+      "id": "n06",
+      "text": "The clerk—now ready.",
+      "expected": [
+        "the",
+        "clerk",
+        "now",
+        "ready"
+      ]
+    },
+    {
+      "id": "n07",
+      "text": "A 12.75 dollar fee.",
+      "expected": [
+        "a",
+        "12.75",
+        "dollar",
+        "fee"
+      ]
+    },
+    {
+      "id": "n08",
+      "text": "Our vendors’ files.",
+      "expected": [
+        "our",
+        "vendors'",
+        "files"
+      ]
+    },
+    {
+      "id": "n09",
+      "text": "They couldn’t confirm.",
+      "expected": [
+        "they",
+        "could",
+        "not",
+        "confirm"
+      ]
+    },
+    {
+      "id": "n10",
+      "text": "The café closed.",
+      "expected": [
+        "the",
+        "café",
+        "closed"
+      ]
+    }
+  ],
+  "mwe": [
+    {
+      "id": "m01",
+      "text": "Pay in advance to reserve a seat.",
+      "expected": [
+        "in advance"
+      ]
+    },
+    {
+      "id": "m02",
+      "text": "Use a credit card at reception.",
+      "expected": [
+        "credit card"
+      ]
+    },
+    {
+      "id": "m03",
+      "text": "Check the purchase order before shipping.",
+      "expected": [
+        "purchase order"
+      ]
+    },
+    {
+      "id": "m04",
+      "text": "The due date is Monday.",
+      "expected": [
+        "due date"
+      ]
+    },
+    {
+      "id": "m05",
+      "text": "Call customer service for assistance.",
+      "expected": [
+        "customer service"
+      ]
+    },
+    {
+      "id": "m06",
+      "text": "The customer. Service is available.",
+      "expected": []
+    }
+  ]
+}
