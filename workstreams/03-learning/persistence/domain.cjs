@@ -9,16 +9,16 @@ const plain=o=>o!==null&&typeof o==='object'&&!Array.isArray(o)&&[null,Object.pr
 const eq=(a,b)=>canonical(a)===canonical(b);
 function canonical(x){if(x===null||typeof x==='boolean'||typeof x==='string')return JSON.stringify(x);if(typeof x==='number'){assert(Number.isFinite(x),'nonfinite');return JSON.stringify(x)}if(Array.isArray(x))return '['+x.map(canonical).join(',')+']';assert(plain(x),'object');return '{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+canonical(x[k])).join(',')+'}'}
 function fields(o,k){assert(plain(o)&&Object.keys(o).sort().join('|')===k.slice().sort().join('|'),'fields')}
-function cardCatalog(words){
+function cardCatalog(words,legacyData){
  const out=[];for(const w of words)if(!w.retired&&w.senseIds.length===1){
-  const senseId=w.senseIds[0];for(const modality of MODES)out.push({cardId:senseId+'-'+modality,wordId:w.wordId,senseId,modality,task:'free_recall'});
+  const senseId=w.senseIds[0];for(const modality of MODES)out.push({cardId:senseId+'-'+modality,wordId:w.wordId,senseId,modality,task:'free_recall',legacyDue:modality==='orthographic_semantic'&&legacyData.r[w.wordId]?.state==='learn'?legacyData.r[w.wordId].due:null});
  }
  return out.sort((a,b)=>a.cardId.localeCompare(b.cardId));
 }
 function normalize(input){
  assert(plain(input)&&token(input.eventId)&&token(input.sessionId)&&time(input.at),'identity/time');
  const base=['eventId','type','sessionId','at'];
- if(input.type==='start'){fields(input,[...base,'cardIds']);assert(Array.isArray(input.cardIds)&&input.cardIds.length>0&&input.cardIds.length<=4000&&new Set(input.cardIds).size===input.cardIds.length&&input.cardIds.every(token),'session cards')}
+ if(input.type==='start'){fields(input,[...base,'cardIds']);assert(Array.isArray(input.cardIds)&&input.cardIds.length>0&&input.cardIds.length<=100&&new Set(input.cardIds).size===input.cardIds.length&&input.cardIds.every(token),'session cards')}
  else if(input.type==='close'){fields(input,base)}
  else{
   assert(input.type==='recall','command');
@@ -29,7 +29,7 @@ function normalize(input){
  return JSON.parse(canonical(input));
 }
 function newMeta(sourceHash){return {id:'meta',version:VERSION,model:MODEL,policy:POLICY,retention:.9,revision:0,seq:0,phase:'staged',sourceHash,lastAt:null,activationAt:null}}
-function verifyMeta(m){assert(m&&m.version===VERSION&&m.model===MODEL&&m.policy===POLICY&&m.retention===.9&&['staged','intent','active','restore-staged'].includes(m.phase)&&Number.isSafeInteger(m.revision)&&m.revision>=0&&Number.isSafeInteger(m.seq)&&m.seq>=0&&typeof m.sourceHash==='string'&&/^[a-f0-9]{64}$/.test(m.sourceHash),'meta version');assert(m.revision===(m.phase==='staged'?0:m.phase==='intent'?1:2+m.seq)&&m.seq<=250000,'revision invariant');assert((m.phase==='active'||m.phase==='restore-staged')?time(m.activationAt):m.activationAt===null,'activation');assert(m.seq===0?m.lastAt===null:time(m.lastAt)&&m.lastAt>=m.activationAt,'last time')}
+function verifyMeta(m){fields(m,['id','version','model','policy','retention','revision','seq','phase','sourceHash','lastAt','activationAt']);assert(m.id==='meta'&&m.version===VERSION&&m.model===MODEL&&m.policy===POLICY&&m.retention===.9&&['staged','intent','active','restore-staged'].includes(m.phase)&&Number.isSafeInteger(m.revision)&&m.revision>=0&&Number.isSafeInteger(m.seq)&&m.seq>=0&&typeof m.sourceHash==='string'&&/^[a-f0-9]{64}$/.test(m.sourceHash),'meta version');assert(m.revision===(m.phase==='staged'?0:m.phase==='intent'?1:2+m.seq)&&m.seq<=250000,'revision invariant');assert((m.phase==='active'||m.phase==='restore-staged')?time(m.activationAt):m.activationAt===null,'activation');assert(m.seq===0?m.lastAt===null:time(m.lastAt)&&m.lastAt>=m.activationAt,'last time');assert(!['staged','intent'].includes(m.phase)||m.seq===0,'inactive sequence')}
 const day=at=>new Date(at).toISOString().slice(0,10);
 function advance(meta,e){verifyMeta(meta);assert(meta.phase==='active'&&meta.seq<250000&&e.at>=meta.activationAt&&(meta.lastAt===null||e.at>=meta.lastAt),'phase/time/limit');return {...meta,revision:meta.revision+1,seq:meta.seq+1,lastAt:e.at}}
 function transition(e,session,card,prior,count){
