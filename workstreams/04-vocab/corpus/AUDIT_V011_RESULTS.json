@@ -1,0 +1,604 @@
+{
+  "version": "voc03-audit-0.1.1",
+  "materialClass": "synthetic",
+  "actual": {
+    "tokens": 0,
+    "rank": null,
+    "frequency": null
+  },
+  "registry": {
+    "metadataEntries": 8,
+    "externalEntries": 7,
+    "allowedExternal": 0,
+    "verifiedActualUnits": 0,
+    "acquiredActualUnits": 0
+  },
+  "challenge": {
+    "annotation": "AI authored challenge cases after baseline implementation; not independent human gold, not a random sample, not TOEIC; baseline not tuned",
+    "lexicalN": 28,
+    "targetFound": 27,
+    "lemmaCorrect": 19,
+    "posCorrect": 13,
+    "senseN": 16,
+    "senseTP": 7,
+    "senseWrong": 3,
+    "senseAbstained": 6,
+    "sensePrecision": 0.7,
+    "senseRecall": 0.4375,
+    "normalizationN": 10,
+    "normalizationCorrect": 6,
+    "lexical": [
+      {
+        "id": "l01",
+        "found": true,
+        "lemmaExpected": "book",
+        "lemmaPredicted": "book",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": true,
+        "senseExpected": "book.reserve",
+        "sensePredicted": null,
+        "senseCorrect": false
+      },
+      {
+        "id": "l02",
+        "found": true,
+        "lemmaExpected": "book",
+        "lemmaPredicted": "book",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "book.account",
+        "sensePredicted": "book.reserve",
+        "senseCorrect": false
+      },
+      {
+        "id": "l03",
+        "found": true,
+        "lemmaExpected": "book",
+        "lemmaPredicted": "book",
+        "lemmaCorrect": true,
+        "posExpected": "NOUN",
+        "posPredicted": "NOUN",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "book.volume",
+        "sensePredicted": "book.volume",
+        "senseCorrect": true
+      },
+      {
+        "id": "l04",
+        "found": true,
+        "lemmaExpected": "record",
+        "lemmaPredicted": "record",
+        "lemmaCorrect": true,
+        "posExpected": "NOUN",
+        "posPredicted": "VERB",
+        "posCorrect": false,
+        "senseScored": true,
+        "senseExpected": "record.entry",
+        "sensePredicted": "record.document",
+        "senseCorrect": false
+      },
+      {
+        "id": "l05",
+        "found": true,
+        "lemmaExpected": "record",
+        "lemmaPredicted": "record",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "record.document",
+        "sensePredicted": "record.document",
+        "senseCorrect": true
+      },
+      {
+        "id": "l06",
+        "found": true,
+        "lemmaExpected": "record",
+        "lemmaPredicted": "record",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": true,
+        "senseExpected": "record.document",
+        "sensePredicted": null,
+        "senseCorrect": false
+      },
+      {
+        "id": "l07",
+        "found": true,
+        "lemmaExpected": "record",
+        "lemmaPredicted": "record",
+        "lemmaCorrect": true,
+        "posExpected": "NOUN",
+        "posPredicted": "NOUN",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "record.entry",
+        "sensePredicted": "record.entry",
+        "senseCorrect": true
+      },
+      {
+        "id": "l08",
+        "found": true,
+        "lemmaExpected": "order",
+        "lemmaPredicted": "order",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": true,
+        "senseExpected": "order.request",
+        "sensePredicted": null,
+        "senseCorrect": false
+      },
+      {
+        "id": "l09",
+        "found": true,
+        "lemmaExpected": "order",
+        "lemmaPredicted": "order",
+        "lemmaCorrect": true,
+        "posExpected": "NOUN",
+        "posPredicted": "NOUN",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "order.request_noun",
+        "sensePredicted": "order.request_noun",
+        "senseCorrect": true
+      },
+      {
+        "id": "l10",
+        "found": true,
+        "lemmaExpected": "order",
+        "lemmaPredicted": "order",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "order.arrange",
+        "sensePredicted": "order.request",
+        "senseCorrect": false
+      },
+      {
+        "id": "l11",
+        "found": true,
+        "lemmaExpected": "cover",
+        "lemmaPredicted": "cover",
+        "lemmaCorrect": true,
+        "posExpected": "NOUN",
+        "posPredicted": "VERB",
+        "posCorrect": false,
+        "senseScored": true,
+        "senseExpected": "cover.protection",
+        "sensePredicted": null,
+        "senseCorrect": false
+      },
+      {
+        "id": "l12",
+        "found": true,
+        "lemmaExpected": "cover",
+        "lemmaPredicted": "cover",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "cover.pay",
+        "sensePredicted": "cover.pay",
+        "senseCorrect": true
+      },
+      {
+        "id": "l13",
+        "found": true,
+        "lemmaExpected": "cover",
+        "lemmaPredicted": "cover",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "cover.overlay",
+        "sensePredicted": "cover.overlay",
+        "senseCorrect": true
+      },
+      {
+        "id": "l14",
+        "found": true,
+        "lemmaExpected": "cover",
+        "lemmaPredicted": "cover",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "cover.substitute",
+        "sensePredicted": "cover.substitute",
+        "senseCorrect": true
+      },
+      {
+        "id": "l15",
+        "found": true,
+        "lemmaExpected": "cover",
+        "lemmaPredicted": "cover",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": true,
+        "senseExpected": "cover.discuss",
+        "sensePredicted": null,
+        "senseCorrect": false
+      },
+      {
+        "id": "l16",
+        "found": true,
+        "lemmaExpected": "approve",
+        "lemmaPredicted": "approved",
+        "lemmaCorrect": false,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l17",
+        "found": true,
+        "lemmaExpected": "go",
+        "lemmaPredicted": "went",
+        "lemmaCorrect": false,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l18",
+        "found": true,
+        "lemmaExpected": "box",
+        "lemmaPredicted": "boxes",
+        "lemmaCorrect": false,
+        "posExpected": "NOUN",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l19",
+        "found": true,
+        "lemmaExpected": "request",
+        "lemmaPredicted": "requested",
+        "lemmaCorrect": false,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l20",
+        "found": true,
+        "lemmaExpected": "manager",
+        "lemmaPredicted": "managers",
+        "lemmaCorrect": false,
+        "posExpected": "NOUN",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l21",
+        "found": true,
+        "lemmaExpected": "prepare",
+        "lemmaPredicted": "preparing",
+        "lemmaCorrect": false,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l22",
+        "found": true,
+        "lemmaExpected": "deliver",
+        "lemmaPredicted": "deliver",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l23",
+        "found": true,
+        "lemmaExpected": "list",
+        "lemmaPredicted": "list",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l24",
+        "found": true,
+        "lemmaExpected": "read",
+        "lemmaPredicted": "read",
+        "lemmaCorrect": true,
+        "posExpected": "VERB",
+        "posPredicted": "VERB",
+        "posCorrect": true,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l25",
+        "found": true,
+        "lemmaExpected": "available",
+        "lemmaPredicted": "available",
+        "lemmaCorrect": true,
+        "posExpected": "ADJ",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l26",
+        "found": true,
+        "lemmaExpected": "order",
+        "lemmaPredicted": "ordered",
+        "lemmaCorrect": false,
+        "posExpected": "VERB",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": true,
+        "senseExpected": "order.request",
+        "sensePredicted": null,
+        "senseCorrect": false
+      },
+      {
+        "id": "l27",
+        "found": true,
+        "lemmaExpected": "clerk",
+        "lemmaPredicted": "clerk's",
+        "lemmaCorrect": false,
+        "posExpected": "NOUN",
+        "posPredicted": "X",
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      },
+      {
+        "id": "l28",
+        "found": false,
+        "lemmaExpected": "manager",
+        "lemmaPredicted": null,
+        "lemmaCorrect": false,
+        "posExpected": "NOUN",
+        "posPredicted": null,
+        "posCorrect": false,
+        "senseScored": false,
+        "senseExpected": null,
+        "sensePredicted": null,
+        "senseCorrect": null
+      }
+    ],
+    "normalization": [
+      {
+        "id": "n01",
+        "correct": false,
+        "expected": [
+          "can",
+          "not",
+          "attend"
+        ],
+        "actual": [
+          "ca",
+          "not",
+          "attend"
+        ]
+      },
+      {
+        "id": "n02",
+        "correct": false,
+        "expected": [
+          "will",
+          "not",
+          "attend"
+        ],
+        "actual": [
+          "wo",
+          "not",
+          "attend"
+        ]
+      },
+      {
+        "id": "n03",
+        "correct": true,
+        "expected": [
+          "i",
+          "can",
+          "not",
+          "attend"
+        ],
+        "actual": [
+          "i",
+          "can",
+          "not",
+          "attend"
+        ]
+      },
+      {
+        "id": "n04",
+        "correct": false,
+        "expected": [
+          "the",
+          "café",
+          "opens"
+        ],
+        "actual": [
+          "the",
+          "caf",
+          "é",
+          "opens"
+        ]
+      },
+      {
+        "id": "n05",
+        "correct": true,
+        "expected": [
+          "a",
+          "well-known",
+          "brand"
+        ],
+        "actual": [
+          "a",
+          "well-known",
+          "brand"
+        ]
+      },
+      {
+        "id": "n06",
+        "correct": true,
+        "expected": [
+          "a",
+          "2.5",
+          "percent",
+          "increase"
+        ],
+        "actual": [
+          "a",
+          "2.5",
+          "percent",
+          "increase"
+        ]
+      },
+      {
+        "id": "n07",
+        "correct": true,
+        "expected": [
+          "use",
+          "the",
+          "client's",
+          "file"
+        ],
+        "actual": [
+          "use",
+          "the",
+          "client's",
+          "file"
+        ]
+      },
+      {
+        "id": "n08",
+        "correct": true,
+        "expected": [
+          "please",
+          "re-enter"
+        ],
+        "actual": [
+          "please",
+          "re-enter"
+        ]
+      },
+      {
+        "id": "n09",
+        "correct": true,
+        "expected": [
+          "we",
+          "should",
+          "not",
+          "leave"
+        ],
+        "actual": [
+          "we",
+          "should",
+          "not",
+          "leave"
+        ]
+      },
+      {
+        "id": "n10",
+        "correct": false,
+        "expected": [
+          "the",
+          "office",
+          "closed",
+          "early"
+        ],
+        "actual": [
+          "the",
+          "office",
+          "—",
+          "closed",
+          "early"
+        ]
+      }
+    ]
+  },
+  "arithmetic": {
+    "passed": 20,
+    "checks": [
+      "eligible document count",
+      "all token count",
+      "content count",
+      "lemma count",
+      "group reconciliation",
+      "role reconciliation",
+      "part reconciliation",
+      "section reconciliation",
+      "kind reconciliation",
+      "all lemma frequencies",
+      "all document frequencies",
+      "all normalized frequencies",
+      "all dispersion values",
+      "pair denominator",
+      "collocation set and PMI",
+      "disjoint complete groups",
+      "all rankings train-only",
+      "all 36 coverage cells",
+      "actual metrics remain null",
+      "all 500 actual comparison rows null/HOLD"
+    ],
+    "scope": "independent aggregation of same baseline NLP output; not NLP certification"
+  },
+  "releaseReady": false
+}
