@@ -7,6 +7,9 @@ on:
       - 'workstreams/02-opening/*.py'
       - 'workstreams/02-opening/mock.html'
       - '.github/workflows/opening-qa.yml'
+concurrency:
+  group: ux02-opening-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -15,6 +18,7 @@ jobs:
     timeout-minutes: 20
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         engine: [chromium, webkit]
     steps:
@@ -46,4 +50,4 @@ jobs:
         env:
           ENGINE: ${{ matrix.engine }}
         run: |
-          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http-v2.py
+          "$RUNNER_TEMP/ux02-venv/bin/python" adr021-http-v3.py
