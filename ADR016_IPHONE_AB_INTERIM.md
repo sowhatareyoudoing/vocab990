@@ -11,3 +11,5 @@
 - run46817832172 attempt 2: 기존 통합 UI 4/4 PASS, 신규 A/B 0/2 FAIL. frozen ui-1 Chromium/WebKit 정지 상태 root animation uxEnter fill both, computed transform matrix(1,0,0,1,0,0), opacity 1. 판정의 none 기대가 잘못됨; 후보 경로 도달 전 실패. aa6060ea15cc0463f999a91a8c3105be97defed9에서 frozen 판정만 none 또는 정확한 identity matrix 허용, 후보 none 및 나머지 검증 유지. runtime 무변경, 전체 CI 재검증. QA HOLD.
 
 - 14:48 KST 사용자 Safari 홈 화면 추가 미리보기 화면에서 검정 배경 ENGRAM XV 신규 아이콘 표시 확인. 동일 QA origin, 1290×2796 화면. 미리보기 PASS; 새 설치 미수행, 기존 설치 아이콘 갱신 미확인. 이전 V3.4.1 실행/기존 미리보기 이후 정상 경로 확인 중 신규 아이콘 표시; Safari 현재 앱 버전 및 상단 선명도 재확인 필요. 캐시 원인 확정 아님. 추가 버튼 금지 유지.
+
+- 14:55 KST 사용자 확인: Safari V3.5.0, 상단 흐림 없음. 동일 표시 버전 및 서버 ui-1 조건에서 기존 standalone 흐림 vs Safari 정상 차이 확인. Safari exact loaded bytes 및 OS compositing 계측은 미수행. 신규 아이콘 미리보기 PASS, 기존 설치 아이콘 미갱신 별도 OPEN. 원인 확정 및 실제 신규 설치는 미수행. 기기 데이터 삭제 없음.
