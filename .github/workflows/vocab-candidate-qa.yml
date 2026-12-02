@@ -47,3 +47,5 @@ jobs:
         run: node workstreams/04-vocab/validate-catalog500-artifacts.cjs
       - name: Probe official list CSV access
         run: python3 workstreams/04-vocab/catalog500-source-probe.py
+      - name: ADR014 pinned source audit
+        run: python3 workstreams/04-vocab/qc-source-audit.py
