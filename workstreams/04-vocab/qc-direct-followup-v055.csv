@@ -1,0 +1,7 @@
+"id","word","senseId","pos","baselineMeaningKo","gradeProposal","contextCount","ipaCandidate","releaseReady"
+"v000012","renovate","v000012:s01","verb","개조하다; 보수하다","W2","2","/ˈrɛnəˌveɪt/","false"
+"v000013","allocate","v000013:s01","verb","배정하다","W1","1","/ˈæləˌkeɪt/","false"
+"v000015","expedite","v000015:s01","verb","신속하게 처리하다","W1","1","/ˈɛkspəˌdaɪt/","false"
+"v000016","adhere","v000016:s01","verb","준수하다","W1","1","/ədˈhɪr/","false"
+"v000016","adhere","v000016:s02","verb","달라붙다","W1","1","/ədˈhɪr/","false"
+"v000017","prospective","v000017:s01","adjective","잠재적인; 장래의","W1","1","/prəˈspɛktɪv/","false"
