@@ -1,0 +1,8 @@
+"id","word","senseId","pos","baselineMeaningKo","gradeProposal","contextCount","ipaCandidate","releaseReady"
+"v000018","discrepancy","v000018:s01","noun","불일치; 차이","W2","2","/dɪˈskrɛpənsi/","false"
+"v000019","contingent","v000019:s01","adjective","~에 달려 있는","W2","2","/kənˈtɪndʒənt/","false"
+"v000020","stipulate","v000020:s01","verb","명시하다; 규정하다","W2","2","/ˈstɪpjəˌleɪt/","false"
+"v000021","commensurate","v000021:s01","adjective","~에 상응하는","W2","2","/kəˈmɛnsərɪt/","false"
+"v000022","rectify","v000022:s01","verb","시정하다","W1","1","/ˈrɛktəˌfaɪ/","false"
+"v000023","mitigate","v000023:s01","verb","완화하다","W2","2","/ˈmɪtəˌɡeɪt/","false"
+"v000024","prerequisite","v000024:s01","noun","선행 필수 조건","D","0","/ˌpriˈrɛkwəzɪt/","false"
