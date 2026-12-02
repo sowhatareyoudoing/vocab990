@@ -2,6 +2,7 @@
 // Synthetic-only IDB prototype. Never opens production storage or keys.
 const d=require('./domain.cjs'),old=require('../migration/migration-proof.cjs'),s341=require('../migration/reference/safety-v341.cjs'),s350=require('./reference/safety-v350.cjs');
 const {assert,eq,canonical,verifyMeta,fields}=d;
+const supplement=require('./supplement.cjs'),checkpoint=require('./verified-checkpoint.cjs');
 const STORES={meta:'id',source:'id',cards:'cardId',events:'eventId',memory:'cardId',sessions:'id',claims:'cardId',daily:'id'};
 const {transaction}=require('./idb-kernel.cjs');
 const paged=require('./paged-replay.cjs'),frames=require('./frame-backup.cjs'),restore=require('./frame-restore.cjs'),transport=require('./byte-transport.cjs');
@@ -53,12 +54,20 @@ function connection(db,{readSource,isFenced}){
     let card=null,prior=null,count=null;
     if(e.type==='start'){for(const id of e.cardIds){assert(await a.get('cards',id),'unknown card');assert(!await a.get('claims',id),'card owned by another session')} }
     if(e.type==='recall'){card=await a.get('cards',e.cardId);prior=await a.get('memory',e.cardId);count=await a.get('daily',d.day(e.at));assert((await a.get('claims',e.cardId))?.sessionId===e.sessionId,'ownership')}
+    if(supplement.TYPES.includes(e.type)){
+     const profile=await a.get('meta',supplement.PROFILE),c=e.cardId?await a.get('cards',e.cardId):null;
+     const n=supplement.apply(e,profile??null,c,session,e.type==='observe'?(await a.get('claims',e.cardId))?.sessionId:null);
+     await a.add('events',{eventId:e.eventId,seq:next.seq,payload:e});
+     if(fault==='abort'||fault==='quota'){a.abort();throw Error('injected '+fault)}
+     if(n)await a.put('meta',n);await a.del('meta',checkpoint.ID);await a.put('meta',next);
+     return {meta:next,duplicate:false,source:s};
+    }
     const change=d.transition(e,session,card,prior,count);
     if(e.type==='start')for(const id of e.cardIds)await a.add('claims',{cardId:id,sessionId:e.sessionId});
     if(e.type==='close')for(const id of session.cardIds){assert((await a.get('claims',id))?.sessionId===session.id,'ownership');await a.del('claims',id)}
     await a.add('events',{eventId:e.eventId,seq:next.seq,payload:e});
     if(fault==='abort'||fault==='quota'){a.abort();throw Error('injected '+fault)}
-    await a.put('sessions',change.session);if(change.memory)await a.put('memory',change.memory);if(change.daily)await a.put('daily',change.daily);await a.put('meta',next);
+    await a.put('sessions',change.session);if(change.memory)await a.put('memory',change.memory);if(change.daily)await a.put('daily',change.daily);await a.del('meta',checkpoint.ID);await a.put('meta',next);
     return {meta:next,duplicate:false,source:s};
    });
    // Transaction complete is the only commit signal. Post-commit drift/ack loss blocks this handle.
@@ -66,7 +75,7 @@ function connection(db,{readSource,isFenced}){
    return {meta:out.meta,duplicate:out.duplicate,durability};
   })
  }
- async function snapshot(){return tx(allNames,'readonly',async a=>{const m=await readMeta(a),source=await a.get('source','source');const guard=await readGuard(a,m);assert(eq(guard.input,source.input)&&guard.unfinished===(source.legacyData.session!==null),'guard/source mismatch');const out={meta:m,source,events:await a.events()};for(const [n,k] of Object.entries(STORES))if(!['meta','source','events'].includes(n))out[n]=d.ordered(await a.all(n),k);return out})}
+ async function snapshot(){return tx(allNames,'readonly',async a=>{const m=await readMeta(a),source=await a.get('source','source');const guard=await readGuard(a,m);assert(eq(guard.input,source.input)&&guard.unfinished===(source.legacyData.session!==null),'guard/source mismatch');const out={meta:m,source,events:await a.events()};for(const [n,k] of Object.entries(STORES))if(!['meta','source','events'].includes(n))out[n]=d.ordered(await a.all(n),k);const profile=await a.get('meta',supplement.PROFILE);if(profile)out.profile=profile;return out})}
  async function verifyPaged(){
   const v=await tx(allNames,'readonly',async a=>{
    const meta=await readMeta(a),source=await a.get('source','source'),guard=await readGuard(a,meta);
@@ -74,16 +83,20 @@ function connection(db,{readSource,isFenced}){
    const cards=d.ordered(await a.all('cards'),'cardId');
    const r=await paged.scan(cards,meta,{count:await a.eventCount(),readPage:(after,limit)=>a.eventPage(after,limit)});
    const actual={};for(const n of ['sessions','memory','daily','claims'])actual[n]=d.ordered(await a.all(n),STORES[n]);
+   const profile=await a.get('meta',supplement.PROFILE);if(profile)actual.profile=profile;
    paged.compareProjection(actual,r.projection);
    if(['active','restore-staged','intent'].includes(meta.phase))assert(!guard.unfinished,'unfinished legacy session');
-   return {meta,source,cards,pages:r.pages,peakPage:r.peakPage};
+   return {meta,source,cards,pages:r.pages,peakPage:r.peakPage,projection:r.projection,checkpoint:await a.get('meta',checkpoint.ID)};
   });
   // Hash/canonical source verification after the IDB transaction completes.
   const p=await prepare(v.source.input,v.source.catalog);
   assert(eq(v.source,p.source)&&v.meta.sourceHash===p.sourceHash&&eq(v.cards,p.cards),'source/catalog mismatch');
+  if(v.checkpoint!==undefined)await checkpoint.verify(v.checkpoint,v.meta,v.projection,sha);
   return v;
  }
  async function status(){return operation(async()=>{const v=await verifyPaged();checkSource(v.source);if(v.meta.phase==='active')sourceGuard(v.source);ready=true;return v.meta})}
+ async function saveCheckpoint(expected){return operation(async()=>{assert(ready,'validate first');const v=await verifyPaged();sourceGuard(v.source);assert(v.meta.revision===expected,'checkpoint stale revision');const record=await checkpoint.make(v.meta,v.projection,sha);await tx(['meta','source'],'readwrite',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(eq(m,v.meta),'checkpoint revision changed');await a.put('meta',record)});sourceGuard(v.source);return record})}
+ async function preferences(){return operation(async()=>{assert(ready,'validate first');return tx(['meta','source'],'readonly',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='active','not active');return supplement.materialize((await a.get('source','source')).legacyData,await a.get('meta',supplement.PROFILE))})})}
  async function queryDue(at,limit=100){return operation(async()=>{assert(ready&&d.time(at)&&Number.isSafeInteger(limit)&&limit>=1&&limit<=1000,'due query');return tx(['meta','source','cards','memory'],'readonly',async a=>{const m=await readMeta(a),s=await readGuard(a,m);sourceGuard(s);assert(m.phase==='active','not active');const rows=(await a.due('memory','due',at,limit)).map(x=>({cardId:x.cardId,due:x.state.due,kind:'fsrs'}));for(const c of await a.due('cards','legacyDue',at,24))if(!await a.get('memory',c.cardId))rows.push({cardId:c.cardId,due:c.legacyDue,kind:'legacy'});return rows.sort((x,y)=>x.due-y.due||x.cardId.localeCompare(y.cardId)).slice(0,limit)})})}
  async function exportBackup(){
   // Rescue export is read-only and permitted on a blocked handle. No source mutation.
@@ -94,8 +107,8 @@ function connection(db,{readSource,isFenced}){
  async function restoreBackup(raw){return operation(async()=>{const b=d.strictParse(raw);fields(b,['format','version','digest','payload']);assert(b.format==='VOCAB990_ADR017_FIXTURE_BACKUP'&&b.version===d.VERSION&&b.digest===await sha(canonical(b.payload)),'backup integrity');
   const v=b.payload;await validateSnapshot(v);checkSource(v.source);assert(['active','restore-staged'].includes(v.meta.phase),'restore active backups only');
   const next={...v.meta,phase:'restore-staged'};
-  await tx(allNames,'readwrite',async a=>{assert(!await a.get('meta',restore.MARKER),'partial restore pending');const existing=await a.get('meta','meta');if(existing){assert(eq(existing,next),'restore target not empty');const src=await a.get('source','source');assert(eq(src,v.source),'restore conflict');for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n))){const rows=n==='events'?await a.events():d.ordered(await a.all(n),STORES[n]);assert(eq(rows,v[n]),'restore conflict '+n)}return}
-   await a.add('source',v.source);await a.add('source',{id:'guard',input:v.source.input,sourceHash:v.meta.sourceHash,unfinished:v.source.legacyData.session!==null});for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n)))for(const row of v[n])await a.add(n,row);await a.add('meta',next)});
+  await tx(allNames,'readwrite',async a=>{assert(!await a.get('meta',restore.MARKER),'partial restore pending');const existing=await a.get('meta','meta');if(existing){assert(eq(existing,next),'restore target not empty');const src=await a.get('source','source');assert(eq(src,v.source),'restore conflict');for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n))){const rows=n==='events'?await a.events():d.ordered(await a.all(n),STORES[n]);assert(eq(rows,v[n]),'restore conflict '+n)}assert(eq((await a.get('meta',supplement.PROFILE))??null,v.profile??null),'restore profile conflict');return}
+   await a.add('source',v.source);await a.add('source',{id:'guard',input:v.source.input,sourceHash:v.meta.sourceHash,unfinished:v.source.legacyData.session!==null});for(const n of Object.keys(STORES).filter(n=>!['meta','source'].includes(n)))for(const row of v[n])await a.add(n,row);if(v.profile)await a.add('meta',v.profile);await a.add('meta',next)});
   checkSource(v.source);await verifyPaged();ready=true;return next})}
  async function* exportFrames(){
   const v=await verifyPaged(),header={format:frames.FORMAT,version:frames.VERSION,meta:v.meta,source:v.source,cards:v.cards};
@@ -109,15 +122,15 @@ function connection(db,{readSource,isFenced}){
  })}
  async function exportFile(writable){return transport.writeFrames(exportFrames(),writable)}
  async function restoreFile(blob){return restoreFrames(transport.unpack(transport.blobChunks(blob)))}
- return {stage,intent,activate,apply,status,queryDue,snapshot,exportBackup,restoreBackup,exportFrames,restoreFrames,exportFile,restoreFile,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
+ return {stage,intent,activate,apply,status,saveCheckpoint,preferences,queryDue,snapshot,exportBackup,restoreBackup,exportFrames,restoreFrames,exportFile,restoreFile,close:()=>db.close(),blocked:()=>blocked,durability:()=>durability};
 }
 async function validateSnapshot(v){
- fields(v,['meta','source','cards','events','sessions','memory','daily','claims']);verifyMeta(v.meta);
+ fields(v,['meta','source','cards','events','sessions','memory','daily','claims',...(Object.hasOwn(v,'profile')?['profile']:[])]);verifyMeta(v.meta);
  const p=await prepare(v.source.input,v.source.catalog);assert(eq(v.source,p.source)&&v.meta.sourceHash===p.sourceHash&&eq(v.cards,p.cards),'source/catalog mismatch');
- if(v.meta.phase==='staged'||v.meta.phase==='intent'){assert(v.events.length===0&&['sessions','memory','daily','claims'].every(n=>v[n].length===0),'staged invariant');return true}
+ if(v.meta.phase==='staged'||v.meta.phase==='intent'){assert(v.events.length===0&&!Object.hasOwn(v,'profile')&&['sessions','memory','daily','claims'].every(n=>v[n].length===0),'staged invariant');return true}
  assert(v.source.legacyData.session===null,'unfinished legacy session');
  const r=d.replay(v.cards,v.events,v.meta.activationAt);assert(r.seq===v.meta.seq&&r.lastAt===v.meta.lastAt,'sequence mismatch');
- for(const n of ['sessions','memory','daily','claims'])assert(eq(v[n],r[n]),'replay mismatch '+n);
+ paged.compareProjection(v,r);
  return true;
 }
 async function open(name,adapters){return connection(await openDatabase(name),adapters)}
