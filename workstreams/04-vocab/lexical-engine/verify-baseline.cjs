@@ -62,6 +62,11 @@ function verify(root) {
     unique(proposals.map(x => x.proposalId), 25, 'proposals');
     for (const x of proposals) {
       check(x.assignedSenseId === null, 'proposal permanent ID assigned or missing');
+      // Unassigned new-headword proposals intentionally have no parent.
+      if (x.action === 'new-headword-candidate') {
+        check(x.existingWordId === null && Array.isArray(x.existingSenseIds) && x.existingSenseIds.length === 0, 'new-headword proposal must have no existing references');
+        continue;
+      }
       check(words.has(x.existingWordId), 'proposal word reference missing');
       check(Array.isArray(x.existingSenseIds) && x.existingSenseIds.every(id => words.get(x.existingWordId)?.has(id)), 'proposal sense reference mismatch');
     }
