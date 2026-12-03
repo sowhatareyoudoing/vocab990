@@ -1,0 +1,6 @@
+# B7 verification backlog — registered by 00-2 at B6
+Status NOT RUN; no scope expansion, no actual lexical data changes.
+1. Multi-field SIGKILL: at least two distinct validated changes per batch, kill at partial-stage/before-publish/after-publish/after-sync, prove full zero-or-all overlay and immutable originals, retry COMMITTED/NOOP and exact replay.
+2. Forced synchronized concurrent publication: independent processes rendezvous after complete stage fsync and before link, competing and same request; prove both reached same parent/sequence, one immutable publication, actual EEXIST conflict or NOOP, no overwrite or partial result. Preserve earlier B5 tests.
+3. Trusted checkpoint tail deletion: supply independently retained expected B5 checkpoint/head/count/digest (not read from potentially shortened ledger); verify intact history, reject removal of final event(s) even if remaining prefix internally valid, reject mismatched trusted head. Never silently repair or delete history.
+4. Full relevant ADR027 regression, B1–B6 integrated regression and synthetic 4,000-headword scale; no permanent IDs or real expansion. Define repeatability, resource and failure-path metrics. Report actual tests vs NOT RUN. Host/power-loss/distributed storage not certified by process SIGKILL. Phase C external rights and pilot comparison separate.

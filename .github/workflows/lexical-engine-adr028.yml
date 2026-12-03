@@ -78,5 +78,6 @@ jobs:
           LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/build-risk-queue.test.cjs
           LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/build-review-packets.test.cjs
           LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/synthetic-ledger.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/export-review.test.cjs
           git diff --exit-code
           test -z "$(git status --porcelain)"
