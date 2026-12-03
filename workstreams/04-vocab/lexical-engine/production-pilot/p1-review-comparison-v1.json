@@ -1,0 +1,2242 @@
+{
+  "schemaVersion": 1,
+  "type": "P1_FIELD_FINDINGS_AND_PROCESS_COMPARISON",
+  "asOf": "2026-12-04",
+  "operator": "L00-2",
+  "branch": "feature/lexical-engine-adr028-production-pilot",
+  "baseCommit": "7e67e71f607f624bbbe502e66cf41e413e05ce8d",
+  "draftCommit": "ef8aa2f9718c83909a4145ecb10d4736f68cfe97",
+  "draftBlob": "a263dc4afea01a52e5cf451258b4f311c8e37bf3",
+  "decisionCommit": "8922648db1579d1a5fbfb056435b078051f0128e",
+  "status": "INCOMPLETE",
+  "review": {
+    "role": "AI_REVIEWER_SECOND_PASS_SAME_SESSION",
+    "independentHuman": false,
+    "blinded": false,
+    "independentReference": null,
+    "reason": "Single available ChatGPT conversation; author and reviewer are same AI. Findings only, no correctness certification. No draft revisions applied after this pass.",
+    "findings": {
+      "OLD": [
+        {
+          "slotId": "v000031:s01",
+          "headword": "meeting",
+          "wordId": "v000031",
+          "priorGrade": "T",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "회의 의미 범위 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "단수 관사·with 구조 적절한 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "schedule/attend a meeting은 의미와 일치하는 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "목요일 회의 일정이라는 자연스러운 업무 문맥의 자체 예문.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "'목요일에 공급업체와 회의할 일정을 잡았다'는 다소 장황함. '공급업체와의 회의를 목요일로 잡았다' 권장. 원본 미수정.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                77476
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b02-036:t",
+          "headword": "contribute",
+          "wordId": "c500-b02-036",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기여/기부 두 기존 의미 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "자동사 to 보어와 타동사 기부 구조 구분.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "성공에 기여, 자선단체 기부 구분.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "두 의미를 별도 예문으로 표현.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "두 문장 각각의 행위 및 대상 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                25038
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:g",
+          "headword": "conduct",
+          "wordId": "c500-b01-009",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "행동 양식/행실; 실시 동사와 분리.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "행동 의미 불가산으로 제한; 타 의미 일반화 금지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "professional conduct의 '직업적 행동'은 문맥상 '직업인으로서의 행동/직업 윤리에 맞는 행동'이 더 자연스러울 수 있음. 항상 윤리를 뜻한다고 단정 금지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "직원 행동 기준을 제시하는 자체 문장.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "handbook을 '직원 수첩'보다 '직원 안내서' 또는 '직원 지침서'로 옮기면 규정 문맥 명확.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                24237
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "headword": "conduct",
+          "wordId": "c500-b01-009",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "활동 실시/수행 범위 유지; 인도/전도 등 추가 의미 미포함.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "선언한 변환 기준으로 고정 headword 후보에 정확 일치하지 않음. 변환 규칙·음소 차이·원천 변이의 원인 미확정. 교정 정답 추정 금지.",
+              "mechanicalCheck": "NO_EXACT_MATCH_UNDER_DECLARED_MAPPING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "조사/감사를 목적어로 취하는 타동사, 수동 구조 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "audit/survey 두 업무 활동과 일치.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "audit 목적어와 시간 표현 자연스러운 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "external team, next month, audit 보존.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:g",
+          "headword": "present",
+          "wordId": "c500-b01-014",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "선물 의미만 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "가산, for 받는 사람 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "give/buy 구조 구분.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "퇴직 동료 선물 문맥.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "retiring을 퇴직하는 것으로 표현.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                95237
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "headword": "present",
+          "wordId": "c500-b01-014",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "제시/발표 의미 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "선언한 변환 기준으로 고정 headword 후보에 정확 일치하지 않음. 변환 규칙·음소 차이·원천 변이의 원인 미확정. 교정 정답 추정 금지.",
+              "mechanicalCheck": "NO_EXACT_MATCH_UNDER_DECLARED_MAPPING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "추가 초안 후보도 고정 headword 변이와 정확 일치하지 않음. POS 대응·독립 근거 없음.",
+              "mechanicalCheck": "NO_EXACT_MATCH_UNDER_DECLARED_MAPPING",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "타동사와 to 대상 구조 일치.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "계획 제시/결과 발표 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "두 의미에 별도 예문.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "revised plan 및 management 의미 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            },
+            {
+              "candidateOrdinal": 2,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b03-078:t",
+          "headword": "goods",
+          "wordId": "c500-b03-078",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "상업적 상품/물품 의미로 제한.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "복수 동사 결합, 개별 단위는 items 등 별도; 모든 good의 용법으로 일반화하지 않음.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "발송과 손상품의 통상적 업무 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "운송업체의 물품 수거 자체 문장.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "carrier, collect, noon 보존.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                49324
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b03-002:t",
+          "headword": "bankruptcy",
+          "wordId": "c500-b03-002",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "법적 절차/상태 표현은 후보; 관할권별 의미 및 insolvency 차이는 독립 법률 근거 없음.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "불가산 상태/절차, 개별 사건 가산 가능성은 검증되지 않음; 명시된 유보 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "file for bankruptcy와 bankruptcy proceedings는 AI 지식 기반 후보; 독립 검증 없음.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "파산 신청 행위와 재정난 구별; 실제 법률 효과 주장 없음.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "파산 신청으로 번역하고 파산 확정으로 오역하지 않음.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                8437
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        }
+      ],
+      "NEW": [
+        {
+          "slotId": "v000031:s01",
+          "headword": "meeting",
+          "wordId": "v000031",
+          "priorGrade": "T",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "회의 의미 범위 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "가산 및 with 상대 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "arrange/attend a meeting 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "영업팀과 유통업체 회의 일정이라는 자체 문장.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "'금요일에 유통업체와 회의를 하도록 일정을 잡았다'보다 '유통업체와의 회의를 금요일로 잡았다'가 간결. 원본 미수정.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                77476
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b02-036:t",
+          "headword": "contribute",
+          "wordId": "c500-b02-036",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "두 기존 의미 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "to+동명사와 기부의 타동사 구조 구분.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "서비스 개선과 기금 기부 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "예약 시스템 효과와 직원 기부 예시 분리.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "reducing wait times, relief fund의 의미 보존.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                25038
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:g",
+          "headword": "conduct",
+          "wordId": "c500-b01-009",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "행동 양식/행실 의미, 동사와 분리.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "불가산 범위 한정 및 toward 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "professional conduct의 '직업적 행동' 표현은 자연스러운 한국어 학습용 연어로 다듬을 필요. 윤리 의미로 과도한 한정 금지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "during client visits는 고객이 방문하는지 직원이 고객을 방문하는지 불명확; 한 상황으로 구체화 권장.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "'고객 방문 중'은 원문의 양방향 모호성을 해결하지 못함. 예문 수정과 함께 번역 재작성 권장.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                24237
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "headword": "conduct",
+          "wordId": "c500-b01-009",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "실시/수행 범위 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "선언한 변환 기준으로 고정 headword 후보에 정확 일치하지 않음. 변환 규칙·음소 차이·원천 변이의 원인 미확정. 교정 정답 추정 금지.",
+              "mechanicalCheck": "NO_EXACT_MATCH_UNDER_DECLARED_MAPPING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "타동사 활동 목적어 및 수동 구조 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "inspection/survey 업무 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "재개장 전 점검이라는 자연스러운 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "정비팀 및 시점 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:g",
+          "headword": "present",
+          "wordId": "c500-b01-014",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "선물 의미, 시간 의미 제외.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "가산·for 받는 사람.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "give a present / retirement present 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "퇴직 선물 문맥.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "longtime manager 및 부서의 행위 보존.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                95237
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "headword": "present",
+          "wordId": "c500-b01-014",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "제시/발표 의미 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "선언한 변환 기준으로 고정 headword 후보에 정확 일치하지 않음. 변환 규칙·음소 차이·원천 변이의 원인 미확정. 교정 정답 추정 금지.",
+              "mechanicalCheck": "NO_EXACT_MATCH_UNDER_DECLARED_MAPPING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "추가 초안 후보도 고정 headword 변이와 정확 일치하지 않음. POS 대응·독립 근거 없음.",
+              "mechanicalCheck": "NO_EXACT_MATCH_UNDER_DECLARED_MAPPING",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "목적어 및 to 청중 구조 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "proposal, findings 목적어 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "위원회 제안 및 이사회 결과 보고를 분리.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "please, Monday, this afternoon 등 원문 요소 보존.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            },
+            {
+              "candidateOrdinal": 2,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b03-078:t",
+          "headword": "goods",
+          "wordId": "c500-b03-078",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "상품·물품으로 제한.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "복수 명사 및 단위 표현 주의 적절.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "손상품/배송 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "warehouse returns는 시설을 행위자로 쓰는 환유; 학습 예문은 warehouse staff 또는 company를 주어로 쓰면 더 명료.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "REVISION_SUGGESTED",
+              "rationale": "'창고는 ... 반송한다'보다 행위자를 구체화한 예문과 번역이 적절. 원본 미수정.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                49324
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b03-002:t",
+          "headword": "bankruptcy",
+          "wordId": "c500-b03-002",
+          "priorGrade": "U",
+          "fields": [
+            {
+              "field": "pos",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "기존 고정 슬롯 POS와 일치; 외부 원천 의미/POS 독립 검증 미실시.",
+              "mechanicalCheck": "PASS_FROZEN_POS_IDENTITY_ONLY",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "meaningKo",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "법적 절차/상태 후보; insolvency 및 관할별 법률 용어와 차이 미확정.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaUS",
+              "aiFinding": "PROVISIONAL_MECHANICAL_MATCH",
+              "rationale": "선언된 초안 IPA→ARPAbet 대응 기준에 따라 고정 headword 레코드와 일치. 품사 대응, 표기 관행 및 독립 음성은 미확정.",
+              "mechanicalCheck": "MATCH_HEADWORD_ENCODING",
+              "evidenceStatus": "HOLD_CMU_ONLY_POS_AND_INDEPENDENCE_UNVERIFIED",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "ipaVariants",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "null: 변이 목록의 완전성 미확인. 변이가 없다고 주장하지 않음.",
+              "mechanicalCheck": "NOT_RUN_NULL_DRAFT",
+              "evidenceStatus": "HOLD_VARIANT_COVERAGE_AND_POS",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "grammar",
+              "aiFinding": "UNCERTAIN",
+              "rationale": "불가산 및 사건별 가산 용법 검증 미실시.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "collocations",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "file for bankruptcy와 bankruptcy proceedings 후보.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "examples",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "추가 자금 조달 실패 후 파산 신청; 파산 결정/면책 등 법률 효과 주장 없음.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            },
+            {
+              "field": "translation",
+              "aiFinding": "NO_ISSUE_IDENTIFIED",
+              "rationale": "신청 행위와 자금 조달 실패의 순서 유지.",
+              "mechanicalCheck": "NOT_RUN",
+              "evidenceStatus": "HOLD_NO_APPROVED_INDEPENDENT_FIELD_EVIDENCE",
+              "formalLexicalQC": "NOT_RUN",
+              "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED",
+              "fieldStatus": "HOLD"
+            }
+          ],
+          "cmuCandidateResults": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                8437
+              ],
+              "result": "MATCH"
+            }
+          ],
+          "humanReviewed": false,
+          "reviewContext": "SAME_AI_SAME_CONVERSATION_SECOND_PASS",
+          "independentReviewer": false,
+          "reference": null,
+          "reviewStatus": "AI_FINDINGS_ONLY_HOLD",
+          "status": "HOLD"
+        }
+      ]
+    },
+    "summary": {
+      "OLD": {
+        "slotsReviewed": 8,
+        "fieldFindings": 64,
+        "aiFindings": {
+          "NO_ISSUE_IDENTIFIED": 43,
+          "PROVISIONAL_MECHANICAL_MATCH": 6,
+          "UNCERTAIN": 12,
+          "REVISION_SUGGESTED": 3
+        },
+        "affectedRevisionSlots": 2,
+        "fieldHold": 64,
+        "formalLexicalEvaluated": 0
+      },
+      "NEW": {
+        "slotsReviewed": 8,
+        "fieldFindings": 64,
+        "aiFindings": {
+          "NO_ISSUE_IDENTIFIED": 40,
+          "PROVISIONAL_MECHANICAL_MATCH": 6,
+          "UNCERTAIN": 12,
+          "REVISION_SUGGESTED": 6
+        },
+        "affectedRevisionSlots": 3,
+        "fieldHold": 64,
+        "formalLexicalEvaluated": 0
+      }
+    },
+    "reviewAssemblyElapsedMs": 1,
+    "reviewAssemblyScope": "deterministic finding assembly/coverage, not AI language reasoning time"
+  },
+  "sourceUse": {
+    "scope": "P1 bounded actual draft checks, common across both arms; no protected source strings in model or public output. No independent reference created.",
+    "cmudict": {
+      "status": "ACTUAL_DRAFT_COMPARISON_EXECUTED_HOLD",
+      "revision": "74790861f652b15e4ac49015a90074ad62a27690",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "licenseGitBlob": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+      "licenseUrl": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+      "licenseNotice": "Carnegie Mellon University 1993–2015; BSD-style two conditions, retain copyright, conditions, disclaimer for redistribution. Original file/license local; no raw phoneme output or transfer.",
+      "localElapsedSeconds": 0.019696,
+      "uniqueRowsProcessed": 10,
+      "method": "AI-authored candidate IPA transcribed to explicit narrow comparison token sequences locally: broad US, e=DRESS, teaching length marks, /ɑː/→AA, /iː/→IY, /ɪ/→IH, /ə/ and /ʌ/→AH, /æ/→AE, /ʊ/→UH, /uː/→UW, /ŋ/→NG, /ɡ/→G, /j/→Y, ordinary consonant mapping; primary vowel suffix 1, otherwise 0. Exact segment and stress equality against all pinned headword records, no assumed order-to-POS association. This is limited comparison encoding, not validated general IPA conversion. Candidate sequences are authored, source strings never output. Candidate choices made before comparison; final drafts retain same candidates without changes informed by source.",
+      "candidateChecks": 9,
+      "exactMatches": 6,
+      "noExactMatches": 3,
+      "primaryCandidateMatches": 6,
+      "primaryCandidateNoExactMatches": 2,
+      "perArmReuse": "Same 9 pronunciation candidate strings in both arms, one common check reused; not 20 distinct source records or independent checks.",
+      "resultRows": [
+        {
+          "slotId": "v000031:s01",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                77476
+              ],
+              "result": "MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b02-036:t",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                25038
+              ],
+              "result": "MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b01-009:g",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                24237
+              ],
+              "result": "MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b01-014:g",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                95237
+              ],
+              "result": "MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            },
+            {
+              "candidateOrdinal": 2,
+              "matchLines": [],
+              "result": "NO_EXACT_MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b03-078:t",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                49324
+              ],
+              "result": "MATCH"
+            }
+          ]
+        },
+        {
+          "slotId": "c500-b03-002:t",
+          "results": [
+            {
+              "candidateOrdinal": 1,
+              "matchLines": [
+                8437
+              ],
+              "result": "MATCH"
+            }
+          ]
+        }
+      ],
+      "actualUseApproved": false,
+      "independentHumanAudio": false,
+      "posMapping": null
+    },
+    "wordnet": {
+      "status": "NOT_RUN_P1_SOURCE_BODY",
+      "priorVerifiedCandidateCount": 37,
+      "archiveReacquisitionsP1": 0,
+      "reason": "No persistent exact archive; new body acquisition not needed for AI-only draft; deterministic candidate offsets cannot alone establish exact Korean meaning/POS or independent reference. Avoid repeat diagnostic.",
+      "exactTargetSenseMatches": 0,
+      "actualUseApproved": false,
+      "lineage": "wordnet-princeton; OEWN same lineage"
+    },
+    "wiktionary": {
+      "status": "NOT_RUN_P1_SOURCE_BODY",
+      "priorFixedPages": 6,
+      "priorCandidateDefinitionLines": 58,
+      "requestsP1": 0,
+      "reason": "No local non-model source body access available; no new remote workflow authorized. Existing candidate line positions preserved, not exact semantic evidence.",
+      "actualUseApproved": false,
+      "exactItemLicense": "UNKNOWN",
+      "independence": "UNKNOWN"
+    },
+    "registeredIndependentDictionaryContextAudio": {
+      "status": "NOT_RUN_NEW_SOURCE_LOOKUP",
+      "reason": "No current approved actual-use/AI scope or independent reviewer/reference; existing candidate locator metadata preserved. No new source lookup used; therefore no assertion that a free lawful route is impossible.",
+      "independentDirectSourcesApproved": 0,
+      "approvedContextDocuments": 0,
+      "independentHumanAudio": 0
+    },
+    "otherPermissions": {
+      "actualLexicalUse": "HOLD",
+      "sourceBodyAIInput": "NOT_APPROVED",
+      "thirdPartyTransfer": "NOT_APPROVED",
+      "derivativeAppDistribution": "NOT_APPROVED"
+    },
+    "rows": [
+      {
+        "headword": "meeting",
+        "wordId": "v000031",
+        "wiktionaryPin": {
+          "pageId": 2199,
+          "revisionId": 96102164,
+          "timestamp": "2026-12-03T12:15:18Z",
+          "providerSha1": "0c22f3141f4fe8cdc0c4735514f19f433e989f47",
+          "locator": "https://en.wiktionary.org/w/index.php?oldid=96102164",
+          "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+        },
+        "cmuRecordLines": [
+          77476
+        ],
+        "slots": [
+          {
+            "slotId": "v000031:s01",
+            "pos": "noun",
+            "priorGrade": "T",
+            "risk": "STANDARD",
+            "wordnetCandidateOffsets": [
+              8307589,
+              8310389,
+              7414922,
+              1230965,
+              146856,
+              8542634
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              15
+            ],
+            "requiredLexicalEvidence": "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK",
+            "context": "APPLICABILITY_TO_CONFIRM",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          }
+        ]
+      },
+      {
+        "headword": "contribute",
+        "wordId": "c500-b02-036",
+        "wiktionaryPin": {
+          "pageId": 37989,
+          "revisionId": 95630985,
+          "timestamp": "2026-11-15T00:16:41Z",
+          "providerSha1": "468d26709690f017337b01fb4c7e11726d6b3b29",
+          "locator": "https://en.wiktionary.org/w/index.php?oldid=95630985",
+          "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+        },
+        "cmuRecordLines": [
+          25038
+        ],
+        "slots": [
+          {
+            "slotId": "c500-b02-036:t",
+            "pos": "verb",
+            "priorGrade": "U",
+            "risk": "STANDARD",
+            "wordnetCandidateOffsets": [
+              2324478,
+              2308741,
+              2555908,
+              2237782
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              18
+            ],
+            "requiredLexicalEvidence": "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK",
+            "context": "APPLICABILITY_TO_CONFIRM",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          }
+        ]
+      },
+      {
+        "headword": "conduct",
+        "wordId": "c500-b01-009",
+        "wiktionaryPin": {
+          "pageId": 72289,
+          "revisionId": 95591196,
+          "timestamp": "2026-11-13T02:10:35Z",
+          "providerSha1": "0e116711fe4d2c2c2e5d85358110cf9ad38ff8c3",
+          "locator": "https://en.wiktionary.org/w/index.php?oldid=95591196",
+          "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+        },
+        "cmuRecordLines": [
+          24237,
+          24238
+        ],
+        "slots": [
+          {
+            "slotId": "c500-b01-009:g",
+            "pos": "noun",
+            "priorGrade": "U",
+            "risk": "ENHANCED",
+            "wordnetCandidateOffsets": [
+              1220984,
+              4897762
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              17
+            ],
+            "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+            "context": "REQUIRED_UNRESOLVED",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          },
+          {
+            "slotId": "c500-b01-009:t",
+            "pos": "verb",
+            "priorGrade": "U",
+            "risk": "ENHANCED",
+            "wordnetCandidateOffsets": [
+              2445509,
+              1732921,
+              2518161,
+              1999798,
+              2079933,
+              1733213
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              128
+            ],
+            "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+            "context": "REQUIRED_UNRESOLVED",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          }
+        ]
+      },
+      {
+        "headword": "present",
+        "wordId": "c500-b01-014",
+        "wiktionaryPin": {
+          "pageId": 50503,
+          "revisionId": 95938053,
+          "timestamp": "2026-11-29T22:40:41Z",
+          "providerSha1": "200b1eb7592dd49ac4582f0e8173e52bec9eb2ce",
+          "locator": "https://en.wiktionary.org/w/index.php?oldid=95938053",
+          "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+        },
+        "cmuRecordLines": [
+          95237,
+          95238,
+          95239
+        ],
+        "slots": [
+          {
+            "slotId": "c500-b01-014:g",
+            "pos": "noun",
+            "priorGrade": "U",
+            "risk": "ENHANCED",
+            "wordnetCandidateOffsets": [
+              15119536,
+              13268842,
+              6329734
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              268,
+              378
+            ],
+            "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+            "context": "REQUIRED_UNRESOLVED",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          },
+          {
+            "slotId": "c500-b01-014:t",
+            "pos": "verb",
+            "priorGrade": "U",
+            "risk": "ENHANCED",
+            "wordnetCandidateOffsets": [
+              2148788,
+              772967,
+              1711445,
+              2262752,
+              2722663,
+              2261888,
+              2200686,
+              989602,
+              901103,
+              1688771,
+              1066433,
+              901651,
+              899956
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              403,
+              601
+            ],
+            "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+            "context": "REQUIRED_UNRESOLVED",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          }
+        ]
+      },
+      {
+        "headword": "goods",
+        "wordId": "c500-b03-078",
+        "wiktionaryPin": {
+          "pageId": 66675,
+          "revisionId": 93697608,
+          "timestamp": "2026-10-19T10:09:13Z",
+          "providerSha1": "2d28500c18de9ca23e7018516d0126b984def690",
+          "locator": "https://en.wiktionary.org/w/index.php?oldid=93697608",
+          "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+        },
+        "cmuRecordLines": [
+          49324
+        ],
+        "slots": [
+          {
+            "slotId": "c500-b03-078:t",
+            "pos": "noun",
+            "priorGrade": "U",
+            "risk": "ENHANCED",
+            "wordnetCandidateOffsets": [],
+            "wiktionaryCandidateHeadingLines": [
+              8,
+              13
+            ],
+            "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+            "context": "REQUIRED_UNRESOLVED",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          }
+        ]
+      },
+      {
+        "headword": "bankruptcy",
+        "wordId": "c500-b03-002",
+        "wiktionaryPin": {
+          "pageId": 8131,
+          "revisionId": 90812125,
+          "timestamp": "2026-05-16T19:48:55Z",
+          "providerSha1": "6df693a42437b9eeb7f6ece05cc8205f5369bcdf",
+          "locator": "https://en.wiktionary.org/w/index.php?oldid=90812125",
+          "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+        },
+        "cmuRecordLines": [
+          8436,
+          8437
+        ],
+        "slots": [
+          {
+            "slotId": "c500-b03-002:t",
+            "pos": "noun",
+            "priorGrade": "U",
+            "risk": "ENHANCED",
+            "wordnetCandidateOffsets": [
+              14478684,
+              14478433,
+              1186397
+            ],
+            "wiktionaryCandidateHeadingLines": [
+              15
+            ],
+            "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+            "context": "REQUIRED_UNRESOLVED",
+            "actualUseApproved": false,
+            "exactSenseLocator": null,
+            "independence": "UNKNOWN",
+            "rightsStatus": "HOLD"
+          }
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "kind": "EXPLORATORY_DRAFT_PROCESS_ONLY",
+    "languageQualityComparison": "NOT_RUN",
+    "qualityReference": null,
+    "commonScopeParity": "PASS",
+    "perArm": {
+      "OLD": {
+        "slots": 8,
+        "heads": 6,
+        "populatedFields": 57,
+        "plannedFields": 64,
+        "variantFieldsNull": 7,
+        "examples": 10,
+        "collocations": 16,
+        "status": "PASS_SHAPE_ONLY",
+        "scopeInputBytes": 563,
+        "draftOutputBytes": 8801,
+        "authoredSlotRecords": 8,
+        "reviewedSlotRecords": 8,
+        "appliedRevisions": 0,
+        "reviewPasses": 1,
+        "reReviewPasses": 0,
+        "fieldsWithRevisionSuggestions": 3
+      },
+      "NEW": {
+        "slots": 8,
+        "heads": 6,
+        "populatedFields": 57,
+        "plannedFields": 64,
+        "variantFieldsNull": 7,
+        "examples": 10,
+        "collocations": 16,
+        "status": "PASS_SHAPE_ONLY",
+        "scopeInputBytes": 563,
+        "draftOutputBytes": 9132,
+        "authoredSlotRecords": 8,
+        "reviewedSlotRecords": 8,
+        "appliedRevisions": 0,
+        "reviewPasses": 1,
+        "reReviewPasses": 0,
+        "fieldsWithRevisionSuggestions": 6
+      }
+    },
+    "deltaNewMinusOld": {
+      "scopeInputBytes": 0,
+      "draftOutputBytes": 331,
+      "authoredSlotRecords": 0,
+      "populatedFields": 0,
+      "formalQualityErrorRate": null,
+      "activeSeconds": null,
+      "manualSteps": null,
+      "toolCalls": null
+    },
+    "sharedMeasurements": {
+      "initialSelectionFetchCalls": 2,
+      "initialSelectionFetchWallMs": 601,
+      "readbackFetchCalls": 2,
+      "readbackFetchWallMs": 609,
+      "automatedScopeProjectionMs": 1,
+      "combinedInitialShapeValidationMs": 1,
+      "reviewAssemblyMs": 1,
+      "cmuLocalComparisonSeconds": 0.019696
+    },
+    "notMeasured": {
+      "perArmActiveSeconds": "No reliable instrumented AI/manual generation intervals",
+      "perArmWallSeconds": "Both arms authored in same session; elapsed includes shared work and tool orchestration",
+      "perArmToolCalls": "Shared fetch/checks and common context, no independently attributable calls",
+      "perArmManualSteps": "Only completed draft/review record counts tracked; no timed manual actions",
+      "equalTimeBudget": "NOT_ENFORCED",
+      "independentBlinding": "NOT_FEASIBLE_IN_AVAILABLE_CONTEXT",
+      "formalErrors": "No independent frozen reference; AI suggestions are not error count"
+    },
+    "old": "Manual selection/transcription of frozen catalog scope plus AI original drafts.",
+    "new": "Actual frozen C4 metadata artifact plus deterministic read-only selection matched to catalog and AI original drafts. B3/B4 CLI and B2 actual apply NOT RUN; no local pinned genesis or checkout; no code/workflow added. This is partial engine-artifact-assisted proxy, not full end-to-end engine benchmark.",
+    "conclusion": "8/8 actual original drafts each arm and 57/64 populated fields each; identical minimal scope; new artifact-assisted selection measured but no manual timing comparator. No speedup, language quality, or cost-effectiveness conclusion."
+  },
+  "formal": {
+    "actualComparablePrioritySlots": 0,
+    "actualComparableFullSampleSlots": 0,
+    "referenceFrozen": false,
+    "releaseReady": 0,
+    "requestBRemaining": "HOLD",
+    "requestC": "HOLD",
+    "formalD": "NOT_RUN",
+    "formalE": "NOT_RUN",
+    "FtoH": "UNAPPROVED",
+    "adoption": "HOLD",
+    "actualExamMetrics": {
+      "frequency": null,
+      "rank": null,
+      "coverage": null
+    }
+  },
+  "proposal": {
+    "status": "PENDING_COORDINATOR_NOT_IMPLEMENTED",
+    "primaryBottleneck": "Actual non-synthetic draft ingestion unsupported under frozen B2; exact independent source evidence and reference absent; per-arm instrumentation unavailable.",
+    "boundedTechnicalChange": "If separately approved, one isolated draft-only read-only runner/adapter consuming frozen genesis + selected IDs, exporting authorized field projection and timed counters, with strict actual-draft schema and no B2 apply, no release state or change to authoritative ledger. First validate need against P1 artifacts; no speculative engine refactor.",
+    "evidenceStrategy": "Use existing candidates only, target concrete unresolved fields (conduct/present verb IPA and variant association, goods plural usage, bankruptcy legal sense/countability); one no-cost lawful source path with exact version/license and independent reference author before quality assessment; if insufficient HOLD, not another D0.",
+    "decision": "Preserve P1 drafts, decide whether to authorize bounded tool access/actual reference and measurement environment; no automatic enlargement or quality gate changes."
+  }
+}
