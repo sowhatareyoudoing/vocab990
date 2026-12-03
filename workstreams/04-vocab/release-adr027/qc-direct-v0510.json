@@ -1,0 +1,3104 @@
+{
+  "version": "v0.5.10",
+  "status": "DIRECT EVIDENCE; NOT RELEASE QC",
+  "priorLedgerBlob": "9098d0f587a138ef2453f9e4b52342da7fbc307b",
+  "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+  "preflightBlob": "22a61d3176501397cf0856ecd9c457ed3b99eb64",
+  "records": [
+    {
+      "id": "v000056",
+      "word": "training",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/training",
+          "locator": "noun 1a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/training",
+          "locator": "COBUILD 1; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OPM",
+          "url": "https://www.opm.gov/policy-data-oversight/training-and-development/",
+          "locator": "employee training and development",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.opm.gov/policy-data-oversight/training-and-development/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈtreɪnɪŋ/",
+        "ipaCandidate": "/ˈtreɪnɪŋ/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000056:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "교육; 훈련",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "provide training",
+                "ko": "교육을 제공하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The company provides training on the new system.",
+                "ko": "회사는 새 시스템에 관한 교육을 제공한다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.opm.gov/policy-data-oversight/training-and-development/"
+          ],
+          "meaningGrammar": "불가산 과정; training on a system; a training session",
+          "collocationExampleTranslation": "시스템 관련 교육 제공; 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000057",
+      "word": "performance",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/performance",
+          "locator": "noun 1/4",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/performance",
+          "locator": "COBUILD 2; US RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OPM",
+          "url": "https://www.opm.gov/policy-data-oversight/performance-management/",
+          "locator": "individual and organizational performance",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.opm.gov/policy-data-oversight/performance-management/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/pərˈfɔrməns/",
+        "ipaCandidate": "/pərˈfɔrməns/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000057:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "성과; 업무 수행",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "evaluate performance",
+                "ko": "성과를 평가하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Team leaders evaluate performance every quarter.",
+                "ko": "팀 리더는 분기마다 성과를 평가한다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.opm.gov/policy-data-oversight/performance-management/"
+          ],
+          "meaningGrammar": "업무 수행·성과; 공연 의미와 분리; evaluate performance",
+          "collocationExampleTranslation": "분기별 평가; 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000058",
+      "word": "promotion",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/promotion",
+          "locator": "noun 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/promotion",
+          "locator": "COBUILD 1; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OPM",
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/promotions/",
+          "locator": "advancement in grade",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/promotions/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/prəˈmoʊʃən/",
+        "ipaCandidate": "/prəˈmoʊʃən/",
+        "variantCandidates": [
+          "/proʊˈmoʊʃən/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000058:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "승진",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "receive a promotion",
+                "ko": "승진하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "She received a promotion after leading the project.",
+                "ko": "그녀는 프로젝트를 이끈 뒤 승진했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/promotions/"
+          ],
+          "meaningGrammar": "가산 승진; promotion to 직급; 판매 촉진 별개",
+          "collocationExampleTranslation": "프로젝트를 이끈 뒤라는 시간 관계; 인과 단정 금지",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000061",
+      "word": "expense",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/expense",
+          "locator": "noun 1a/b",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/expense",
+          "locator": "COBUILD 1/2; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "IRS",
+          "url": "https://www.irs.gov/taxtopics/tc511",
+          "locator": "travel expenses",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.irs.gov/taxtopics/tc511"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ɪkˈspens/",
+        "ipaCandidate": "/ɪkˈspɛns/",
+        "variantCandidates": [
+          "/ɛkˈspɛns/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000061:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "비용",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "travel expenses",
+                "ko": "출장비"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Keep a record of your travel expenses.",
+                "ko": "출장비 내역을 기록해 두세요."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.irs.gov/taxtopics/tc511"
+          ],
+          "meaningGrammar": "비용·경비; 출장비는 복수형 자연스러움",
+          "collocationExampleTranslation": "기록 보관 번역 유지; 환급 보장 아님",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000062",
+      "word": "budget",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/budget",
+          "locator": "noun 1b/c",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/budget",
+          "locator": "COBUILD 1; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Kentucky Transportation Cabinet",
+          "url": "https://kykp.gov/knowledge-portal/articles/monitoring-scope-schedule-and-budget/",
+          "locator": "monitoring budget; stay within budget",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://kykp.gov/knowledge-portal/articles/monitoring-scope-schedule-and-budget/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈbʌdʒɪt/",
+        "ipaCandidate": "/ˈbʌdʒɪt/",
+        "variantCandidates": [
+          "/ˈbʌdʒət/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000062:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "예산",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "stay within budget",
+                "ko": "예산 범위 내에서 지출하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We changed the venue to stay within budget.",
+                "ko": "예산 범위 내에서 지출하기 위해 행사장을 변경했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://kykp.gov/knowledge-portal/articles/monitoring-scope-schedule-and-budget/"
+          ],
+          "meaningGrammar": "예산 한도; within budget 무관사 관용",
+          "collocationExampleTranslation": "행사장 변경 목적 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000063",
+      "word": "revenue",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/revenue",
+          "locator": "noun 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/revenue",
+          "locator": "COBUILD 1; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "SEC",
+          "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+          "locator": "income statement revenue",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈrevənuː/",
+        "ipaCandidate": "/ˈrɛvəˌnu/",
+        "variantCandidates": [
+          "/ˈrɛvəˌnju/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000063:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "매출액; 수입(비용 차감 전)",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "increase revenue",
+                "ko": "매출을 늘리다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Online orders helped increase revenue last month.",
+                "ko": "온라인 주문은 지난달 매출 증가에 기여했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+          ],
+          "meaningGrammar": "매출·수입; 이익이나 현금과 동일하지 않음",
+          "collocationExampleTranslation": "온라인 주문이 매출 증가에 기여; 적합",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000064",
+      "word": "profit",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/profit",
+          "locator": "noun 2/3",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/profit",
+          "locator": "COBUILD 1; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "SEC",
+          "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+          "locator": "income statement profit",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈprɑfɪt/",
+        "ipaCandidate": "/ˈprɑfɪt/",
+        "variantCandidates": [
+          "/ˈprɑfət/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000064:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "이익",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "make a profit",
+                "ko": "이익을 내다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The branch made a profit in its first year.",
+                "ko": "그 지점은 첫해에 이익을 냈다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"
+          ],
+          "meaningGrammar": "이익; 가산/불가산; make a profit; gross/net 구분",
+          "collocationExampleTranslation": "지점 첫해 이익 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000067",
+      "word": "payment",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/payment",
+          "locator": "noun 1/2",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/payment",
+          "locator": "COBUILD 1/2; US noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Town of Lebanon",
+          "url": "https://townoflebanon.wi.gov/hall-rental-2/booking-calendar/",
+          "locator": "booking payment receipt",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://townoflebanon.wi.gov/hall-rental-2/booking-calendar/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈpeɪmənt/",
+        "ipaCandidate": "/ˈpeɪmənt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000067:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "지불; 결제",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "receive a payment",
+                "ko": "대금을 받다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We received the payment on Tuesday.",
+                "ko": "우리는 화요일에 대금을 받았다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://townoflebanon.wi.gov/hall-rental-2/booking-calendar/"
+          ],
+          "meaningGrammar": "지급 행위 및 지급액; receive a payment는 대금",
+          "collocationExampleTranslation": "화요일 대금 수령 적합; 뜻에 지급액 보완",
+          "proposedPatch": {
+            "meaningKo": "지불; 결제; 지급액(대금)"
+          },
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000069",
+      "word": "deposit",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/deposit",
+          "locator": "noun 2b",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/deposit",
+          "locator": "COBUILD 1/2; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Town of Lebanon",
+          "url": "https://townoflebanon.wi.gov/hall-rental-2/booking-calendar/",
+          "locator": "reservation deposit",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://townoflebanon.wi.gov/hall-rental-2/booking-calendar/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/dɪˈpɑzɪt/",
+        "ipaCandidate": "/dɪˈpɑzɪt/",
+        "variantCandidates": [
+          "/dɪˈpɑzət/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000069:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "보증금; 선불금",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "pay a deposit",
+                "ko": "보증금을 내다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Guests must pay a deposit when booking the hall.",
+                "ko": "이용객은 홀을 예약할 때 보증금을 내야 한다."
+              }
+            ]
+          },
+          "priorGrade": "W1",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://townoflebanon.wi.gov/hall-rental-2/booking-calendar/"
+          ],
+          "meaningGrammar": "보증금·예약 선납금; 은행 예치금 별개; 환불 여부는 조건에 따름",
+          "collocationExampleTranslation": "기존 행사장 예약 문맥 유지; 보증금 또는 예약금 가능",
+          "proposedPatch": {
+            "meaningKo": "보증금; 예약금(선납금)",
+            "exampleKo": "이용객은 행사장을 예약할 때 보증금을 내야 한다."
+          },
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000070",
+      "word": "transaction",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/transaction",
+          "locator": "noun 1a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/transaction",
+          "locator": "COBUILD count noun; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "CFPB",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/3/",
+          "locator": "electronic transaction",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.consumerfinance.gov/rules-policy/regulations/1005/3/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/trænˈzækʃən/",
+        "ipaCandidate": "/trænˈzækʃən/",
+        "variantCandidates": [
+          "/trænˈsækʃən/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000070:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "거래",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "complete a transaction",
+                "ko": "거래를 완료하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "A network error prevented us from completing the transaction.",
+                "ko": "네트워크 오류로 거래를 완료하지 못했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.consumerfinance.gov/rules-policy/regulations/1005/3/"
+          ],
+          "meaningGrammar": "가산 거래; complete a transaction",
+          "collocationExampleTranslation": "오류 때문에 거래 완료 실패; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000071",
+      "word": "audit",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/audit",
+          "locator": "noun 1a/2",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/audit",
+          "locator": "COBUILD count noun; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "NYC Comptroller",
+          "url": "https://comptroller.nyc.gov/reports/audit-report-of-the-department-of-design-and-constructions-mitigation-of-delays-and-cost-overruns-on-capital-construction-projects/",
+          "locator": "audit objective and scope",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://comptroller.nyc.gov/reports/audit-report-of-the-department-of-design-and-constructions-mitigation-of-delays-and-cost-overruns-on-capital-construction-projects/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈɔdɪt/",
+        "ipaCandidate": "/ˈɔdɪt/",
+        "variantCandidates": [
+          "/ˈɔdət/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000071:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "감사",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "conduct an audit",
+                "ko": "감사를 실시하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "An external firm will conduct an audit in June.",
+                "ko": "외부 업체가 6월에 감사를 실시할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://comptroller.nyc.gov/reports/audit-report-of-the-department-of-design-and-constructions-mitigation-of-delays-and-cost-overruns-on-capital-construction-projects/"
+          ],
+          "meaningGrammar": "공식 감사; 재무 감사에 국한되지 않음",
+          "collocationExampleTranslation": "외부 업체·6월 미래 일정 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000072",
+      "word": "expenditure",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/expenditure",
+          "locator": "noun 1/2",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/expenditure",
+          "locator": "COBUILD 1; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "City of St Louis",
+          "url": "https://www.stlouis-mo.gov/government/departments/budget/transparency/expenditure/cost-centers/cost-center.cfm?costCenter=137000&fiscalYear=2026",
+          "locator": "office supplies expenditure table",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.stlouis-mo.gov/government/departments/budget/transparency/expenditure/cost-centers/cost-center.cfm?costCenter=137000&fiscalYear=2026"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ɪkˈspendɪtʃər/",
+        "ipaCandidate": "/ɪkˈspɛndɪtʃər/",
+        "variantCandidates": [
+          "/ɛkˈspɛndɪtʃər/",
+          "/ɪkˈspɛndətʃər/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000072:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "지출",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "reduce expenditure",
+                "ko": "지출을 줄이다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The department reduced expenditure on office supplies.",
+                "ko": "부서는 사무용품 지출을 줄였다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.stlouis-mo.gov/government/departments/budget/transparency/expenditure/cost-centers/cost-center.cfm?costCenter=137000&fiscalYear=2026"
+          ],
+          "meaningGrammar": "지출; expenditure on 대상; 개별 지출도 가능",
+          "collocationExampleTranslation": "사무용품 지출 감소 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000073",
+      "word": "forecast",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/forecast",
+          "locator": "noun entry",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/forecast",
+          "locator": "COBUILD 1; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "SBA",
+          "url": "https://www.sba.gov/blog/2016/2016-08/5-key-tips-sales-forecasting-business-owners/",
+          "locator": "sales forecasting",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.sba.gov/blog/2016/2016-08/5-key-tips-sales-forecasting-business-owners/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈfɔrkæst/",
+        "ipaCandidate": "/ˈfɔrˌkæst/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000073:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "예측; 전망",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a sales forecast",
+                "ko": "매출 전망"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The sales forecast assumes steady demand next quarter.",
+                "ko": "매출 전망은 다음 분기의 수요가 안정적일 것으로 가정한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.sba.gov/blog/2016/2016-08/5-key-tips-sales-forecasting-business-owners/"
+          ],
+          "meaningGrammar": "가산 전망; sales forecast; 동사와 구별",
+          "collocationExampleTranslation": "assumes는 예측의 전제라는 뜻",
+          "proposedPatch": {
+            "exampleKo": "매출 전망은 다음 분기의 수요가 안정적일 것을 전제로 한다."
+          },
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000074",
+      "word": "merger",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/merger",
+          "locator": "noun 2b",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/merger",
+          "locator": "COBUILD count noun; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers",
+          "locator": "corporate mergers",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈmɜrdʒər/",
+        "ipaCandidate": "/ˈmɜrdʒər/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000074:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "합병",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "announce a merger",
+                "ko": "합병을 발표하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The firms announced a merger at the press conference.",
+                "ko": "두 회사는 기자회견에서 합병을 발표했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers"
+          ],
+          "meaningGrammar": "회사 합병; 가산; 발표가 완료를 뜻하지 않음",
+          "collocationExampleTranslation": "기자회견에서 발표; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000076",
+      "word": "facility",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/facility",
+          "locator": "noun 4b",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/facility",
+          "locator": "COBUILD 1; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FDA",
+          "url": "https://www.fda.gov/news-events/congressional-testimony/securing-us-drug-supply-chain-oversight-fdas-foreign-inspection-program-12102019",
+          "locator": "manufacturing facility",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.fda.gov/news-events/congressional-testimony/securing-us-drug-supply-chain-oversight-fdas-foreign-inspection-program-12102019"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/fəˈsɪləti/",
+        "ipaCandidate": "/fəˈsɪləti/",
+        "variantCandidates": [
+          "/fəˈsɪlɪti/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000076:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "시설",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a manufacturing facility",
+                "ko": "제조 시설"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The manufacturing facility operates six days a week.",
+                "ko": "그 제조 시설은 주 6일 운영된다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.fda.gov/news-events/congressional-testimony/securing-us-drug-supply-chain-oversight-fdas-foreign-inspection-program-12102019"
+          ],
+          "meaningGrammar": "가산 시설; 제조시설; 능숙함 의미 별개",
+          "collocationExampleTranslation": "주 6일 운영; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000077",
+      "word": "maintenance",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/maintenance",
+          "locator": "noun 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/maintenance",
+          "locator": "COBUILD 1; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OSHA",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+          "locator": "maintenance of machines",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈmeɪntənəns/",
+        "ipaCandidate": "/ˈmeɪntənəns/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000077:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "유지보수",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "routine maintenance",
+                "ko": "정기 유지보수"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The elevator is closed for routine maintenance.",
+                "ko": "엘리베이터는 정기 유지보수로 운행이 중단된 상태다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+          ],
+          "meaningGrammar": "불가산 유지보수; routine maintenance",
+          "collocationExampleTranslation": "승강기 운행 중단; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000078",
+      "word": "equipment",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/equipment",
+          "locator": "noun 1a(1)",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/equipment",
+          "locator": "COBUILD uncount noun; US WNW noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OSHA",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+          "locator": "equipment in workplace machinery",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ɪˈkwɪpmənt/",
+        "ipaCandidate": "/ɪˈkwɪpmənt/",
+        "variantCandidates": [
+          "/iˈkwɪpmənt/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000078:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "장비",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "install equipment",
+                "ko": "장비를 설치하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The technician will install equipment in the lab.",
+                "ko": "기술자가 실험실에 장비를 설치할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+          ],
+          "meaningGrammar": "불가산 장비; a piece of equipment",
+          "collocationExampleTranslation": "실험실 장비 설치 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000079",
+      "word": "inspection",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/inspection",
+          "locator": "noun 1a/2",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/inspection",
+          "locator": "US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FDA",
+          "url": "https://www.fda.gov/news-events/congressional-testimony/securing-us-drug-supply-chain-oversight-fdas-foreign-inspection-program-12102019",
+          "locator": "inspection of facility",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.fda.gov/news-events/congressional-testimony/securing-us-drug-supply-chain-oversight-fdas-foreign-inspection-program-12102019"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ɪnˈspekʃən/",
+        "ipaCandidate": "/ɪnˈspɛkʃən/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000079:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "점검; 검사",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "conduct an inspection",
+                "ko": "점검을 실시하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "An engineer conducted an inspection of the heating system.",
+                "ko": "엔지니어가 난방 시스템을 점검했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.fda.gov/news-events/congressional-testimony/securing-us-drug-supply-chain-oversight-fdas-foreign-inspection-program-12102019"
+          ],
+          "meaningGrammar": "점검·검사; conduct an inspection of",
+          "collocationExampleTranslation": "난방 시스템 점검 번역 적합",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000080",
+      "word": "defect",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/defect",
+          "locator": "noun 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/defect",
+          "locator": "US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law",
+          "locator": "product defect",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈdiːfekt/",
+        "ipaCandidate": "/ˈdiˌfɛkt/",
+        "variantCandidates": [
+          "/diˈfɛkt/",
+          "/dɪˈfɛkt/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000080:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "결함",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "identify a defect",
+                "ko": "결함을 찾아내다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The inspector identified a defect in the control panel.",
+                "ko": "검사관이 제어판의 결함을 찾아냈다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law"
+          ],
+          "meaningGrammar": "가산 결함; 명사에도 끝 강세 변이 가능; 동사 이탈과 분리",
+          "collocationExampleTranslation": "제어판 결함 발견; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000081",
+      "word": "warranty",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/warranty",
+          "locator": "noun 3",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/warranty",
+          "locator": "COBUILD noun; US RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law",
+          "locator": "limited warranty",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈwɔrənti/",
+        "ipaCandidate": "/ˈwɔrənti/",
+        "variantCandidates": [
+          "/ˈwɑrənti/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000081:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "품질 보증",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a limited warranty",
+                "ko": "제한적 품질 보증"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The printer comes with a limited warranty.",
+                "ko": "그 프린터에는 제한적 품질 보증이 제공된다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law"
+          ],
+          "meaningGrammar": "가산 품질 보증; 제한 보증 조건은 상품마다 상이",
+          "collocationExampleTranslation": "프린터 제한 보증 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000082",
+      "word": "replacement",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/replacement",
+          "locator": "noun 2",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/replacement",
+          "locator": "US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law",
+          "locator": "replacement as a remedy",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/rɪˈpleɪsmənt/",
+        "ipaCandidate": "/rɪˈpleɪsmənt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000082:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "교체품",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "send a replacement",
+                "ko": "교체품을 보내다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "A replacement for the faulty scanner will arrive on Wednesday.",
+                "ko": "결함이 있는 스캐너의 교체품은 수요일에 도착할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "D",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law"
+          ],
+          "meaningGrammar": "가산 교체품; replacement for 기존 물품; 교체 행위와 분리",
+          "collocationExampleTranslation": "스캐너 교체품 수요일 도착; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000083",
+      "word": "installation",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/installation",
+          "locator": "noun 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/installation",
+          "locator": "US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OSHA",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303",
+          "locator": "installation and maintenance",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˌɪnstəˈleɪʃən/",
+        "ipaCandidate": "/ˌɪnstəˈleɪʃən/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000083:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "설치",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "schedule an installation",
+                "ko": "설치 일정을 잡다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Contact our office to schedule an installation.",
+                "ko": "설치 일정을 잡으려면 저희 사무실에 연락하세요."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303"
+          ],
+          "meaningGrammar": "설치 행위·행사; schedule an installation은 개별 작업",
+          "collocationExampleTranslation": "사무실 연락하여 일정 조정; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000084",
+      "word": "operate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/operate",
+          "locator": "transitive verb 2a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/operate",
+          "locator": "US WNW/RH verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OSHA",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+          "locator": "operate machinery in servicing standard",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈɑpəreɪt/",
+        "ipaCandidate": "/ˈɑpəˌreɪt/",
+        "variantCandidates": [
+          "/ˈɑpˌreɪt/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000084:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "작동시키다; 운용하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "operate a machine",
+                "ko": "기계를 작동시키다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Only trained staff may operate the machine.",
+                "ko": "교육을 받은 직원만 그 기계를 작동시킬 수 있다."
+              }
+            ]
+          },
+          "priorGrade": "W1",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+          ],
+          "meaningGrammar": "타동사 기계를 조작·운용; 자동사 작동하다와 분리",
+          "collocationExampleTranslation": "교육 이수 직원만 조작 가능; 가상 규칙",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000085",
+      "word": "efficient",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/efficient",
+          "locator": "adjective 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/efficient",
+          "locator": "US WNW/RH adjective",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [],
+      "pronunciation": {
+        "originalIPA": "/ɪˈfɪʃənt/",
+        "ipaCandidate": "/ɪˈfɪʃənt/",
+        "variantCandidates": [
+          "/ɛˈfɪʃənt/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000085:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "효율적인",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "an efficient process",
+                "ko": "효율적인 절차"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The new layout creates a more efficient process.",
+                "ko": "새 배치는 업무 절차를 더 효율적으로 만든다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "D",
+          "contextRefs": [],
+          "meaningGrammar": "효율적; 자원 낭비 최소화; effective와 구별",
+          "collocationExampleTranslation": "업무 절차 효율성; 유지; 업무 원문 문맥 미확보",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000087",
+      "word": "comply",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/comply",
+          "locator": "intransitive verb 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/comply",
+          "locator": "US intransitive verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OSHA",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303",
+          "locator": "comply with requirements",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/kəmˈplaɪ/",
+        "ipaCandidate": "/kəmˈplaɪ/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000087:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "준수하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "comply with regulations",
+                "ko": "규정을 준수하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "All vendors must comply with local regulations.",
+                "ko": "모든 공급업체는 현지 규정을 준수해야 한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.303"
+          ],
+          "meaningGrammar": "자동사 comply with 규정·요구; 직접목적어 금지",
+          "collocationExampleTranslation": "공급업체 현지 규정 준수; 가상 규칙",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000088",
+      "word": "regulation",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/regulation",
+          "locator": "noun 2a/b",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/regulation",
+          "locator": "COBUILD 1; US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Acquisition.gov",
+          "url": "https://www.acquisition.gov/far/52.212-4",
+          "locator": "(q) applicable rules and regulations",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.acquisition.gov/far/52.212-4"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˌreɡjəˈleɪʃən/",
+        "ipaCandidate": "/ˌrɛɡjəˈleɪʃən/",
+        "variantCandidates": [
+          "/ˌrɛɡəˈleɪʃən/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000088:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "규정",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "safety regulations",
+                "ko": "안전 규정"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The manual summarizes the safety regulations.",
+                "ko": "설명서는 안전 규정을 요약한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.acquisition.gov/far/52.212-4"
+          ],
+          "meaningGrammar": "가산 규정; safety regulations 복수",
+          "collocationExampleTranslation": "설명서가 안전 규정 요약; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000089",
+      "word": "authorize",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/authorize",
+          "locator": "transitive verb 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/authorize",
+          "locator": "US WNW/RH verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "CFPB",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/3/",
+          "locator": "consumer authorizes collection of fee",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.consumerfinance.gov/rules-policy/regulations/1005/3/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈɔθəraɪz/",
+        "ipaCandidate": "/ˈɔθəˌraɪz/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000089:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "권한을 부여하다; 허가하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "authorize access",
+                "ko": "접근을 허가하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Only the administrator can authorize access to the files.",
+                "ko": "관리자만 파일 접근을 허가할 수 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.consumerfinance.gov/rules-policy/regulations/1005/3/"
+          ],
+          "meaningGrammar": "타동사 authorize + 행위/사람; authorize someone to do",
+          "collocationExampleTranslation": "관리자 파일 접근 허가; 가상 권한 정책",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000090",
+      "word": "confidential",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/confidential",
+          "locator": "adjective 1a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/confidential",
+          "locator": "US WNW/RH adjective",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers",
+          "locator": "confidential merger information",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˌkɑnfəˈdenʃəl/",
+        "ipaCandidate": "/ˌkɑnfəˈdɛnʃəl/",
+        "variantCandidates": [
+          "/ˌkɑnfɪˈdɛnʃəl/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000090:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "기밀의",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "confidential information",
+                "ko": "기밀 정보"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Do not include confidential information in public reports.",
+                "ko": "공개 보고서에 기밀 정보를 포함하지 마세요."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers"
+          ],
+          "meaningGrammar": "형용사 기밀의; confidential information",
+          "collocationExampleTranslation": "공개 보고서 기밀 정보 금지; 가상 지침",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000091",
+      "word": "disclose",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/disclose",
+          "locator": "transitive verb 1a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/disclose",
+          "locator": "US WNW/RH verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers",
+          "locator": "disclosure of merger plans",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/dɪsˈkloʊz/",
+        "ipaCandidate": "/dɪsˈkloʊz/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000091:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "공개하다; 밝히다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "disclose a conflict of interest",
+                "ko": "이해충돌을 밝히다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Committee members must disclose any conflict of interest.",
+                "ko": "위원은 이해충돌이 있다면 이를 밝혀야 한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers"
+          ],
+          "meaningGrammar": "타동사 밝히다·공개하다; disclose information",
+          "collocationExampleTranslation": "이해충돌 공개 번역 유지; 정확 연어 별도 원문 미확인",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000092",
+      "word": "negotiate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/negotiate",
+          "locator": "transitive verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/negotiate",
+          "locator": "US WNW/RH verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [],
+      "pronunciation": {
+        "originalIPA": "/nɪˈɡoʊʃieɪt/",
+        "ipaCandidate": "/nɪˈɡoʊʃiˌeɪt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000092:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "협상하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "negotiate a contract",
+                "ko": "계약 조건을 협상하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The union will negotiate a new contract next month.",
+                "ko": "노동조합은 다음 달에 새 계약 조건을 협상할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "D",
+          "contextRefs": [],
+          "meaningGrammar": "타동사 계약을 협상하다; negotiate with 상대",
+          "collocationExampleTranslation": "노조가 새 계약 조건 협상; 유지; 업무 원문 본문 미확보",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000094",
+      "word": "terminate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/terminate",
+          "locator": "transitive verb 1a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/terminate",
+          "locator": "US RH verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Acquisition.gov",
+          "url": "https://www.acquisition.gov/far/52.212-4",
+          "locator": "(l)/(m) terminate contract",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.acquisition.gov/far/52.212-4"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈtɜrməneɪt/",
+        "ipaCandidate": "/ˈtɜrməˌneɪt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000094:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "종료하다; 해지하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "terminate an agreement",
+                "ko": "계약을 해지하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Either party may terminate the agreement with written notice.",
+                "ko": "어느 쪽이든 서면 통지로 계약을 해지할 수 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.acquisition.gov/far/52.212-4"
+          ],
+          "meaningGrammar": "타동사 종료·해지; 계약 해지 조건은 개별 계약에 따름",
+          "collocationExampleTranslation": "어느 당사자든 서면 통지로 해지 가능; 가상 조항",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000095",
+      "word": "amend",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/amend",
+          "locator": "transitive verb 2b",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/amend",
+          "locator": "US WNW/RH verb",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Oregon DAS",
+          "url": "https://www.oregon.gov/das/OPM/pages/amendments.aspx",
+          "locator": "When to Use Amendments",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.oregon.gov/das/OPM/pages/amendments.aspx"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/əˈmend/",
+        "ipaCandidate": "/əˈmɛnd/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000095:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "수정하다; 개정하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "amend a contract",
+                "ko": "계약서를 수정하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Both parties agreed to amend the contract.",
+                "ko": "양측은 계약서를 수정하는 데 동의했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.oregon.gov/das/OPM/pages/amendments.aspx"
+          ],
+          "meaningGrammar": "타동사 계약 내용을 수정·개정",
+          "collocationExampleTranslation": "계약서 수정 번역 적합; 실제 법률 조건 일반화 금지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000096",
+      "word": "provision",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/provision",
+          "locator": "noun legal clause",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/provision",
+          "locator": "US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Acquisition.gov",
+          "url": "https://www.acquisition.gov/far/52.212-4",
+          "locator": "(g) solicitation provision",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.acquisition.gov/far/52.212-4"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/prəˈvɪʒən/",
+        "ipaCandidate": "/prəˈvɪʒən/",
+        "variantCandidates": [
+          "/proʊˈvɪʒən/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000096:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "조항",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a contractual provision",
+                "ko": "계약 조항"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The contractual provision limits late fees.",
+                "ko": "그 계약 조항은 연체료를 제한한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.acquisition.gov/far/52.212-4"
+          ],
+          "meaningGrammar": "가산 조항; 공급·준비 의미 별개",
+          "collocationExampleTranslation": "연체료 제한 조항; 가상 조항",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000097",
+      "word": "obligation",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/obligation",
+          "locator": "noun 2a",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/obligation",
+          "locator": "US WNW/RH noun",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Acquisition.gov",
+          "url": "https://www.acquisition.gov/far/52.212-4",
+          "locator": "contract obligation to correct or replace",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.acquisition.gov/far/52.212-4"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˌɑbləˈɡeɪʃən/",
+        "ipaCandidate": "/ˌɑbləˈɡeɪʃən/",
+        "variantCandidates": [
+          "/ˌɑblɪˈɡeɪʃən/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000097:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "의무",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "fulfill an obligation",
+                "ko": "의무를 이행하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The supplier fulfilled its contractual obligations.",
+                "ko": "공급업체는 계약상의 의무를 이행했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.acquisition.gov/far/52.212-4"
+          ],
+          "meaningGrammar": "의무; fulfill an obligation; obligation to do",
+          "collocationExampleTranslation": "공급업체 계약상 의무 이행; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000098",
+      "word": "exempt",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/exempt",
+          "locator": "adjective 1",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/exempt",
+          "locator": "US WNW/RH adjective",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [],
+      "pronunciation": {
+        "originalIPA": "/ɪɡˈzempt/",
+        "ipaCandidate": "/ɪɡˈzɛmpt/",
+        "variantCandidates": [
+          "/ɛɡˈzɛmpt/"
+        ],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000098:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "면제된",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "exempt from a fee",
+                "ko": "수수료가 면제된"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Registered volunteers are exempt from the fee.",
+                "ko": "등록된 자원봉사자는 수수료가 면제된다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "D",
+          "contextRefs": [],
+          "meaningGrammar": "형용사 be exempt from; 동사 면제하다와 분리",
+          "collocationExampleTranslation": "자원봉사자 수수료 면제; 가상 조건; 동일 업무 문맥 미확보",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000099",
+      "word": "feasible",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/feasible",
+          "locator": "adjective 1/2",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/feasible",
+          "locator": "US WNW/RH adjective",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "NASA",
+          "url": "https://www.nasa.gov/reference/4-4-design-solution-definition/",
+          "locator": "4.4.1.2.4 feasible solution",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.nasa.gov/reference/4-4-design-solution-definition/"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/ˈfiːzəbəl/",
+        "ipaCandidate": "/ˈfizəbəl/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000099:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "실행 가능한",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a feasible solution",
+                "ko": "실행 가능한 해결책"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The engineers proposed a feasible solution to the problem.",
+                "ko": "엔지니어들은 문제에 대한 실행 가능한 해결책을 제안했다."
+              }
+            ]
+          },
+          "priorGrade": "W1",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.nasa.gov/reference/4-4-design-solution-definition/"
+          ],
+          "meaningGrammar": "실행 가능한; 제약 내 실현 가능; 최적·성공 보장과 다름",
+          "collocationExampleTranslation": "엔지니어의 해결책 제안 번역 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000100",
+      "word": "substantial",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/substantial",
+          "locator": "adjective amount sense",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/substantial",
+          "locator": "US WNW/RH adjective",
+          "scope": "POS/sense and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "GAO",
+          "url": "https://files.gao.gov/reports/GAO-26-107738/index.html",
+          "locator": "increase in publishing expenditures",
+          "scope": "workplace sense only; not exact collocation unless stated; no TOEIC statistics",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://files.gao.gov/reports/GAO-26-107738/index.html"
+        }
+      ],
+      "pronunciation": {
+        "originalIPA": "/səbˈstænʃəl/",
+        "ipaCandidate": "/səbˈstænʃəl/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; AI normalized written notation",
+        "note": "Printed candidates are not exhaustive; source stress conventions may differ.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000100:s01",
+          "pos": "adjective",
+          "baselineMeaningKo": "상당한",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a substantial increase",
+                "ko": "상당한 증가"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The report shows a substantial increase in operating costs.",
+                "ko": "보고서는 운영 비용이 상당히 증가했음을 보여 준다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://files.gao.gov/reports/GAO-26-107738/index.html"
+          ],
+          "meaningGrammar": "상당한 규모의; 수량 임계값 없음",
+          "collocationExampleTranslation": "운영 비용 상당한 증가; 유지",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    }
+  ]
+}
