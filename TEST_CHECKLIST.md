@@ -1,5 +1,11 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-023 Phase3 최종 증거 및 Phase4 게이트
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
+47018850002 safety114/114 policy3+3+4; 47018839699 193/193; #7 47018695957 docs safety SKIPPED; 47018541726 원본3 SHA 일치 보고, 총괄 Ubuntu 로그 확인/Windows 로컬·ZIP 미재검증, artifact15676922900 만료2026-12-10 11:17:59 KST. 47013902770 browser952/952, tree 동일. [명세 및 잔여 gate](ADR023_PHASE4_PERSISTENCE_TASK.md).
+---
+
+
 ## ADR-017 최종 복구 및 잔여 게이트
 2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
 CI #78 47015851100 exact f56e1e97251b658800c21a60313dd3b9e8eef30f: Chromium143945023328 SUCCESS, WebKit143945023240 FAILURE, beta/browser SKIPPED. 실제 원본 로그 복원 양쪽 PASS, revision4/events2/count1 hash9fba7f107a5a452b6f1e95686ca31ce93dbde276d0af1a069b653eff45aa6e76, duplicate same, next revision5/events3/count2 hash0e504c453044ed50536eaeeb05b15f57b36672cc1895e4f7300df02e822547a3. #77 crash 및 WebKit offline 실패 보존; #78 cache minimal FAIL 및 literal sub-observation 구분. 상세 artifact metadata/만료 및 미검증 [판정 문서](ADR017_FINAL_COORDINATOR_DECISION.md). 총괄 로그/경로 조회만, 시험 재실행/아티팩트 다운로드/실기기 없음.

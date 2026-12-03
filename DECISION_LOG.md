@@ -1,5 +1,11 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-023 Phase3 후속 종료 / Phase4 승인
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
+A #4 최종 3dab4b19… 수동 SHA/advisory 채택 방향 인정, Draft/main HOLD, 외부 독립 검증 보류. B #5 및 build-only 패키지 검증 인정, 실기기/HTTPS 배포 보류, 06-2 증거/계획 검토. C #3 feature/visual-05 병합 및 후속 CI 성공 인정, 05 보고만. Phase4 codex/adr023-phase4-persistence from a9220323501a593de093864a9eea274af6981679, 독립 초기 이관 crash/오프라인/계측 안전성 개선 승인, 기존 03 동결. [승인 명세](ADR023_PHASE4_PERSISTENCE_TASK.md).
+---
+
+
 ## ADR-017 최종 종료 승인
 2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
 담당 a9220323501a593de093864a9eea274af6981679 종료 인정. #78 명시적 별도 프로필 복원 양쪽 PASS, 초기 source/fence crash 양쪽 FAIL 및 WebKit cold offline FAIL/telemetry INCOMPLETE 유지. 전체 CI FAILURE 보존. 현재 담당 코드 동결 및 반복 시험 중단. Phase4 후속 설계/검증은 별도 승인 전 미실행. 상세 [ADR017_FINAL_COORDINATOR_DECISION](ADR017_FINAL_COORDINATOR_DECISION.md).

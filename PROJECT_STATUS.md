@@ -1,5 +1,11 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## Codex Phase3 종료 및 Phase4 현재 상태
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
+A #4 3dab4b19… 일상114/114 동결193/193, B #5 9ccff7ee… QA package CI47018541726 SUCCESS, C #3 merged ff99c0ec… CI952/952. Phase4 독립 개선 승인/아직 구현 미확인, 03 종료 상태 유지, 04-3 ADR027 계속. [상세](ADR023_PHASE4_PERSISTENCE_TASK.md). main/V3.4.1 및 ui-4 유지, V3.5.0 HOLD.
+---
+
+
 ## 04-3 인수인계 — VOC-04 v0.5.9
 2026-12-03 KST | 00-2 총괄 | 04-2 대화 한도 도달 → 04-3 TOEIC 단어 데이터베이스 인계. 기존 ADR-027 승인 승계만, 신규 개발 범위·출시 승인 아님.
 HEAD 3668980acc1192c50108e9f2d6e478b1e7a9b4a7; 82/500, 99/616 직접 링크; first100 59/100 direct/reviewer, editor100/100, 41 남음. 113 partial unlinked. AI QC proposal/human/release-ready/new ID 모두0. 이전289/289 보고 및 최신 CI47016657657 SUCCESS, sidecar26+18 raw 확인. 동일 승인 범위 계속. [인계](VOC04_HANDOVER_04_3.md).

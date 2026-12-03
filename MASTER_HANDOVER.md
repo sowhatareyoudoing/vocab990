@@ -1,5 +1,11 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## Codex Phase4 최신 승인
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
+[Phase4 업무 명세](ADR023_PHASE4_PERSISTENCE_TASK.md) 우선. Phase3 종료, #4/#5 Draft, #3 feature/visual-05 병합 완료. Codex 신규 독립 codex/adr023-phase4-persistence from a9220323501a593de093864a9eea274af6981679; 기존 03 동결, 04-3 계속. 운영/실기기/Phase5 미승인.
+---
+
+
 ## 04-2 → 04-3 인계
 2026-12-03 KST | 00-2 총괄 | 04-2 대화 한도 도달 → 04-3 TOEIC 단어 데이터베이스 인계. 기존 ADR-027 승인 승계만, 신규 개발 범위·출시 승인 아님.
 [VOC-04 인계 명세](VOC04_HANDOVER_04_3.md) 우선 확인. 기존 feature/vocab-release-adr027 최신점부터 계속. ADR027 범위/권한/금지 변경 없음.

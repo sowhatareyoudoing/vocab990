@@ -1,5 +1,11 @@
 # KNOWN_ISSUES — 결함 및 위험 추적
 
+## ADR-023 Phase3 최종 잔여 이슈
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
+#4 후보 workflow 신뢰 경계 및 #5 전용 검사 누락 가능성(통합 시 확인 필요), #5 BUG-UI-004 OPEN/iPhone NOT RUN, #3 운영/iPhone/cold offline 미검증. ADR017 초기 crash/ WebKit cold offline/telemetry 기존 차단 유지, Phase4 독립 개선 승인. [상세](ADR023_PHASE4_PERSISTENCE_TASK.md).
+---
+
+
 ## ADR-017 통합 차단 위험
 2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
 ADR017-R1 최초 이관 직후 SIGKILL source/fence 누락 두 엔진 FAIL(원인 완전 확정 아님), IDB rescue 및 쓰기 차단 PASS, 별도 복원 PASS이지 초기 문제 수정 아님. R2 WebKit cold offline FAIL, minimal Cache.put keys[]/value null 및 offline flag internal error, literal SW server stop 응답만 성공. R3 계측 INCOMPLETE, R4 quota/eviction/정확한 in-flight kill/power cut NOT RUN. 담당 보고 위험 ID 그대로, 운영 결함 발생 주장 아님. [상세](ADR017_FINAL_COORDINATOR_DECISION.md).
