@@ -137,3 +137,8 @@ jobs:
           node workstreams/04-vocab/release-adr027/validate-v0513.cjs
           node --test workstreams/04-vocab/release-adr027/validate-v0513.test.cjs
           if node workstreams/04-vocab/release-adr027/validate-v0513.cjs --release; then exit 1; fi
+      - name: Validate v0514 direct review, cumulative parity and unresolved queue
+        run: |
+          node workstreams/04-vocab/release-adr027/validate-v0514.cjs
+          node --test workstreams/04-vocab/release-adr027/validate-v0514.test.cjs
+          if node workstreams/04-vocab/release-adr027/validate-v0514.cjs --release; then exit 1; fi
