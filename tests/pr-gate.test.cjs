@@ -34,3 +34,20 @@ test('required verdict accepts only the exact expected results', () => {
     }
   }
 });
+
+test('coordinator documents allow regular edits; removal or move of protected records is full', () => {
+  const knowledge = ['MASTER_HANDOVER.md','DECISION_LOG.md','KNOWN_ISSUES.md','USER_REQUIREMENTS.md'];
+  for (const file of knowledge) {
+    assert.equal(classify(entry(file)), 'docs');
+    assert.equal(classify(entry(file, '000000', '100644', 'A')), 'docs');
+    assert.equal(classify(entry(file, '100644', '120000')), 'full');
+  }
+  for (const file of [...knowledge,'AGENTS.md','PROJECT_STATUS.md','PROJECT_SPEC.md','ROADMAP.md','CHANGELOG.md','TEST_CHECKLIST.md','DATA_SAFETY_SPEC.md','VOCAB_SCHEMA.md']) {
+    const removed = entry(file, '100644', '000000', 'D');
+    assert.equal(classify(removed), 'full');
+    assert.equal(classify(removed + entry('README.md','000000','100644','A')), 'full');
+  }
+  for (const file of ['tests/pr-gate.test.cjs','.github/workflows/development-pr.yml','scripts/pr-gate.cjs']) {
+    assert.equal(classify(entry('MASTER_HANDOVER.md') + entry(file)), 'full');
+  }
+});
