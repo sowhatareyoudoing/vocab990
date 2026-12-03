@@ -38,7 +38,11 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
  test(name+' settings date boundaries, persistence, real confirmation newlines',{timeout:45000},()=>fixture(engine,async(p,url)=>{
   await p.goto(url);await ready(p);await p.getByRole('button',{name:'설정',exact:true}).click();
   for(const width of [320,375,390,430]){await p.setViewportSize({width,height:844});const bounds=await p.locator('.settingsExamInput').evaluate(e=>{const r=e.getBoundingClientRect(),c=e.closest('.card').getBoundingClientRect();return {left:r.left,right:r.right,cl:c.left,cr:c.right,scroll:document.documentElement.scrollWidth,width:innerWidth}});assert.ok(bounds.left>=bounds.cl&&bounds.right<=bounds.cr+1,JSON.stringify(bounds));assert.ok(bounds.scroll<=bounds.width+1)}
-  await p.locator('.settingsExamInput').fill('2027-04-01');await ready(p);assert.equal(A.state(await raw(p,A.KEY)).data.settings.exam,'2027-04-01');
+  const examField=p.locator('.settingsExamInput');
+  await examField.fill('2027-04-01');
+  if(await examField.evaluate(field=>field===document.activeElement))await p.keyboard.press('Enter');
+  await p.waitForFunction(key=>VocabSafety.state(localStorage.getItem(key)).data.settings.exam==='2027-04-01',A.KEY);
+  await ready(p);assert.equal(A.state(await raw(p,A.KEY)).data.settings.exam,'2027-04-01');
   const backup=A.backup(A.state(await raw(p,A.KEY)).data,new Date().toISOString()),before=await raw(p,A.KEY);let msg='';
   p.removeAllListeners('dialog');p.on('dialog',d=>{msg=d.message();return d.dismiss()});
   await p.locator('input[type=file]').setInputFiles({name:'qa.json',mimeType:'application/json',buffer:Buffer.from(backup)});await p.waitForFunction(()=>!busy);assert.match(msg,/\n백업:/);assert.match(msg,/\n자동 병합/);assert.ok(!msg.includes('\\n'));assert.equal(await raw(p,A.KEY),before)
