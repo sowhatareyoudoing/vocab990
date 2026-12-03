@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "executionSha": "b67592877c16aa5184947da863c2993ef5598230",
+  "ciRunId": 47073173178,
+  "jobId": 144137523784,
+  "results": [
+    {
+      "n": 500,
+      "counts": {
+        "eligible": 800,
+        "refs": 1600,
+        "slots": 999,
+        "words": 500
+      },
+      "packets": 63,
+      "events": 77,
+      "activeFields": 1600,
+      "bundleBytes": 10898867,
+      "allPersistentBytes": 25424823,
+      "fileCount": 90,
+      "manifestSha256": "d493709974a36c82aa0188bdd04353cf9920cf5552595af83f295cc8b4d72840",
+      "checkpoint": {
+        "schemaVersion": 1,
+        "mode": "SCALE_FIXTURE_ONLY",
+        "baseSha256": "5f3587f5d7667d56c17c103afa0170555424a170d3a7b35e0fc64afad766b0a9",
+        "eventCount": 77,
+        "headEventId": "e1190cc41b042565918611976e29c48122e3a495f436c1ac1dd43d4a8b226db6",
+        "overlaySha256": "7c37059540897d626a29024646cca4fd25ec1d23a0136ee9a91150cd4e383f6f",
+        "status": "HOLD"
+      },
+      "identical": true,
+      "negativeCases": 14,
+      "recoveryCases": 3,
+      "runs": [
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 63.81,
+            "maxRssKiB": 86688,
+            "readBytes": 0,
+            "writeBytes": 1919690,
+            "units": 500,
+            "unit": "words",
+            "unitsPerSecond": 7836.06
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 80.33,
+            "maxRssKiB": 94804,
+            "readBytes": 1919690,
+            "writeBytes": 1916752,
+            "units": 3099,
+            "unit": "records",
+            "unitsPerSecond": 38579.47
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 209.7,
+            "maxRssKiB": 99656,
+            "readBytes": 1916752,
+            "writeBytes": 1615937,
+            "units": 999,
+            "unit": "slots",
+            "unitsPerSecond": 4763.94
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 347.9,
+            "maxRssKiB": 134972,
+            "readBytes": 3532689,
+            "writeBytes": 3347392,
+            "units": 63,
+            "unit": "packets",
+            "unitsPerSecond": 181.09
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 1133.38,
+            "maxRssKiB": 174244,
+            "readBytes": 8234607,
+            "writeBytes": 2268562,
+            "units": 77,
+            "unit": "events",
+            "unitsPerSecond": 67.94
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 621.22,
+            "maxRssKiB": 197064,
+            "readBytes": 9118358,
+            "writeBytes": 3487908,
+            "units": 77,
+            "unit": "events",
+            "unitsPerSecond": 123.95
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 353.65,
+            "maxRssKiB": 170020,
+            "readBytes": 32165723,
+            "writeBytes": 13324487,
+            "units": 10898867,
+            "unit": "output bytes",
+            "unitsPerSecond": 30818003.58
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 822.51,
+            "maxRssKiB": 227332,
+            "readBytes": 23505133,
+            "writeBytes": 0,
+            "units": 77,
+            "unit": "events",
+            "unitsPerSecond": 93.62
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 1299.52,
+            "maxRssKiB": 239004,
+            "readBytes": 11038048,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 10.77
+          }
+        ],
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 70.96,
+            "maxRssKiB": 87104,
+            "readBytes": 0,
+            "writeBytes": 1919690,
+            "units": 500,
+            "unit": "words",
+            "unitsPerSecond": 7046.35
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 85.26,
+            "maxRssKiB": 96476,
+            "readBytes": 1919690,
+            "writeBytes": 1916752,
+            "units": 3099,
+            "unit": "records",
+            "unitsPerSecond": 36346.24
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 202.31,
+            "maxRssKiB": 100008,
+            "readBytes": 1916752,
+            "writeBytes": 1615937,
+            "units": 999,
+            "unit": "slots",
+            "unitsPerSecond": 4937.99
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 369.53,
+            "maxRssKiB": 135144,
+            "readBytes": 3532689,
+            "writeBytes": 3347392,
+            "units": 63,
+            "unit": "packets",
+            "unitsPerSecond": 170.49
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 844.03,
+            "maxRssKiB": 171068,
+            "readBytes": 8234607,
+            "writeBytes": 2268562,
+            "units": 77,
+            "unit": "events",
+            "unitsPerSecond": 91.23
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 647.91,
+            "maxRssKiB": 196876,
+            "readBytes": 9118358,
+            "writeBytes": 3487908,
+            "units": 77,
+            "unit": "events",
+            "unitsPerSecond": 118.84
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 355.95,
+            "maxRssKiB": 169488,
+            "readBytes": 32165723,
+            "writeBytes": 13324487,
+            "units": 10898867,
+            "unit": "output bytes",
+            "unitsPerSecond": 30619140.88
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 804.3,
+            "maxRssKiB": 226428,
+            "readBytes": 23505133,
+            "writeBytes": 0,
+            "units": 77,
+            "unit": "events",
+            "unitsPerSecond": 95.74
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 1282.25,
+            "maxRssKiB": 238476,
+            "readBytes": 11038048,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 10.92
+          }
+        ]
+      ]
+    },
+    {
+      "n": 1000,
+      "counts": {
+        "eligible": 1599,
+        "refs": 3198,
+        "slots": 1999,
+        "words": 1000
+      },
+      "packets": 125,
+      "events": 151,
+      "activeFields": 3198,
+      "bundleBytes": 21787605,
+      "allPersistentBytes": 50833060,
+      "fileCount": 164,
+      "manifestSha256": "4c15af0b7fe63bab3d6f673851b1c6ae12e3719ebaedc39997c48a4c9bee6442",
+      "checkpoint": {
+        "schemaVersion": 1,
+        "mode": "SCALE_FIXTURE_ONLY",
+        "baseSha256": "61b50330c4516c949536328c0daee4f3fead5a32ad47999b848e6ad1eeb67036",
+        "eventCount": 151,
+        "headEventId": "3f01e76cb01dd2eb6368fe15bbc88258daa7e2e70ce7460442bf4ec107837d68",
+        "overlaySha256": "b84985134d1df8cbe1a761cac4269d22d811d6b10210ace8e4bca8ac33a47dd8",
+        "status": "HOLD"
+      },
+      "identical": true,
+      "negativeCases": 14,
+      "recoveryCases": 3,
+      "runs": [
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 117.32,
+            "maxRssKiB": 110180,
+            "readBytes": 0,
+            "writeBytes": 3840034,
+            "units": 1000,
+            "unit": "words",
+            "unitsPerSecond": 8523.62
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 163.32,
+            "maxRssKiB": 123960,
+            "readBytes": 3840034,
+            "writeBytes": 3834099,
+            "units": 6197,
+            "unit": "records",
+            "unitsPerSecond": 37942.79
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 314.21,
+            "maxRssKiB": 126128,
+            "readBytes": 3834099,
+            "writeBytes": 3233311,
+            "units": 1999,
+            "unit": "slots",
+            "unitsPerSecond": 6361.91
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 669.97,
+            "maxRssKiB": 204332,
+            "readBytes": 7067410,
+            "writeBytes": 6697240,
+            "units": 125,
+            "unit": "packets",
+            "unitsPerSecond": 186.58
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 1597.57,
+            "maxRssKiB": 276616,
+            "readBytes": 16407286,
+            "writeBytes": 4501837,
+            "units": 151,
+            "unit": "events",
+            "unitsPerSecond": 94.52
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 1227.83,
+            "maxRssKiB": 282868,
+            "readBytes": 18236202,
+            "writeBytes": 6969219,
+            "units": 151,
+            "unit": "events",
+            "unitsPerSecond": 122.98
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 702.09,
+            "maxRssKiB": 254020,
+            "readBytes": 64309079,
+            "writeBytes": 26633627,
+            "units": 21787605,
+            "unit": "output bytes",
+            "unitsPerSecond": 31032663.71
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 1552.63,
+            "maxRssKiB": 292016,
+            "readBytes": 46993026,
+            "writeBytes": 0,
+            "units": 151,
+            "unit": "events",
+            "unitsPerSecond": 97.25
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 2551.51,
+            "maxRssKiB": 402904,
+            "readBytes": 22076236,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 5.49
+          }
+        ],
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 118.6,
+            "maxRssKiB": 110088,
+            "readBytes": 0,
+            "writeBytes": 3840034,
+            "units": 1000,
+            "unit": "words",
+            "unitsPerSecond": 8432.02
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 158.85,
+            "maxRssKiB": 125528,
+            "readBytes": 3840034,
+            "writeBytes": 3834099,
+            "units": 6197,
+            "unit": "records",
+            "unitsPerSecond": 39010.84
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 318.22,
+            "maxRssKiB": 126836,
+            "readBytes": 3834099,
+            "writeBytes": 3233311,
+            "units": 1999,
+            "unit": "slots",
+            "unitsPerSecond": 6281.77
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 670.55,
+            "maxRssKiB": 205284,
+            "readBytes": 7067410,
+            "writeBytes": 6697240,
+            "units": 125,
+            "unit": "packets",
+            "unitsPerSecond": 186.41
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 1601.4,
+            "maxRssKiB": 275872,
+            "readBytes": 16407286,
+            "writeBytes": 4501837,
+            "units": 151,
+            "unit": "events",
+            "unitsPerSecond": 94.29
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 1236.56,
+            "maxRssKiB": 284616,
+            "readBytes": 18236202,
+            "writeBytes": 6969219,
+            "units": 151,
+            "unit": "events",
+            "unitsPerSecond": 122.11
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 702.29,
+            "maxRssKiB": 253076,
+            "readBytes": 64309079,
+            "writeBytes": 26633627,
+            "units": 21787605,
+            "unit": "output bytes",
+            "unitsPerSecond": 31023660.57
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 1540.21,
+            "maxRssKiB": 291864,
+            "readBytes": 46993026,
+            "writeBytes": 0,
+            "units": 151,
+            "unit": "events",
+            "unitsPerSecond": 98.04
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 2574.86,
+            "maxRssKiB": 403652,
+            "readBytes": 22076236,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 5.44
+          }
+        ]
+      ]
+    },
+    {
+      "n": 2000,
+      "counts": {
+        "eligible": 3200,
+        "refs": 6400,
+        "slots": 3999,
+        "words": 2000
+      },
+      "packets": 250,
+      "events": 300,
+      "activeFields": 6400,
+      "bundleBytes": 43532067,
+      "allPersistentBytes": 101592501,
+      "fileCount": 313,
+      "manifestSha256": "85fecf5157cc3ea2f5070c6cf7f343fac0a1a355d955ed358b5ea1467a9bb63e",
+      "checkpoint": {
+        "schemaVersion": 1,
+        "mode": "SCALE_FIXTURE_ONLY",
+        "baseSha256": "93809ebb4d07eb5b4244757e0243d998bd5d237d86a208305057f6ef0d4880c6",
+        "eventCount": 300,
+        "headEventId": "0c90326a9ea3a7c6a08fc3112745a52fdf99752a4ac082ebeb157bd9050d876b",
+        "overlaySha256": "9cfe5869ed39a375779feab2980e7a9250bff841c6d9084a4e9793482068fc4a",
+        "status": "HOLD"
+      },
+      "identical": true,
+      "negativeCases": 14,
+      "recoveryCases": 3,
+      "runs": [
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 212.17,
+            "maxRssKiB": 159348,
+            "readBytes": 0,
+            "writeBytes": 7687057,
+            "units": 2000,
+            "unit": "words",
+            "unitsPerSecond": 9426.5
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 288.73,
+            "maxRssKiB": 160876,
+            "readBytes": 7687057,
+            "writeBytes": 7675122,
+            "units": 12399,
+            "unit": "records",
+            "unitsPerSecond": 42943.62
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 599.6,
+            "maxRssKiB": 181732,
+            "readBytes": 7675122,
+            "writeBytes": 6468530,
+            "units": 3999,
+            "unit": "slots",
+            "unitsPerSecond": 6669.43
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 1321.09,
+            "maxRssKiB": 278232,
+            "readBytes": 14143652,
+            "writeBytes": 13402694,
+            "units": 250,
+            "unit": "packets",
+            "unitsPerSecond": 189.24
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 3157.47,
+            "maxRssKiB": 406780,
+            "readBytes": 32803123,
+            "writeBytes": 8944586,
+            "units": 300,
+            "unit": "events",
+            "unitsPerSecond": 95.01
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 2415,
+            "maxRssKiB": 470244,
+            "readBytes": 36460647,
+            "writeBytes": 13912730,
+            "units": 300,
+            "unit": "events",
+            "unitsPerSecond": 124.22
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 1349.86,
+            "maxRssKiB": 424884,
+            "readBytes": 128523210,
+            "writeBytes": 53193290,
+            "units": 43532067,
+            "unit": "output bytes",
+            "unitsPerSecond": 32249415.28
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 3055.56,
+            "maxRssKiB": 485944,
+            "readBytes": 93905444,
+            "writeBytes": 0,
+            "units": 300,
+            "unit": "events",
+            "unitsPerSecond": 98.18
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 5116.24,
+            "maxRssKiB": 591172,
+            "readBytes": 44147704,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 2.74
+          }
+        ],
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 201.12,
+            "maxRssKiB": 159932,
+            "readBytes": 0,
+            "writeBytes": 7687057,
+            "units": 2000,
+            "unit": "words",
+            "unitsPerSecond": 9944.2
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 270.9,
+            "maxRssKiB": 167176,
+            "readBytes": 7687057,
+            "writeBytes": 7675122,
+            "units": 12399,
+            "unit": "records",
+            "unitsPerSecond": 45770.11
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 595.98,
+            "maxRssKiB": 183244,
+            "readBytes": 7675122,
+            "writeBytes": 6468530,
+            "units": 3999,
+            "unit": "slots",
+            "unitsPerSecond": 6710.01
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 1301.79,
+            "maxRssKiB": 278216,
+            "readBytes": 14143652,
+            "writeBytes": 13402694,
+            "units": 250,
+            "unit": "packets",
+            "unitsPerSecond": 192.04
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 3093,
+            "maxRssKiB": 380748,
+            "readBytes": 32803123,
+            "writeBytes": 8944586,
+            "units": 300,
+            "unit": "events",
+            "unitsPerSecond": 96.99
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 2433.57,
+            "maxRssKiB": 469320,
+            "readBytes": 36460647,
+            "writeBytes": 13912730,
+            "units": 300,
+            "unit": "events",
+            "unitsPerSecond": 123.28
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 1372.47,
+            "maxRssKiB": 424632,
+            "readBytes": 128523210,
+            "writeBytes": 53193290,
+            "units": 43532067,
+            "unit": "output bytes",
+            "unitsPerSecond": 31718039.71
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 3049.71,
+            "maxRssKiB": 485832,
+            "readBytes": 93905444,
+            "writeBytes": 0,
+            "units": 300,
+            "unit": "events",
+            "unitsPerSecond": 98.37
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 5108.54,
+            "maxRssKiB": 591564,
+            "readBytes": 44147704,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 2.74
+          }
+        ]
+      ]
+    },
+    {
+      "n": 4000,
+      "counts": {
+        "eligible": 6399,
+        "refs": 12798,
+        "slots": 7999,
+        "words": 4000
+      },
+      "packets": 500,
+      "events": 600,
+      "activeFields": 12798,
+      "bundleBytes": 87139716,
+      "allPersistentBytes": 203341349,
+      "fileCount": 613,
+      "manifestSha256": "b4022935fa49d718833649f50a29aba68ce5474e2b092b4b82d0ec74510f9c8d",
+      "checkpoint": {
+        "schemaVersion": 1,
+        "mode": "SCALE_FIXTURE_ONLY",
+        "baseSha256": "46e307bf816dd0fc3eb549612fe64227a9f51104ed686313e9d71a55ef1c4595",
+        "eventCount": 600,
+        "headEventId": "e454eee0da2da3d766f443a24d6668612865cfda2fa129ed656cb08079b65d86",
+        "overlaySha256": "1a2511c003bdc7f4fb1b4ed23af26ae4519fff1ee4461151609f5eacf834435a",
+        "status": "HOLD"
+      },
+      "identical": true,
+      "negativeCases": 14,
+      "recoveryCases": 3,
+      "runs": [
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 362.12,
+            "maxRssKiB": 235444,
+            "readBytes": 0,
+            "writeBytes": 15378766,
+            "units": 4000,
+            "unit": "words",
+            "unitsPerSecond": 11046.05
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 490.62,
+            "maxRssKiB": 242552,
+            "readBytes": 15378766,
+            "writeBytes": 15354832,
+            "units": 24797,
+            "unit": "records",
+            "unitsPerSecond": 50542.67
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 1127.24,
+            "maxRssKiB": 277448,
+            "readBytes": 15354832,
+            "writeBytes": 12938873,
+            "units": 7999,
+            "unit": "slots",
+            "unitsPerSecond": 7096.08
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 2578.45,
+            "maxRssKiB": 500736,
+            "readBytes": 28293705,
+            "writeBytes": 26812634,
+            "units": 500,
+            "unit": "packets",
+            "unitsPerSecond": 193.92
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 6094.54,
+            "maxRssKiB": 774408,
+            "readBytes": 65580817,
+            "writeBytes": 17890916,
+            "units": 600,
+            "unit": "events",
+            "unitsPerSecond": 98.45
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 4774.49,
+            "maxRssKiB": 932636,
+            "readBytes": 72966970,
+            "writeBytes": 27855897,
+            "units": 600,
+            "unit": "events",
+            "unitsPerSecond": 125.67
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 2573.22,
+            "maxRssKiB": 620900,
+            "readBytes": 257241668,
+            "writeBytes": 106497268,
+            "units": 87139716,
+            "unit": "output bytes",
+            "unitsPerSecond": 33864025.26
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 6301.1,
+            "maxRssKiB": 937376,
+            "readBytes": 187962583,
+            "writeBytes": 0,
+            "units": 600,
+            "unit": "events",
+            "unitsPerSecond": 95.22
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 10258.38,
+            "maxRssKiB": 1265300,
+            "readBytes": 88345736,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 1.36
+          }
+        ],
+        [
+          {
+            "phase": "generate",
+            "elapsedMs": 371.66,
+            "maxRssKiB": 236008,
+            "readBytes": 0,
+            "writeBytes": 15378766,
+            "units": 4000,
+            "unit": "words",
+            "unitsPerSecond": 10762.53
+          },
+          {
+            "phase": "normalize",
+            "elapsedMs": 491.36,
+            "maxRssKiB": 245236,
+            "readBytes": 15378766,
+            "writeBytes": 15354832,
+            "units": 24797,
+            "unit": "records",
+            "unitsPerSecond": 50466.39
+          },
+          {
+            "phase": "queue",
+            "elapsedMs": 1125.75,
+            "maxRssKiB": 277848,
+            "readBytes": 15354832,
+            "writeBytes": 12938873,
+            "units": 7999,
+            "unit": "slots",
+            "unitsPerSecond": 7105.49
+          },
+          {
+            "phase": "packets",
+            "elapsedMs": 2522.64,
+            "maxRssKiB": 500568,
+            "readBytes": 28293705,
+            "writeBytes": 26812634,
+            "units": 500,
+            "unit": "packets",
+            "unitsPerSecond": 198.2
+          },
+          {
+            "phase": "commit",
+            "elapsedMs": 6141.8,
+            "maxRssKiB": 772708,
+            "readBytes": 65580817,
+            "writeBytes": 17890916,
+            "units": 600,
+            "unit": "events",
+            "unitsPerSecond": 97.69
+          },
+          {
+            "phase": "replay",
+            "elapsedMs": 4790.3,
+            "maxRssKiB": 933224,
+            "readBytes": 72966970,
+            "writeBytes": 27855897,
+            "units": 600,
+            "unit": "events",
+            "unitsPerSecond": 125.25
+          },
+          {
+            "phase": "export",
+            "elapsedMs": 2607.95,
+            "maxRssKiB": 621064,
+            "readBytes": 257241668,
+            "writeBytes": 106497268,
+            "units": 87139716,
+            "unit": "output bytes",
+            "unitsPerSecond": 33413144.06
+          },
+          {
+            "phase": "verify",
+            "elapsedMs": 6056.01,
+            "maxRssKiB": 942532,
+            "readBytes": 187962583,
+            "writeBytes": 0,
+            "units": 600,
+            "unit": "events",
+            "unitsPerSecond": 99.08
+          },
+          {
+            "phase": "negative",
+            "elapsedMs": 10273.83,
+            "maxRssKiB": 1264896,
+            "readBytes": 88345736,
+            "writeBytes": 0,
+            "units": 14,
+            "unit": "negative cases",
+            "unitsPerSecond": 1.36
+          }
+        ]
+      ]
+    }
+  ]
+}
