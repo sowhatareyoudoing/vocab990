@@ -52,7 +52,23 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22.16.0'
+      - name: ADR-023 approved date candidate scope and release identity
+        if: github.head_ref == 'codex/fix-ui-004-date' && github.event.pull_request.head.repo.full_name == github.repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=9fbe2a2f51086868a487c9c2c51f43db53cfbd63
+          git diff --exit-code "$base" HEAD -- manifest.webmanifest icon.svg package.json package-lock.json
+          git diff --no-renames --name-only -z "$base" HEAD | while IFS= read -r -d '' file; do
+            case "$file" in
+              index.html|sw.js|data-safety.js|tests/adr008-browser.cjs|.github/workflows/qa.yml) ;;
+              *) echo "Outside approved date scope"; exit 1;;
+            esac
+          done
+          sed 's/v3.4.1-ui004-1/v3.4.1-stability-1/g' data-safety.js | cmp - <(git show "$base:data-safety.js")
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.4.1'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.4.1-ui004-1')process.exit(1)"
       - name: ADR-008 approved patch scope and release identity
+        if: github.head_ref != 'codex/fix-ui-004-date' || github.event.pull_request.head.repo.full_name != github.repository
         shell: bash
         run: |
           set -euo pipefail
