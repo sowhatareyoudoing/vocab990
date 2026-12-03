@@ -1,0 +1,31 @@
+name: ADR-028 D0-R metadata probe
+on:
+  push:
+    branches: [feature/lexical-engine-adr028-d0-r]
+    paths:
+      - '.github/workflows/lexical-engine-d0-r.yml'
+permissions:
+  contents: read
+jobs:
+  metadata-only:
+    if: github.run_attempt == 1 && github.ref == 'refs/heads/feature/lexical-engine-adr028-d0-r'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify isolated scope before network probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = 24a870cbc1da701eb9c36a5b53645f9e43c54926
+          test "$(git hash-object workstreams/04-vocab/lexical-engine/c4-pilot-preregistration-v1.json)" = b2f96f420a3a7f4c8f303a69249b93a79de35934
+          test "$(git hash-object workstreams/04-vocab/lexical-engine/d0-r-metadata-probe.py)" = b4187e54c4e74396ca93512184fa6084406b312b
+          test "$(git diff --name-only 9c33bb685af3685cd3b8f8b4cdfcb5a411ba6db9 HEAD)" = "$(printf '%s\n' '.github/workflows/lexical-engine-d0-r.yml' 'workstreams/04-vocab/lexical-engine/d0-r-metadata-probe.py')"
+          python3 --version
+      - name: Single bounded Wikimedia metadata diagnostic
+        run: python3 workstreams/04-vocab/lexical-engine/d0-r-metadata-probe.py
