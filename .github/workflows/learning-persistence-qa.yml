@@ -94,6 +94,9 @@ jobs:
             persistence-${{ matrix.engine }}-result.json
 
   remaining:
+    permissions:
+      contents: read
+      actions: read
     if: >-
       ${{ github.ref == 'refs/heads/feature/learn-fsrs' && (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only')) }}
     runs-on: ubuntu-24.04
@@ -136,15 +139,24 @@ jobs:
           node --version
           npm ci
           npx --no-install playwright install --with-deps ${{ matrix.engine }}
+      - name: Download exact prior synthetic crash evidence
+        if: >-
+          ${{ startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only — artifact recovery') }}
+        uses: actions/download-artifact@v4
+        with:
+          name: learn-persistence-remaining-${{ matrix.engine }}
+          path: prior-crash-evidence
+          run-id: 47014547573
+          github-token: ${{ github.token }}
       - name: Actual browser remaining checks only
         shell: bash
         env:
           QA_MODE: >-
-            ${{ startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only — crash diagnosis') && 'recovery' || 'all' }}
+            ${{ startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only — crash diagnosis') && 'recovery' || startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only — artifact recovery') && 'artifact' || 'all' }}
         run: |
           set -euo pipefail
           args=()
-          if [ "$QA_MODE" = recovery ]; then args+=(--recovery-diagnostics); fi
+          if [ "$QA_MODE" = recovery ]; then args+=(--recovery-diagnostics); elif [ "$QA_MODE" = artifact ]; then args+=(--artifact-recovery); fi
           node workstreams/03-learning/persistence/remaining-browser-qa.cjs ${{ matrix.engine }} "${args[@]}" 2>&1 | tee persistence-remaining-${{ matrix.engine }}.log
       - uses: actions/upload-artifact@v4
         if: always()

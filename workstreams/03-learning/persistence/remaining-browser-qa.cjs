@@ -125,14 +125,62 @@ async function killRecovery(dir,host,mode='immediate'){
   assert.deepEqual(d.stats,ack.stats);assert.equal(d.afterGuardHash,ack.hash);const restored=await recover(p,'kill',ack),next=await append(p,'kill');assert.equal(next.stats.count,2);assert.equal(next.stats.events,3);return pass({...details,restored,next});
  }finally{if(ctx)await ctx.close();if(child.exitCode===null&&child.signalCode===null){if(child.connected)child.send('finish');try{await bounded(done,10000,'worker cleanup')}catch{child.kill('SIGKILL');await done}}}
 }
+async function artifactRecovery(dir,host){
+ const file=path.join('prior-crash-evidence','persistence-crash-evidence-'+engine+'-immediate.json'),raw=await fsp.readFile(file,'utf8'),a=JSON.parse(raw);
+ assert.equal(a.engine,engine);assert.equal(a.mode,'immediate');assert.equal(a.commit,'978c5a4752c14cb9b7c419d655949e5f12298893');assert.equal(a.signal.signal,'SIGKILL');
+ const expected='9fba7f107a5a452b6f1e95686ca31ce93dbde276d0af1a069b653eff45aa6e76',pre=a.preKill,post=a.postKill;
+ assert.equal(pre.hash,expected);assert.equal(post.hash,expected);assert.equal(digest(pre.raw),expected);assert.equal(digest(post.raw),expected);assert.equal(pre.raw,post.raw);
+ assert.equal(post.source,null);assert.equal(post.fence,null);assert.equal(post.probe.exists,true);assert.equal(post.guard.accepted,false);assert.equal(post.blockedWrite.committed,false);
+ assert.equal(pre.fence,'closed-fixture-writers-v1');const src=JSON.parse(pre.source),backup=JSON.parse(post.raw);assert.equal(src.fixture,true);assert.deepEqual(src,backup.payload.source.input);assert.deepEqual(pre.meta,backup.payload.meta);
+ let ctx;try{
+  ctx=await launch(dir);let p=await page(ctx,host.url);
+  const restored=await p.evaluate(async ({source,raw,expected})=>{
+   const f=fixture,n='explicit-rescue-target',key='adr017-fixture-source-'+n,fence='adr017-fixture-fence-'+n;
+   if(localStorage.length!==0)throw Error('target localStorage not empty');
+   // Simulated explicit import into a distinct empty synthetic target; never modify original crashed profile.
+   localStorage.setItem(key,source);await f.open(n);const h=f.h(n),staged=await h.restoreBackup(raw);
+   if(staged.phase!=='restore-staged')throw Error('restore not staged');
+   let writeBlocked=false;try{await f.apply(n,staged.revision,f.recall('second','s',f.T+2,f.card(1)))}catch{writeBlocked=true}
+   if(!writeBlocked)throw Error('staged write accepted');
+   await f.open(n);const target=f.h(n),stagedVerified=await target.status();await f.installFence(n);const meta=await target.activate(stagedVerified.revision,f.T);
+   const hash=await f.sha(await target.exportBackup());if(hash!==expected||localStorage.getItem(key)!==source||localStorage.getItem(fence)!=='closed-fixture-writers-v1')throw Error('rescue import mismatch');
+   return {meta,hash,stats:await f.stats(n),writeBlocked}
+  },{source:pre.source,raw:post.raw,expected});
+  assert.deepEqual(restored.meta,pre.meta);assert.deepEqual(restored.stats,pre.stats);assert.equal(restored.hash,expected);
+  await ctx.close();ctx=null;ctx=await launch(dir);p=await page(ctx,host.url);const replayed=await recover(p,'explicit-rescue-target',restored),next=await append(p,'explicit-rescue-target');assert.equal(next.stats.events,3);assert.equal(next.stats.count,2);
+  return pass({sourceRun:47014547573,sourceArtifact:file,artifactSha256:digest(raw),syntheticOnly:true,originalProfileModified:false,restored,replayed,next})
+ }finally{if(ctx)await ctx.close()}
+}
+async function minimalCacheControl(dir,ignored,disruption){
+ const literal='<html><h1>ADR017 offline control</h1></html>',expected=digest(literal);
+ const worker=`self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(new URL(e.request.url).pathname==='/literal')e.respondWith(new Response(${JSON.stringify(literal)},{headers:{'content-type':'text/html','x-adr017-control':'worker'}}))});self.addEventListener('message',e=>{if(e.data!=='put-control')return;e.waitUntil((async()=>{try{const c=await caches.open('adr017-worker-control'),url=new URL('/worker-value',self.location.origin).href;await c.put(url,new Response('worker-control'));const r=await c.match(url);e.ports[0].postMessage({keys:(await c.keys()).map(x=>x.url),value:r?await r.text():null})}catch(err){e.ports[0].postMessage({error:String(err)})}})())});`;
+ let requests=0,closed=false,ctx;const s=http.createServer((req,res)=>{requests++;if(req.url==='/control'){res.writeHead(200,{'Content-Type':'text/html','Cache-Control':'no-store'});res.end('<html><h1>online control</h1></html>')}else if(req.url==='/control-sw.js'){res.writeHead(200,{'Content-Type':'application/javascript','Cache-Control':'no-store'});res.end(worker)}else{res.writeHead(404);res.end('network negative control')}});
+ await new Promise((ok,bad)=>{s.once('error',bad);s.listen(0,'127.0.0.1',ok)});const origin='http://127.0.0.1:'+s.address().port;
+ const stop=async()=>{if(closed)return;closed=true;await new Promise(ok=>{s.close(ok);s.closeAllConnections()})};
+ try{
+  ctx=await launch(dir);let p=await ctx.newPage();await p.goto(origin+'/control');
+  await bounded(p.evaluate(async()=>{await navigator.serviceWorker.register('/control-sw.js');await navigator.serviceWorker.ready}),30000,'minimal worker readiness');await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:20000});
+  const cache=await bounded(p.evaluate(async()=>{const result={};try{const c=await caches.open('adr017-page-control'),url=new URL('/page-value',location.origin).href;await c.put(url,new Response('page-control'));const r=await c.match(url);result.page={keys:(await c.keys()).map(x=>x.url),value:r?await r.text():null}}catch(e){result.page={error:String(e)}}
+   result.worker=await new Promise(resolve=>{const c=new MessageChannel(),t=setTimeout(()=>{c.port1.close();resolve({error:'worker timeout'})},8000);c.port1.onmessage=e=>{clearTimeout(t);c.port1.close();resolve(e.data)};navigator.serviceWorker.controller.postMessage('put-control',[c.port2])});return result
+  }),20000,'minimal cache.put control');
+  // Confirm the SW literal control actually works online before inducing the disruption.
+  const online=await p.goto(origin+'/literal');assert.equal(online.status(),200);assert.equal(online.headers()['x-adr017-control'],'worker');assert.equal(digest(await online.text()),expected);
+  let navigation;const requestCount=requests;
+  if(disruption==='server-stop')await stop();else await ctx.setOffline(true);
+  p=await ctx.newPage();try{const r=await p.goto(origin+'/literal',{timeout:12000});navigation={status:r?.status(),marker:r?.headers()['x-adr017-control'],hash:r?digest(await r.text()):null}}catch(e){navigation={error:error(e)}}
+  const noNetwork= requests===requestCount;const served=navigation.status===200&&navigation.marker==='worker'&&navigation.hash===expected&&noNetwork;
+  const putOK=cache.page?.value==='page-control'&&cache.worker?.value==='worker-control';
+  return {status:served&&putOK?'PASS':'FAIL',disruption,cache,onlineLiteralVerified:true,navigation,servedWithoutNetwork:served,noNetwork,syntheticControlOnly:true,fullOfflineGate:'FAIL retained from #77'}
+ }finally{if(ctx)await ctx.close();await stop()}
+}
 async function main(){
- const diagnostic=process.argv.includes('--recovery-diagnostics');
- const out={commit:process.env.GITHUB_SHA??null,engine,node:process.version,qualification:'QA HOLD',mode:diagnostic?'recovery-diagnostics':'remaining-all',scope:'targeted follow-up only; full CI not rerun',physicalDiskExhaustion:'NOT_RUN',osEviction:'NOT_RUN',physicalPowerLoss:'NOT_RUN',exactInFlightKill:'NOT_RUN',groups:[]};
+ const diagnostic=process.argv.includes('--recovery-diagnostics'),artifact=process.argv.includes('--artifact-recovery');
+ const out={commit:process.env.GITHUB_SHA??null,engine,node:process.version,qualification:'QA HOLD',mode:artifact?'artifact-recovery':diagnostic?'recovery-diagnostics':'remaining-all',scope:'targeted follow-up only; full CI not rerun',physicalDiskExhaustion:'NOT_RUN',osEviction:'NOT_RUN',physicalPowerLoss:'NOT_RUN',exactInFlightKill:'NOT_RUN',groups:[]};
  const root=await fsp.mkdtemp(path.join(os.tmpdir(),'adr017-remaining-'));
  const resultPath='persistence-remaining-'+engine+'.json',save=()=>fs.writeFileSync(resultPath,JSON.stringify(out,null,2)+'\n');
  async function group(name,fn){let host;try{host=await server();const dir=path.join(root,name);await fsp.mkdir(dir);out.groups.push({name,...await fn(dir,host)})}catch(e){out.groups.push({name,status:'FAIL',error:error(e)})}finally{if(host)await host.close().catch(()=>{});save();console.log('REMAINING '+JSON.stringify(out.groups.at(-1)))}}
  try{
-  if(diagnostic){out.notRepeated={storageCapability:'run76 evidence retained',quota:'NOT_RUN; run76 no native quota error',chromiumOffline:'run76 PASS'};await group('process-kill-immediate', (dir,host)=>killRecovery(dir,host,'immediate'));await group('process-kill-settled', (dir,host)=>killRecovery(dir,host,'settled'));if(engine==='webkit')await group('offline-cold-start-diagnostic',(dir,host)=>offline(dir,host,true))}else{
+  if(artifact){out.notRepeated={baseline:'run72/76/77 retained',immediateCrash:'FAIL',quota:'NOT_RUN',webkitOffline:'FAIL',webkitTelemetry:'INCOMPLETE'};await group('explicit-rescue-import',artifactRecovery);if(engine==='webkit'){await group('minimal-server-stop-control',(dir,host)=>minimalCacheControl(dir,host,'server-stop'));await group('minimal-offline-flag-control',(dir,host)=>minimalCacheControl(dir,host,'offline-flag'))}}else if(diagnostic){out.notRepeated={storageCapability:'run76 evidence retained',quota:'NOT_RUN; run76 no native quota error',chromiumOffline:'run76 PASS'};await group('process-kill-immediate', (dir,host)=>killRecovery(dir,host,'immediate'));await group('process-kill-settled', (dir,host)=>killRecovery(dir,host,'settled'));if(engine==='webkit')await group('offline-cold-start-diagnostic',(dir,host)=>offline(dir,host,true))}else{
   await group('storage-capability',async(dir,host)=>{const browser=await types[engine].launch({headless:true});let ephemeral,persistent,ctx;try{const e=await browser.newContext();try{ephemeral=await capability(await page(e,host.url))}finally{await e.close()}}finally{await browser.close()}try{ctx=await launch(dir);persistent=await capability(await page(ctx,host.url))}finally{if(ctx)await ctx.close()}return {status:ephemeral.measurement.status==='COMPLETE'&&persistent.measurement.status==='COMPLETE'?'PASS':'INCOMPLETE',ephemeral,persistent}});
   await group('quota',quota);await group('process-kill',killRecovery);await group('offline-cold-start',offline);}
   out.status=out.groups.some(x=>x.status==='FAIL')?'FAIL':out.groups.every(x=>x.status==='PASS')?'PASS':'INCOMPLETE';save();console.log(JSON.stringify(out));if(out.status!=='PASS')process.exitCode=1;
