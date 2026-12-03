@@ -1,5 +1,10 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## ADR-028 — L00 초기 검토 접수 및 Phase A 착수
+2026-12-03 KST | 00-2 총괄. L00의 사용자 전달 초기 보고 접수 및 기존 승인 범위 이해 확인. 총괄 원격 조회: feature/lexical-engine-adr028 HEAD 0bab44aceb418c61e8b6cc1c37a7a5e27196b07a, 승인 명세 blob 0ae0bc897dc1ae4b9345fcb0085f52a2a1e8c205, 보고와 일치. ADR027 feature/vocab-release-adr027 HEAD 31ef6c6563be2b7298d4454601081d5c1897c554 유지, main 9fbe2a2f51086868a487c9c2c51f43db53cfbd63 유지. 초기 확인 COMPLETE; Phase A 기준선 독립 검증 NOT RUN, Phase B–E NOT STARTED. 신규 엔진 구현/시험/채택 미실시. Phase A 착수 지시: 불변 기준 SHA/원본 해시/기존 CI 근거/ID와 필드·품질 계약/권리·변경 허용 경로/마이그레이션 설계 검토, baseline 및 설계 기록을 신규 브랜치에 등록, 기존 시험 불필요한 재실행 금지. 한 작업 단위씩 진행하고 Phase A 결과 제출 후 B 진행 판단(기존 A–E 권한 변경 없음). F–H·실제 데이터 확장·영구 ID·통합·출시 미승인. 원격 보존 확인은 branch protection 또는 향후 쓰기 차단 보장 아님. V3.4.1 운영, V3.5.0 HOLD.
+---
+
+
 ## ADR-028 — VOCAB 990 LEXICON 신규 개발 방향
 2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
 ADR027 v0.5.21 31ef6c6563be2b7298d4454601081d5c1897c554: 500/616, direct145/173, first100100/100, targeted48/100, partial80 unlinked, release-ready0/human0. 실행 CI47047047696 SUCCESS, 548/548 담당 기록, report-only47047246229 SUCCESS. ADR027 일시 보류, 04-5에 중단 전달 필요. 새 feature/lexical-engine-adr028 생성 및 명세 0bab44aceb418c61e8b6cc1c37a7a5e27196b07a 등록 완료, 엔진 구현/시험/새 ChatGPT 프로젝트 개설 미실시. [명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md).

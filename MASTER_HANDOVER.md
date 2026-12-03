@@ -1,5 +1,10 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## ADR-028 L00 재개 기준
+2026-12-03 KST | L00 초기 명세 확인 보고 접수. [승인 명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md)의 blob 0ae0bc897dc1ae4b9345fcb0085f52a2a1e8c205 및 HEAD 일치 확인. Phase A 착수, 기준선/계약/권리/마이그레이션 설계와 증거 기록까지만 이번 작업 단위에서 수행. A 결과 보고 후 B 진행, 기존 승인 A–E 유지. ADR027 동결 기준 31ef6c6563be2b7298d4454601081d5c1897c554 변경 없음. F–H 및 운영 변경 금지.
+---
+
+
 ## VOCAB 990 LEXICON 분리 및 ADR-028 인계
 2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
 사용자는 신규 프로젝트/초기 L00 채팅을 개설. [ADR028 승인 명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md) 우선, 짧은 확인 후 Phase A부터 B–E 단계별 진행, 30개 기존 후보 비교 실험. 기존 ADR027 브랜치/데이터/ID/CI 보존 및 개발 일시 중단, alpha.1 미달. 00-2 총괄 유지, 채택·500 전환·확장·출시 별도 승인. Codex Phase4 기존 상태/다른 담당 권한 변경 없음.
