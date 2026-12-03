@@ -70,5 +70,7 @@ jobs:
           node workstreams/04-vocab/lexical-engine/migrate-baseline.mjs > "$tmp/second.ndjson"
           node --input-type=commonjs -e 'const fs=require("node:fs"),a=require("node:assert/strict"),{createHash}=require("node:crypto"); const b=fs.readFileSync(process.argv[1]),c=fs.readFileSync(process.argv[2]); a.deepEqual(b,c); const rows=b.toString("utf8").trimEnd().split("\n").map(JSON.parse); const count=t=>rows.filter(r=>r.type===t).length; a.equal(count("word-import"),500); a.equal(count("slot-import"),616); a.equal(count("proposal-import"),25); a.equal(count("import-manifest"),1); a.equal(count("import-checkpoint"),1); a.equal(count("source-snapshot"),4); a.equal(rows.length,1147); a.equal(rows.at(-1).type,"import-checkpoint"); a.equal(rows.at(-1).payload.releaseStatus,"HOLD"); a.equal(rows.at(-1).payload.linguisticCertification,false); console.log(JSON.stringify({status:"PASS",words:500,slots:616,proposals:25,events:rows.length,bytes:b.length,sha256:createHash("sha256").update(b).digest("hex"),repeatByteEquality:true,scope:"smoke/counts and repeated bytes only; full field, legacy, CSV and historical pin audit pending"}));' "$tmp/first.ndjson" "$tmp/second.ndjson"
           node workstreams/04-vocab/lexical-engine/audit-migration.cjs "$tmp/first.ndjson"
+          node workstreams/04-vocab/lexical-engine/audit-csv.cjs "$tmp/first.ndjson"
+          node workstreams/04-vocab/lexical-engine/audit-history.cjs "$tmp/first.ndjson"
           git diff --exit-code
           test -z "$(git status --porcelain)"
