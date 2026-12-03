@@ -1,0 +1,31 @@
+name: ADR-028 D0-B2 bounded source probe
+on:
+  push:
+    branches: [feature/lexical-engine-adr028-d0-b2]
+    paths:
+      - '.github/workflows/lexical-engine-d0-b2.yml'
+permissions:
+  contents: read
+jobs:
+  source-locators:
+    if: github.run_attempt == 1 && github.ref == 'refs/heads/feature/lexical-engine-adr028-d0-b2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify one-shot scope before network
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = d940cc7bd11485cbd69489a09b2e1ed480915d05
+          test "$(git hash-object workstreams/04-vocab/lexical-engine/d0-b2-source-probe.py)" = ad9ce65d7ecc6eedf5e654ec61907668ce635d79
+          test "$(git hash-object workstreams/04-vocab/lexical-engine/d0-b1-source-inspection-v1.json)" = 880efe13ae92c220af6d20474ea29a73f13f2d74
+          test "$(git diff --name-only ff04d7433d5b1dcd47824f70037a3b0c7429ec00 HEAD)" = "$(printf '%s\n' '.github/workflows/lexical-engine-d0-b2.yml' 'workstreams/04-vocab/lexical-engine/d0-b2-source-probe.py')"
+          python3 --version
+      - name: Bounded independent source lanes
+        run: python3 workstreams/04-vocab/lexical-engine/d0-b2-source-probe.py
