@@ -13,6 +13,12 @@ jobs:
         working-directory: frozen
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: b7b266e6634a05e4bd9de6f739b3dbd238ee5793
+          path: frozen
+          persist-credentials: false
+      - name: Verify exact frozen checkout
+        run: test "$(git rev-parse HEAD)" = b7b266e6634a05e4bd9de6f739b3dbd238ee5793
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '22.16.0'
