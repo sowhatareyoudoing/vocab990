@@ -1,0 +1,27 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const BASE="f2a5e529662aa3fb5b4366fa8dc46525cfcea3d7",PINS={"catalog500.json":"b1f3f5904f9655f8299f69a2f3e6c3f6f717267e","release-adr027/catalog500-disposition-v0514.json":"023f60be48b9a0f5228f0ac6dbdc93a30d3141c7","release-adr027/remaining-qc-v0514.json":"53538f2e91efe4ddd6df28f18496cf29fe0d1ef2"};
+const need=(x,m)=>{if(!x)throw Error(m)},eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),str=x=>typeof x==="string"&&x.trim().length>0;
+function srcCheck(s){need(s&&s.access==="body"&&s.accessed==="2026-12-03"&&/^https:\/\//.test(s.url)&&str(s.publisher)&&str(s.locator)&&str(s.scope)&&s.rights==="reference only; no source sentences or audio reproduced","source metadata")}
+function queue(L,O,D,pins){
+const e=new Map(D.evidence.flatMap(w=>w.senses.map(s=>[s.senseId,s]))),slots=O.slots.map(old=>{
+const x=e.get(old.senseId),z={...old};if(x){z.sourceState="new direct lexical and scoped workplace body";z.first100NewRecheck=true;z.blockers=old.blockers.filter(b=>b!=="exact current workplace context not rechecked in this revision");z.fieldStates={...old.fieldStates,pos:"same AI reread with two direct dictionaries",meaning:"selected scope directly checked; full QC pending",ipa:"written forms and stress checked; variants/audio pending",collocation:"same AI reread; exact context checked",example:"same AI reread; original retained",translation:"same AI reread; original retained or unapplied proposal",rights:"reference only; release rights pending",human:"NOT RUN"};}else if(z.sourceState.startsWith("new direct")){z.sourceState="historical direct link; not recertified";if(!z.blockers.includes("exact current workplace context not rechecked in this revision"))z.blockers=["exact current workplace context not rechecked in this revision",...z.blockers];}return z;});
+const n=new Set(slots.filter(s=>s.first100NewRecheck).map(s=>s.wordId)).size;
+return {version:"v0.5.15-work-queue",scope:"v0514 inventory with four targeted first100 rechecks; no release certification; unchanged disposition ledger v0514",pins,slots,metrics:{...O.metrics,first100TargetedCumulative:n,first100NotNewlyRechecked:100-n}}}
+function validate(a){
+const {C,L,O,D,blobs}=a;need(eq(blobs,PINS),"pinned inputs");need(D.version==="v0.5.15-targeted-first100"&&D.baseHead===BASE&&eq(D.pins,PINS),"evidence lineage");
+need(eq(D.evidence.map(e=>e.id),["v000001","v000002","v000006","v000007"]),"direct identities");
+for(const e of D.evidence){const r=C.existingEntries.find(x=>x.id===e.id),l=L.rows.find(x=>x.id===e.id);
+need(r&&l&&l.link&&l.existing&&e.existing&&r.headword===e.word&&eq(r.senses.map(s=>s.id),e.senses.map(s=>s.senseId)),"identity");
+need(e.sources.length===2&&eq(e.sources.map(s=>s.publisher),["Merriam-Webster","Collins"])&&new Set(e.sources.map(s=>s.url)).size===2,"dictionary independence");e.sources.forEach(srcCheck);
+need(e.ipa.length>0&&e.ipa.every(s=>/^\/[^/]+\/$/.test(s))&&str(e.ipaNote)&&e.ipaStatus.includes("NOT RUN")&&!e.independentHuman&&!e.rightsCleared&&!e.releaseReady&&!e.permanentIdAllocated,"IPA or rights gate");
+for(const x of e.senses){const s=r.senses.find(s=>s.id===x.senseId),q=O.slots.find(s=>s.senseId===x.senseId);
+need(q&&q.first100NewRecheck===false&&s.pos===x.pos&&s.toeic.grade===x.priorGrade&&s.meaningKo===x.meaningKo&&eq(s.collocations,x.originalCollocations)&&eq(s.examples,x.originalExamples),"original fields");srcCheck(x.context);need(!e.sources.some(s=>s.publisher===x.context.publisher)&&x.gradeProposal==="W1","context scope");
+need(str(x.editorNote)&&str(x.reviewerNote)&&x.applied===false&&x.disposition==="HOLD"&&x.aiQCPassProposed===false&&x.humanReviewed===false&&x.releaseReady===false&&x.permanentIdAllocated===false&&x.actualFrequency===null&&x.actualRank===null&&x.actualCoverage===null,"sense HOLD");
+need(x.patchProposal===null||Object.entries(x.patchProposal).every(([k,v])=>["meaningKo","collocationKo","exampleKo"].includes(k)&&str(v)),"patch scope");}}
+need(D.sourceAttempts.length===4&&D.sourceAttempts.every(x=>x.counted===false&&x.access!=="body"),"failed sources");
+need(eq(D.metrics,{words:4,senses:4,first100NewRechecks:4,newLinkedWords:0,newLinkedSenses:0,contextSupported:4,fullFieldPass:0,releaseReady:0}),"metrics");
+const q=queue(L,O,D,PINS);need(eq(q,a.queue),"queue parity");need(q.metrics.first100TargetedCumulative===24&&q.metrics.unlinkedWords===367&&q.metrics.unlinkedSenses===459&&q.metrics.partialUnlinked===96&&q.slots.length===616&&q.slots.every(s=>s.disposition==="HOLD"&&!s.releaseReady&&!s.humanReviewed&&!s.permanentIdAllocated),"queue gate");return {direct:D.metrics,ledger:L.metrics,queue:q.metrics}}
+function inputs(){const j={},blobs={};for(const n of Object.keys(PINS)){const b=fs.readFileSync(path.join(__dirname,'..',n));blobs[n]=crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');j[n]=JSON.parse(b)}return {blobs,C:j['catalog500.json'],L:j['release-adr027/catalog500-disposition-v0514.json'],O:j['release-adr027/remaining-qc-v0514.json'],D:JSON.parse(fs.readFileSync(path.join(__dirname,'qc-direct-v0515.json'),'utf8')),queue:JSON.parse(fs.readFileSync(path.join(__dirname,'remaining-qc-v0515.json'),'utf8'))}}
+module.exports={inputs,validate,queue};
+if(require.main===module){try{console.log(JSON.stringify(validate(inputs())));if(process.argv.includes('--release'))throw Error('release gate remains locked')}catch(e){console.error(e.message);process.exitCode=1}}

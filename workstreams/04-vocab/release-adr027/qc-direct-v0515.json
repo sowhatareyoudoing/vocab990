@@ -1,0 +1,358 @@
+{
+  "version": "v0.5.15-targeted-first100",
+  "baseHead": "f2a5e529662aa3fb5b4366fa8dc46525cfcea3d7",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "release-adr027/catalog500-disposition-v0514.json": "023f60be48b9a0f5228f0ac6dbdc93a30d3141c7",
+    "release-adr027/remaining-qc-v0514.json": "53538f2e91efe4ddd6df28f18496cf29fe0d1ef2"
+  },
+  "scope": "four first100 targeted lexical/context and AI field rechecks; no new linkage or pass certification; written IPA candidates only",
+  "evidence": [
+    {
+      "id": "v000001",
+      "word": "confirm",
+      "existing": true,
+      "ipa": [
+        "/kənˈfɜrm/"
+      ],
+      "ipaNote": "두 번째 음절 강세; rhotic vowel 표기 및 길이표시는 사전별 관례 차이. 예약 확정/확인 문맥 유지. 사실 확인과 예약 확정은 구분 설명 권장.",
+      "ipaStatus": "written notation candidates; audio and exhaustive variant check NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/confirm",
+          "locator": "2; verb; printed stress",
+          "scope": "selected sense/POS and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/confirm",
+          "locator": "COBUILD 3, American 2; printed US form",
+          "scope": "selected sense/POS and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000001:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "meaningKo": "확인하다",
+          "originalCollocations": [
+            {
+              "en": "confirm a reservation",
+              "ko": "예약을 확인하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Please confirm the room reservation by Thursday.",
+              "ko": "목요일까지 객실 예약을 확인해 주세요."
+            }
+          ],
+          "editorNote": "타동사 confirm + reservation, 전치사 불필요; by Thursday는 기한. 기존 예문 자연스럽고 한국어 뜻 유지. 객실인지 회의실인지는 문맥으로 결정.",
+          "reviewerNote": "원래 room reservation은 객실 해석 가능; 예약 확정 뉘앙스 보충 제안, 원문 미변경.",
+          "context": {
+            "publisher": "University of Oregon Business Affairs",
+            "url": "https://ba.uoregon.edu/procedure/3280",
+            "locator": "Step 6 hotel selection",
+            "scope": "호텔 예약 확인/확정",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000002",
+      "word": "attend",
+      "existing": true,
+      "ipa": [
+        "/əˈtend/",
+        "/əˈtɛnd/"
+      ],
+      "ipaNote": "두 번째 음절 강세; /e/와 /ɛ/는 DRESS 표기 관례 차이, 별개 발음 변이로 세지 않음.",
+      "ipaStatus": "written notation candidates; audio and exhaustive variant check NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/attend",
+          "locator": "transitive 1; intransitive 4b; printed stress",
+          "scope": "selected sense/POS and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/attend",
+          "locator": "American transitive 5 / 1; printed US form",
+          "scope": "selected sense/POS and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000002:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "meaningKo": "참석하다",
+          "originalCollocations": [
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Two technicians will attend the afternoon meeting.",
+              "ko": "기술자 두 명이 오후 회의에 참석할 것이다."
+            }
+          ],
+          "editorNote": "attend + meeting 타동사; attend to는 처리/돌봄의 다른 의미. 기술자 두 명, 오후 회의 번역 대응 확인.",
+          "reviewerNote": "기존 표현과 번역 유지. 법령은 과거 문서의 언어 용례만 사용, 현행성 판단 없음.",
+          "context": {
+            "publisher": "Washington State Legislature",
+            "url": "https://lawfilesext.leg.wa.gov/Law/WACArchive/2022/htm/WAC%20%2025%20%20TITLE/WAC%20%2025%20-%2050%20%20CHAPTER/WAC%20%2025%20-%2050%20-050.htm",
+            "locator": "WAC 25-50-050(3), archived 2022 text",
+            "scope": "직원의 회의 참석",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000006",
+      "word": "deliver",
+      "existing": true,
+      "ipa": [
+        "/dɪˈlɪvər/",
+        "/diːˈlɪvər/"
+      ],
+      "ipaNote": "둘째 음절 강세; MW의 첫 모음 두 표기 관찰, 두 번째 IPA는 MW 표기 변환 후보이며 음성·변이 전수 확인 미실시.",
+      "ipaStatus": "written notation candidates; audio and exhaustive variant check NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/deliver",
+          "locator": "transitive 2a; printed di-/dē- alternatives",
+          "scope": "selected sense/POS and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/deliver",
+          "locator": "COBUILD 1, American 1; printed US form",
+          "scope": "selected sense/POS and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000006:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "배송하다",
+          "originalCollocations": [
+            {
+              "en": "deliver a package",
+              "ko": "소포를 배송하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The courier will deliver the package to reception.",
+              "ko": "배송 기사가 소포를 안내 데스크로 배송할 것이다."
+            }
+          ],
+          "editorNote": "deliver + 물품 + to + 목적지. reception은 이 업무 문맥에서 접수처/안내 데스크로 해석 가능.",
+          "reviewerNote": "기존 의미와 번역 유지, 초성 모음 변이 후보만 별도 기록.",
+          "context": {
+            "publisher": "US Postal Service",
+            "url": "https://www.usps.com/smart-lockers/package-recipients.htm",
+            "locator": "How to Receive Packages / From Individual Senders step 1",
+            "scope": "소포를 지정 장소로 배송",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000007",
+      "word": "eligible",
+      "existing": true,
+      "ipa": [
+        "/ˈelɪdʒəbəl/",
+        "/ˈɛlɪdʒəbəl/",
+        "/ˈelədʒəbəl/"
+      ],
+      "ipaNote": "첫 음절 강세; DRESS 기호 차이 분리; MW 두 번째 음절 감소 모음 표기 변환 후보, 음성·변이 전수 확인 미실시.",
+      "ipaStatus": "written notation candidates; audio and exhaustive variant check NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/eligible",
+          "locator": "adjective 1a; printed reduced-vowel form",
+          "scope": "selected sense/POS and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/eligible",
+          "locator": "American adjective 2, Insurance collocations; printed US form",
+          "scope": "selected sense/POS and printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000007:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "자격이 있는",
+          "originalCollocations": [
+            {
+              "en": "eligible for a refund",
+              "ko": "환불 자격이 있다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Customers are eligible for a refund within thirty days.",
+              "ko": "고객은 30일 이내에 환불을 받을 자격이 있다."
+            }
+          ],
+          "editorNote": "eligible for + 명사 / eligible to + 동사. 30일 조건은 자체 예문의 가정, 실제 환불 법규로 표시하지 않음. 환불을 받을 자격이 있다 번역 정확.",
+          "reviewerNote": "연어 번역은 환불을 받을 자격이 있다가 더 자연스러움. 원문 및 등급 미변경.",
+          "context": {
+            "publisher": "Federal Trade Commission",
+            "url": "https://consumer.ftc.gov/consumer-alerts/2025/04/refund-checks-are-mail-eligible-publishers-clearing-house-customers",
+            "locator": "consumer alert, paragraphs 1 and 3",
+            "scope": "환불 대상 고객의 자격",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "collocationKo": "환불을 받을 자격이 있다"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "word": "confirm",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/confirm",
+      "access": "body unavailable",
+      "counted": false
+    },
+    {
+      "word": "attend",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/attend",
+      "access": "body unavailable",
+      "counted": false
+    },
+    {
+      "word": "deliver",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/deliver",
+      "access": "body unavailable",
+      "counted": false
+    },
+    {
+      "word": "eligible",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/eligible",
+      "access": "body unavailable",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 4,
+    "senses": 4,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 0,
+    "newLinkedSenses": 0,
+    "contextSupported": 4,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
