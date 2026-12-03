@@ -1,5 +1,11 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## ADR-023 Phase 3 최신 상태 (2026-12-03 KST)
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
+A #4 d169bb642677c3f1a79251c3f34d33ebfbfff773 CI47011687153 4 jobs SUCCESS, safety114/114, policy3/3. B #5 9ccff7ee57088c238e7ebcc8abd11c24d9fe816c CI47012086834 195/195, Windows100/100 보고, 실기기 NOT RUN. C #3 8e54befcf8bc2825ad790e768a77fee122a9d12c CI46905491913 browser952/952, Windows952 보고. 세 draft open/미병합 확인. A 보완, B build-only 준비, C 조건부 05 반영 승인(실제 미실시). Phase3 이전 일시 중지 상태는 역사 기록으로 대체. [상세](ADR023_PHASE3_COORDINATOR_TASK.md). main/V3.4.1 유지, ui-4 QA/ V3.5.0 HOLD. 03/04 독립 개발 유지.
+---
+
+
 ## 04-2 최신 상태 — ADR-026 종료 및 ADR-027 재개
 2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
 [최종 연구 보고](https://github.com/sowhatareyoudoing/vocab990/blob/b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b/workstreams/04-vocab/corpus/nlp-v02/VOC03_NLP_V020_REPORT.md); b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b. 최신 실제 Node 33/33+20 산술+21/21 및 6 규모 실행, 전체 CI FAILURE(모델 사전검증). AI holdout 24 lexical/17 sense/10 norm, 개선 lemma23/24 POS22/24 sense13 correct/0 wrong/4 abstain norm10/10. 실제 기출0, 모델 채택 NONE. 신규 독립 QC feature/vocab-release-adr027, 승인 문서 41dcf7b4f93c5aa0891d23c12e8d788836a4564f, base b7b266e6634a05e4bd9de6f739b3dbd238ee5793, [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 기존500/64 연결/81 슬롯/first100 41/legacy24 모두 연결/partial113 미연결; release-ready0/human0/new permanent IDs0. v0.5.8 재개 승인, 목표 v0.6.0-alpha.1, 새 QC 구현/실행 미실시. 기존 03/05/Codex 승인 범위 변경 없음. V3.5.0 HOLD 유지.

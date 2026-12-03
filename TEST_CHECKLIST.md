@@ -1,5 +1,11 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-023 Phase 3 원본 로그 확인
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
+CI47011687153: 4 jobs SUCCESS, safety 13+57+2+8+16+18=114/114, policy3/3 별도. CI47012086834: historical79/79, candidate Node70/70, browser46/46(HTTPS16 포함), 195/195, fail/cancel/skip0. 이전 47011521725 FAILURE 보존. CI46905491913 native SUCCESS, browser raw JSON passed952 failed0 actual loopback HTTP exact source; Windows 결과 담당 보고. 총괄 재실행/Windows 로컬 로그 확인/실제 iPhone 미실시. #4 실제 보호 강제, 의도적 불량 원격 PR, 수동 동결 workflow 실행 여부 미확인. #5 Windows HTTPS 정책 차단 및 실제 iOS date picker 미검증. #3 완전 cold offline/PWA 및 실제 iPhone/CSP 통합 미검증. 후속 gate [상세](ADR023_PHASE3_COORDINATOR_TASK.md).
+---
+
+
 ## ADR-026 최종 실제 CI 증거 및 ADR-027 게이트
 2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
 [CI 46930138499](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46930138499) exact b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b, 전체 FAILURE. preserved-vocab-baseline SUCCESS; frozen-corpus 33/33 및 arithmetic20/20; candidate 21/21 및 합성 scale 6/6 SUCCESS. model setup FAIL: Python3.11.9 x64 unavailable Ubuntu26.04, wheel stage skipped, 실제 모델 NOT RUN. Node22.16.0 Linux x64 AMD EPYC7763, fresh process baseline/candidate elapsed ms 10k41/78, 100k222/452, 1M1606/3751, peak RSS KiB 58032/62300, 81292/100560, 199488/199748. 단일 측정, CPU time/반복/신경망 아님; 4000 pseudo lemmas all POS X, near comparisons0. 실제 언어/기출/일반 중복 탐지 성능 보장 아님. V8 결과 별도 보존. ADR027 exact baseline+신규 회귀, 원본/ID/권리/증거/필드/shortlist gate/JSON CSV/500 actual+4000 synthetic 성능, first100·500 disposition과 QC/human/release-ready 분리. [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 총괄 로그 조회, 시험 재실행 아님.

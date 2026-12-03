@@ -1,5 +1,11 @@
 # KNOWN_ISSUES — 결함 및 위험 추적
 
+## ADR-023 Phase 3 후속 결함 상태
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
+BUG-UI-004 OPEN: #5 exact 후보 자동화195/195 Ubuntu 및 Windows100/100 보고, 실제 iOS 검증 및 운영 통합 미승인. 수정 완료/출시 해결로 표시 금지. PR #3 독립 Blob offline 대안 데이터 URL 검증 인정, WebKit 내부 원인 미확정 및 실제 iPhone/cold offline 미검증; 05 한정 조건부 병합 승인. 공통 CI 신뢰 경계: 후보 workflow 변조를 동일 이름 gate만으로 차단 불가, 보호 정책 미적용. [상세](ADR023_PHASE3_COORDINATOR_TASK.md). BUG-UI-003/PWA-001/ICON-001 기존 상태 유지.
+---
+
+
 ## ADR-025 후속 결함 상태 (2026-12-03 KST)
 2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
 BUG-UI-003 OPEN/출시 차단: ui-4 기존 설치에서 statusBar omitted, viewport-fit cover, Safe Area 59/34px, root padding79px 유지(사용자 제공 진단), 상단 흐림 지속, 최신 사용자 학습·조작 지장 없음. 이전 지장 보고와 현재 관찰 모두 보존. overscroll 가능 관찰은 원인 확정 아님. 신규 설치/이미지 정량화 NOT RUN. 추가 임시 수정/재배포/삭제·재설치 금지. [보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md).

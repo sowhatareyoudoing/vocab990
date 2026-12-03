@@ -1,5 +1,11 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## ADR-023 Phase 3 완료 후 인계
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
+세 독립 후보 구현·CI 성공, 원격 Draft 3건. A 공통 체계 보완 후 별도 병합 승인, B V3.4.1 날짜 후보 build-only/격리 QA 계획, C 05 독립 PR #3 exact 조건부 merge 승인. [후속 업무 명세](ADR023_PHASE3_COORDINATOR_TASK.md). 사용자 즉시 기기 작업 없음. Phase4/5 미승인, main/운영/기존 QA 불변. 04 ADR027 및 03 기존 승인 지속.
+---
+
+
 ## 04-2 최신 인수인계 — ADR-027
 2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
 ADR026 부분 종료, 모델 미실행/실패 CI/실제 기출 BLOCKED 보존. ADR014 QC 재개는 신규 feature/vocab-release-adr027에 한정, v0.5.8부터 기존100 및500 전수 검수. [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 원본·ID·기존 시험·출시 gate 유지, 실제 확장/출시/기출/외부 문의·구매 미승인. App Store TOEIC 전용 목표; 사용자 전수검수 및 중간 반복 승인 불필요.

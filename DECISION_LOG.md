@@ -1,5 +1,11 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-023 Phase 3 종료 및 후속 적용 판정
+2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
+A(#4) 공통 체계 방향 채택/보완 승인, main 병합 및 branch protection HOLD. 신규 지식관리 문서 연계, 기준 검사/신뢰 경계·동결 수동 CI 검증, 외부 강제 정책 미확정. B(#5) 독립 iPhone QA 후보 채택, 별도 QA 브랜치 build-only 패키지 및 계획 승인, 기존 ui-4/운영 변경·실제 배포/기기 시험 미승인. C(#3) exact head/base 및 2파일/CI 조건부 feature/visual-05 한정 PR 병합 승인, Codex 담당; 병합 후 CI 및 동일성 보고. 실제 병합 미실시. Phase4/5 미승인. [상세 후속 업무](ADR023_PHASE3_COORDINATOR_TASK.md).
+---
+
+
 ## ADR-027 — 출시용 어휘 품질 검수 재개
 2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
 ADR026 b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b 동결, [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46930138499) FAILURE: baseline/frozen/candidate SUCCESS, model preflight Python3.11.9 x64 unavailable Ubuntu26.04, stage skipped. 모델 비교/실제 기출 BLOCKED, 모델 채택 NONE. 연구 결과는 보존, 실제 기출 권리 확보를 출시 선행 조건으로 두지 않는다. 신규 독립 feature/vocab-release-adr027 from b7b266e6634a05e4bd9de6f739b3dbd238ee5793, v0.5.8 재개 및 목표 VOC-04 v0.6.0-alpha.1. ADR014 품질/출시 기준 유지, first100 전수 QC 후 기존500까지 중간 승인 없이 진행. 기존 원본/ID/검수 기록 보존, AI QC와 독립 인간 검수 및 출시 적격 구분. 후보 수 강제 금지. 실제 Catalog1000/2000/4000은 단계별 별도 승인. 권리/상표 검토와 출처 지표 분리, 독자 작성 콘텐츠, 실제 기출 빈도 null 유지. [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 기존 브랜치/main/운영 유지.
