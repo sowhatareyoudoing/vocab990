@@ -1,0 +1,146 @@
+name: V350 exact static asset configuration preflight
+on:
+  push:
+    branches: [qa/v3.5.0-rc-validation]
+    paths: ['.github/workflows/v350-cloudflare-assets-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_RC_QA_API_TOKEN }}
+      CF_ACCOUNT: ${{ secrets.CLOUDFLARE_RC_QA_ACCOUNT_ID }}
+    steps:
+      - name: Read-only token and existing QA Worker checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -u - <<'PY'
+          import os, json, re, hashlib, urllib.request, urllib.error
+          TOKEN=os.environ.get('CF_TOKEN','')
+          ACCOUNT=os.environ.get('CF_ACCOUNT','')
+          WORKER='vocab990-release-qa'
+          EXPECTED='6b17d2f5'
+          API='https://api.cloudflare.com/client/v4'
+          def stop(reason):
+              raise SystemExit(reason)
+          if not TOKEN:
+              stop('BLOCKED: required QA token secret unavailable')
+          print('QA token secret available; never printed')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  raise RuntimeError('Unexpected API redirect; stopped')
+          opener=urllib.request.build_opener(NoRedirect())
+          def get(path,label):
+              request=urllib.request.Request(API+path,headers={'Authorization':'Bearer '+TOKEN,'Accept':'application/json','User-Agent':'VOCAB990-QA/1.0'},method='GET')
+              try:
+                  with opener.open(request,timeout=20) as response:
+                      status=response.status
+                      raw=response.read(2*1024*1024+1)
+              except urllib.error.HTTPError as err:
+                  codes=[]
+                  try:
+                      body=json.loads(err.read(65536))
+                      codes=[e['code'] for e in body.get('errors',[]) if isinstance(e.get('code'),int)]
+                  except Exception:
+                      pass
+                  stop(f'BLOCKED: {label} HTTP {err.code}; API codes {codes}; no response content printed')
+              except Exception:
+                  stop(f'BLOCKED: {label} network or protocol error')
+              if len(raw)>2*1024*1024:
+                  stop(f'BLOCKED: {label} oversized response')
+              try:
+                  data=json.loads(raw)
+              except Exception:
+                  stop(f'BLOCKED: {label} invalid JSON')
+              if status!=200 or data.get('success') is not True:
+                  codes=[e['code'] for e in data.get('errors',[]) if isinstance(e.get('code'),int)]
+                  stop(f'BLOCKED: {label} API codes {codes}')
+              print(f'PASS GET {label} HTTP 200')
+              return data
+          if not ACCOUNT:
+              # Minimal discovery, do not log account identifiers/names or inspect unrelated Workers.
+              accounts=get('/accounts?page=1&per_page=5','account identification')
+              rows=accounts.get('result')
+              info=accounts.get('result_info') or {}
+              if not isinstance(rows,list) or len(rows)!=1 or info.get('total_count',1)!=1 or info.get('total_pages',1)>1:
+                  stop('BLOCKED: cannot uniquely identify account; supply CLOUDFLARE_RC_QA_ACCOUNT_ID as a separate secret')
+              ACCOUNT=rows[0].get('id','')
+          if not re.fullmatch('[0-9a-fA-F]{32}',ACCOUNT):
+              stop('BLOCKED: account identifier unavailable or invalid')
+          print('Account identifier resolved without printing value')
+          base='/accounts/'+ACCOUNT
+          token=get(base+'/tokens/verify','account-token verification')['result']
+          if token.get('status')!='active':
+              stop('BLOCKED: token not active')
+          print('PASS account-owned token active')
+          target=base+'/workers/scripts/'+WORKER
+          deployments=get(target+'/deployments','isolated Worker deployment list')['result']
+          rows=deployments.get('deployments') if isinstance(deployments,dict) else deployments
+          if not isinstance(rows,list) or len(rows)!=1:
+              stop('BLOCKED: unexpected deployment history; require explicit review')
+          dep=rows[0]
+          versions=dep.get('versions',[])
+          if len(versions)!=1 or versions[0].get('percentage')!=100:
+              stop('BLOCKED: expected a single active version receiving 100%')
+          version=versions[0].get('version_id','')
+          if not re.fullmatch('[0-9a-fA-F-]{36}',version) or not version.startswith(EXPECTED):
+              stop('BLOCKED: active version differs from user-observed baseline')
+          print('PASS isolated Worker',WORKER,'active version',version,'traffic 100%')
+          sub=get(target+'/subdomain','isolated Worker subdomain')['result']
+          if sub.get('enabled') is not True:
+              stop('BLOCKED: workers.dev endpoint disabled')
+          print('PASS workers.dev enabled; preview enabled:',sub.get('previews_enabled'))
+          settings=get(target+'/settings','isolated Worker settings')['result']
+          details=get(target+'/versions/'+version,'active version details')['result']
+          if not isinstance(settings,dict) or not isinstance(details,dict) or details.get('id')!=version:
+              stop('BLOCKED: unexpected settings/version response')
+          def fingerprint(obj):
+              return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+          resources=details.get('resources') or {}
+          script=resources.get('script') or {}
+          runtime=resources.get('script_runtime') or {}
+          bindings=settings.get('bindings')
+          print('Settings canonical SHA256',fingerprint(settings))
+          print('Version canonical SHA256',fingerprint(details))
+          print('Settings binding count:',len(bindings) if isinstance(bindings,(list,dict)) else 'not supplied')
+          handlers=script.get('handlers')
+          print('Script handlers count:',len(handlers) if isinstance(handlers,list) else 'not supplied')
+          print('Script metadata present:',bool(script))
+          print('Runtime metadata present:',bool(runtime))
+          for key in ('compatibility_date','compatibility_flags'):
+              val=settings.get(key,runtime.get(key))
+              if isinstance(val,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',val):
+                  print(key,val)
+              elif isinstance(val,list) and all(isinstance(x,str) and re.fullmatch(r'[a-zA-Z0-9_-]{1,100}',x) for x in val):
+                  print(key,json.dumps(val))
+          print('Asset config returned in settings:',isinstance(settings.get('assets'),dict))
+          version_config=get(base+'/workers/workers/'+WORKER+'/versions/'+version+'?include=modules,sourcemaps','exact version config')['result']
+          worker_config=get(base+'/workers/workers/'+WORKER,'exact Worker config')['result']
+          if version_config.get('id')!=version or worker_config.get('name')!=WORKER:
+              stop('BLOCKED: identity mismatch')
+          print('Version config keys:',sorted(version_config))
+          print('Worker config keys:',sorted(worker_config))
+          # Print only nonsecret, bounded routing metadata and module summaries.
+          assets=version_config.get('assets')
+          if not isinstance(assets,dict) or not isinstance(assets.get('config'),dict):
+              stop('BLOCKED: explicit assets config not returned')
+          config=assets['config']
+          print('Assets config keys:',sorted(config))
+          for key in ('base_path','html_handling','not_found_handling','run_worker_first'):
+              print('Asset',key,json.dumps(config.get(key)))
+          print('Main module present:',bool(version_config.get('main_module')))
+          modules=version_config.get('modules')
+          print('Modules supplied:',isinstance(modules,list),'count:',len(modules or []))
+          for module in modules or []:
+              print('Module bytes:',len(module.get('content_base64','')),'type:',module.get('content_type',''))
+          for key in ('bindings','env','compatibility_date','compatibility_flags','limits','placement','cache_options','migration_tag','usage_model','logpush','observability','package_dependencies'):
+              if key in version_config:
+                  v=version_config[key]
+                  print('Version field',key,'type',type(v).__name__,'empty',not bool(v),'sha256',fingerprint(v))
+          print('Full version config SHA256',fingerprint(version_config))
+          print('Worker config SHA256',fingerprint(worker_config))
+          print('PASS detailed version configuration read; no mutation')
+          PY
