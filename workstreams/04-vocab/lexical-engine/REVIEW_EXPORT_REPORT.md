@@ -1,0 +1,19 @@
+# ADR-028 B6 — deterministic internal review export checkpoint
+2026-12-03 KST | L01 | lexical-engine v0.1.0-alpha.1 in development
+Execution 9c68cc6d1c4811ce76814c94a511ea0e6e91771b, parent 55dfcd4ce9f4044fcc32fcdf8eccc84360155d50. CI [47070196142](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47070196142), job144127332782 SUCCESS; exact run head and original job log checked; Node22.16.0. B6 9/9, B5 20/20, B4 24/24, B3 11/11, B2 46/46, B1 9/9, migration negatives23/23 and controls2/2 PASS; Node suites fail0/skipped0. Allowed diff: two CJS files, REVIEW_EXPORT_CONTRACT.md, B7_VERIFICATION_BACKLOG.md, one dedicated CI invocation. No original/dependency changes.
+B6 technical PASS. Exact B1 state and separate B5 synthetic history/overlay plus B3 review metadata, six CSVs, deterministic report and manifest. 500 words/616 slots/25 historical proposals, six source pins/four snapshots, all HOLD; original slot grades D2/T29/U578/W1 7; HIGH239 words/355 slots, ELEVATED261/261, no direct link443 slots. Original payloads/IDs/rights/evidence/grades/queue preserved; all AI QC pass proposals, independent human, release ready and new permanent IDs zero; actual exam metrics null. APPLY/CANCEL/RESTORE history 3 events, final active batch1/fields2; original outputs unchanged across transitions. 
+Actual independent processes and separate trial/output directories: eleven files, 9,560,333 bytes total, byte equality and exact regeneration verified. Manifest SHA256 7b5ea0b8019c4eaadae9d480c2ef7d4111e44cfc22b7cf2eb2d06a04a003f366. B5 final head 8f11044356ab91fb3995428f387ff6088bcef8ef306aa5cb3306c5073e28e4f4, overlay SHA256 98cf08e71058268959c0639aceb21bc8464f98c9903923070e2e6c6faba3e4eb. Manifest contains schema1, full B1/B5 checkpoints, B3 digest, ten payload byte sizes and hashes, CSV columns/rows; manifest self-hash excluded and separately recorded.
+| Payload | Bytes | SHA256 |
+|---|---:|---|
+| original-state.json |4581509|4ace698dd153d1bae0cb7ed542c81a5ec481fcd93089f75872551c7137c9b8c4|
+| proposals.csv |62887|d3b370a041318df1a4ee53447ab2077cfc151750ed65bc6bc3494ced936e19f9|
+| review-report.md |2478|200deebf4a789012a4a7c921f29bc39b7708d09f34a79bfab9706a497abf5010|
+| review-state.json |1020217|eed68fb7c1058179d6b095960f045f13762bc59476e89fb6a313a4946188732a|
+| slots.csv |2056130|57bef4c8e13a69eb90cf2b7ded919f35302e03c687672777f4bcf750452acee9|
+| sources.csv |1542|51869c0cab77f2173b50f181eaa7d4a3aab0a1f8683e04c598643e69230636d2|
+| synthetic-events.csv |6209|5b25b98c509ffeb45b61633c0a2ec6671f224e7de99b8bbabb90476635892eb3|
+| synthetic-overlay.csv |903|72aebe2aec2ca755181429b175893dc88505ab09050a8e3011e59360163ad24c|
+| synthetic-state.json |6536|d9b66e22c2b15adfb44fce26e5b831cd10850fd03d2595b3cbd3f164366ea929|
+| words.csv |1817310|412da38f21c5ad4c0910daaa0b993d21c9ccf364139007d76300f525fb1a61ef|
+CSV independent parser roundtrip, formula-leading/special-character/null fixtures, missing/extra fields and UTF-8 checks PASS; reversible j:canonical-json cell encoding chosen for internal programmatic use, not unprefixed spreadsheet display. Rehashed invalid UTF-8 CSV, missing/extra files, stale export, corrupt event, unsafe path, symlink, overwrite and release modes rejected. Output only temporary; bundle atomic publication/power-loss durability not claimed. No actual release export, external redistribution, language QC, rights clearance or real lexical change. CI action runtime warning remains technical debt.
+Resume B7: registered B7_VERIFICATION_BACKLOG.md includes multi-field SIGKILL, forced synchronized publication race, trusted checkpoint tail deletion detection; plus full relevant ADR027 regression and synthetic4000 scalability. All three new residual-risk checks NOT RUN in B6. Phase A/B PARTIAL; Phase C external rights and comparison pending, F-H unapproved. No main merge, operational integration, deployment or actual expansion. Report-only checkpoint outside workflow push paths; no new CI claimed.
