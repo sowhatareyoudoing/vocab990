@@ -1,0 +1,574 @@
+{
+  "version": "v0.5.13-integration-rights",
+  "scope": "read-only reconciliation and planning, not operating migration, visual rendering, legal clearance or approval",
+  "sourcePins": {
+    "catalog": {
+      "blob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e"
+    },
+    "learning": {
+      "branch": "feature/learn-fsrs",
+      "head": "a9220323501a593de093864a9eea274af6981679",
+      "specBlob": "b57634f1660950e29f0b6c681e91e4a8cf178267",
+      "contractBlob": "ff5a82fe6b3d9beb9264f85066baf70f8da8134a",
+      "reportBlob": "cc0e7fd4404046c0876e12e7001a8c6f90bde35d"
+    },
+    "visual": {
+      "branch": "feature/visual-05",
+      "head": "aca0fecb5b404ce59505d1e228010321007fb1c0",
+      "guideBlob": "e21c44d421abd9047791c7c0f613f2a477571105",
+      "reportBlob": "224b0864f18eb063535e396d82914d607a91212f",
+      "mapBlob": "67578cb79bb4bca24756a4f57a5411dd6e37b1d0"
+    }
+  },
+  "rights": [
+    {
+      "source": "NGSL 1.2",
+      "url": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "locator": "NGSL 1.2 release, list files and Creative Commons license",
+      "access": "body",
+      "accessed": "2026-12-03",
+      "observation": "2809 headword/lexical units, source authors Browne/Culligan/Phillips, CC BY-SA 4.0. Existing exact-list count only; no new raw list/rank publication."
+    },
+    {
+      "source": "TSL 1.2",
+      "url": "https://www.newgeneralservicelist.com/toeic-service-list",
+      "locator": "introductory description and Creative Commons license",
+      "access": "body",
+      "accessed": "2026-12-03",
+      "observation": "1250 list units from about 1.5 million preparation-material words; not verified actual TOEIC items. Browne/Culligan, CC BY-SA 4.0. No coverage claim for VOCAB 990."
+    },
+    {
+      "source": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "locator": "Deed: attribution, ShareAlike and no additional restrictions",
+      "access": "body",
+      "accessed": "2026-12-03",
+      "observation": "Commercial reuse may be allowed subject to conditions; attribution, license link, change notice, same license for adaptation, no added restrictions. Exact database adaptation, platform restrictions, and legal code assessment remain pending."
+    },
+    {
+      "source": "Apple",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "locator": "5.2, 5.2.1–5.2.2",
+      "access": "body",
+      "accessed": "2026-12-03",
+      "observation": "Original or licensed content, nonmisleading metadata, authorization for third-party services. Final app metadata and rights documentation not reviewed for distribution."
+    },
+    {
+      "source": "ETS",
+      "url": "https://www.ets.org/legal/trademarks.html",
+      "locator": "Special Information for Publication Titles, Websites or Mobile Apps; Trademark Review and Approval",
+      "access": "body",
+      "accessed": "2026-12-03",
+      "observation": "Use independent branding, correct permitted trademark presentation and nonendorsement notice when applicable; no submission or authorization. No claim of affiliation."
+    },
+    {
+      "source": "ETS licensing",
+      "url": "https://www.ets.org/legal/permissions/licensing.html",
+      "locator": "Licensing Policies; prior rights spec preserved",
+      "access": "body",
+      "accessed": "2026-12-03",
+      "observation": "No actual test acquisition, copying, contact or contract; separate licensing status unresolved. Historical T evidence only, not recertified."
+    }
+  ],
+  "mapping": [
+    {
+      "wordId": "v000001",
+      "word": "confirm",
+      "visualAnchor": "confirm a reservation",
+      "existingSenseIds": [
+        "v000001:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000001:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000002",
+      "word": "attend",
+      "visualAnchor": "attend a meeting",
+      "existingSenseIds": [
+        "v000002:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000002:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000003",
+      "word": "purchase",
+      "visualAnchor": "purchase supplies",
+      "existingSenseIds": [
+        "v000003:s01",
+        "v000003:s02"
+      ],
+      "exactCollocationCandidates": [
+        "v000003:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000004",
+      "word": "available",
+      "visualAnchor": "available seats",
+      "existingSenseIds": [
+        "v000004:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000004:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000005",
+      "word": "receipt",
+      "visualAnchor": "keep a receipt",
+      "existingSenseIds": [
+        "v000005:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000005:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000006",
+      "word": "deliver",
+      "visualAnchor": "deliver a package",
+      "existingSenseIds": [
+        "v000006:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000006:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000007",
+      "word": "eligible",
+      "visualAnchor": "eligible for a refund",
+      "existingSenseIds": [
+        "v000007:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000007:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000008",
+      "word": "complimentary",
+      "visualAnchor": "complimentary breakfast",
+      "existingSenseIds": [
+        "v000008:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000008:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000009",
+      "word": "mandatory",
+      "visualAnchor": "mandatory training",
+      "existingSenseIds": [
+        "v000009:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000009:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000010",
+      "word": "inventory",
+      "visualAnchor": "check inventory",
+      "existingSenseIds": [
+        "v000010:s01",
+        "v000010:s02"
+      ],
+      "exactCollocationCandidates": [
+        "v000010:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000011",
+      "word": "reimburse",
+      "visualAnchor": "reimburse travel expenses",
+      "existingSenseIds": [
+        "v000011:s01"
+      ],
+      "exactCollocationCandidates": [],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000012",
+      "word": "renovate",
+      "visualAnchor": "renovate the lobby",
+      "existingSenseIds": [
+        "v000012:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000012:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000013",
+      "word": "allocate",
+      "visualAnchor": "allocate resources",
+      "existingSenseIds": [
+        "v000013:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000013:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000014",
+      "word": "waive",
+      "visualAnchor": "waive a fee",
+      "existingSenseIds": [
+        "v000014:s01",
+        "v000014:s02"
+      ],
+      "exactCollocationCandidates": [
+        "v000014:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000015",
+      "word": "expedite",
+      "visualAnchor": "expedite delivery",
+      "existingSenseIds": [
+        "v000015:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000015:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000016",
+      "word": "adhere",
+      "visualAnchor": "adhere to guidelines",
+      "existingSenseIds": [
+        "v000016:s01",
+        "v000016:s02"
+      ],
+      "exactCollocationCandidates": [
+        "v000016:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000017",
+      "word": "prospective",
+      "visualAnchor": "prospective clients",
+      "existingSenseIds": [
+        "v000017:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000017:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000018",
+      "word": "discrepancy",
+      "visualAnchor": "resolve a discrepancy",
+      "existingSenseIds": [
+        "v000018:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000018:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000019",
+      "word": "contingent",
+      "visualAnchor": "contingent upon approval",
+      "existingSenseIds": [
+        "v000019:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000019:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000020",
+      "word": "stipulate",
+      "visualAnchor": "stipulate a condition",
+      "existingSenseIds": [
+        "v000020:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000020:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000021",
+      "word": "commensurate",
+      "visualAnchor": "commensurate with experience",
+      "existingSenseIds": [
+        "v000021:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000021:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000022",
+      "word": "rectify",
+      "visualAnchor": "rectify an error",
+      "existingSenseIds": [
+        "v000022:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000022:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000023",
+      "word": "mitigate",
+      "visualAnchor": "mitigate risk",
+      "existingSenseIds": [
+        "v000023:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000023:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "phase3-candidate",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    },
+    {
+      "wordId": "v000024",
+      "word": "prerequisite",
+      "visualAnchor": "a prerequisite for promotion",
+      "existingSenseIds": [
+        "v000024:s01"
+      ],
+      "exactCollocationCandidates": [
+        "v000024:s01"
+      ],
+      "semanticStatus": "pending explicit approved sense/task mapping",
+      "assetStatus": "not-produced",
+      "assetReleaseEligible": false,
+      "preRevealExposureAllowed": false,
+      "approvedSenseId": null,
+      "approvedCardId": null,
+      "copyHistoryToNewSense": false,
+      "retainLegacyIdentity": true,
+      "releaseReady": false
+    }
+  ],
+  "plan": {
+    "wordSenseCardIds": "preserve all originals; no allocation, no automatic semantic split/merge",
+    "memory": "keep legacy word-level state and immutable events; no duplication of D/S/due/history to new sense or modality; no retroactive grades",
+    "scheduler": "due-first and original due dates preserved in plan; actual scheduler not run",
+    "visual": "explicit approved sense/task association only; no pre-reveal image, alt, caption or prefetch; no reuse for new meanings; fallback ordinary text",
+    "rollback": "original source and backup retained; no destructive write, no physical migration",
+    "actualExecution": "NOT RUN",
+    "approval": "separate integration and release approval required"
+  },
+  "metrics": {
+    "legacyMappings": 24,
+    "exactAnchorMatches": 23,
+    "unmatchedOrAmbiguous": 1,
+    "assetCandidates": 8,
+    "approvedMappings": 0,
+    "releaseReady": 0
+  }
+}
