@@ -1,5 +1,11 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## 04-5 인수인계 — v0.5.20
+2026-12-03 14:57 KST | 00-2 총괄 | 04-4 대화 한도 도달 → 04-5 인계. 기존 ADR-027 승인 승계만, 신규 범위·출시·통합 승인 아님.
+HEAD c71243b3a74b31f8ac9d9f6f8580a755383677fa, first100 direct100/100 and targeted44/100, direct143/500·171/616, partial82 unlinked, release-ready0. CI47042692906 SUCCESS 527/527 by prior convention, report-only47042829380 SUCCESS. v0521부터 짧은 배치 재개. [인계](VOC04_HANDOVER_04_5.md).
+---
+
+
 ## 04-4 인수인계 — v0.5.14 부분 진행
 2026-12-03 KST | 00-2 총괄 | 04-3 대화 한도 도달 → 04-4 인계. ADR-027 기존 승인 승계; 신규 개발 범위·출시·통합 승인 아님.
 HEAD 4049dadd9e5a18efd25720f100ddd99d6f64ed57, first100100/100, direct133/500·157/616, partial96 unlinked, release-ready0. v0513 392/392 담당 보고, 최신 CI47032288395 SUCCESS metadata 확인, v0514 전용 validator/보고 미완. [인계](VOC04_HANDOVER_04_4.md).
