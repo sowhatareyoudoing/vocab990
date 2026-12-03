@@ -1,0 +1,491 @@
+{
+  "version": "v0.5.20-direct",
+  "baseHead": "58e9b5cac94bc823d3bfccc31faed78129d8afba",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0519.json": "d14a7a7e09685960ac7fc82bfebc35cc5a918449",
+    "release-adr027/remaining-qc-v0519.json": "ab9354b5e47f0848216e1746bbdb1ae8496db645"
+  },
+  "scope": "four existing first100 targeted rechecks and two new staging lexical links; historical T retained without exam recertification; all HOLD; no original edits",
+  "evidence": [
+    {
+      "id": "v000027",
+      "word": "reservation",
+      "existing": true,
+      "ipa": [
+        "/ˌrɛzərˈveɪʃən/"
+      ],
+      "ipaNote": "Existing notation /e/ vs /ɛ/ DRESS convention; no phonological change proposed. Audio not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/reservation",
+          "locator": "noun 1c; written ˌre-zər-ˈvā-shən",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/reservation",
+          "locator": "COBUILD 2; US first noun 1d–f",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000027:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "예약",
+          "originalCollocations": [
+            {
+              "en": "cancel a reservation",
+              "ko": "예약을 취소하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Guests can cancel a reservation online.",
+              "ko": "투숙객은 온라인으로 예약을 취소할 수 있다."
+            }
+          ],
+          "editorNote": "cancel a reservation: 예약을 취소하다. 예약 의미는 가산 명사; 유보·우려 및 토지 의미와 구분. guests=투숙객 문맥 적합.",
+          "reviewerNote": "호텔 FAQ의 온라인 예약 취소 문맥 확인. 취소 가능 여부와 요금은 조건에 따라 다름; 자체 예문은 보편적 정책 진술 아님.",
+          "context": {
+            "publisher": "Swissôtel",
+            "url": "https://www.swissotel.com/help/",
+            "locator": "FAQ online cancellation, lines 66–75",
+            "scope": "cancel a hotel reservation online",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000028",
+      "word": "customer",
+      "existing": true,
+      "ipa": [
+        "/ˈkʌstəmər/"
+      ],
+      "ipaNote": "Both US written forms consistent with existing IPA. Historical T not recertified.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/customer",
+          "locator": "noun 1; written ˈkə-stə-mər",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/customer",
+          "locator": "COBUILD 1; both US entries noun 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000028:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "고객",
+          "originalCollocations": [
+            {
+              "en": "assist a customer",
+              "ko": "고객을 돕다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "A colleague will assist the next customer.",
+              "ko": "동료가 다음 고객을 도울 것이다."
+            }
+          ],
+          "editorNote": "assist a customer: 고객을 돕다/응대하다. 가산명사; 상품이나 서비스를 구매하는 사람, 일반적인 사람을 뜻하는 구어 용법은 제외.",
+          "reviewerNote": "CSUSB UEC employee handbook 고객 응대 문맥에서 assist + customer 확인. next customer는 자체 예문 설정. 기존 T 근거 등급 그대로 유지; 이번 W1 제안은 신규 문맥 근거만.",
+          "context": {
+            "publisher": "CSUSB University Enterprises Corporation",
+            "url": "https://www.csusb.edu/university-enterprises-corporation/uec-human-resources/employee-handbook",
+            "locator": "Customer Relations & Professionalism, lines 572–575",
+            "scope": "assist the customer in a service setting",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000029",
+      "word": "employee",
+      "existing": true,
+      "ipa": [
+        "/ɛmˈplɔɪi/",
+        "/ɪmˈplɔɪi/",
+        "/ɛmˌplɔɪˈi/",
+        "/ɪmˌplɔɪˈi/",
+        "/ˌɛmplɔɪˈi/"
+      ],
+      "ipaNote": "Collins US first entry five forms; MW explicitly marks both penultimate and final primary stress plus optional /ɪ/ glide; these are selected written candidates, no full normalization/audio. Existing /iː/ length convention retained.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/employee",
+          "locator": "noun; written im-ˌplȯ(i)-ˈē, (ˌ)em-, im-ˈplȯ(i)-ˌē, em-",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/employee",
+          "locator": "COBUILD countable noun; first US entry five printed forms",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000029:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "직원",
+          "originalCollocations": [
+            {
+              "en": "a new employee",
+              "ko": "신입 직원"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Each new employee receives a security badge.",
+              "ko": "신입 직원은 각각 출입증을 받는다."
+            }
+          ],
+          "editorNote": "a new employee: 신입 직원; 가산명사. 직원과 고용주 employer 구분. each + 단수, receives 일치.",
+          "reviewerNote": "UC San Diego HR 최초 ID 카드 및 직원 보안 배지 문맥 확인. 모든 직원의 자동 발급을 단정하지 않음. security badge=출입증 문맥 적합. 역사적 T 보존; 기출 미재인증.",
+          "context": {
+            "publisher": "UC San Diego",
+            "url": "https://blink.ucsd.edu/HR/services/new/cards/get.html",
+            "locator": "Campus Card Overview; Obtain your First Campus ID Card; new employee One Cards, lines 251–282",
+            "scope": "employee campus security badge and first card issuance",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "exampleKo": "신입 직원마다 출입증을 받는다."
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000030",
+      "word": "manager",
+      "existing": true,
+      "ipa": [
+        "/ˈmænɪdʒər/"
+      ],
+      "ipaNote": "US forms align with existing IPA. Historical T not recertified.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/manager",
+          "locator": "noun a–b; written ˈma-ni-jər",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/manager",
+          "locator": "COBUILD 1; first US entry noun a",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000030:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "관리자",
+          "originalCollocations": [
+            {
+              "en": "a department manager",
+              "ko": "부서 관리자"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The department manager approved our request.",
+              "ko": "부서 관리자가 우리 요청을 승인했다."
+            }
+          ],
+          "editorNote": "a department manager: 부서 관리자/책임자. 조직의 일부 운영을 담당하는 가산 명사. 한국어 직급 과장으로 일괄 번역하지 않음.",
+          "reviewerNote": "Liberty University 환불 요청 승인 절차의 department manager 문맥 확인. 해당 예문은 자체 작성. T 유지, 새 W1 근거와 구분.",
+          "context": {
+            "publisher": "Liberty University",
+            "url": "https://www.liberty.edu/finance-admin/budget/policies-and-procedures/refund-request-form-procedures/",
+            "locator": "Department Manager approval, lines 65–69 and 115–124",
+            "scope": "department manager approving a request",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-022",
+      "word": "client",
+      "existing": false,
+      "ipa": [
+        "/ˈklaɪənt/"
+      ],
+      "ipaNote": "Both US written forms compatible; no audio.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/client",
+          "locator": "noun 2a–c; written ˈklī-ənt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/client",
+          "locator": "COBUILD 1; first US noun 2–4",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-022:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "고객; 의뢰인",
+          "originalCollocations": [
+            {
+              "en": "client satisfaction",
+              "ko": "고객 만족"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The survey measures client satisfaction.",
+              "ko": "설문조사는 고객 만족도를 측정한다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "client satisfaction: 고객 만족/만족도. 전문 서비스 의뢰인뿐 아니라 일반 고객 또는 기관 서비스 이용자 의미도 존재. 가산명사; satisfaction은 이 문맥에서 불가산.",
+          "reviewerNote": "Frederick DHHS 서비스 이용자 만족도 조사 확인. customer와 client는 겹치는 의미가 있으며 절대적 구분 금지. IT 의미는 본 슬롯에서 제외.",
+          "context": {
+            "publisher": "City of Frederick, Maryland",
+            "url": "https://www.cityoffrederickmd.gov/m/newsflash/home/detail/8107",
+            "locator": "2026-03-10 announcement, lines 19–29",
+            "scope": "client satisfaction survey among service recipients",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-026",
+      "word": "communicate",
+      "existing": false,
+      "ipa": [
+        "/kəˈmjunəˌkeɪt/",
+        "/kəˈmjunɪˌkeɪt/"
+      ],
+      "ipaNote": "MW reduced schwa, Collins first US /ɪ/ in third syllable; both secondary stress last syllable. Audio not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/communicate",
+          "locator": "transitive 1a; written kə-ˈmyü-nə-ˌkāt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/communicate",
+          "locator": "COBUILD 1; first US transitive 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-026:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "전달하다; 소통하다",
+          "originalCollocations": [
+            {
+              "en": "communicate a change",
+              "ko": "변경 사항을 전달하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The manager communicated the change to staff.",
+              "ko": "관리자는 직원에게 변경 사항을 전달했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "communicate + information/change + to + recipient = 전달하다; communicate with + person = 소통하다. 원문은 타동사 문형에 해당.",
+          "reviewerNote": "ETSU HR 인사 변경 사항 전달 문맥 확인; 특히 Communication section의 change communicated to department. 자체 예문은 능동태. 의미 범위 명료화 제안, 원본 미변경.",
+          "context": {
+            "publisher": "East Tennessee State University",
+            "url": "https://www.etsu.edu/human-resources/supervisor_offboarding_guide.php",
+            "locator": "Communication and Communicate the change, lines 86–87 and 116",
+            "scope": "personnel change communicated to affected people and department",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "전달하다 (정보 + to + 사람); 소통하다 (with + 사람)"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [],
+  "metrics": {
+    "words": 6,
+    "senses": 6,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 2,
+    "newLinkedSenses": 2,
+    "contextSupported": 6,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
