@@ -19,7 +19,7 @@ test('actual host, synthetic FHD and user record protection', {timeout:120000},a
  });
  await new Promise(ok=>srv.listen(0,'127.0.0.1',ok));
  let b;try{b=await type.launch();const ctx=await b.newContext({serviceWorkers:'block',viewport:{width:390,height:844}});
- const p=await ctx.newPage(),url='http://127.0.0.1:'+srv.address().port+'/';await p.goto(url);
+ const p=await ctx.newPage();p.on('pageerror',e=>console.log('HOST ERROR',e.message));const url='http://127.0.0.1:'+srv.address().port+'/';await p.goto(url);
  await p.waitForFunction(()=>VocabOpening.report()?.phase==='done');
  assert.equal((await receipt(p)).events.at(-1).reason,'not-ready');
  await p.screenshot({path:out+'/onboarding.png'});
@@ -28,9 +28,10 @@ test('actual host, synthetic FHD and user record protection', {timeout:120000},a
  for(const w of [320,375,390,430,844]){await p.setViewportSize({width:w,height:w===844?390:844});assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))}
  await p.setViewportSize({width:390,height:844});
  const before=await p.evaluate(()=>localStorage.getItem(VocabSafety.KEY));assert.ok(before);
- for(const mode of ['ended','skip','protect','background','denied']){
-   await p.evaluate(()=>{go('settings')});await p.waitForFunction(()=>VocabOpening.report()?.phase==='ready');
-   if(mode==='denied')await p.evaluate(()=>{HTMLMediaElement.prototype.play=function(){return Promise.reject(new DOMException('QA','NotAllowedError'))}});
+ for(const mode of ['ended','skip','background','denied','protect']){
+   await p.evaluate(()=>{go('settings')});await p.waitForFunction(()=>['ready','unavailable','done'].includes(VocabOpening.report()?.phase));
+   const prep=await receipt(p);console.log('PREP',mode,JSON.stringify(prep),await p.evaluate(()=>({allowed:allowed(),visible:document.visibilityState,tab,intro,boot:VocabBoot.diagnostic(),codec:document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E, mp4a.40.2"')})));assert.equal(prep.phase,'ready');
+   if(mode==='denied')await p.evaluate(()=>{window.originalPlay=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){return Promise.reject(new DOMException('QA','NotAllowedError'))}});
    await p.getByRole('button',{name:'오프닝 다시 보기'}).click();
    if(mode!=='denied')assert.equal(await p.locator('#openingDialog').evaluate(d=>d.open),true);
    if(mode==='ended')await p.screenshot({path:out+'/synthetic-opening.png'});
@@ -42,6 +43,7 @@ test('actual host, synthetic FHD and user record protection', {timeout:120000},a
    assert.equal(await p.evaluate(()=>localStorage.getItem(VocabSafety.KEY)),before);
    const reason=r.events.at(-1).reason;
    if(mode==='ended')assert.ok(['ended','deadline'].includes(reason));else assert.equal(reason,{skip:'skip',protect:'host-stop',background:'pagehide',denied:'play-rejected'}[mode]);
+   if(mode==='denied')await p.evaluate(()=>{HTMLMediaElement.prototype.play=originalPlay});
    if(mode==='protect'){await p.screenshot({path:out+'/protected.png'});await p.reload();await p.waitForFunction(()=>VocabOpening.report()?.phase==='done')}
    await p.waitForFunction(()=>!introBusy);await p.evaluate(()=>{intro=-1;render()});
  }
