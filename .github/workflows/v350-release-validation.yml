@@ -95,23 +95,23 @@ jobs:
           confirm="await field.press('Enter');await ready(p);assert.equal(await storedDate(),'2028-03-01');"
           assert target.count(confirm)==1
           target=target.replace(confirm,confirm+"""
-  const afterConfirm=await raw(p,A.KEY),a=JSON.parse(afterConfirm),o=JSON.parse(original);
-  assert.equal(a.revision,o.revision+1,'one revision for confirmed date');
-  assert.equal(await raw(p,A.PREV),original,'previous snapshot retained');
-  assert.equal(await raw(p,A.LEGACY),legacy,'legacy retained');
-  const withoutDate=d=>{const x=JSON.parse(JSON.stringify(d));for(const k of ['exam','examPeriod','examUnset'])delete x.settings[k];return x};
-  assert.deepEqual(withoutDate(a.data),withoutDate(o.data),'unrelated data unchanged');
-""")
+            const afterConfirm=await raw(p,A.KEY),a=JSON.parse(afterConfirm),o=JSON.parse(original);
+            assert.equal(a.revision,o.revision+1,'one revision for confirmed date');
+            assert.equal(await raw(p,A.PREV),original,'previous snapshot retained');
+            assert.equal(await raw(p,A.LEGACY),legacy,'legacy retained');
+            const withoutDate=d=>{const x=JSON.parse(JSON.stringify(d));for(const k of ['exam','examPeriod','examUnset'])delete x.settings[k];return x};
+            assert.deepEqual(withoutDate(a.data),withoutDate(o.data),'unrelated data unchanged');
+          """)
           clear="await settings();await field.fill('');"
           assert target.count(clear)==1
           target=target.replace(clear,"await settings();const beforeClear=await raw(p,A.KEY);await field.fill('');")
           endclear="await ready(p);assert.equal(await storedDate(),'');"
           assert target.count(endclear)==2
           target=target.replace(endclear,endclear+"""
-  const cleared=JSON.parse(await raw(p,A.KEY));assert.equal(cleared.revision,JSON.parse(beforeClear).revision+1,'one revision for clear');
-  assert.equal(await raw(p,A.PREV),beforeClear);assert.equal(await raw(p,A.LEGACY),legacy);
-  assert.deepEqual(withoutDate(cleared.data),withoutDate(JSON.parse(beforeClear).data));
-""",1)
+            const cleared=JSON.parse(await raw(p,A.KEY));assert.equal(cleared.revision,JSON.parse(beforeClear).revision+1,'one revision for clear');
+            assert.equal(await raw(p,A.PREV),beforeClear);assert.equal(await raw(p,A.LEGACY),legacy);
+            assert.deepEqual(withoutDate(cleared.data),withoutDate(JSON.parse(beforeClear).data));
+          """,1)
           intro=target.replace('BUG-UI-004 edit','BUG-UI-004 onboarding edit').replace("const settings=()=>p.getByRole('button',{name:'설정',exact:true}).click();","const settings=async()=>{await p.getByRole('button',{name:'설정',exact:true}).click();await p.getByRole('button',{name:'오프닝 다시 보기',exact:true}).click();await p.getByRole('button',{name:'시작하기',exact:true}).click();await ready(p)};").replace("p.locator('.settingsExamInput')","p.getByLabel('시험일 직접 선택',{exact:true})")
           assert target!=intro
           pathlib.Path('tests/release-date-target.cjs').write_text(prefix+'\n'+target+'\n'+intro)
