@@ -110,3 +110,8 @@ jobs:
       - name: Require closed release gate
         run: |
           if node workstreams/04-vocab/release-adr027/validate-v058.cjs --release; then exit 1; fi
+      - name: Validate v059 cumulative staging delta and regression
+        run: |
+          node workstreams/04-vocab/release-adr027/validate-v059.cjs
+          node --test workstreams/04-vocab/release-adr027/validate-v059.test.cjs
+          if node workstreams/04-vocab/release-adr027/validate-v059.cjs --release; then exit 1; fi
