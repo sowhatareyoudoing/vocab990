@@ -2,7 +2,14 @@
 
 const { execFileSync } = require('node:child_process');
 
+const knowledgeDocuments = ['MASTER_HANDOVER.md', 'DECISION_LOG.md', 'KNOWN_ISSUES.md', 'USER_REQUIREMENTS.md'];
+const protectedDocuments = new Set([
+  ...knowledgeDocuments, 'AGENTS.md', 'PROJECT_STATUS.md', 'PROJECT_SPEC.md', 'ROADMAP.md',
+  'CHANGELOG.md', 'TEST_CHECKLIST.md', 'DATA_SAFETY_SPEC.md', 'VOCAB_SCHEMA.md',
+]);
+
 const documents = new Set([
+  ...knowledgeDocuments,
   'AGENTS.md', 'README.md', 'CHANGELOG.md', 'PROJECT_STATUS.md', 'PROJECT_SPEC.md',
   'ROADMAP.md', 'TEST_CHECKLIST.md', 'VOCAB_SCHEMA.md', 'DATA_SAFETY_SPEC.md',
   'DESIGN_SYSTEM.md', 'LEARNING_SCIENCE.md', 'IPHONE_QA_PLAN.md',
@@ -18,6 +25,7 @@ function classify(raw) {
     const match = /^:([0-7]{6}) ([0-7]{6}) [a-f0-9]{40} [a-f0-9]{40} ([AMD])$/.exec(fields[i]);
     if (!match || !documents.has(fields[i + 1])) return 'full';
     const [, before, after, status] = match;
+    if (status === 'D' && protectedDocuments.has(fields[i + 1])) return 'full';
     if (before !== (status === 'A' ? '000000' : '100644') ||
         after !== (status === 'D' ? '000000' : '100644')) return 'full';
   }

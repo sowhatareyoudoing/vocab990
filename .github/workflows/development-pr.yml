@@ -1,7 +1,7 @@
 name: Daily development PR
 on:
   pull_request:
-    branches: [main]
+    branches: [main, codex/adr023-governance]
 permissions:
   contents: read
 concurrency:
@@ -36,6 +36,23 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Preserve base policy tests against the candidate classifier
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          policy_base="$BASE"
+          if ! git cat-file -e "$BASE:tests/pr-gate.test.cjs"; then
+            # Before adoption, main lacks a policy suite. Use the reviewed #4 snapshot.
+            policy_base=d169bb642677c3f1a79251c3f34d33ebfbfff773
+          fi
+          mkdir -p "$RUNNER_TEMP/policy/tests" "$RUNNER_TEMP/policy/scripts"
+          git show "$policy_base:tests/pr-gate.test.cjs" > "$RUNNER_TEMP/policy/tests/pr-gate.test.cjs"
+          git show "$policy_base:scripts/pr-gate.cjs" > "$RUNNER_TEMP/policy/scripts/pr-gate.cjs"
+          node --test "$RUNNER_TEMP/policy/tests/pr-gate.test.cjs"
+          git show HEAD:scripts/pr-gate.cjs > "$RUNNER_TEMP/policy/scripts/pr-gate.cjs"
+          node --test "$RUNNER_TEMP/policy/tests/pr-gate.test.cjs"
       - run: node --test tests/pr-gate.test.cjs
   safety:
     needs: classify
