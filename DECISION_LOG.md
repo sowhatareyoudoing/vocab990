@@ -1,5 +1,11 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-028 신규 승인 — 어휘 생산 체계 전환 비교 검증
+2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
+기존 대화 기반 반복 검수 비용/문맥 부담 개선 목적; 원천/AI 검수/자동화/출시 게이트 분리. VOCAB 990 LEXICON 신규 ChatGPT 프로젝트(사용자 개설), 동일 repo, L00 초기 단일 담당. ADR027 v0.5.21 31ef6c6563be2b7298d4454601081d5c1897c554 정책상 동결(사용자 중단 전달 예정, GitHub branch protection 변경 없음). 독립 feature/lexical-engine-adr028 기준 31ef6c6563be2b7298d4454601081d5c1897c554, 승인 명세 0bab44aceb418c61e8b6cc1c37a7a5e27196b07a. 30개 기존 후보 pilot(10/10/10 실무 표본, 비대표), deterministic pipeline/rights registry/append-only evidence/delta/공통 validator/재개 checkpoint, 기존/신규 품질·효율 비교; 데이터/시험/권리/ID/출시 게이트 보존. 별도 유료 API·실제 확장·ID·운영·main·배포 미승인. 채택과 ADR027 재개는 결과 총괄 검토 후 별도 결정. [공식 명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md).
+---
+
+
 ## ADR-023 Phase3 후속 종료 / Phase4 승인
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
 A #4 최종 3dab4b19… 수동 SHA/advisory 채택 방향 인정, Draft/main HOLD, 외부 독립 검증 보류. B #5 및 build-only 패키지 검증 인정, 실기기/HTTPS 배포 보류, 06-2 증거/계획 검토. C #3 feature/visual-05 병합 및 후속 CI 성공 인정, 05 보고만. Phase4 codex/adr023-phase4-persistence from a9220323501a593de093864a9eea274af6981679, 독립 초기 이관 crash/오프라인/계측 안전성 개선 승인, 기존 03 동결. [승인 명세](ADR023_PHASE4_PERSISTENCE_TASK.md).

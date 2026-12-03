@@ -1,5 +1,11 @@
 # ROADMAP — 개발 순서 및 완료 기준
 
+## 어휘 생산 개선 게이트 — ADR-028
+2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
+A baseline/권한·데이터 동결, B 독립 deterministic pipeline, C 출처별 이용 권리, D 30개 기존 후보 pilot, E 동등 QC·효율 비교 및 총괄 보고 승인. F first100/G existing500/H 1000→2000→4000 전환/확장은 별도 승인. 최초 출시 수량 미확정, 정확성/기존 계약 보존. [명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md).
+---
+
+
 ## 어휘 개발 최신 우선순위 — VOC-04
 2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
 실제 기출/범용 NLP 연구 장기 보류, 출시용 어휘 QC 우선. 첫100→기존500 전수 검수 및 선정 방법론 개선을 ADR027로 승인; 이후 1000→2000→4000은 이전 단계 품질/권리/회귀/ID 계약 검토 후 별도 승인. 최초 출시 수량 및 일정 미확정. 수량 강제/기존 기준 완화 금지. App Store 저작권/상표·마케팅 주장 검토, 기출 통계 null. [ADR027](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md).

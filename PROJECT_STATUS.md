@@ -1,5 +1,11 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## ADR-028 — VOCAB 990 LEXICON 신규 개발 방향
+2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
+ADR027 v0.5.21 31ef6c6563be2b7298d4454601081d5c1897c554: 500/616, direct145/173, first100100/100, targeted48/100, partial80 unlinked, release-ready0/human0. 실행 CI47047047696 SUCCESS, 548/548 담당 기록, report-only47047246229 SUCCESS. ADR027 일시 보류, 04-5에 중단 전달 필요. 새 feature/lexical-engine-adr028 생성 및 명세 0bab44aceb418c61e8b6cc1c37a7a5e27196b07a 등록 완료, 엔진 구현/시험/새 ChatGPT 프로젝트 개설 미실시. [명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md).
+---
+
+
 ## 04-5 인수인계 — v0.5.20
 2026-12-03 14:57 KST | 00-2 총괄 | 04-4 대화 한도 도달 → 04-5 인계. 기존 ADR-027 승인 승계만, 신규 범위·출시·통합 승인 아님.
 HEAD c71243b3a74b31f8ac9d9f6f8580a755383677fa, first100 direct100/100 and targeted44/100, direct143/500·171/616, partial82 unlinked, release-ready0. CI47042692906 SUCCESS 527/527 by prior convention, report-only47042829380 SUCCESS. v0521부터 짧은 배치 재개. [인계](VOC04_HANDOVER_04_5.md).

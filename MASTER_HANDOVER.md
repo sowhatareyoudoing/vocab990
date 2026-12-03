@@ -1,5 +1,11 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## VOCAB 990 LEXICON 분리 및 ADR-028 인계
+2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
+사용자는 신규 프로젝트/초기 L00 채팅을 개설. [ADR028 승인 명세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md) 우선, 짧은 확인 후 Phase A부터 B–E 단계별 진행, 30개 기존 후보 비교 실험. 기존 ADR027 브랜치/데이터/ID/CI 보존 및 개발 일시 중단, alpha.1 미달. 00-2 총괄 유지, 채택·500 전환·확장·출시 별도 승인. Codex Phase4 기존 상태/다른 담당 권한 변경 없음.
+---
+
+
 ## 04-4 → 04-5 인계
 2026-12-03 14:57 KST | 00-2 총괄 | 04-4 대화 한도 도달 → 04-5 인계. 기존 ADR-027 승인 승계만, 신규 범위·출시·통합 승인 아님.
 [VOC04_HANDOVER_04_5.md](VOC04_HANDOVER_04_5.md) 우선. v0.5.20 완료 체크포인트, v0.5.21부터 5–10개 단위 작업/짧은 보고/최신 CI 확인. 기존 ADR027 범위 및 제한 유지.

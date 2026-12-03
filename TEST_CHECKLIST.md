@@ -1,5 +1,11 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-028 독립 pilot 검증 기준
+2026-12-03 KST | 00-2 총괄 | 사용자 동의에 따라 ADR-028 독립 반자동 어휘 생산 엔진 pilot 승인; ADR-027 일시 보류. 적용/출시/확장 미승인.
+기존 ADR027 exact execution18d1a1d0… CI47047047696 두 jobs SUCCESS, 548/548 담당 원본 로그 기록; 총괄 metadata/ledger/diff 확인(이번 로그 전수 재검증 없음). 보존, 원본 SHA256 및 기존 release rejection 유지. 신규 엔진 source/rights/ID/grade/provenance/JSON-CSV parity, deterministic replay/retry/duplicate/conflict/crash checkpoint/negative gate, existing500 import/synthetic4000 scale, 동일 QC 30개 비교 표본 및 효율 측정. 기존 데이터/실제 어휘 확장/권리 확인 없는 원천 데이터 import 금지; 신규 시험 NOT RUN. [상세](https://github.com/sowhatareyoudoing/vocab990/blob/0bab44aceb418c61e8b6cc1c37a7a5e27196b07a/workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md).
+---
+
+
 ## ADR-023 Phase3 최종 증거 및 Phase4 게이트
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
 47018850002 safety114/114 policy3+3+4; 47018839699 193/193; #7 47018695957 docs safety SKIPPED; 47018541726 원본3 SHA 일치 보고, 총괄 Ubuntu 로그 확인/Windows 로컬·ZIP 미재검증, artifact15676922900 만료2026-12-10 11:17:59 KST. 47013902770 browser952/952, tree 동일. [명세 및 잔여 gate](ADR023_PHASE4_PERSISTENCE_TASK.md).
