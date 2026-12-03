@@ -36,13 +36,12 @@ async function run(clear){
    check(isSecureContext&&location.pathname==='/adr029-private-qa/supply.html','격리된 보안 QA 경로 필요');
    check(!['vocab990-qa.pages.dev','sowhatareyoudoing.github.io'].includes(location.hostname),'기존 QA/운영 origin 금지');
    const files=clear?null:await unpack(document.querySelector('#archive').files[0]);
-   if(!clear||await caches.has(cacheName)){
-     const cache=await caches.open(cacheName);
-     for(const pin of [...pins].reverse()){
-       const url=key(pin);
-       if(clear||(document.querySelector('#mode').value==='fhd'&&pin===pins[0]))await cache.delete(url);
-       else {await cache.put(url,new Response(files.get(pin[0]),{headers:{'Content-Type':'video/mp4'}}));const stored=await cache.match(url);check(stored&&await sha(await stored.arrayBuffer())===pin[2],'캐시 재조회 실패')}
-     }
+   const selected=clear?[]:pins.filter(pin=>document.querySelector('#mode').value!=='fhd'||pin!==pins[0]);
+   await PrivateOpeningStore.replace(selected.map(pin=>[key(pin),files.get(pin[0])]),pins.map(key));
+   for(const pin of pins){
+     const copy=await PrivateOpeningStore.read(key(pin));
+     if(selected.includes(pin))check(copy&&await sha(await copy.arrayBuffer())===pin[2],'영상 재조회 실패');
+     else check(copy===null,'격리 영상 제거 확인 실패');
    }
    status.textContent=clear?'선택 영상 제거 완료':'원본 확인 및 준비 완료';status.dataset.result='ok';
  }catch(e){status.textContent=e.message;status.dataset.result='error'}finally{buttons.forEach(b=>b.disabled=false)}

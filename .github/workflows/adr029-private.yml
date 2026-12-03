@@ -301,7 +301,7 @@ jobs:
             engram-xv-*.png
   iphone-kit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -314,3 +314,18 @@ jobs:
           name: adr029-private-iphone-no-media
           path: private-qa-package/
           if-no-files-found: error
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: node workstreams/integration/private-original/supply-test.cjs
+      - name: Exercise generated private shell on disposable runner
+        run: |
+          set -eu
+          cp private-qa-package/adr029-private-qa/{index.html,data-safety.js,sw.js} .
+          npm run check:syntax
+          npm test
+          npm run test:pwa
+          node workstreams/integration/adr029-update.cjs
+          node --test tests/adr008-browser.cjs tests/adr012-browser.cjs tests/adr016-browser.cjs tests/adr020-browser.cjs
