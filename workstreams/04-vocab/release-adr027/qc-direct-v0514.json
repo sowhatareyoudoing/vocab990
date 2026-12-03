@@ -1,0 +1,873 @@
+{
+  "version": "v0.5.14-direct",
+  "baseHead": "d8ea48226be678b3f97238de3446fc4d657f97f7",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0513.json": "b72e3f6395712695cb4a7087224595b7c07035b3",
+    "release-adr027/remaining-qc-v0513.json": "d53e1bfa27d2dcfff6adffde9e6dd3d03ba00d03",
+    "release-adr027/semantic-qc-v0512.json": "493cbd5b4a6e7c53f6823ddd75e550860b18e135",
+    "release-adr027/qc-direct-v0513.json": "fb44f84974f969f0e8450d764a34e15ab02aea09"
+  },
+  "scope": "8 word rechecks, 11 existing or staging sense slots; four proposal lexical rechecks; no grade promotion applied, no release certification; source failures not counted",
+  "evidence": [
+    {
+      "id": "v000004",
+      "word": "available",
+      "existing": true,
+      "ipa": [
+        "/əˈveɪləbəl/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/available",
+          "locator": "adj 1, 2b",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/available",
+          "locator": "COBUILD 1–2",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "사물 이용 가능과 사람의 시간·응대 가능을 문맥별 구별. 기존 좌석 의미 유지; 인물 용법은 제안 검토 대상.",
+      "proposal": {
+        "proposalId": "pilot-004",
+        "originalPos": "adjective",
+        "originalMeaningKo": "시간이 되는; 응대할 수 있는",
+        "priorGrade": "T",
+        "originalCollocation": {
+          "en": "available for a call",
+          "ko": "통화할 시간이 되는"
+        },
+        "originalExample": {
+          "en": "Are you available for a brief call after lunch?",
+          "ko": "점심 식사 후 잠깐 통화할 시간이 되시나요?",
+          "rights": "original"
+        },
+        "note": "사람 be available for/to 문형은 두 사전에서 확인, 업무 원문 해당 문형 미확인; 독립 카드보다 문맥 확장 우선 검토.",
+        "context": null,
+        "gradeProposal": "D",
+        "assignedSenseId": null,
+        "applied": false,
+        "disposition": "HOLD",
+        "humanReviewed": false,
+        "releaseReady": false
+      },
+      "senses": [
+        {
+          "senseId": "v000004:s01",
+          "pos": "adjective",
+          "priorGrade": "T",
+          "meaningKo": "이용 가능한",
+          "originalCollocations": [
+            {
+              "en": "available seats",
+              "ko": "이용 가능한 좌석"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Only three seats are available on the morning shuttle.",
+              "ko": "오전 셔틀에는 이용 가능한 좌석이 세 개뿐이다."
+            }
+          ],
+          "editorNote": "사물/좌석: 보어·수식어 모두 가능; 예문 only three의 수량과 morning shuttle 번역 유지.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. 사물/좌석: 보어·수식어 모두 가능; 예문 only three의 수량과 morning shuttle 번역 유지.",
+          "context": {
+            "publisher": "Cornell University",
+            "url": "https://www.fcs.cornell.edu/departments/transportation-delivery-services/campus-campus-bus-service/c2c-frequently-asked-questions",
+            "locator": "Can I choose my seat when making a reservation?",
+            "scope": "available seats in bus booking",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000005",
+      "word": "receipt",
+      "existing": true,
+      "ipa": [
+        "/rɪˈsit/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/receipt",
+          "locator": "noun 1a, 2; printed pronunciation",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/receipt",
+          "locator": "COBUILD count noun 1, uncountable noun 3",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "영수증은 가산, 수령 행위는 불가산; 무음 p. 미국식 receipt 사용 가능; sales slip 표현과의 빈도 우열은 단정하지 않음.",
+      "proposal": {
+        "proposalId": "pilot-006",
+        "originalPos": "noun",
+        "originalMeaningKo": "수령; 접수",
+        "priorGrade": "W1",
+        "originalCollocation": {
+          "en": "upon receipt of the documents",
+          "ko": "서류를 받는 즉시"
+        },
+        "originalExample": {
+          "en": "Upon receipt of the signed form, we will reserve your seat.",
+          "ko": "서명된 양식을 받는 즉시 좌석을 예약해 드리겠습니다.",
+          "rights": "original"
+        },
+        "note": "upon receipt of + 문서의 수령 행위; 영수증 슬롯과 구별. 원래 제안 유지, 신규 ID 미발급.",
+        "context": {
+          "publisher": "California State University Dominguez Hills HR",
+          "url": "https://www.csudh.edu/hr/class-and-comp/classification-review",
+          "locator": "Instructions",
+          "scope": "upon receipt of the documents; receiving process",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        "gradeProposal": "W1",
+        "assignedSenseId": null,
+        "applied": false,
+        "disposition": "HOLD",
+        "humanReviewed": false,
+        "releaseReady": false
+      },
+      "senses": [
+        {
+          "senseId": "v000005:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "meaningKo": "영수증",
+          "originalCollocations": [
+            {
+              "en": "keep a receipt",
+              "ko": "영수증을 보관하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Keep the receipt until the replacement arrives.",
+              "ko": "교체품이 도착할 때까지 영수증을 보관하세요."
+            }
+          ],
+          "editorNote": "keep a receipt의 영수증 보관 의미와 교체품 도착 전까지라는 자체 예문 일치.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. keep a receipt의 영수증 보관 의미와 교체품 도착 전까지라는 자체 예문 일치.",
+          "context": {
+            "publisher": "Cook County Sheriff's Office",
+            "url": "https://cookcountysheriffil.gov/departments/courts/civil-services/serving-process-summons/",
+            "locator": "How can I request a refund?",
+            "scope": "keep your receipt in service/refund context",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000058",
+      "word": "promotion",
+      "existing": true,
+      "ipa": [
+        "/prəˈmoʊʃən/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/promotion",
+          "locator": "noun 1–2",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/promotion",
+          "locator": "COBUILD variable noun 1–2",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "승진과 판촉은 다른 의미; 승진·판촉 모두 문맥상 가산/불가산 가능.",
+      "proposal": {
+        "proposalId": "pilot-003",
+        "originalPos": "noun",
+        "originalMeaningKo": "판촉; 판매 촉진",
+        "priorGrade": "U",
+        "originalCollocation": {
+          "en": "a sales promotion",
+          "ko": "판매 촉진 행사"
+        },
+        "originalExample": {
+          "en": "A weekend promotion will introduce the new coffee machines.",
+          "ko": "주말 판촉 행사를 통해 새 커피 머신을 소개할 예정이다.",
+          "rights": "original"
+        },
+        "note": "판매 촉진 의미 확인; a sales promotion은 행사 해석 가능. 이번 판촉 정확 업무 문맥 확인하지 못함.",
+        "context": null,
+        "gradeProposal": "D",
+        "assignedSenseId": null,
+        "applied": false,
+        "disposition": "HOLD",
+        "humanReviewed": false,
+        "releaseReady": false
+      },
+      "senses": [
+        {
+          "senseId": "v000058:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "승진",
+          "originalCollocations": [
+            {
+              "en": "receive a promotion",
+              "ko": "승진하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "She received a promotion after leading the project.",
+              "ko": "그녀는 프로젝트를 이끈 뒤 승진했다."
+            }
+          ],
+          "editorNote": "receive a promotion: 승진하다. 프로젝트를 이끈 뒤라는 시간 관계만 보존, 승진 원인 단정 금지.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. receive a promotion: 승진하다. 프로젝트를 이끈 뒤라는 시간 관계만 보존, 승진 원인 단정 금지.",
+          "context": {
+            "publisher": "Texas Comptroller",
+            "url": "https://fmx.cpa.texas.gov/fm/pubs/paypol/general_provisions2/index.php?page=merit&section=salary_adjust",
+            "locator": "merit salary increase example",
+            "scope": "received a promotion; employment advancement, not general pay advice",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000060",
+      "word": "benefit",
+      "existing": true,
+      "ipa": [
+        "/ˈbɛnəfɪt/",
+        "/ˈbɛnəˌfɪt/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/benefit",
+          "locator": "noun 2c; verb intransitive",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+          "locator": "American English WNW 3,7; RH 2,7",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "직원 복리후생 명사와 이익을 얻는 동사 구별; 보조 강세 표기는 사전별 차이. 발음 음성 미확인.",
+      "proposal": {
+        "proposalId": "pilot-008",
+        "originalPos": "verb",
+        "originalMeaningKo": "혜택을 받다; 이익을 얻다",
+        "priorGrade": "T",
+        "originalCollocation": {
+          "en": "benefit from training",
+          "ko": "교육에서 도움을 얻다"
+        },
+        "originalExample": {
+          "en": "New employees will benefit from the mentoring program.",
+          "ko": "신입 직원들은 멘토링 프로그램에서 도움을 얻을 것이다.",
+          "rights": "original"
+        },
+        "note": "benefit from은 자동사; benefit someone 타동사와 주객체 다름. 교육 관련 정확한 업무 원문 미확인.",
+        "context": null,
+        "gradeProposal": "D",
+        "assignedSenseId": null,
+        "applied": false,
+        "disposition": "HOLD",
+        "humanReviewed": false,
+        "releaseReady": false
+      },
+      "senses": [
+        {
+          "senseId": "v000060:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "복리후생 혜택",
+          "originalCollocations": [
+            {
+              "en": "employee benefits",
+              "ko": "직원 복리후생"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The brochure explains the employee benefits.",
+              "ko": "안내 책자는 직원 복리후생을 설명한다."
+            }
+          ],
+          "editorNote": "employee benefits 복리후생(복수); 안내 책자 설명 예문 유지.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. employee benefits 복리후생(복수); 안내 책자 설명 예문 유지.",
+          "context": {
+            "publisher": "County of San Luis Obispo",
+            "url": "https://www.slocounty.ca.gov/departments/human-resources/employee-benefits/general-resources",
+            "locator": "Employee Benefits Brochure",
+            "scope": "employer benefits; actual brochure landing page only",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-081",
+      "word": "market",
+      "existing": false,
+      "ipa": [
+        "/ˈmɑrkət/",
+        "/ˈmɑrkɪt/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/market",
+          "locator": "noun 1b; transitive verb 1–2",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/market",
+          "locator": "COBUILD noun 1, verb 5",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "장소 시장과 제품을 시장에 내놓거나 판매하는 동사 분리. 동사를 광고만으로 한정하지 않음.",
+      "proposal": null,
+      "senses": [
+        {
+          "senseId": "c500-b01-081:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "시장",
+          "originalCollocations": [
+            {
+              "en": "a local market",
+              "ko": "지역 시장"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "We bought fruit at a local market.",
+              "ko": "지역 시장에서 과일을 샀다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "local market의 실제 장소 해석; 과일 구매 번역 일치. 실제 업무 문맥 본문 미확보.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. local market의 실제 장소 해석; 과일 구매 번역 일치. 실제 업무 문맥 본문 미확보.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-081:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "판매를 촉진하다",
+          "originalCollocations": [
+            {
+              "en": "market a product",
+              "ko": "제품을 홍보하고 판매하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The firm markets its products to local retailers.",
+              "ko": "회사는 지역 소매업체를 대상으로 제품을 홍보하고 판매한다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "market products to + 구매자층: 판매를 위한 활동, 판매 완료 보장하지 않음.",
+          "reviewerNote": "Same AI sequential reread: proposed wording narrows or clarifies selected context; not applied. market products to + 구매자층: 판매를 위한 활동, 판매 완료 보장하지 않음.",
+          "context": {
+            "publisher": "CDC",
+            "url": "https://www.cdc.gov/tobacco/php/tobacco-industry-spending/index.html",
+            "locator": "At a glance and industry spending",
+            "scope": "market products; lexical context only, no endorsement",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "시장에 내놓다; 판매 활동을 하다",
+            "collocationKo": "제품을 시장에 내놓다; 제품을 판매·홍보하다",
+            "exampleKo": "회사는 지역 소매업체를 대상으로 제품의 판매 활동을 한다."
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-085",
+      "word": "occupy",
+      "existing": false,
+      "ipa": [
+        "/ˈɑkjəˌpaɪ/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/occupy",
+          "locator": "transitive verb 2a,4",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/occupy",
+          "locator": "COBUILD verb 1, passive 2",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "공간을 차지하거나 일·거주 목적으로 사용; 군사 점령이나 시간 소모 의미와 구분.",
+      "proposal": null,
+      "senses": [
+        {
+          "senseId": "c500-b01-085:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "차지하다; 사용하다",
+          "originalCollocations": [
+            {
+              "en": "occupy office space",
+              "ko": "사무 공간을 사용하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The agency occupies the entire third floor.",
+              "ko": "기관은 3층 전체를 사용한다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "occupy office space/third floor: 사무 공간 사용. CEQA 공개 메타데이터 설명만 확인, SAM 본문 미확보이므로 업무 근거 미산입.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. occupy office space/third floor: 사무 공간 사용. CEQA 공개 메타데이터 설명만 확인, SAM 본문 미확보이므로 업무 근거 미산입.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-086",
+      "word": "offer",
+      "existing": false,
+      "ipa": [
+        "/ˈɔfər/",
+        "/ˈɑfər/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/offer",
+          "locator": "transitive verb 5; noun 1a",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/offer",
+          "locator": "COBUILD verb 1–2, count noun 3",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "제공하다/제안하다 동사와 제안 명사 분리; cot–caught 모음 변이 후보.",
+      "proposal": null,
+      "senses": [
+        {
+          "senseId": "c500-b01-086:g",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "제공하다",
+          "originalCollocations": [
+            {
+              "en": "offer help",
+              "ko": "도움을 제공하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The neighbor offered help with the boxes.",
+              "ko": "이웃은 상자를 옮기는 데 도움을 주겠다고 했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "동사 제공하다; 제안했음이 반드시 수령·수락을 의미하지 않음. 일반 예문 문맥 유지.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. 동사 제공하다; 제안했음이 반드시 수령·수락을 의미하지 않음. 일반 예문 문맥 유지.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-086:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "제안; 특별 판매 조건",
+          "originalCollocations": [
+            {
+              "en": "job offer",
+              "ko": "채용 제안"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The candidate accepted the job offer.",
+              "ko": "지원자는 채용 제안을 받아들였다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "job offer 채용 제안, accept는 받아들이다. 특별 판매 조건은 다른 문맥으로 추가 검수 필요.",
+          "reviewerNote": "Same AI sequential reread: proposed wording narrows or clarifies selected context; not applied. job offer 채용 제안, accept는 받아들이다. 특별 판매 조건은 다른 문맥으로 추가 검수 필요.",
+          "context": {
+            "publisher": "University of Minnesota HR",
+            "url": "https://hr.umn.edu/Jobs/Applicant-Center/Help-Job-Applications",
+            "locator": "Online Job Offer",
+            "scope": "accept the job offer; hiring process",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "제안; 제공 제의"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-087",
+      "word": "order",
+      "existing": false,
+      "ipa": [
+        "/ˈɔrdər/"
+      ],
+      "ipaStatus": "written candidates only; full POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/order",
+          "locator": "noun 4b(1), 7b, 10b",
+          "scope": "selected POS and senses; printed pronunciation when shown",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/order",
+          "locator": "COBUILD noun uses 3,6; Retail noun",
+          "scope": "selected POS and senses; not complete variant certification",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "순서와 명령은 서로 다른 뜻, 기존 g에는 둘 다 포함되어 있어 순서 용법만 업무 근거 확인. 주문은 거래 요청.",
+      "proposal": null,
+      "senses": [
+        {
+          "senseId": "c500-b01-087:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "순서; 명령",
+          "originalCollocations": [
+            {
+              "en": "alphabetical order",
+              "ko": "알파벳순"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Arrange the names in alphabetical order.",
+              "ko": "이름을 알파벳순으로 정렬하세요.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "alphabetical order의 순서 의미 직접 확인; 명령 의미는 사전만 확인. 의미 분리 여부 후속 검토.",
+          "reviewerNote": "Same AI sequential reread: proposed wording narrows or clarifies selected context; not applied. alphabetical order의 순서 의미 직접 확인; 명령 의미는 사전만 확인. 의미 분리 여부 후속 검토.",
+          "context": {
+            "publisher": "IRS",
+            "url": "https://www.irs.gov/irm/part1/irm_01-015-007",
+            "locator": "1.15.7.7.1 Individual Names",
+            "scope": "alphabetical order; records arrangement only, not command",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "순서; 배열 순서"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-087:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "주문",
+          "originalCollocations": [
+            {
+              "en": "place an order",
+              "ko": "주문하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "A client placed an order for twenty chairs.",
+              "ko": "고객은 의자 20개를 주문했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "place an order for + 물품: 주문하다; client와 twenty chairs의 번역 유지.",
+          "reviewerNote": "Same AI sequential reread: retain original; scoped lexical/context support does not resolve all fields. place an order for + 물품: 주문하다; client와 twenty chairs의 번역 유지.",
+          "context": {
+            "publisher": "University of California Agriculture and Natural Resources",
+            "url": "https://ucanr.edu/dept/environmental-health-safety/adjusting-or-purchasing-furniture",
+            "locator": "furniture purchase step 3",
+            "scope": "place an order; furniture procurement",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "word": "offer",
+      "url": "https://shr.ucsc.edu/talent-acquisition/applicant_resources/applicant-status/",
+      "access": "unavailable",
+      "counted": false
+    },
+    {
+      "word": "occupy",
+      "url": "https://sam.gov/opp/d893d1ba3ea24587aa0a1729462ee3b0/view",
+      "access": "body not retrieved",
+      "counted": false
+    },
+    {
+      "word": "occupy",
+      "url": "https://ceqanet.lci.ca.gov/1988082817",
+      "access": "metadata description only",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 8,
+    "senses": 11,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 4,
+    "newLinkedSenses": 7,
+    "contextSupported": 8,
+    "proposalLexicalRechecks": 4,
+    "proposalContextSupported": 1,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
