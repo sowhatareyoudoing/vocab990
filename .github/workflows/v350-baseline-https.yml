@@ -1,0 +1,35 @@
+name: V350 isolated baseline HTTPS preflight (read only)
+on:
+  push:
+    branches: [qa/v3.5.0-rc-validation]
+    paths: ['.github/workflows/v350-baseline-https.yml']
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: f6863a5b2dcedca6c1684881f8c7c01ed3805045
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reconstruct approved baseline manifest and verify HTTPS
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, hashlib, subprocess
+          ref='e19e4a8e3b5300d8e8853c403e32cb64c379b3dc'
+          files={
+            'index.html':'d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952',
+            'data-safety.js':'dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89',
+            'sw.js':'13cc5418010bf9aff5f005a0f08b6a59d08c356f78cab856a03301bb4ea09577',
+            'manifest.webmanifest':'24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7',
+            'icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8'}
+          for f,h in files.items():
+              assert hashlib.sha256(subprocess.check_output(['git','show',ref+':'+f])).hexdigest()==h,f
+          with open('/tmp/baseline-manifest.json','w') as f:
+              json.dump({'status':'ISOLATED QA ONLY / PRODUCTION HOLD','packages':[{'commit':ref,'release':'v3.4.1-stability-1','files':files}]},f)
+          PY
+          python3 -u qa/release-v350/verify_https.py 'https://vocab990-release-qa.yoosj07.workers.dev/' /tmp/baseline-manifest.json v3.4.1-stability-1
