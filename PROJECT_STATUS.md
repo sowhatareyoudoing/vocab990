@@ -1,5 +1,11 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## 04-3 인수인계 — VOC-04 v0.5.9
+2026-12-03 KST | 00-2 총괄 | 04-2 대화 한도 도달 → 04-3 TOEIC 단어 데이터베이스 인계. 기존 ADR-027 승인 승계만, 신규 개발 범위·출시 승인 아님.
+HEAD 3668980acc1192c50108e9f2d6e478b1e7a9b4a7; 82/500, 99/616 직접 링크; first100 59/100 direct/reviewer, editor100/100, 41 남음. 113 partial unlinked. AI QC proposal/human/release-ready/new ID 모두0. 이전289/289 보고 및 최신 CI47016657657 SUCCESS, sidecar26+18 raw 확인. 동일 승인 범위 계속. [인계](VOC04_HANDOVER_04_3.md).
+---
+
+
 ## 03 최신 상태 — ADR-017 담당 종료
 2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
 최종 실행 f56e1e97251b658800c21a60313dd3b9e8eef30f, 보고 a9220323501a593de093864a9eea274af6981679. 독립 구현 및 부분 QA/기술 인계 완료. 명시적 복구 양쪽 PASS; 최초 이관 직후 source/fence 누락 FAIL, WebKit cold offline FAIL/StorageManager INCOMPLETE. 실제 quota/OS eviction/in-flight kill/power cut/iPhone/운영 이관 NOT RUN. 기준 저장/FSRS 증거 유지. 후속 Phase4 별도 승인; 현재 03 대기, 04-2/Codex Phase3 후속 계속. [상세](ADR017_FINAL_COORDINATOR_DECISION.md).

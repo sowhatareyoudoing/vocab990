@@ -1,5 +1,11 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## 04-2 → 04-3 인계
+2026-12-03 KST | 00-2 총괄 | 04-2 대화 한도 도달 → 04-3 TOEIC 단어 데이터베이스 인계. 기존 ADR-027 승인 승계만, 신규 개발 범위·출시 승인 아님.
+[VOC-04 인계 명세](VOC04_HANDOVER_04_3.md) 우선 확인. 기존 feature/vocab-release-adr027 최신점부터 계속. ADR027 범위/권한/금지 변경 없음.
+---
+
+
 ## 03 ADR-017 최종 기술 인계
 2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
 03 담당 부분 검증 종료 인정, 원 branch 동결, 운영 통합 HOLD. 초기 crash/오프라인/계측 차단 및 잔여 위험 [총괄 판정](ADR017_FINAL_COORDINATOR_DECISION.md), [담당 기술 인계](https://github.com/sowhatareyoudoing/vocab990/blob/a9220323501a593de093864a9eea274af6981679/workstreams/03-learning/ADR017_COORDINATOR_REPORT.md). Phase4 별도 승인 필요. 사용자 추가 시험 없음. 기존 독립 어휘·Codex Phase3 후속 승인 유지.
