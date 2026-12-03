@@ -1,0 +1,901 @@
+{
+  "version": "v0.5.13-direct",
+  "baseHead": "726f8356bc2286886a48e61b94f320a2fb403040",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "release-adr027/catalog500-disposition-v0512.json": "87644db76e83d163867c01fecec64af43b499da9",
+    "release-adr027/first100-field-audit-v0511.json": "2ac3de7ddfe6e1a31c3a043b30cf547a548244ee",
+    "release-adr027/semantic-qc-v0512.json": "493cbd5b4a6e7c53f6823ddd75e550860b18e135",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "catalog500-lexical-results.json": "8a0182245ce1aa8cc897b5d543909e4e5e9fa497",
+    "release-adr027/VOC04_SELECTION_RIGHTS_SPEC.md": "cc90a80d4ea10a00f84d6f50d6dde747e4f562ad"
+  },
+  "scope": "8 words/16 selected sense slots; 4 first100 rechecks and 4 unlinked new headwords; source links not complete QC. No protected test data. New links include dictionary-only D; exact contextual evidence pending for D.",
+  "evidence": [
+    {
+      "word": "purchase",
+      "id": "v000003",
+      "existing": true,
+      "ipa": [
+        "/ˈpɝtʃəs/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/purchase",
+          "locator": "verb transitive 1a; noun 1–2",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/purchase",
+          "locator": "American English WNW verb 1, noun 5–6",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "구매하다와 구매 행위는 동일 주강세; 구매품 의미는 별도. a major purchase의 큰 규모/중요한 구매 해석은 문맥에 따라 달라지므로 금액 기준 일반화 금지.",
+      "senses": [
+        {
+          "senseId": "v000003:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "meaningKo": "구매하다",
+          "originalCollocations": [
+            {
+              "en": "purchase supplies",
+              "ko": "물품을 구매하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Our team will purchase supplies before the workshop.",
+              "ko": "우리 팀은 워크숍 전에 물품을 구매할 것이다."
+            }
+          ],
+          "editorNote": "타동사 purchase + 목적어; supplies=물품",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "UMass Amherst",
+            "url": "https://www.umass.edu/graduate/grants-and-fellowships/umass-grants-and-fellowships/faqs-graduate-school-grant-budgets",
+            "locator": "Purchasing Equipment or Supplies",
+            "scope": "purchase supplies in procurement",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "v000003:s02",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "구매",
+          "originalCollocations": [
+            {
+              "en": "a major purchase",
+              "ko": "큰 금액의 구매"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The purchase requires prior approval.",
+              "ko": "그 구매에는 사전 승인이 필요하다."
+            }
+          ],
+          "editorNote": "가산 구매 건과 불가산 구매 행위 구분; major는 문맥 의존",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "Pacific Lutheran University",
+            "url": "https://www.plu.edu/risk-services/contracts/",
+            "locator": "Major Purchases",
+            "scope": "specific institutional major purchase context",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "collocationKo": "중요한 구매; 대규모 구매"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "inventory",
+      "id": "v000010",
+      "existing": true,
+      "ipa": [
+        "/ˈɪnvənˌtɔri/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/inventory",
+          "locator": "noun 1a(1), 2",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/inventory",
+          "locator": "American English WNW noun 1–2",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "재고와 목록을 각각 유지; 두 의미를 하나의 삽화나 복습 기록에 무조건 연결하지 않는다.",
+      "senses": [
+        {
+          "senseId": "v000010:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "재고",
+          "originalCollocations": [
+            {
+              "en": "check inventory",
+              "ko": "재고를 확인하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Staff check inventory before placing an order.",
+              "ko": "직원들은 주문하기 전에 재고를 확인한다."
+            }
+          ],
+          "editorNote": "물량의 의미; check inventory",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "Harvard CMI",
+            "url": "https://cmi.hms.harvard.edu/faq/where-do-i-get-supplies",
+            "locator": "Select supplies available through PPMS",
+            "scope": "stock checking when ordering",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "v000010:s02",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "재고 목록",
+          "originalCollocations": [
+            {
+              "en": "prepare an inventory",
+              "ko": "재고 목록을 작성하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The team prepared an inventory of the equipment.",
+              "ko": "팀은 장비의 재고 목록을 작성했다."
+            }
+          ],
+          "editorNote": "가산 목록; 장비 목록은 재고 상품에 국한되지 않음",
+          "reviewerNote": "AI sequential reread: dictionary meaning only; exact actual context missing; HOLD.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": {
+            "meaningKo": "재고 목록; 물품 목록"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "waive",
+      "id": "v000014",
+      "existing": true,
+      "ipa": [
+        "/weɪv/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/waive",
+          "locator": "transitive 1a–b",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+          "locator": "American English WNW 1–2, 4; COBUILD 1–2",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "권리 포기와 수수료 면제의 주체 차이. 법적 효력 또는 일반 면제 조건을 학습 예문에서 단정하지 않음.",
+      "senses": [
+        {
+          "senseId": "v000014:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "면제하다",
+          "originalCollocations": [
+            {
+              "en": "waive a fee",
+              "ko": "수수료를 면제하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The venue agreed to waive the booking fee.",
+              "ko": "행사장은 예약 수수료를 면제하기로 했다."
+            }
+          ],
+          "editorNote": "waive + fee; 청구하지 않거나 적용하지 않음",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "US DOJ EOIR",
+            "url": "https://www.justice.gov/eoir/policy-manual-eoir/part-II/icpm/chapter-2-4",
+            "locator": "2.4(c)",
+            "scope": "waive the fee in filing context",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "v000014:s02",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "권리를 포기하다",
+          "originalCollocations": [
+            {
+              "en": "waive a right",
+              "ko": "권리를 포기하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The tenant chose not to waive that right.",
+              "ko": "임차인은 그 권리를 포기하지 않기로 했다."
+            }
+          ],
+          "editorNote": "권리 보유자가 자발적으로 포기하는 문맥",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "EEOC",
+            "url": "https://www.eeoc.gov/laws/guidance/qa-understanding-waivers-discrimination-claims-employee-severance-agreements",
+            "locator": "question 1 and example 7",
+            "scope": "waive rights in severance agreements",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "adhere",
+      "id": "v000016",
+      "existing": true,
+      "ipa": [
+        "/ədˈhɪr/",
+        "/ædˈhɪr/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/adhere",
+          "locator": "intransitive 1, 3; pronunciation",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/adhere",
+          "locator": "American English WNW 1–2; RH 1, 4; COBUILD 1, 3",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "두 자동사 의미의 to 문형 유지. 첫 음절 약모음과 /æ/ 변이를 기록. 타동사 접착시키다 의미는 신규 슬롯 아님.",
+      "senses": [
+        {
+          "senseId": "v000016:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "준수하다",
+          "originalCollocations": [
+            {
+              "en": "adhere to guidelines",
+              "ko": "지침을 준수하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Contractors must adhere to the site's safety guidelines.",
+              "ko": "시공업체들은 현장의 안전 지침을 준수해야 한다."
+            }
+          ],
+          "editorNote": "adhere to + requirements/rules; 정확히 safety guidelines 연어는 이 문서에서 직접 연속 출현하지 않음",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "Yale EHS",
+            "url": "https://ehs.yale.edu/contractor-health-safety",
+            "locator": "Worker Health and Safety",
+            "scope": "contractors adhere to requirements in safety guidelines",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "v000016:s02",
+          "pos": "verb",
+          "priorGrade": "T",
+          "meaningKo": "달라붙다",
+          "originalCollocations": [
+            {
+              "en": "adhere to a surface",
+              "ko": "표면에 달라붙다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The label will not adhere to a wet surface.",
+              "ko": "라벨은 젖은 표면에 달라붙지 않는다."
+            }
+          ],
+          "editorNote": "adhere to + substrate/surface; 특정 재료와 조건에 의존",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "3M",
+            "url": "https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/full-story/?storyid=203aff92-f751-4db2-a75a-2ed3c40dd926",
+            "locator": "Fundamentals of Adhesion",
+            "scope": "adhesive adheres to low surface energy substrates",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "express",
+      "id": "c500-b01-065",
+      "existing": false,
+      "ipa": [
+        "/ɪkˈsprɛs/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/express",
+          "locator": "verb 1a–b; adjective 3c(1)",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/express",
+          "locator": "COBUILD verb 1; British adjective 10",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "표현하다와 특급의 의미/품사 분리. express 배송은 보장된 일정 또는 추가 요금을 보편적으로 뜻하지 않음. 업무 본문에서 해당 표현 미확인.",
+      "senses": [
+        {
+          "senseId": "c500-b01-065:g",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "표현하다",
+          "originalCollocations": [
+            {
+              "en": "express gratitude",
+              "ko": "감사를 표현하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "She expressed gratitude for their support.",
+              "ko": "그녀는 그들의 지원에 감사를 표현했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "타동사 감정·의견 표현; express gratitude",
+          "reviewerNote": "AI sequential reread: dictionary meaning only; exact actual context missing; HOLD.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-065:t",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "급행의; 신속 배송의",
+          "originalCollocations": [
+            {
+              "en": "express delivery",
+              "ko": "특급 배송"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Express delivery costs five dollars more.",
+              "ko": "특급 배송은 5달러 더 비싸다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "형용사 express delivery; 가상 가격 비교 예문 유지",
+          "reviewerNote": "AI sequential reread: dictionary meaning only; exact actual context missing; HOLD.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "file",
+      "id": "c500-b01-066",
+      "existing": false,
+      "ipa": [
+        "/faɪl/",
+        "/faɪəl/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/file",
+          "locator": "verb (3) 2–3; noun (2) 1–2; printed pronunciation",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/file",
+          "locator": "COBUILD noun 1–2,4; verb 5–6",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "서류철/파일과 공식 제출을 구별. /ə/ 삽입 표기는 변이 후보. file은 정리·보관하다도 되므로 문맥을 분명히 함.",
+      "senses": [
+        {
+          "senseId": "c500-b01-066:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "파일; 서류철",
+          "originalCollocations": [
+            {
+              "en": "a paper file",
+              "ko": "종이 서류철"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The clerk placed the form in a paper file.",
+              "ko": "직원은 양식을 종이 서류철에 넣었다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "가산 명사; paper file은 물리 서류철 문맥",
+          "reviewerNote": "AI sequential reread: dictionary meaning only; exact actual context missing; HOLD.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-066:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "공식 제출하다",
+          "originalCollocations": [
+            {
+              "en": "file a report",
+              "ko": "보고서를 제출하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Please file the report before leaving.",
+              "ko": "퇴근하기 전에 보고서를 제출해 주세요.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "file a report; 사무실 보고서가 공식 제출인지 문맥 추가 검토",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "City of Elgin",
+            "url": "https://elginil.gov/1725/Report-a-Crime-Online",
+            "locator": "Reports",
+            "scope": "official submission file a report",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "(보고서·신청서 등을) 공식적으로 제출하다"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "fine",
+      "id": "c500-b01-067",
+      "existing": false,
+      "ipa": [
+        "/faɪn/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/fine",
+          "locator": "adjective 2a; noun (1) 1a",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/fine",
+          "locator": "COBUILD adjective 1; American English 2 RH noun 1",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "훌륭한 형용사와 금전 제재 명사를 구별. 한국 법률상 벌금/과태료 분류는 관할에 따라 다름.",
+      "senses": [
+        {
+          "senseId": "c500-b01-067:g",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "훌륭한",
+          "originalCollocations": [
+            {
+              "en": "fine work",
+              "ko": "훌륭한 작업"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The carpenter did some fine work on the cabinet.",
+              "ko": "목수는 수납장을 훌륭하게 만들었다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "fine work의 우수성 의미; 괜찮은·미세한 뜻 추가 금지",
+          "reviewerNote": "AI sequential reread: dictionary meaning only; exact actual context missing; HOLD.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-067:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "벌금",
+          "originalCollocations": [
+            {
+              "en": "parking fine",
+              "ko": "주차 위반 벌금"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The driver paid the parking fine online.",
+              "ko": "운전자는 주차 위반 벌금을 온라인으로 납부했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "가산 명사; parking fine은 문맥상 주차 위반 벌금/과태료",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "Irvine Police Department",
+            "url": "https://irvinepd.gov/how-do-i/what-do-i-do-if-i-receive-a-parking-citation/",
+            "locator": "Pay a Parking Citation",
+            "scope": "parking fine payment context",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "word": "grant",
+      "id": "c500-b01-070",
+      "existing": false,
+      "ipa": [
+        "/ɡrænt/",
+        "/ɡrɑnt/"
+      ],
+      "ipaStatus": "written candidates only; complete POS-specific variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/grant",
+          "locator": "verb 1a–b; noun 2",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/grant",
+          "locator": "COBUILD 1–2; American English WNW/RH pronunciation",
+          "scope": "selected POS and sense",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "note": "허가하다 동사와 목적 지원금 명사를 구분. Collins US 두 모음 변이 기록, 완전성 미확정.",
+      "senses": [
+        {
+          "senseId": "c500-b01-070:g",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "허락하다",
+          "originalCollocations": [
+            {
+              "en": "grant permission",
+              "ko": "허가하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The owner granted permission to enter.",
+              "ko": "소유자는 출입을 허가했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "grant permission; 권한 있는 주체가 허용",
+          "reviewerNote": "AI sequential reread: dictionary meaning only; exact actual context missing; HOLD.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-070:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "보조금",
+          "originalCollocations": [
+            {
+              "en": "research grant",
+              "ko": "연구 보조금"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The laboratory received a research grant.",
+              "ko": "연구소는 연구 보조금을 받았다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "가산 명사 연구 지원금; grant가 항상 정부에서만 나오는 것 아님",
+          "reviewerNote": "AI sequential reread: workplace scope limited to the specified sense; original fictional example not a policy claim; patch unapplied.",
+          "context": {
+            "publisher": "Duke University",
+            "url": "https://anesthesiology.duke.edu/research/research-grant-awards",
+            "locator": "Research Grant Awards introduction",
+            "scope": "actual research grants awarded",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "보조금; 지원금"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "humanReviewed": false,
+          "releaseReady": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "actor": "AI editor and same-assistant sequential reread",
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "metrics": {
+    "words": 8,
+    "senses": 16,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 4,
+    "newLinkedSenses": 8,
+    "contextSupported": 10,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
