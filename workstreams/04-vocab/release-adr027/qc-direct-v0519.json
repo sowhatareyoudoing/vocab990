@@ -1,0 +1,509 @@
+{
+  "version": "v0.5.19-direct",
+  "baseHead": "9007eca9c0d2414197939ada62b8686d63386b65",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0518.json": "14ba36d41a193390a62d3c55631c74712a259e32",
+    "release-adr027/remaining-qc-v0518.json": "16c03cf37cc51e1e92809bf37bf23faeaa052e69"
+  },
+  "scope": "four existing first100 targeted rechecks and two new staging lexical links; all HOLD; no original edits",
+  "evidence": [
+    {
+      "id": "v000023",
+      "word": "mitigate",
+      "existing": true,
+      "ipa": [
+        "/ˈmɪtəˌɡeɪt/"
+      ],
+      "ipaNote": "Both mark secondary stress; retain original; distinguish militate.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/mitigate",
+          "locator": "transitive 2a; written ˈmi-tə-ˌgāt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/mitigate",
+          "locator": "COBUILD verb; US first verb 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000023:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "완화하다",
+          "originalCollocations": [
+            {
+              "en": "mitigate risk",
+              "ko": "위험을 완화하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Regular inspections can help mitigate risk at the facility.",
+              "ko": "정기 점검은 시설의 위험을 줄이는 데 도움이 될 수 있다."
+            }
+          ],
+          "editorNote": "mitigate risk: 위험을 줄이거나 완화하다; 위험 제거를 뜻하지 않음. 정기 점검 예문의 can help와 번역 일치.",
+          "reviewerNote": "DOI BSEE inspection strategy context supports risk mitigation; not evidence of universal efficacy of inspections.",
+          "context": {
+            "publisher": "US Department of the Interior",
+            "url": "https://www.doi.gov/node/57941",
+            "locator": "Inspections and Permitting, risk-based inspection paragraphs",
+            "scope": "mitigate risk in facility inspection oversight",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000024",
+      "word": "prerequisite",
+      "existing": true,
+      "ipa": [
+        "/priˈrɛkwəzɪt/",
+        "/prɪˈrɛkwəzɪt/",
+        "/ˌpriˈrɛkwəzət/"
+      ],
+      "ipaNote": "Collins US first syllable /i/ or /ɪ/; MW optional initial secondary stress and final schwa; written candidates not exhaustive.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/prerequisite",
+          "locator": "noun; printed (ˌ)prē-ˈre-kwə-zət",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/prerequisite",
+          "locator": "COBUILD countable noun; US both noun 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000024:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "선행 필수 조건",
+          "originalCollocations": [
+            {
+              "en": "a prerequisite for promotion",
+              "ko": "승진의 선행 필수 조건"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "A safety certificate is a prerequisite for promotion to supervisor.",
+              "ko": "안전 자격증은 감독자로 승진하기 위한 선행 필수 조건이다."
+            }
+          ],
+          "editorNote": "a prerequisite for promotion: 승진을 위한 필수 선행 조건. 가산 명사; 필요조건과 충분조건 구분.",
+          "reviewerNote": "대학 교원 조기 승진 심사 문맥에서 prerequisite 확인. 안전 자격증은 자체 예문 설정이지 보편적 승진 정책이 아님.",
+          "context": {
+            "publisher": "California State University Dominguez Hills",
+            "url": "https://www.csudh.edu/faculty-affairs/reappointment-tenure-and-promotion-rtp/frequently-asked-questions/",
+            "locator": "Early Promotion Guidelines",
+            "scope": "prerequisite for consideration for early promotion",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "collocationKo": "승진을 위한 필수 선행 조건"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000025",
+      "word": "schedule",
+      "existing": true,
+      "ipa": [
+        "/ˈskɛdʒul/",
+        "/ˈskɛdʒəl/",
+        "/ˈskɛdʒuəl/",
+        "/ˈskɛdʒʊl/"
+      ],
+      "ipaNote": "MW US reduced final syllable variant; Collins US two entries include /ʊ/ and /uəl/; exclude separately marked British/Canadian variants from US candidate list; length and DRESS conventions.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/schedule",
+          "locator": "noun 1–2; US written ˈske-(ˌ)jül, -jəl",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/schedule",
+          "locator": "COBUILD noun 1–2; US second noun 1–3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000025:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "일정",
+          "originalCollocations": [
+            {
+              "en": "a revised schedule",
+              "ko": "수정된 일정"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The revised schedule includes a lunch break.",
+              "ko": "수정된 일정에는 점심시간이 포함되어 있다."
+            }
+          ],
+          "editorNote": "a revised schedule: 수정된 일정. 가산 일정표와 on schedule 무관사 표현 구분; 동사 뜻은 본 슬롯 아님.",
+          "reviewerNote": "WIU 인사 지침의 revised schedule 문맥 확인. 점심시간 포함 여부는 자체 예문의 내용이며 해당 지침에 대한 진술이 아님.",
+          "context": {
+            "publisher": "Western Illinois University",
+            "url": "https://www.wiu.edu/human_resources/civil_service_handbook/mno.php",
+            "locator": "Make-Up Time",
+            "scope": "revised work schedule",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000026",
+      "word": "appointment",
+      "existing": true,
+      "ipa": [
+        "/əˈpɔɪntmənt/"
+      ],
+      "ipaNote": "Both US written stress and diphthong agree; prior W1 preserved.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/appointment",
+          "locator": "noun 1; written ə-ˈpȯint-mənt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/appointment",
+          "locator": "COBUILD noun 3; US first noun 4 and second 1–2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000026:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "meaningKo": "예약; 약속",
+          "originalCollocations": [
+            {
+              "en": "make an appointment",
+              "ko": "예약하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Please make an appointment before visiting our office.",
+              "ko": "사무실을 방문하기 전에 예약해 주세요."
+            }
+          ],
+          "editorNote": "make an appointment: 일정이 정해진 방문·면담 예약. 일반적인 약속(promise) 또는 임명과 구분.",
+          "reviewerNote": "공공 서비스 사무소 방문 예약 문맥 확인. 2020 reopening FAQ is historical lexical evidence, not current visitor policy. 기존 W1 유지.",
+          "context": {
+            "publisher": "Puerto Rico Aqueduct and Sewer Authority",
+            "url": "https://www.acueductos.pr.gov/en-us/servicios/preguntas-y-respuestas-mi-turnos-pr",
+            "locator": "Questions 5, 6, 11",
+            "scope": "make an appointment for an office visit",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "예약; (시간을 정한) 면담·방문 약속"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-017",
+      "word": "bulletin",
+      "existing": false,
+      "ipa": [
+        "/ˈbʊlətɪn/",
+        "/ˈbʊlətən/",
+        "/ˈbələtən/"
+      ],
+      "ipaNote": "Collins first US /ɪ/ in last syllable; MW also reduced final syllable and initial schwa; candidate conversions only.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/bulletin",
+          "locator": "noun 1–2; written ˈbu̇-lə-tᵊn also ˈbə-",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/bulletin",
+          "locator": "COBUILD noun 2–3; US first noun 1–3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-017:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "게시물; 소식지",
+          "originalCollocations": [
+            {
+              "en": "staff bulletin",
+              "ko": "직원 소식지"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The staff bulletin lists this month's events.",
+              "ko": "직원 소식지에는 이번 달 행사가 나와 있다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "staff bulletin: 기관 직원 대상 소식지. 공지와 정기 소식지 구분; 일반적인 모든 게시물을 뜻하지 않음. this month's events 번역 유지.",
+          "reviewerNote": "SPU 세 페이지 본문 접근 실패. 사전 의미만 확인, D 제안. 원래 필드 미수정.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": {
+            "meaningKo": "공식 공지; 기관 소식지"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-018",
+      "word": "campaign",
+      "existing": false,
+      "ipa": [
+        "/kæmˈpeɪn/",
+        "/ˌkæmˈpeɪn/"
+      ],
+      "ipaNote": "MW optional initial secondary stress, Collins US main stress second syllable. No audio.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/campaign",
+          "locator": "noun 2; written (ˌ)kam-ˈpān",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/campaign",
+          "locator": "COBUILD noun 1; US first noun 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-018:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "캠페인; 홍보 활동",
+          "originalCollocations": [
+            {
+              "en": "marketing campaign",
+              "ko": "마케팅 캠페인"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The marketing campaign begins next week.",
+              "ko": "마케팅 캠페인은 다음 주에 시작한다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "marketing campaign: 특정 마케팅 목표를 위한 계획된 연속 활동. 가산명사, 단일 광고와 구분. 자체 예문 적합.",
+          "reviewerNote": "대학 홍보팀의 캠페인 계획·실행 절차 문맥 확인; 군사·선거 의미는 이 슬롯에서 제외.",
+          "context": {
+            "publisher": "Kennesaw State University",
+            "url": "https://campus.kennesaw.edu/offices-services/stratcomm/marketing/timing-workflow.php",
+            "locator": "Marketing Campaign Timing, Execution",
+            "scope": "marketing campaign planning and launch",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "캠페인; 목표를 위한 조직적 홍보 활동"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "word": "bulletin",
+      "url": "https://spu.edu/newsletter/faculty-staff-bulletin/2026/09-08-26",
+      "access": "body unavailable",
+      "counted": false
+    },
+    {
+      "word": "bulletin",
+      "url": "https://spu.edu/administration/university-communications/publicize-your-event/enews",
+      "access": "body unavailable",
+      "counted": false
+    },
+    {
+      "word": "bulletin",
+      "url": "https://spu.edu/newsletter/faculty-staff-bulletin/09-24-18",
+      "access": "body unavailable",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 6,
+    "senses": 6,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 2,
+    "newLinkedSenses": 2,
+    "contextSupported": 5,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
