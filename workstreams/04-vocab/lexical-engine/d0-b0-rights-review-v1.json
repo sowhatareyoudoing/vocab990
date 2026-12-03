@@ -1,0 +1,876 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "ADR028_D0_B0_RIGHTS_PREFLIGHT",
+  "asOf": "2026-12-03",
+  "timezone": "Asia/Seoul",
+  "owner": "L00-2",
+  "basisCommit": "d6e47257052bceb476bc273e00b2dc8f7cf47586",
+  "branch": "feature/lexical-engine-adr028-d0-b0",
+  "decision": {
+    "commit": "c1d797c1979e6e1341255b0127235a5fd1fc16bc",
+    "path": "DECISION_LOG.md",
+    "handoverCommit": "2361b35ebee59e77ebd3dcbefca67d4b615e1860"
+  },
+  "inputs": {
+    "registryBlob": "b540b72f6d2be0f181eb35bc025020c69e8550c9",
+    "c3Blob": "df34d351ff0e8043439926adf1cadecba0f8ecd7",
+    "c4Blob": "b2f96f420a3a7f4c8f303a69249b93a79de35934",
+    "d0Blob": "07eb557c0f3f585c110ecc6daccd792736a8dae2",
+    "d0rBlob": "8c7ba0d0acfab74de3aa8cc172de44facf94e15a",
+    "d0rReportBlob": "a5dbfa23e242ea2a7ec84336774112ab656f67bc",
+    "qcContractBlob": "1542fd891bda267325aa0a29a8672bc0752a9317",
+    "c4ReportBlob": "495b445323332711ca02ecb08b235cd81df5fe23",
+    "adr028Blob": "0ae0bc897dc1ae4b9345fcb0085f52a2a1e8c205"
+  },
+  "status": "INCOMPLETE",
+  "preparation": "COMPLETE_WITH_HOLD",
+  "counts": {
+    "words": 6,
+    "slots": 8,
+    "exactPageRevisions": 6,
+    "exactSenseLocators": 0,
+    "wordnetPositiveSlots": 7,
+    "wordnetCandidateCountAcrossSlots": 37,
+    "cmuHeadwordCoverage": 6,
+    "cmuVariantCountAcrossHeadwords": 10,
+    "enhancedSlots": 6,
+    "independentAudioFiles": 0,
+    "sourceApprovals": 0,
+    "actualComparablePrioritySlots": 0,
+    "actualComparableFullSampleSlots": 0
+  },
+  "sourcePolicies": {
+    "wiktionary": {
+      "version": "Six pinned page revisions, common policy CC BY-SA 4.0; GFDL only where applicable",
+      "basis": "Official policy rechecked 2026-12-03; exact entry exceptions not inspected",
+      "urls": [
+        "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+        "https://en.wiktionary.org/wiki/Wiktionary:Copyrights"
+      ],
+      "note": "Wiktionary Copyrights page is marked unofficial draft; controlling basis WMF ToU §7 and actual applicable license. Imported content may be CC-only, require additional attribution; quotations/fair-use and media exceptions are not blanket reuse permission. No GFDL election assumed.",
+      "commonLegal": {
+        "acquisition": "RESTRICTED",
+        "internalReview": "RESTRICTED",
+        "derivativeData": "RESTRICTED",
+        "appDistribution": "RESTRICTED",
+        "aiInput": "UNKNOWN",
+        "thirdPartyTransfer": "UNKNOWN"
+      },
+      "exactRights": {
+        "acquisition": "UNKNOWN",
+        "internalReview": "UNKNOWN",
+        "derivativeData": "UNKNOWN",
+        "appDistribution": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "thirdPartyTransfer": "UNKNOWN"
+      },
+      "attribution": "Pinned page URL/history or equivalent author credit; retain upstream and license notices, link license, indicate changes; additional attribution when applicable. Exact authors/history and imported-source exceptions UNKNOWN.",
+      "lineage": "Wiktionary contributor/editor lineage UNKNOWN per exact sense; upstream WordNet/GCIDE/Webster overlap possible; not independent by host. No history lookup: history metadata alone cannot establish per-sense provenance, and no revision replay/body access authorized.",
+      "distribution": "CC BY-SA permits commercial use when applicable; protected shared adaptations require compatible SA; no additional restrictions or effective technical measures restricting licensed rights. App EULA/DRM/territorial DB rights and actual adaptation status unresolved. Independent original expression not automatically SA; no blanket app-code conclusion."
+    },
+    "wordnet": {
+      "sourceKey": "wordnet-3.0",
+      "version": "3.0 (2006)",
+      "archiveSha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "hashScope": "Historical NLTK archive pin; no new computation or availability check",
+      "license": "WordNet 3.0 License",
+      "basis": "C2 historical confirmed policy, no external requery",
+      "urls": [
+        "https://wordnet.princeton.edu/license-and-commercial-use",
+        "https://wordnet.princeton.edu/citing-wordnet"
+      ],
+      "legal": {
+        "acquisition": "RESTRICTED",
+        "internalReview": "RESTRICTED",
+        "derivativeData": "RESTRICTED",
+        "appDistribution": "RESTRICTED",
+        "aiInput": "RESTRICTED",
+        "thirdPartyTransfer": "RESTRICTED"
+      },
+      "attribution": "Keep Princeton copyright, license and disclaimer in copies/modifications; no promotional use of Princeton name; cite WordNet.",
+      "lineage": "wordnet-princeton; OEWN same group, exact Wiktionary overlap unknown",
+      "role": "Candidate lexical cross-check only until exact offsets/POS/meaning and independent origin established; no audio, not presumed adequate as second direct reference or context."
+    },
+    "cmudict": {
+      "sourceKey": "cmudict-7479086",
+      "version": "74790861f652b15e4ac49015a90074ad62a27690",
+      "license": "BSD-style two-condition",
+      "basis": "C2 historical confirmed policy; no external requery",
+      "urls": [
+        "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE"
+      ],
+      "legal": {
+        "acquisition": "RESTRICTED",
+        "internalReview": "ALLOW",
+        "derivativeData": "RESTRICTED",
+        "appDistribution": "RESTRICTED",
+        "aiInput": "RESTRICTED",
+        "thirdPartyTransfer": "RESTRICTED"
+      },
+      "attribution": "Retain copyright, conditions and disclaimer in source redistribution; reproduce in accompanying material for binary distribution.",
+      "lineage": "cmudict; CMU-derived IPA/IPA-dict not independent",
+      "role": "Written pronunciation variant candidate, not POS/sense assignment or independent human audio; ARPAbet-to-IPA mapping not another source."
+    },
+    "alternatives": [
+      {
+        "name": "OEWN 2025",
+        "status": "HOLD",
+        "reason": "C2: CC BY 4.0 + upstream WordNet; exact release file unverified, same lineage."
+      },
+      {
+        "name": "GCIDE 0.54",
+        "status": "HOLD",
+        "reason": "C4 report: GPL3+ index, full license access failed; Webster/WordNet upstream; exact sense and lineage unknown. No new access."
+      },
+      {
+        "name": "Moby Pronunciator II",
+        "status": "HOLD",
+        "reason": "C4 report: author PD grant indicated; Korea, upstream, exact version/record unresolved; text not human audio."
+      },
+      {
+        "name": "Commons / Lingua Libre",
+        "status": "HOLD",
+        "reason": "D0-R Commons first query API error; no exact file, speaker, version, license, accent or lineage; no retry."
+      },
+      {
+        "name": "Existing commercial dictionaries",
+        "status": "HOLD",
+        "reason": "C3 historical host/locator evidence preserve-only; not actual rights or independent source certification."
+      }
+    ]
+  },
+  "projectPermissions": {
+    "acquisition": "NOT_APPROVED",
+    "internalReview": "NOT_APPROVED",
+    "derivativeData": "NOT_APPROVED",
+    "appDistribution": "NOT_APPROVED",
+    "aiInput": "NOT_APPROVED",
+    "thirdPartyTransfer": "NOT_APPROVED"
+  },
+  "minimumUseConditions": {
+    "acquisition": "Only after exact version, access terms and material-specific license/exception/lineage are checked; limited authorized reading of specified fields, no bulk acquisition.",
+    "internalReview": "Only minimum eligible material, access-controlled review, retain provenance and notices; no public source expression in repository.",
+    "derivativeData": "No creation in B0; separate C/D approval, distinguish independently authored facts from protected adaptation, preserve applicable notices and SA if applicable.",
+    "appDistribution": "NOT REQUESTED; separate release review including territory, database rights, SA, EULA and effective technological measures.",
+    "aiInput": "NOT REQUESTED until receiver terms, retention, training settings, onward disclosure and notices confirmed; inference and training distinct.",
+    "thirdPartyTransfer": "NOT REQUESTED; no upload of source material before explicit approval of recipients and terms."
+  },
+  "requestB": {
+    "status": "CONDITIONAL_PROPOSAL_NOT_AUTHORIZATION",
+    "stage1": "Recommend bounded internal-only inspection after 00-3 explicit approval and exact-source rights preconditions; exclude unresolved exceptions. No public copying or AI upload. If a legal/technical prerequisite cannot be established without reading, request separately scoped human-only access for rights/locator inspection, not lexical judgment; stop on uncertainty.",
+    "caps": {
+      "wiktionaryPinnedPages": 6,
+      "englishPosSlots": 8,
+      "wordnetExistingCandidateRows": 37,
+      "cmudictExistingHeadwordRowsIncludingVariants": 10,
+      "newDatasetDownloads": 0,
+      "identifiedAudioFilesNow": 0,
+      "futureAudioCeilingAfterExactFileApproval": 8,
+      "futureContextDocumentCeilingAfterExactApproval": 8
+    },
+    "stage2": "Separate actual reference/linguistic work C/D only after B use and exact rights/independence cleared. Additional direct reference and exact context for enhanced slots need individual source/version/license approvals; no W2 or other grade changes."
+  },
+  "rows": [
+    {
+      "headword": "meeting",
+      "wordId": "v000031",
+      "wiktionary": {
+        "pageId": 2199,
+        "revisionId": 96102164,
+        "timestamp": "2026-12-03T12:15:18Z",
+        "providerSha1": "0c22f3141f4fe8cdc0c4735514f19f433e989f47",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=96102164",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED",
+        "entryLicense": null,
+        "contributors": null,
+        "historyExceptionStatus": "NOT_RUN",
+        "importLineage": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        }
+      },
+      "cmudict": {
+        "candidateVariantCount": 1,
+        "exactRowLocator": null,
+        "minimumScope": "Existing pinned dictionary only: meeting, up to 1 historical candidate variants; no dataset download, no phoneme output now.",
+        "status": "HOLD"
+      },
+      "audio": {
+        "fileId": null,
+        "version": null,
+        "license": null,
+        "speaker": null,
+        "accent": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        },
+        "status": "HOLD",
+        "minimumScope": "No current access request; separate exact human recording/version and POS/stress/accent approval required."
+      },
+      "slots": [
+        {
+          "slotId": "v000031:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "risk": "STANDARD",
+          "focus": "COUNTABILITY_NUMBER",
+          "exactContext": "APPLICABILITY_TO_CONFIRM",
+          "requiredLexicalEvidence": "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK",
+          "wiktionary": {
+            "language": "English",
+            "pos": "noun",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 6,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 6 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "contribute",
+      "wordId": "c500-b02-036",
+      "wiktionary": {
+        "pageId": 37989,
+        "revisionId": 95630985,
+        "timestamp": "2026-11-15T00:16:41Z",
+        "providerSha1": "468d26709690f017337b01fb4c7e11726d6b3b29",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=95630985",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED",
+        "entryLicense": null,
+        "contributors": null,
+        "historyExceptionStatus": "NOT_RUN",
+        "importLineage": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        }
+      },
+      "cmudict": {
+        "candidateVariantCount": 1,
+        "exactRowLocator": null,
+        "minimumScope": "Existing pinned dictionary only: contribute, up to 1 historical candidate variants; no dataset download, no phoneme output now.",
+        "status": "HOLD"
+      },
+      "audio": {
+        "fileId": null,
+        "version": null,
+        "license": null,
+        "speaker": null,
+        "accent": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        },
+        "status": "HOLD",
+        "minimumScope": "No current access request; separate exact human recording/version and POS/stress/accent approval required."
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-036:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "risk": "STANDARD",
+          "focus": "TRANSITIVITY_COMPLEMENTS",
+          "exactContext": "APPLICABILITY_TO_CONFIRM",
+          "requiredLexicalEvidence": "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK",
+          "wiktionary": {
+            "language": "English",
+            "pos": "verb",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 4,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 4 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "conduct",
+      "wordId": "c500-b01-009",
+      "wiktionary": {
+        "pageId": 72289,
+        "revisionId": 95591196,
+        "timestamp": "2026-11-13T02:10:35Z",
+        "providerSha1": "0e116711fe4d2c2c2e5d85358110cf9ad38ff8c3",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=95591196",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED",
+        "entryLicense": null,
+        "contributors": null,
+        "historyExceptionStatus": "NOT_RUN",
+        "importLineage": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        }
+      },
+      "cmudict": {
+        "candidateVariantCount": 2,
+        "exactRowLocator": null,
+        "minimumScope": "Existing pinned dictionary only: conduct, up to 2 historical candidate variants; no dataset download, no phoneme output now.",
+        "status": "HOLD"
+      },
+      "audio": {
+        "fileId": null,
+        "version": null,
+        "license": null,
+        "speaker": null,
+        "accent": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        },
+        "status": "HOLD",
+        "minimumScope": "No current access request; separate exact human recording/version and POS/stress/accent approval required."
+      },
+      "slots": [
+        {
+          "slotId": "c500-b01-009:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "focus": "COUNTABILITY_NUMBER; SIBLING_SENSE_POS_DISTINCTION",
+          "exactContext": "REQUIRED_UNRESOLVED",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "wiktionary": {
+            "language": "English",
+            "pos": "noun",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 2,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 2 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "focus": "TRANSITIVITY_COMPLEMENTS; SIBLING_SENSE_POS_DISTINCTION",
+          "exactContext": "REQUIRED_UNRESOLVED",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "wiktionary": {
+            "language": "English",
+            "pos": "verb",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 6,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 6 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "present",
+      "wordId": "c500-b01-014",
+      "wiktionary": {
+        "pageId": 50503,
+        "revisionId": 95938053,
+        "timestamp": "2026-11-29T22:40:41Z",
+        "providerSha1": "200b1eb7592dd49ac4582f0e8173e52bec9eb2ce",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=95938053",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED",
+        "entryLicense": null,
+        "contributors": null,
+        "historyExceptionStatus": "NOT_RUN",
+        "importLineage": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        }
+      },
+      "cmudict": {
+        "candidateVariantCount": 3,
+        "exactRowLocator": null,
+        "minimumScope": "Existing pinned dictionary only: present, up to 3 historical candidate variants; no dataset download, no phoneme output now.",
+        "status": "HOLD"
+      },
+      "audio": {
+        "fileId": null,
+        "version": null,
+        "license": null,
+        "speaker": null,
+        "accent": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        },
+        "status": "HOLD",
+        "minimumScope": "No current access request; separate exact human recording/version and POS/stress/accent approval required."
+      },
+      "slots": [
+        {
+          "slotId": "c500-b01-014:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "focus": "COUNTABILITY_NUMBER; SIBLING_SENSE_POS_DISTINCTION",
+          "exactContext": "REQUIRED_UNRESOLVED",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "wiktionary": {
+            "language": "English",
+            "pos": "noun",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 3,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 3 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "focus": "TRANSITIVITY_COMPLEMENTS; SIBLING_SENSE_POS_DISTINCTION",
+          "exactContext": "REQUIRED_UNRESOLVED",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "wiktionary": {
+            "language": "English",
+            "pos": "verb",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 13,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 13 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "goods",
+      "wordId": "c500-b03-078",
+      "wiktionary": {
+        "pageId": 66675,
+        "revisionId": 93697608,
+        "timestamp": "2026-10-19T10:09:13Z",
+        "providerSha1": "2d28500c18de9ca23e7018516d0126b984def690",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=93697608",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED",
+        "entryLicense": null,
+        "contributors": null,
+        "historyExceptionStatus": "NOT_RUN",
+        "importLineage": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        }
+      },
+      "cmudict": {
+        "candidateVariantCount": 1,
+        "exactRowLocator": null,
+        "minimumScope": "Existing pinned dictionary only: goods, up to 1 historical candidate variants; no dataset download, no phoneme output now.",
+        "status": "HOLD"
+      },
+      "audio": {
+        "fileId": null,
+        "version": null,
+        "license": null,
+        "speaker": null,
+        "accent": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        },
+        "status": "HOLD",
+        "minimumScope": "No current access request; separate exact human recording/version and POS/stress/accent approval required."
+      },
+      "slots": [
+        {
+          "slotId": "c500-b03-078:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "focus": "COUNTABILITY_NUMBER; EXACT_PLURAL_SCOPE",
+          "exactContext": "REQUIRED_UNRESOLVED",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "wiktionary": {
+            "language": "English",
+            "pos": "noun",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 0,
+            "exactSynsetOffsets": null,
+            "minimumScope": "No candidate in C3; no lookup requested. Need separate direct candidate."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "bankruptcy",
+      "wordId": "c500-b03-002",
+      "wiktionary": {
+        "pageId": 8131,
+        "revisionId": 90812125,
+        "timestamp": "2026-05-16T19:48:55Z",
+        "providerSha1": "6df693a42437b9eeb7f6ece05cc8205f5369bcdf",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=90812125",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED",
+        "entryLicense": null,
+        "contributors": null,
+        "historyExceptionStatus": "NOT_RUN",
+        "importLineage": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        }
+      },
+      "cmudict": {
+        "candidateVariantCount": 2,
+        "exactRowLocator": null,
+        "minimumScope": "Existing pinned dictionary only: bankruptcy, up to 2 historical candidate variants; no dataset download, no phoneme output now.",
+        "status": "HOLD"
+      },
+      "audio": {
+        "fileId": null,
+        "version": null,
+        "license": null,
+        "speaker": null,
+        "accent": null,
+        "independence": "UNKNOWN",
+        "rights": {
+          "acquisition": "UNKNOWN",
+          "internalReview": "UNKNOWN",
+          "derivativeData": "UNKNOWN",
+          "appDistribution": "UNKNOWN",
+          "aiInput": "UNKNOWN",
+          "thirdPartyTransfer": "UNKNOWN"
+        },
+        "status": "HOLD",
+        "minimumScope": "No current access request; separate exact human recording/version and POS/stress/accent approval required."
+      },
+      "slots": [
+        {
+          "slotId": "c500-b03-002:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "focus": "COUNTABILITY_NUMBER; DOMAIN_SENSE_BOUNDARY",
+          "exactContext": "REQUIRED_UNRESOLVED",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "wiktionary": {
+            "language": "English",
+            "pos": "noun",
+            "etymology": null,
+            "senseIndex": null,
+            "exactSenseLocator": null,
+            "minimumScope": "Only corresponding POS, etymology where needed and candidate sense lines, grammar labels/patterns, collocation evidence and US pronunciation/variant labels necessary for this slot. No unrelated sections, quotations or audio."
+          },
+          "wordnet": {
+            "candidateCount": 3,
+            "exactSynsetOffsets": null,
+            "minimumScope": "Existing archive only: up to 3 exact-POS candidate synset records (offset, relevant lemma, narrowly necessary gloss/sense relation), not entire archive; no new download."
+          },
+          "cmudict": "Headword variants above; shared across sibling slots; POS assignment unverified.",
+          "independentSecondSource": null,
+          "contextDocument": null,
+          "rights": {
+            "acquisition": "UNKNOWN",
+            "internalReview": "UNKNOWN",
+            "derivativeData": "UNKNOWN",
+            "appDistribution": "UNKNOWN",
+            "aiInput": "UNKNOWN",
+            "thirdPartyTransfer": "UNKNOWN"
+          },
+          "projectPermissions": {
+            "acquisition": "NOT_APPROVED",
+            "internalReview": "NOT_APPROVED",
+            "derivativeData": "NOT_APPROVED",
+            "appDistribution": "NOT_APPROVED",
+            "aiInput": "NOT_APPROVED",
+            "thirdPartyTransfer": "NOT_APPROVED"
+          },
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    }
+  ],
+  "limitations": [
+    "Only common policy and existing metadata assessed; no exact author/history, per-entry exception, synset offsets, CMU rows, dictionary body, audio or context acquired.",
+    "C3 counts are historical candidate counts, not exact lexical matches; goods zero not evidence of dataset-wide absence.",
+    "Alternative candidates from existing C2/C4/D0 records only; no additional external alternate access.",
+    "No source admission, actual linguistic certification, grade/ID changes or reference generation. All exact-use rights UNKNOWN/HOLD. D0-R failure and original provider hash scope preserved."
+  ],
+  "evaluation": {
+    "requestB": "HOLD",
+    "requestC": "HOLD",
+    "D": "NOT_RUN_UNAPPROVED",
+    "E": "NOT_RUN_UNAPPROVED",
+    "FtoH": "UNAPPROVED",
+    "adoption": "HOLD",
+    "actualExamMetrics": {
+      "frequency": null,
+      "rank": null,
+      "coverage": null
+    }
+  },
+  "recommendation": "Stop bounded rights preflight INCOMPLETE. Consider separately approved human-only exact evidence locator/rights inspection for eligible pinned materials; if independent direct sources/context/human pronunciation remain unavailable, approve a distinct licensed dictionary and human-recording strategy or stop. No repeat of D0-R or generic source sweep."
+}
