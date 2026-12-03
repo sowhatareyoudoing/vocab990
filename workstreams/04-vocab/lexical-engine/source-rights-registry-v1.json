@@ -77,7 +77,13 @@
       "frequency": null,
       "rank": null,
       "coverage": null
-    }
+    },
+    "obligationDefinitions": {
+      "NOT_REQUIRED": "확인된 라이선스 자체에는 해당 의무 없음",
+      "CONDITIONAL_REQUIRED": "적용 대상 파생물 공유 시 등 조건 충족 시 의무",
+      "UNKNOWN": "개별 적용 범위 미확인"
+    },
+    "upstreamReferenceScope": "Upstream sourceKeys establish conservative lineage only, never exact revision or independent origin unless separately evidenced."
   },
   "records": [
     {
@@ -122,7 +128,7 @@
         "aiTraining": "RESTRICTED",
         "thirdPartyTransfer": "RESTRICTED",
         "attributionAndNotice": "저작권·라이선스·면책 모든 복제 및 수정본에 유지; Princeton 홍보 사용 금지; 출처 인용",
-        "shareAlike": "DENY",
+        "shareAlike": "NOT_REQUIRED",
         "distributionRegion": "한국 및 실제 App Store 배포 지역에 대한 적용 범위 미확정; 배포 보류",
         "expiryOrRecheck": "Before new use, change of version/terms, or distribution; no automatic renewal"
       },
@@ -158,7 +164,8 @@
           "reviewBasis": "C1_APPROVED_REPORT",
           "contentHash": null
         }
-      ]
+      ],
+      "sourceHashScope": "Historical NLTK archive SHA-256; not a newly obtained file hash"
     },
     {
       "sourceKey": "oewn-2025",
@@ -178,7 +185,8 @@
           "wordnet-3.0"
         ],
         "independence": "SHARED_LINEAGE",
-        "documentGroup": null
+        "documentGroup": null,
+        "upstreamRelation": "Lineage reference, not proof that exact upstream revision was used"
       },
       "legalPermissions": {
         "acquisition": {
@@ -204,7 +212,7 @@
         "aiTraining": "RESTRICTED",
         "thirdPartyTransfer": "RESTRICTED",
         "attributionAndNotice": "CC BY attribution, license link, changes, upstream WordNet notices; no additional restrictions",
-        "shareAlike": "DENY",
+        "shareAlike": "NOT_REQUIRED",
         "distributionRegion": "한국 및 실제 App Store 배포 지역에 대한 적용 범위 미확정; 배포 보류",
         "expiryOrRecheck": "Before new use, change of version/terms, or distribution; no automatic renewal"
       },
@@ -296,7 +304,7 @@
         "aiTraining": "RESTRICTED",
         "thirdPartyTransfer": "RESTRICTED",
         "attributionAndNotice": "소스/바이너리 배포 시 저작권, 조건, 면책을 유지; 바이너리는 동봉 자료에 재현",
-        "shareAlike": "DENY",
+        "shareAlike": "NOT_REQUIRED",
         "distributionRegion": "한국 및 실제 App Store 배포 지역에 대한 적용 범위 미확정; 배포 보류",
         "expiryOrRecheck": "Before new use, change of version/terms, or distribution; no automatic renewal"
       },
@@ -346,7 +354,8 @@
           "syllabify-unpinned"
         ],
         "independence": "SHARED_LINEAGE",
-        "documentGroup": null
+        "documentGroup": null,
+        "upstreamRelation": "Lineage reference, not proof that exact upstream revision was used"
       },
       "legalPermissions": {
         "acquisition": {
@@ -452,7 +461,8 @@
           "cmudict-7479086"
         ],
         "independence": "TRANSFORMATION_NOT_INDEPENDENT",
-        "documentGroup": null
+        "documentGroup": null,
+        "upstreamRelation": "Lineage reference, not proof that exact upstream revision was used"
       },
       "legalPermissions": {
         "acquisition": {
@@ -622,7 +632,7 @@
         "aiTraining": "UNKNOWN",
         "thirdPartyTransfer": "RESTRICTED",
         "attributionAndNotice": "저작자 표시, 라이선스 링크, 변경 표시, 적용 대상 파생물 SA; 추가 제한 금지",
-        "shareAlike": "RESTRICTED",
+        "shareAlike": "CONDITIONAL_REQUIRED",
         "distributionRegion": "한국 및 실제 App Store 배포 지역에 대한 적용 범위 미확정; 배포 보류",
         "expiryOrRecheck": "Before new use, change of version/terms, or distribution; no automatic renewal"
       },
@@ -813,7 +823,7 @@
         "aiTraining": "UNKNOWN",
         "thirdPartyTransfer": "RESTRICTED",
         "attributionAndNotice": "저작자 표시, 라이선스 링크, 변경 표시, 적용 대상 파생물 SA; 추가 제한 금지",
-        "shareAlike": "RESTRICTED",
+        "shareAlike": "CONDITIONAL_REQUIRED",
         "distributionRegion": "한국 및 실제 App Store 배포 지역에 대한 적용 범위 미확정; 배포 보류",
         "expiryOrRecheck": "Before new use, change of version/terms, or distribution; no automatic renewal"
       },
@@ -1301,8 +1311,8 @@
       },
       "legalPermissions": {
         "acquisition": {
-          "status": "DENY",
-          "rationale": "실제 시험 자료 신규 취득 프로젝트 금지; 지정 허가 범위 외 시험 자료 사용 제외"
+          "status": "RESTRICTED",
+          "rationale": "공개 접근과 라이선스 가능한 지정 자료에 한정; 전체 공개 시험지 및 개별 문항은 라이선스 불가. 실제 시험 자료 신규 취득은 별도 프로젝트 차단."
         },
         "internalReview": {
           "status": "UNKNOWN",
