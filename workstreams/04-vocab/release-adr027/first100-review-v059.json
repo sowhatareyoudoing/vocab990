@@ -1,0 +1,366 @@
+{
+  "version": "qc500-v0.5.9-review",
+  "scope": "same AI sequential review; no human/blinded review, all HOLD",
+  "records": [
+    {
+      "id": "v000040",
+      "word": "invoice",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "수정안 '청구 대금을 지급하다'는 원문의 목적어 환유를 자연스럽게 보존. 보조 강세는 사전 표기 차이이며 의미 변이로 보지 않는다.",
+        "priorEditorPatch": null,
+        "directPatch": {
+          "collocationKo": "청구 대금을 지급하다"
+        },
+        "reviewerPatch": {
+          "collocationKo": "청구 대금을 지급하다"
+        },
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000040:s01",
+          "priorGrade": "W1",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000041",
+      "word": "supplier",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "'지역 공급업체에서'는 공급 출처를 나타내는 자연스러운 표현. Collins 미국식 개별 표기 미확인으로 변이 검증 보류.",
+        "priorEditorPatch": {
+          "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+        },
+        "directPatch": {
+          "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+        },
+        "reviewerPatch": {
+          "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+        },
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000041:s01",
+          "priorGrade": "U",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000042",
+      "word": "shipment",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "예문 '배송 상태를 확인하세요'는 track의 목적을 전달하지만 추적 행위보다 넓다. 연어는 '배송 상태를 추적하다'로 정리할 것을 제안.",
+        "priorEditorPatch": null,
+        "directPatch": {
+          "collocationKo": "배송 화물의 상태를 추적하다",
+          "exampleKo": "이 번호로 배송 상태를 확인하세요."
+        },
+        "reviewerPatch": {
+          "collocationKo": "배송 상태를 추적하다",
+          "exampleKo": "이 번호로 배송 상태를 추적하세요."
+        },
+        "decision": "revision-proposed",
+        "disagreement": "예문 '배송 상태를 확인하세요'는 track의 목적을 전달하지만 추적 행위보다 넓다. 연어는 '배송 상태를 추적하다'로 정리할 것을 제안.",
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000042:s01",
+          "priorGrade": "U",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000043",
+      "word": "warehouse",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "명사 말음 /s/와 동사의 /z/ 또는 /s/를 분리 기록하는 것이 타당. 명사 학습 항목에 동사 발음 혼입 금지.",
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000043:s01",
+          "priorGrade": "U",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000044",
+      "word": "deadline",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "기한을 맞추다와 기한을 지키다 모두 가능. FTC 문서에서 같은 명사 의미만 확인, meet 문형은 사전 용례이며 별도 업무 용례로 세지 않음.",
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000044:s01",
+          "priorGrade": "T",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000046",
+      "word": "agreement",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "합의와 법적 효력을 갖춘 계약을 무조건 동일시하지 않는다. 해당 원문은 납품 날짜 합의로 정확. 일반 합의 의미 유지, 법적 계약 분리는 후속.",
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000046:s01",
+          "priorGrade": "T",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000047",
+      "word": "policy",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "반품 방침과 보험 증권은 독립 의미. FTC 설명은 점포마다 반품 정책이 다름을 명시하므로 예문을 일반 정책으로 표시하지 않는다.",
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000047:s01",
+          "priorGrade": "T",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000048",
+      "word": "procedure",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "NIST 자료는 검사 절차 문맥을 제공하지만 정확한 safety procedure 연어의 직접 업무 증거는 아님. 명사 의미 W1 제안은 가능, 연어의 문맥 검증 보류.",
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000048:s01",
+          "priorGrade": "U",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000049",
+      "word": "requirement",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "meet safety requirements의 의미를 정부 기관 회수 안내에서 확인. 해당 제품 사례는 독자 예문의 실제 설계 검증이 아님.",
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000049:s01",
+          "priorGrade": "T",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000050",
+      "word": "qualify",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "directBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v059",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "지원금 수령 자격 가능성은 지급 승인과 다르다. 원문의 may를 보존하면서 '소기업은 해당 지원금 신청 자격을 충족할 수도 있다'로 표현할 수 있으나 신청이라는 요소가 원문에 명시되지 않음. '소기업은 해당 지원금을 받을 자격이 있을 수 있다' 유지.",
+        "priorEditorPatch": null,
+        "directPatch": {
+          "exampleKo": "소기업은 해당 지원금을 받을 자격이 있을 수 있다."
+        },
+        "reviewerPatch": {
+          "exampleKo": "소기업은 해당 지원금을 받을 자격이 있을 수 있다."
+        },
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "ipa": "written candidate compared; POS-specific variant scope incomplete; no audio",
+        "rights": "reference only, historical original fields; release clearance pending"
+      },
+      "senses": [
+        {
+          "id": "v000050:s01",
+          "priorGrade": "U",
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
