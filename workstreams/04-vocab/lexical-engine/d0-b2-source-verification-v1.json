@@ -1,0 +1,1400 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "ADR028_D0_B2_INTEGRATED_BOUNDED_SOURCE_VERIFICATION",
+  "asOf": "2026-12-04",
+  "timezone": "Asia/Seoul",
+  "owner": "L00-2",
+  "branch": "feature/lexical-engine-adr028-d0-b2",
+  "basisCommit": "ff04d7433d5b1dcd47824f70037a3b0c7429ec00",
+  "decision": {
+    "commit": "2581c6adeb24c5f0bfbbe5feaf14dddc23bd21ed",
+    "blob": "88ddd7fbe6dbefc9f5d47e57ba2945276db4ec23",
+    "path": "DECISION_LOG.md"
+  },
+  "inputs": {
+    "b1Blob": "880efe13ae92c220af6d20474ea29a73f13f2d74",
+    "b1Report": "1d62c5af9c03b58da8daf8b25e66c166dd3b9a63",
+    "c3Blob": "df34d351ff0e8043439926adf1cadecba0f8ecd7",
+    "nltkIndexCommit": "550b6625bcef1f2abff2ff770a5a0d272c9c6b2a",
+    "nltkIndexBlob": "65370112729759a945832b368c6411da7a657c87"
+  },
+  "status": "INCOMPLETE",
+  "counts": {
+    "words": 6,
+    "slots": 8,
+    "cmuStructurePass": 10,
+    "cmuDistinctVariants": 10,
+    "cmuPairwiseComparisons": 5,
+    "ipaSlotComparisons": 0,
+    "ipaSlotNotRun": 8,
+    "wordnetDownloads": 1,
+    "wordnetRecordsVerified": 37,
+    "wordnetPositiveSlots": 7,
+    "wordnetExactTargetSenseMatches": 0,
+    "wiktionaryRequests": 6,
+    "wiktionaryPagesProcessed": 6,
+    "wiktionaryCandidatePOSSections": 11,
+    "wiktionaryCandidateTopLevelDefinitionLines": 58,
+    "wiktionarySlotsWithPOSCandidates": 8,
+    "wiktionaryExactTargetSenseMatches": 0,
+    "independentDirectSourcesApproved": 0,
+    "independentHumanAudio": 0,
+    "approvedContextDocuments": 0,
+    "actualComparablePrioritySlots": 0,
+    "actualComparableFullSampleSlots": 0
+  },
+  "execution": {
+    "remote": {
+      "sha": "b2a427febd9815c3a4aa70675c7248b1671ede8d",
+      "scriptCommit": "d940cc7bd11485cbd69489a09b2e1ed480915d05",
+      "scriptBlob": "ad9ce65d7ecc6eedf5e654ec61907668ce635d79",
+      "runId": 47145772676,
+      "jobId": 144393254155,
+      "attempt": 1,
+      "workflowConclusion": "success",
+      "jobConclusion": "success",
+      "runner": "GitHub-hosted ubuntu-24.04",
+      "pythonVersion": "3.12.3",
+      "ua": "Vocab990-D0B2Bot/1.0 (https://github.com/sowhatareyoudoing/vocab990/issues) Python/3.12.3",
+      "logSource": "One sanitized D0_B2_RESULT line; parsed from original job log, identity/count parity checked against B1. No raw source responses read by model."
+    },
+    "local": {
+      "method": "Python standard library; preexisting cmudict 1.1.3 bytes and LICENSE hashes rechecked. Exact ten physical lines, static 39 base phoneme inventory (15 vowels, 24 consonants), vowels require one 0/1/2 suffix and consonants no stress suffix; one primary per row as structural criterion. Pair comparisons strip stress suffix for segment differences and separately compare vowel stress order. No raw strings emitted.",
+      "hash": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "bytes": 3618488,
+      "licenseGitBlob": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+      "ipaMappingSearch": "Targeted default-branch code search ARPAbet IPA mapping returned no results; local catalog500.json and catalog500-lexical-results.json not found under checked /mnt/data and /home/oai/share. No applicable explicit documented mapping with locally available frozen IPA input established. Not proof no mapping exists in repository. No inferred conversion."
+    },
+    "newDataAcquisition": "Only authorized one WordNet archive; transient six pinned Wiktionary response bodies.",
+    "noSourceExpressionsInPublicOutput": true,
+    "commonsRequests": 0,
+    "revisionRediscoveryRequests": 0,
+    "retries": 0,
+    "legacyRegressionRuns": 0
+  },
+  "policies": {
+    "checkedAt": "2026-12-04",
+    "wordnet": [
+      "https://wordnet.princeton.edu/license-and-commercial-use",
+      "https://github.com/nltk/nltk_data/blob/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/index.xml"
+    ],
+    "wikimedia": [
+      "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+      "https://www.mediawiki.org/wiki/Wikimedia_APIs/Access_policy",
+      "https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_API_Usage_Guidelines/en",
+      "https://www.mediawiki.org/wiki/API:Etiquette/en",
+      "https://www.mediawiki.org/wiki/API:Revisions"
+    ],
+    "runner": [
+      "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
+    ],
+    "notes": "Princeton 3.0 license permits conditional use and requires notices on copies; exact NLTK historical index confirms version/size/hash. NLTK website general page inaccessible via policy lookup tool; official pinned index verified instead; no archive fetch via web. WMF ToU §7 CC BY-SA text and exceptions, attribution via pinned page/history, additional imported-source requirements. API sequential descriptive UA, maxlag=5, bounded identity response, no retries/proxy/redirect. GitHub public repo, standard repo-associated software test, read-only token checkout without persistent credentials, no secret or paid service. Policy/metadata inspection not legal certification."
+  },
+  "sources": {
+    "cmudict": {
+      "sourceKey": "cmudict-7479086",
+      "revision": "74790861f652b15e4ac49015a90074ad62a27690",
+      "status": "PASS_STRUCTURE_ONLY",
+      "expectedSha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "observedSha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "license": {
+        "url": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+        "expectedGitBlob": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+        "observedGitBlob": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+        "verification": "PINNED_OFFICIAL_LICENSE_FETCH_AND_LOCAL_GIT_BLOB_SHA1_MATCH",
+        "type": "BSD-style two-condition",
+        "copyright": "Carnegie Mellon University, 1993–2015",
+        "notice": "Retain copyright, conditions and disclaimer for source redistribution; reproduce in documentation or accompanying material for binary distribution. No source redistribution performed. Keep pinned LICENSE with local original."
+      },
+      "lineage": "cmudict; same upstream derived IPA not independent",
+      "scope": "Approved local deterministic ten-row processing executed; no actual POS/sense assignment.",
+      "rights": {
+        "actualLexicalReview": "HOLD",
+        "aiInput": "NOT_APPROVED",
+        "thirdPartyTransferBeyondApprovedRunner": "NOT_APPROVED",
+        "derivativeData": "NOT_APPROVED",
+        "appDistribution": "NOT_APPROVED",
+        "independentEvidence": "UNKNOWN"
+      },
+      "rows": [
+        {
+          "headword": "meeting",
+          "records": [
+            {
+              "line1Based": 77476,
+              "variantOrdinal": 1,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 5,
+              "vowelCount": 2,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 1,
+              "structureStatus": "PASS"
+            }
+          ],
+          "distinctVariants": 1,
+          "pairwise": [],
+          "posSpecificAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "headword": "contribute",
+          "records": [
+            {
+              "line1Based": 25038,
+              "variantOrdinal": 1,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 10,
+              "vowelCount": 3,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 2,
+              "structureStatus": "PASS"
+            }
+          ],
+          "distinctVariants": 1,
+          "pairwise": [],
+          "posSpecificAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "headword": "conduct",
+          "records": [
+            {
+              "line1Based": 24237,
+              "variantOrdinal": 1,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 7,
+              "vowelCount": 2,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 1,
+              "structureStatus": "PASS"
+            },
+            {
+              "line1Based": 24238,
+              "variantOrdinal": 2,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 7,
+              "vowelCount": 2,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 1,
+              "structureStatus": "PASS"
+            }
+          ],
+          "distinctVariants": 2,
+          "pairwise": [
+            {
+              "lines": [
+                24237,
+                24238
+              ],
+              "identical": false,
+              "segmentSequenceDiffers": false,
+              "vowelStressSequenceDiffers": true,
+              "vowelCountDiffers": false
+            }
+          ],
+          "posSpecificAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "headword": "present",
+          "records": [
+            {
+              "line1Based": 95237,
+              "variantOrdinal": 1,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 7,
+              "vowelCount": 2,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 1,
+              "structureStatus": "PASS"
+            },
+            {
+              "line1Based": 95238,
+              "variantOrdinal": 2,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 7,
+              "vowelCount": 2,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 1,
+              "structureStatus": "PASS"
+            },
+            {
+              "line1Based": 95239,
+              "variantOrdinal": 3,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 6,
+              "vowelCount": 2,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 1,
+              "structureStatus": "PASS"
+            }
+          ],
+          "distinctVariants": 3,
+          "pairwise": [
+            {
+              "lines": [
+                95237,
+                95238
+              ],
+              "identical": false,
+              "segmentSequenceDiffers": true,
+              "vowelStressSequenceDiffers": true,
+              "vowelCountDiffers": false
+            },
+            {
+              "lines": [
+                95237,
+                95239
+              ],
+              "identical": false,
+              "segmentSequenceDiffers": true,
+              "vowelStressSequenceDiffers": true,
+              "vowelCountDiffers": false
+            },
+            {
+              "lines": [
+                95238,
+                95239
+              ],
+              "identical": false,
+              "segmentSequenceDiffers": true,
+              "vowelStressSequenceDiffers": false,
+              "vowelCountDiffers": false
+            }
+          ],
+          "posSpecificAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "headword": "goods",
+          "records": [
+            {
+              "line1Based": 49324,
+              "variantOrdinal": 1,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 4,
+              "vowelCount": 1,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 0,
+              "structureStatus": "PASS"
+            }
+          ],
+          "distinctVariants": 1,
+          "pairwise": [],
+          "posSpecificAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "headword": "bankruptcy",
+          "records": [
+            {
+              "line1Based": 8436,
+              "variantOrdinal": 1,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 9,
+              "vowelCount": 3,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 2,
+              "structureStatus": "PASS"
+            },
+            {
+              "line1Based": 8437,
+              "variantOrdinal": 2,
+              "keyValid": true,
+              "validTokens": true,
+              "tokenCount": 10,
+              "vowelCount": 3,
+              "primaryCount": 1,
+              "secondaryCount": 0,
+              "unstressedCount": 2,
+              "structureStatus": "PASS"
+            }
+          ],
+          "distinctVariants": 2,
+          "pairwise": [
+            {
+              "lines": [
+                8436,
+                8437
+              ],
+              "identical": false,
+              "segmentSequenceDiffers": true,
+              "vowelStressSequenceDiffers": false,
+              "vowelCountDiffers": false
+            }
+          ],
+          "posSpecificAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ]
+    },
+    "wordnet": {
+      "status": "PASS_CANDIDATE_LOCATORS",
+      "requests": 1,
+      "rows": [
+        {
+          "slotId": "v000031:s01",
+          "headword": "meeting",
+          "historicalCount": 6,
+          "records": [
+            {
+              "offset": 8307589,
+              "lemma": "meeting",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 8310389,
+              "lemma": "meeting",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 7414922,
+              "lemma": "meeting",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 1230965,
+              "lemma": "meeting",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 146856,
+              "lemma": "meeting",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 8542634,
+              "lemma": "meeting",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "slotId": "c500-b01-009:g",
+          "headword": "conduct",
+          "historicalCount": 2,
+          "records": [
+            {
+              "offset": 1220984,
+              "lemma": "conduct",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 4897762,
+              "lemma": "conduct",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "slotId": "c500-b01-014:g",
+          "headword": "present",
+          "historicalCount": 3,
+          "records": [
+            {
+              "offset": 15119536,
+              "lemma": "present",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 13268842,
+              "lemma": "present",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 6329734,
+              "lemma": "present",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "slotId": "c500-b03-078:t",
+          "headword": "goods",
+          "historicalCount": 0,
+          "records": [],
+          "status": "HISTORICAL_GAP"
+        },
+        {
+          "slotId": "c500-b03-002:t",
+          "headword": "bankruptcy",
+          "historicalCount": 3,
+          "records": [
+            {
+              "offset": 14478684,
+              "lemma": "bankruptcy",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 14478433,
+              "lemma": "bankruptcy",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            },
+            {
+              "offset": 1186397,
+              "lemma": "bankruptcy",
+              "pos": "n",
+              "file": "wordnet/data.noun"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "slotId": "c500-b02-036:t",
+          "headword": "contribute",
+          "historicalCount": 4,
+          "records": [
+            {
+              "offset": 2324478,
+              "lemma": "contribute",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2308741,
+              "lemma": "contribute",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2555908,
+              "lemma": "contribute",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2237782,
+              "lemma": "contribute",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "headword": "conduct",
+          "historicalCount": 6,
+          "records": [
+            {
+              "offset": 2445509,
+              "lemma": "conduct",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 1732921,
+              "lemma": "conduct",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2518161,
+              "lemma": "conduct",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 1999798,
+              "lemma": "conduct",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2079933,
+              "lemma": "conduct",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 1733213,
+              "lemma": "conduct",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "headword": "present",
+          "historicalCount": 13,
+          "records": [
+            {
+              "offset": 2148788,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 772967,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 1711445,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2262752,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2722663,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2261888,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 2200686,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 989602,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 901103,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 1688771,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 1066433,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 901651,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            },
+            {
+              "offset": 899956,
+              "lemma": "present",
+              "pos": "v",
+              "file": "wordnet/data.verb"
+            }
+          ],
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/wordnet.zip",
+      "expectedSha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "startedAt": "2026-12-03T16:02:24.089079+00:00",
+      "httpStatus": 200,
+      "bytes": 10775600,
+      "finishedAt": "2026-12-03T16:02:24.380215+00:00",
+      "observedSha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "licenseSha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+      "licenseNoticePresent": true,
+      "version": "3.0 (2006)",
+      "lineage": "wordnet-princeton; OEWN same lineage; Wiktionary overlap unverified",
+      "license": "WordNet 3.0 License",
+      "notice": "Princeton copyright 2006, terms and disclaimer retained in archive during in-memory processing. No persistent archive/license artifact produced; bytes discarded with runner. No new persistent source store claimed.",
+      "safeArchive": "12 MiB compressed, 40 MiB expanded, max100 members, path/duplicate/symlink/encryption checks, hash before processing. No extraction to filesystem. Actual license notice and hash confirmed.",
+      "rights": {
+        "actualLexicalReview": "HOLD",
+        "aiInput": "NOT_APPROVED",
+        "thirdPartyTransferBeyondApprovedRunner": "NOT_APPROVED",
+        "derivativeData": "NOT_APPROVED",
+        "appDistribution": "NOT_APPROVED",
+        "independentEvidence": "UNKNOWN"
+      },
+      "scope": "One permitted historical acquisition and 37 exact POS/lemma candidate offsets; no actual target sense matching or lexical judgement."
+    },
+    "wiktionary": {
+      "status": "COMPLETE_WITH_HOLD",
+      "requests": [
+        {
+          "headword": "meeting",
+          "revisionId": 96102164,
+          "httpStatus": 200,
+          "outcome": "PASS_PINNED_CONTENT_METADATA",
+          "startedAt": "2026-12-03T16:02:24.549826+00:00",
+          "bytes": 23275,
+          "finishedAt": "2026-12-03T16:02:24.835061+00:00"
+        },
+        {
+          "headword": "contribute",
+          "revisionId": 95630985,
+          "httpStatus": 200,
+          "outcome": "PASS_PINNED_CONTENT_METADATA",
+          "startedAt": "2026-12-03T16:02:25.840821+00:00",
+          "bytes": 6448,
+          "finishedAt": "2026-12-03T16:02:26.005200+00:00"
+        },
+        {
+          "headword": "conduct",
+          "revisionId": 95591196,
+          "httpStatus": 200,
+          "outcome": "PASS_PINNED_CONTENT_METADATA",
+          "startedAt": "2026-12-03T16:02:27.006387+00:00",
+          "bytes": 17821,
+          "finishedAt": "2026-12-03T16:02:27.219226+00:00"
+        },
+        {
+          "headword": "present",
+          "revisionId": 95938053,
+          "httpStatus": 200,
+          "outcome": "PASS_PINNED_CONTENT_METADATA",
+          "startedAt": "2026-12-03T16:02:28.221571+00:00",
+          "bytes": 39258,
+          "finishedAt": "2026-12-03T16:02:28.466746+00:00"
+        },
+        {
+          "headword": "goods",
+          "revisionId": 93697608,
+          "httpStatus": 200,
+          "outcome": "PASS_PINNED_CONTENT_METADATA",
+          "startedAt": "2026-12-03T16:02:29.470137+00:00",
+          "bytes": 9303,
+          "finishedAt": "2026-12-03T16:02:29.635704+00:00"
+        },
+        {
+          "headword": "bankruptcy",
+          "revisionId": 90812125,
+          "httpStatus": 200,
+          "outcome": "PASS_PINNED_CONTENT_METADATA",
+          "startedAt": "2026-12-03T16:02:30.637379+00:00",
+          "bytes": 7150,
+          "finishedAt": "2026-12-03T16:02:30.799994+00:00"
+        }
+      ],
+      "pages": [
+        {
+          "headword": "meeting",
+          "pageId": 2199,
+          "revisionId": 96102164,
+          "providerSha1": "0c22f3141f4fe8cdc0c4735514f19f433e989f47",
+          "providerHashRecomputed": false,
+          "sections": [
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 1,
+              "headingLine": 15,
+              "level": 4,
+              "topLevelDefinitionLines": [
+                18,
+                20,
+                26,
+                28,
+                30,
+                32,
+                35
+              ],
+              "importMarkerCategories": []
+            }
+          ],
+          "slotExactSenseLocators": [
+            {
+              "slotId": "v000031:s01",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            }
+          ],
+          "licenseExceptionStatus": "UNKNOWN",
+          "independence": "UNKNOWN",
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "headword": "contribute",
+          "pageId": 37989,
+          "revisionId": 95630985,
+          "providerSha1": "468d26709690f017337b01fb4c7e11726d6b3b29",
+          "providerHashRecomputed": false,
+          "sections": [
+            {
+              "pos": "verb",
+              "etymologyOrdinal": 1,
+              "headingLine": 18,
+              "level": 3,
+              "topLevelDefinitionLines": [
+                21
+              ],
+              "importMarkerCategories": []
+            }
+          ],
+          "slotExactSenseLocators": [
+            {
+              "slotId": "c500-b02-036:t",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            }
+          ],
+          "licenseExceptionStatus": "UNKNOWN",
+          "independence": "UNKNOWN",
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "headword": "conduct",
+          "pageId": 72289,
+          "revisionId": 95591196,
+          "providerSha1": "0e116711fe4d2c2c2e5d85358110cf9ad38ff8c3",
+          "providerHashRecomputed": false,
+          "sections": [
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 1,
+              "headingLine": 17,
+              "level": 3,
+              "topLevelDefinitionLines": [
+                21,
+                25,
+                32,
+                38,
+                41,
+                44,
+                46
+              ],
+              "importMarkerCategories": []
+            },
+            {
+              "pos": "verb",
+              "etymologyOrdinal": 1,
+              "headingLine": 128,
+              "level": 3,
+              "topLevelDefinitionLines": [
+                132,
+                136,
+                141,
+                144,
+                150,
+                153,
+                154
+              ],
+              "importMarkerCategories": []
+            }
+          ],
+          "slotExactSenseLocators": [
+            {
+              "slotId": "c500-b01-009:g",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            },
+            {
+              "slotId": "c500-b01-009:t",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            }
+          ],
+          "licenseExceptionStatus": "UNKNOWN",
+          "independence": "UNKNOWN",
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "headword": "present",
+          "pageId": 50503,
+          "revisionId": 95938053,
+          "providerSha1": "200b1eb7592dd49ac4582f0e8173e52bec9eb2ce",
+          "providerHashRecomputed": false,
+          "sections": [
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 1,
+              "headingLine": 268,
+              "level": 4,
+              "topLevelDefinitionLines": [
+                271,
+                273
+              ],
+              "importMarkerCategories": []
+            },
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 2,
+              "headingLine": 378,
+              "level": 4,
+              "topLevelDefinitionLines": [
+                381,
+                386,
+                389
+              ],
+              "importMarkerCategories": []
+            },
+            {
+              "pos": "verb",
+              "etymologyOrdinal": 2,
+              "headingLine": 403,
+              "level": 4,
+              "topLevelDefinitionLines": [
+                406,
+                408,
+                410,
+                411,
+                412,
+                414,
+                416,
+                420,
+                423,
+                425,
+                426,
+                428,
+                431,
+                432,
+                435,
+                437,
+                441,
+                443,
+                444,
+                445
+              ],
+              "importMarkerCategories": []
+            },
+            {
+              "pos": "verb",
+              "etymologyOrdinal": 3,
+              "headingLine": 601,
+              "level": 4,
+              "topLevelDefinitionLines": [
+                604
+              ],
+              "importMarkerCategories": []
+            }
+          ],
+          "slotExactSenseLocators": [
+            {
+              "slotId": "c500-b01-014:g",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            },
+            {
+              "slotId": "c500-b01-014:t",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            }
+          ],
+          "licenseExceptionStatus": "UNKNOWN",
+          "independence": "UNKNOWN",
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "headword": "goods",
+          "pageId": 66675,
+          "revisionId": 93697608,
+          "providerSha1": "2d28500c18de9ca23e7018516d0126b984def690",
+          "providerHashRecomputed": false,
+          "sections": [
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 0,
+              "headingLine": 8,
+              "level": 3,
+              "topLevelDefinitionLines": [
+                11
+              ],
+              "importMarkerCategories": []
+            },
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 0,
+              "headingLine": 13,
+              "level": 3,
+              "topLevelDefinitionLines": [
+                16,
+                17,
+                18,
+                20,
+                21,
+                23,
+                25
+              ],
+              "importMarkerCategories": []
+            }
+          ],
+          "slotExactSenseLocators": [
+            {
+              "slotId": "c500-b03-078:t",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            }
+          ],
+          "licenseExceptionStatus": "UNKNOWN",
+          "independence": "UNKNOWN",
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        },
+        {
+          "headword": "bankruptcy",
+          "pageId": 8131,
+          "revisionId": 90812125,
+          "providerSha1": "6df693a42437b9eeb7f6ece05cc8205f5369bcdf",
+          "providerHashRecomputed": false,
+          "sections": [
+            {
+              "pos": "noun",
+              "etymologyOrdinal": 1,
+              "headingLine": 15,
+              "level": 3,
+              "topLevelDefinitionLines": [
+                18,
+                22
+              ],
+              "importMarkerCategories": []
+            }
+          ],
+          "slotExactSenseLocators": [
+            {
+              "slotId": "c500-b03-002:t",
+              "exactSenseLocator": null,
+              "status": "HOLD"
+            }
+          ],
+          "licenseExceptionStatus": "UNKNOWN",
+          "independence": "UNKNOWN",
+          "status": "CANDIDATE_LOCATORS_ONLY"
+        }
+      ],
+      "scope": "Six pinned content reads, no new revision search; raw wikitext transient in memory, only approved English noun/verb structural locators output. Line numbers raw wikitext not rendered anchors. Top-level # definition lines heuristic; nested definitions not inspected as exact candidates. Etymology ordinals heuristic (0 not explicitly detected). No detected marker in inspected POS sections does not certify original lineage, absence of import or rights. Copyright/author history exception unresolved.",
+      "license": "Common CC BY-SA 4.0 subject to exceptions; individual license UNKNOWN; preserve oldid and applicable notice, no GFDL assumption.",
+      "rights": {
+        "actualLexicalReview": "HOLD",
+        "aiInput": "NOT_APPROVED",
+        "thirdPartyTransferBeyondApprovedRunner": "NOT_APPROVED",
+        "derivativeData": "NOT_APPROVED",
+        "appDistribution": "NOT_APPROVED",
+        "independentEvidence": "UNKNOWN",
+        "acquisition": "B2_SCOPED_CONDITIONAL_EXECUTED",
+        "internalLocatorInspection": "B2_SCOPED_CONDITIONAL_EXECUTED",
+        "exactItemLicense": "UNKNOWN"
+      },
+      "lineage": "UNKNOWN"
+    }
+  },
+  "rows": [
+    {
+      "headword": "meeting",
+      "wordId": "v000031",
+      "wiktionaryPin": {
+        "pageId": 2199,
+        "revisionId": 96102164,
+        "timestamp": "2026-12-03T12:15:18Z",
+        "providerSha1": "0c22f3141f4fe8cdc0c4735514f19f433e989f47",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=96102164",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+      },
+      "cmuRecordLines": [
+        77476
+      ],
+      "slots": [
+        {
+          "slotId": "v000031:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "risk": "STANDARD",
+          "wordnetCandidateCount": 6,
+          "wordnetCandidateOffsets": [
+            8307589,
+            8310389,
+            7414922,
+            1230965,
+            146856,
+            8542634
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            15
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK",
+          "context": "APPLICABILITY_TO_CONFIRM",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "contribute",
+      "wordId": "c500-b02-036",
+      "wiktionaryPin": {
+        "pageId": 37989,
+        "revisionId": 95630985,
+        "timestamp": "2026-11-15T00:16:41Z",
+        "providerSha1": "468d26709690f017337b01fb4c7e11726d6b3b29",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=95630985",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+      },
+      "cmuRecordLines": [
+        25038
+      ],
+      "slots": [
+        {
+          "slotId": "c500-b02-036:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "risk": "STANDARD",
+          "wordnetCandidateCount": 4,
+          "wordnetCandidateOffsets": [
+            2324478,
+            2308741,
+            2555908,
+            2237782
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            18
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK",
+          "context": "APPLICABILITY_TO_CONFIRM",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "conduct",
+      "wordId": "c500-b01-009",
+      "wiktionaryPin": {
+        "pageId": 72289,
+        "revisionId": 95591196,
+        "timestamp": "2026-11-13T02:10:35Z",
+        "providerSha1": "0e116711fe4d2c2c2e5d85358110cf9ad38ff8c3",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=95591196",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+      },
+      "cmuRecordLines": [
+        24237,
+        24238
+      ],
+      "slots": [
+        {
+          "slotId": "c500-b01-009:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "wordnetCandidateCount": 2,
+          "wordnetCandidateOffsets": [
+            1220984,
+            4897762
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            17
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "context": "REQUIRED_UNRESOLVED",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "wordnetCandidateCount": 6,
+          "wordnetCandidateOffsets": [
+            2445509,
+            1732921,
+            2518161,
+            1999798,
+            2079933,
+            1733213
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            128
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "context": "REQUIRED_UNRESOLVED",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "present",
+      "wordId": "c500-b01-014",
+      "wiktionaryPin": {
+        "pageId": 50503,
+        "revisionId": 95938053,
+        "timestamp": "2026-11-29T22:40:41Z",
+        "providerSha1": "200b1eb7592dd49ac4582f0e8173e52bec9eb2ce",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=95938053",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+      },
+      "cmuRecordLines": [
+        95237,
+        95238,
+        95239
+      ],
+      "slots": [
+        {
+          "slotId": "c500-b01-014:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "wordnetCandidateCount": 3,
+          "wordnetCandidateOffsets": [
+            15119536,
+            13268842,
+            6329734
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            268,
+            378
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "context": "REQUIRED_UNRESOLVED",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "wordnetCandidateCount": 13,
+          "wordnetCandidateOffsets": [
+            2148788,
+            772967,
+            1711445,
+            2262752,
+            2722663,
+            2261888,
+            2200686,
+            989602,
+            901103,
+            1688771,
+            1066433,
+            901651,
+            899956
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            403,
+            601
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "context": "REQUIRED_UNRESOLVED",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "goods",
+      "wordId": "c500-b03-078",
+      "wiktionaryPin": {
+        "pageId": 66675,
+        "revisionId": 93697608,
+        "timestamp": "2026-10-19T10:09:13Z",
+        "providerSha1": "2d28500c18de9ca23e7018516d0126b984def690",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=93697608",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+      },
+      "cmuRecordLines": [
+        49324
+      ],
+      "slots": [
+        {
+          "slotId": "c500-b03-078:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "wordnetCandidateCount": 0,
+          "wordnetCandidateOffsets": [],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            8,
+            13
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "context": "REQUIRED_UNRESOLVED",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "headword": "bankruptcy",
+      "wordId": "c500-b03-002",
+      "wiktionaryPin": {
+        "pageId": 8131,
+        "revisionId": 90812125,
+        "timestamp": "2026-05-16T19:48:55Z",
+        "providerSha1": "6df693a42437b9eeb7f6ece05cc8205f5369bcdf",
+        "locator": "https://en.wiktionary.org/w/index.php?oldid=90812125",
+        "hashVerification": "PROVIDER_REPORTED_NOT_RECOMPUTED"
+      },
+      "cmuRecordLines": [
+        8436,
+        8437
+      ],
+      "slots": [
+        {
+          "slotId": "c500-b03-002:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "risk": "ENHANCED",
+          "wordnetCandidateCount": 3,
+          "wordnetCandidateOffsets": [
+            14478684,
+            14478433,
+            1186397
+          ],
+          "wordnetTargetSenseLocator": null,
+          "wiktionaryCandidateHeadingLines": [
+            15
+          ],
+          "wiktionaryExactSenseLocator": null,
+          "cmuPOSAssociation": null,
+          "ipaComparison": "NOT_RUN",
+          "requiredLexicalEvidence": "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES_AND_EXACT_CONTEXT",
+          "context": "REQUIRED_UNRESOLVED",
+          "independentHumanAudio": null,
+          "independence": "UNKNOWN",
+          "actualUseApproved": false,
+          "reference": null,
+          "review": "NOT_RUN",
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    }
+  ],
+  "alternativeStrategy": {
+    "status": "PROPOSAL_ONLY_CLOSE_PREPARATION",
+    "name": "Single independently licensed evidence packet and review environment",
+    "scope": "Same 6 heads / 8 slots; no change to 30/35 or ADR027. Use known Merriam-Webster/Collins candidates only as negotiation starting points; verify different editorial origins and explicit per-entry read/review rights; use existing C4 agency/workplace context candidates for enhanced 6 slots; secure independent US human audio with POS/variant metadata and explicit recording license. Existing WordNet/CMU locators supplement but do not replace direct sources/context/audio. No purchases/contact now.",
+    "people": "One rights/provenance owner (2–3 h), one qualified US-English lexical editor (4–5 h), one separately assigned independent human reviewer (4–5 h), one human recording contributor and audio QA (2–3 h combined); proposed initial 12–16 person-hours, not measured or committed.",
+    "environment": "Access-controlled local/non-model source workspace with licensed dictionary/context/audio access, pinned versions and retained notices; explicit approved AI receiver with retention/training/transfer constraints if needed; only sanitized outcome metadata to repo. Separate actual reference and evaluation approvals required.",
+    "cost": "Planning assumption only: 12–16 person-hours × internal budget rate KRW 50,000/hour = KRW 600,000–800,000 labor scenario, not market quotation. Dictionary access/license and independent recording usage rights cost UNKNOWN pending written quotes, approval and budget cap; no purchases or fees incurred in B2. If no licensed route or staffing/budget approval, stop rather than subdivide.",
+    "decision": "Request one integrated coordinator decision on access, staffing, license/recording quote limits and actual review permission; no further preparatory rounds or automated retry."
+  },
+  "evaluation": {
+    "requestBRemaining": "HOLD",
+    "requestC": "HOLD",
+    "D": "NOT_RUN_UNAPPROVED",
+    "E": "NOT_RUN_UNAPPROVED",
+    "FtoH": "UNAPPROVED",
+    "adoption": "HOLD",
+    "actualExamMetrics": {
+      "frequency": null,
+      "rank": null,
+      "coverage": null
+    }
+  },
+  "limitations": [
+    "CMU structural checks use explicit rule selected by L00-2; no independent human pronunciation or POS mapping, no IPA compare (8 slots NOT RUN).",
+    "WordNet exact offsets are candidate locations not exact target meaning; goods remains 0. Archive and license not retained beyond ephemeral runner; future acquisition requires separate approval.",
+    "Wiktionary 58 heuristic definition lines/11 POS sections not exact slot mappings, no personal authors/history or definitive exception and upstream certification. 0 exact target sense mappings.",
+    "Remote run success does not imply language QA or independence. No source admission or release-grade promotion. Existing 500/616, registry163, sample30/35 unchanged."
+  ]
+}
