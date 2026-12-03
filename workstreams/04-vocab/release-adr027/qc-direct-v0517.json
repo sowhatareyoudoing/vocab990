@@ -1,0 +1,533 @@
+{
+  "version": "v0.5.17-direct",
+  "baseHead": "c5d1cc5d7f32f8d1da25afea880be176330df3c3",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0516.json": "13a6cc63b6f83a31cca975f74a018b2eadc6730c",
+    "release-adr027/remaining-qc-v0516.json": "58a5e1211e56a58ab4398c1c6aa336413f341cc3"
+  },
+  "scope": "four existing first100 targeted rechecks and two new staging lexical links; all HOLD; no original edits",
+  "evidence": [
+    {
+      "id": "v000013",
+      "word": "allocate",
+      "existing": true,
+      "ipa": [
+        "/ˈæləˌkeɪt/",
+        "/ˈæloʊˌkeɪt/"
+      ],
+      "ipaNote": "Collins first US entry explicitly lists /oʊ/ and schwa; MW schwa and secondary stress. Written variants only; preserve original IPA, propose secondary stress notation.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/allocate",
+          "locator": "transitive 1–2; printed ˈa-lə-ˌkāt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/allocate",
+          "locator": "COBUILD; first US entry 1–2, second US entry 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000013:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "배정하다",
+          "originalCollocations": [
+            {
+              "en": "allocate resources",
+              "ko": "자원을 배정하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "We need to allocate more resources to customer support.",
+              "ko": "고객 지원에 더 많은 자원을 배정해야 한다."
+            }
+          ],
+          "editorNote": "allocate + resource + to recipient / for purpose; 자원 배정하다 적합. more와 customer support 번역 보존.",
+          "reviewerNote": "원 예문과 연어는 같은 의미이며 별도 카드 불필요. 부강세 및 /oʊ/ 변이는 별도 후보.",
+          "context": {
+            "publisher": "University of Rochester",
+            "url": "https://boundless.rochester.edu/strategic-plan/sustainable-growth/",
+            "locator": "Sustainable growth, goal paragraph and overview",
+            "scope": "institutional resource allocation",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000015",
+      "word": "expedite",
+      "existing": true,
+      "ipa": [
+        "/ˈɛkspəˌdaɪt/",
+        "/ˈɛkspɪˌdaɪt/"
+      ],
+      "ipaNote": "MW and Collins first US form schwa; second US entry /ɪ/; DRESS symbol normalized to ɛ; secondary stress written. Audio not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/expedite",
+          "locator": "transitive 1–2; printed ˈek-spə-ˌdīt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/expedite",
+          "locator": "COBUILD; US first entry 1–2, second US entry 1–2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000015:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "신속하게 처리하다",
+          "originalCollocations": [
+            {
+              "en": "expedite delivery",
+              "ko": "배송을 신속하게 처리하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The supplier offered to expedite delivery of the spare parts.",
+              "ko": "공급업체는 예비 부품의 배송을 신속하게 처리하겠다고 제안했다."
+            }
+          ],
+          "editorNote": "expedite + delivery/process; 신속하게 진행되도록 하다, 자동사로 사용하지 않음. spare parts=예비 부품, offered to=하겠다고 제안.",
+          "reviewerNote": "배송 속도를 높이는 문맥의 의미 명료화 제안. 반드시 특급 배송 서비스를 의미하지 않음.",
+          "context": {
+            "publisher": "University of Michigan LSA",
+            "url": "https://teamdynamix.umich.edu/TDClient/47/LSAPortal/KB/Article/4969/OPS-Application-for-Procurement",
+            "locator": "Directions step 2",
+            "scope": "expedite delivery of an order",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "collocationKo": "배송을 앞당기다; 배송을 신속히 진행하다"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000017",
+      "word": "prospective",
+      "existing": true,
+      "ipa": [
+        "/prəˈspɛktɪv/",
+        "/prɑˈspɛktɪv/",
+        "/proʊˈspɛktɪv/",
+        "/ˈprɑˌspɛktɪv/"
+      ],
+      "ipaNote": "Collins first US entry three patterns; MW additionally first syllable main stress and second secondary stress. Candidate normalized notation; full variants/audio pending.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/prospective",
+          "locator": "adjective 1, 2a–b; four printed pronunciation patterns",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/prospective",
+          "locator": "COBUILD 1–2; US first entry 1–2, second US entry 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000017:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "잠재적인; 장래의",
+          "originalCollocations": [
+            {
+              "en": "prospective clients",
+              "ko": "잠재 고객"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The sales team invited prospective clients to the demonstration.",
+              "ko": "영업팀은 잠재 고객들을 시연 행사에 초대했다."
+            }
+          ],
+          "editorNote": "prospective + person noun: 장차 고객이 될 가능성이 있는 사람. prospective clients=잠재 고객, 현재 계약 고객과 구분. 자체 예문 유지.",
+          "reviewerNote": "법률 상담의 prospective client 용례는 언어적 근거만이며 영업 고객에 관한 법적 정의로 전용하지 않음. 강세 변이 별도 표시.",
+          "context": {
+            "publisher": "Indiana Judicial Branch",
+            "url": "https://rules.incourts.gov/Content/prof-conduct/rule1-18/current.htm",
+            "locator": "Rule 1.18(a), Comment [1]",
+            "scope": "prospective client(s), potential professional client",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000018",
+      "word": "discrepancy",
+      "existing": true,
+      "ipa": [
+        "/dɪˈskrɛpənsi/"
+      ],
+      "ipaNote": "Second-syllable stress; DRESS /e/ versus /ɛ/ not counted as phonological variants; retain original notation until normalization approved.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/discrepancy",
+          "locator": "noun 1–2; printed di-ˈskre-pən-sē",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/discrepancy",
+          "locator": "COBUILD variable noun; US first entry, second US 1–2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000018:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "불일치; 차이",
+          "originalCollocations": [
+            {
+              "en": "resolve a discrepancy",
+              "ko": "불일치를 해결하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Our accountant resolved a discrepancy between two invoices.",
+              "ko": "우리 회계 담당자는 두 청구서 사이의 불일치를 해결했다."
+            }
+          ],
+          "editorNote": "discrepancy between A and B / discrepancy in figures; 일치해야 할 항목 간 불일치. a discrepancy 가산 용법, 복수 discrepancies; 상태 의미 불가산도 가능.",
+          "reviewerNote": "두 청구서 간 비교 문맥 타당. 단순한 모든 차이가 아니라 일치 기대의 어긋남임을 의미 설명에 보완.",
+          "context": {
+            "publisher": "Ohio University Finance",
+            "url": "https://www.ohio.edu/finance/bobcatbuy-and-invoice-approvals-overview",
+            "locator": "invoice issue paragraph following workflow rules",
+            "scope": "resolve a discrepancy in invoice processing",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "불일치; 일치해야 할 수치·정보 등의 차이"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-098",
+      "word": "refer",
+      "existing": false,
+      "ipa": [
+        "/rɪˈfɜr/"
+      ],
+      "ipaNote": "Second-syllable stress and rhotic ending; vowel length notation difference. Audio not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/refer",
+          "locator": "intransitive 2; transitive 2a",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/refer",
+          "locator": "COBUILD 6–8; US second entry intransitive 7, transitive 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b01-098:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "참조하다; 안내하다",
+          "originalCollocations": [
+            {
+              "en": "refer to the manual",
+              "ko": "설명서를 참조하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Refer to the manual for cleaning instructions.",
+              "ko": "청소 지침은 설명서를 참조하세요.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "refer to + source = 참조하다; refer + person + to + source = 안내하다; 기존 문장은 참조 문형만 학습시킴. referred/referring 철자 doubling.",
+          "reviewerNote": "현재 슬롯 의미 좁힘 제안. 설명서 실제 독립 문맥 본문 미확보; D만 제안. 안내 의미는 별도 검토, 신규 ID 없음.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": {
+            "meaningKo": "참조하다 (refer to + 자료)"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-099",
+      "word": "release",
+      "existing": false,
+      "ipa": [
+        "/rɪˈlis/"
+      ],
+      "ipaNote": "Second-syllable stress; /i/ versus /iː/ notation convention, not distinct variant. Audio not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/release",
+          "locator": "verb 1, transitive 1 and 4",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/release",
+          "locator": "COBUILD 1, 5; US first entry 1–2, 5; second US entry 1–3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b01-099:g",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "풀어주다",
+          "originalCollocations": [
+            {
+              "en": "release a bird",
+              "ko": "새를 풀어주다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "They released the bird after it recovered.",
+              "ko": "그들은 새가 회복한 뒤 풀어주었다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "release + animal/person = 풀어주다. 회복 뒤 새를 풀어준다는 자체 예문 적합.",
+          "reviewerNote": "일반 의미와 공개 의미는 다른 학습 맥락, 사전만 확인. 실제 야생동물 문맥 미확인.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-099:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "공개하다; 출시하다",
+          "originalCollocations": [
+            {
+              "en": "release a report",
+              "ko": "보고서를 공개하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The agency released its annual report.",
+              "ko": "기관은 연례 보고서를 공개했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "release + report = 공개하다; 제품 출시 의미도 사전에 존재하나 보고서 예문에서 출시로 번역하면 부정확.",
+          "reviewerNote": "연례 보고서 공개 문맥 정확. 출시와 공개를 대상별로 구분하는 제안; 원문 미변경.",
+          "context": {
+            "publisher": "Connecticut Public Utilities Regulatory Authority",
+            "url": "https://portal.ct.gov/pura/press-releases/2026/pura-releases-2025-annual-report",
+            "locator": "2026-03-10 press release, first paragraph",
+            "scope": "release an annual report",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "공개하다 (보고서·정보); 출시하다 (제품 등, 별도 문맥)"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "word": "prospective",
+      "url": "https://www.mass.gov/supreme-judicial-court-rules/rules-of-professional-conduct-rule-118-duties-to-prospective-client",
+      "access": "body unavailable",
+      "counted": false
+    },
+    {
+      "word": "refer",
+      "url": "https://www.mindray.com/content/dam/xpace/en_us/service-and-support/training-and-education/resource--library/technical--documents/operators-manuals-3/legacy-products/H-046-014672-00-M6-Series-Instructions-for-Use-Basic-Volume-FDA5.0-12-23.pdf",
+      "access": "search result only; PDF body not reviewed",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 6,
+    "senses": 7,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 2,
+    "newLinkedSenses": 3,
+    "contextSupported": 5,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}

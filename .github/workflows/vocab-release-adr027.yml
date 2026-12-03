@@ -152,3 +152,8 @@ jobs:
           node workstreams/04-vocab/release-adr027/validate-v0516.cjs
           node --test workstreams/04-vocab/release-adr027/validate-v0516.test.cjs
           if node workstreams/04-vocab/release-adr027/validate-v0516.cjs --release; then exit 1; fi
+      - name: Validate v0517 targeted and partial sense review with locked release
+        run: |
+          node workstreams/04-vocab/release-adr027/validate-v0517.cjs
+          node --test workstreams/04-vocab/release-adr027/validate-v0517.test.cjs
+          if node workstreams/04-vocab/release-adr027/validate-v0517.cjs --release; then exit 1; fi
