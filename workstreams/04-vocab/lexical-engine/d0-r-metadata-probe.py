@@ -118,7 +118,7 @@ def pages(obj,row,empty_ok=False):
     return ps
 
 def wiki(titles,probe=False):
-    obj,row=fetch(W,{"prop":"revisions","rvprop":"ids|timestamp|sha1","rvlimit":"1","titles":"|".join(titles)},titles)
+    obj,row=fetch(W,{"prop":"revisions","rvprop":"ids|timestamp|sha1","titles":"|".join(titles)},titles)
     ps=pages(obj,row)
     if row["continuationPresent"]:
         fail(row,"UNEXPECTED_REVISION_CONTINUATION")
@@ -155,7 +155,7 @@ def clean(value):
     return value.strip()[:240] or None
 
 def commons(title):
-    obj,row=fetch(C,{"generator":"search","gsrnamespace":"6","gsrsearch":"intitle:"+title+" filetype:audio","gsrlimit":"3","prop":"imageinfo|revisions","iiprop":"timestamp|sha1|mime|extmetadata","iiextmetadatafilter":"LicenseShortName|LicenseUrl|Artist|Credit|AttributionRequired|UsageTerms","iilimit":"1","rvprop":"ids|timestamp|sha1","rvlimit":"1"},[title])
+    obj,row=fetch(C,{"generator":"search","gsrnamespace":"6","gsrsearch":"intitle:"+title+" filetype:audio","gsrlimit":"3","prop":"imageinfo|revisions","iiprop":"timestamp|sha1|mime|extmetadata","iiextmetadatafilter":"LicenseShortName|LicenseUrl|Artist|Credit|AttributionRequired|UsageTerms","iilimit":"1","rvprop":"ids|timestamp|sha1"},[title])
     ps=pages(obj,row,True)
     hits=[]
     for p in ps:
