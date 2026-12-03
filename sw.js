@@ -1,6 +1,6 @@
 /* ADR-003: verified immutable release shell. Bump RELEASE and regenerate exact SHA-256 digests together. */
-const RELEASE='v3.4.1-stability-1',CACHE='vocab990-release-'+RELEASE;
-const ASSET_HASHES={"index.html":"d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952","data-safety.js":"dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89","manifest.webmanifest":"24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8"};
+const RELEASE='v3.4.1-ui004-1',CACHE='vocab990-release-'+RELEASE;
+const ASSET_HASHES={"index.html":"814d8305e190239a3794afea0b577cb75d0d0a9f2d4915794fa15c54b0547e41","data-safety.js":"2032c6dedbc5a8ea2d5ef98c6bb6a2b1de817fc3c0926728b640861cd8ef2d5c","manifest.webmanifest":"24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7","icon.svg":"5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8"};
 const SCOPE=new URL(self.registration.scope),url=p=>new URL(p,SCOPE).href;
 const ASSETS=[
  {file:'index.html',url:url('./'),type:'text/html; charset=utf-8'},

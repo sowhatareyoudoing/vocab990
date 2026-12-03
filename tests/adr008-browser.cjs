@@ -38,7 +38,11 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
  test(name+' settings date boundaries, persistence, real confirmation newlines',{timeout:45000},()=>fixture(engine,async(p,url)=>{
   await p.goto(url);await ready(p);await p.getByRole('button',{name:'설정',exact:true}).click();
   for(const width of [320,375,390,430]){await p.setViewportSize({width,height:844});const bounds=await p.locator('.settingsExamInput').evaluate(e=>{const r=e.getBoundingClientRect(),c=e.closest('.card').getBoundingClientRect();return {left:r.left,right:r.right,cl:c.left,cr:c.right,scroll:document.documentElement.scrollWidth,width:innerWidth}});assert.ok(bounds.left>=bounds.cl&&bounds.right<=bounds.cr+1,JSON.stringify(bounds));assert.ok(bounds.scroll<=bounds.width+1)}
-  await p.locator('.settingsExamInput').fill('2027-04-01');await ready(p);assert.equal(A.state(await raw(p,A.KEY)).data.settings.exam,'2027-04-01');
+  const examField=p.locator('.settingsExamInput');
+  await examField.fill('2027-04-01');
+  if(await examField.evaluate(field=>field===document.activeElement))await p.keyboard.press('Enter');
+  await p.waitForFunction(key=>VocabSafety.state(localStorage.getItem(key)).data.settings.exam==='2027-04-01',A.KEY);
+  await ready(p);assert.equal(A.state(await raw(p,A.KEY)).data.settings.exam,'2027-04-01');
   const backup=A.backup(A.state(await raw(p,A.KEY)).data,new Date().toISOString()),before=await raw(p,A.KEY);let msg='';
   p.removeAllListeners('dialog');p.on('dialog',d=>{msg=d.message();return d.dismiss()});
   await p.locator('input[type=file]').setInputFiles({name:'qa.json',mimeType:'application/json',buffer:Buffer.from(backup)});await p.waitForFunction(()=>!busy);assert.match(msg,/\n백업:/);assert.match(msg,/\n자동 병합/);assert.ok(!msg.includes('\\n'));assert.equal(await raw(p,A.KEY),before)
@@ -70,4 +74,66 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
   await p.getByRole('button',{name:'기존 V3 설정·세션 복구 검토',exact:true}).click();assert.match(msg,/\n진행 중 세션만 종료/);assert.ok(!msg.includes('\\n'));assert.equal(await raw(p,A.KEY),null);assert.equal(await raw(p,A.LEGACY),invalid)
  }));
 
+}
+
+for(const [name,engine] of Object.entries({chromium,webkit})){
+ test(name+' BUG-UI-004 edit, confirm, cancel, clear and reload',{timeout:60000},()=>fixture(engine,async(p,url)=>{
+  await p.goto(url);await ready(p);
+  const settings=()=>p.getByRole('button',{name:'설정',exact:true}).click();
+  await settings();
+  const field=p.locator('.settingsExamInput');
+  const storedDate=async()=>A.state(await raw(p,A.KEY)).data.settings.exam;
+  const original=await raw(p,A.KEY);
+  await field.focus();
+  await field.press('Tab');await ready(p);
+  assert.equal(await raw(p,A.KEY),original,'unchanged date causes no write');
+  async function typeDate(year){
+   await field.focus();
+   if(name==='webkit'){
+    await field.press('ControlOrMeta+a');
+    if(process.platform==='win32'){
+     await p.keyboard.type(year+'-03-01');
+    }else{
+     // GTK's native date widget does not accept the Windows port's ISO text sequence.
+     // Exercise the same native field and confirmation boundary with date selections.
+     await field.fill('2027-04-01');
+     assert.equal(await field.inputValue(),'2027-04-01');
+     assert.equal(await raw(p,A.KEY),original,'intermediate selection causes no write');
+     await field.fill(year+'-03-01');
+    }
+    assert.equal(await field.inputValue(),year+'-03-01');
+    assert.equal(await raw(p,A.KEY),original,'WebKit edit remains uncommitted');
+   }
+   else{
+    // Discover the year segment using real keys (locale ordering varies).
+    for(let n=0;n<3;n++)await p.keyboard.press('ArrowLeft');
+    let found=false;
+    for(let n=0;n<3;n++){
+     await p.keyboard.press('ArrowUp');
+     found=(await field.inputValue()).startsWith('2028-');
+     await p.keyboard.press('ArrowDown');
+     if(found)break;
+     await p.keyboard.press('ArrowRight');
+    }
+    assert.ok(found,'editable year segment');
+    const before=await field.elementHandle();
+    for(const digit of year){
+     await p.keyboard.press(digit);
+     assert.equal(await before.evaluate(e=>e.isConnected && e===document.activeElement),true,'original input keeps focus');
+     assert.equal(await storedDate(),'2027-03-01','no intermediate year persisted');
+    }
+    await before.dispose();
+   }
+  }
+  await typeDate('2028');
+  await field.press('Escape');await ready(p);
+  assert.equal(await field.inputValue(),'2027-03-01');assert.equal(await raw(p,A.KEY),original);
+  await typeDate('2028');assert.equal(await field.inputValue(),'2028-03-01');
+  await field.press('Enter');await ready(p);assert.equal(await storedDate(),'2028-03-01');
+  await p.reload();await ready(p);assert.equal(await storedDate(),'2028-03-01');
+  await settings();await field.fill('');
+  if(await field.evaluate(e=>e===document.activeElement))await field.press('Tab');
+  await ready(p);assert.equal(await storedDate(),'');
+  await p.reload();await ready(p);assert.equal(await storedDate(),'');
+ }));
 }
