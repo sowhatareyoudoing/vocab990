@@ -233,7 +233,7 @@ button:active:not(:disabled){transform:scale(.965);opacity:.82}
 (function(){
  'use strict';
  const HTML_RELEASE='v3.5.0',UNKNOWN='UNKNOWN',TIMEOUT=1500;
- const release=x=>typeof x==='string'&&x.length<=64&&/^v\d+\.\d+\.\d+(?:-[a-z0-9]+)+$/.test(x)?x:UNKNOWN;
+ const release=x=>typeof x==='string'&&x.length<=64&&/^v\d+\.\d+\.\d+(?:-[a-z0-9]+)*$/.test(x)?x:UNKNOWN;
  const num=x=>typeof x==='number'&&Number.isFinite(x)?Math.round(x*100)/100:null;
  const state=w=>!w?'none':['parsed','installing','installed','activating','activated','redundant'].includes(w.state)?w.state:UNKNOWN;
  const outcome=(status,r=UNKNOWN)=>({status,release:r});
