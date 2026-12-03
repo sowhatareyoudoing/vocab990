@@ -1,5 +1,8 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## L00 → L00-2 인계 / ADR-028 D0-R 종료 및 D0-B0 재개 (2026-12-03 KST)
+[최신 총괄 판정 및 후속 승인 원문](https://github.com/sowhatareyoudoing/vocab990/blob/c1d797c1979e6e1341255b0127235a5fd1fc16bc/DECISION_LOG.md) 우선. L00 대화 한도 도달로 L00-2 승계, 00-3 총괄. D0-R INCOMPLETE 종료, exact Wiktionary page revisions30/30 PASS, Commons first query API error, CI47127223720 FAILURE, 4/9 requests, no retry. 원본 로그/저장 메타데이터/30/35 및 6/8 identity parity 확인. D0-R final d6e47257052bceb476bc273e00b2dc8f7cf47586 동결. 신규 D0-B0만 승인: feature/lexical-engine-adr028-d0-b0 from d6e47257, 기존 정확30 리비전 재사용, 우선6/8 권리·계보·최소 이용 명세, 기존 원천 후보 활용, 제한적 공식 정책/라이선스/이력/저작자 메타데이터 확인만, 신규 manifest/report만. 조회 반복·원문/음성/신규 데이터셋 취득·실제 언어평가·권리 승격·CI/실행 코드 변경 금지. 실제 Request B/C HOLD, D/E 미승인, F–H 미승인, 채택 HOLD. L01/ADR027/main 기존 동결 유지. D0-B0 결과로 실제 최소 이용 범위 승인 검토 또는 대체 전략 결정. 사용자 선호는 빠르고 효율적인 개발, 철회된 집중 일정은 적용하지 않음. 상세 기준/핀/승인/금지사항은 판정 원문 참조.
+
 ## ADR-028 D0-A 종료 및 D0-R 재개 기준 — 00-3 (2026-12-03 KST)
 [최신 총괄 판정 원문](https://github.com/sowhatareyoudoing/vocab990/blob/4765e3c674da3bc1de520617fc39ddb04d1537b6/DECISION_LOG.md) 우선. D0-A INCOMPLETE 종료 인정, 원 branch 9c33bb685af3685cd3b8f8b4cdfcb5a411ba6db9 동결, 30/35 일치, 정확 원천0, 권리 HOLD. L00에게 D0-R 독립 허용 API 환경 단일 검증만 승인(가능하면 격리 Actions 신규 branch feature/lexical-engine-adr028-d0-r, 정책 확인 선행, meeting 1건 성공 후 한정 조회 최대 총9회, 오류/제한 즉시 중단, 재시도/우회 금지; 상세 상한 판정 원문). 신규 workflow는 해당 독립 진단에만 예외 승인. 아직 실행하지 않음. L01 동결, 요청 B/C HOLD, 실제 D/E 및 F–H 미승인, 엔진 채택 HOLD. 실패 시 추가 접근 중단 및 대체 근거 전략 총괄 결정. ADR027/main/운영/QA/ADR029 기존 상태 유지.
 
