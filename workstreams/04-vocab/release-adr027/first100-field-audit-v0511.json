@@ -1,0 +1,4752 @@
+{
+  "version": "v0.5.11-field-audit",
+  "scope": "100-word/104-sense field gap inventory and nine targeted public source checks. Historical links are preserved, not recertified; structural status is not lexical certification. No actual exam sources reacquired. No patch applied.",
+  "baseHead": "192b4efbd5417176405a58616a863fa69f17cd56",
+  "pins": {
+    "catalog500-disposition-v0510.json": "51135ef864138e41a481ad368863a048182829ba",
+    "first100-editor-v058.json": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+    "first100-review-v058.json": "6d812c357750bc48103c7d071c255da0e3e6ff07",
+    "first100-review-v059.json": "563a514fdde5a347e6d9d0aae7d0b14892c7155f",
+    "qc-direct-v0510-preflight.json": "22a61d3176501397cf0856ecd9c457ed3b99eb64",
+    "first100-review-v0510.json": "9c3b5c9607cf7dd0b19e254bdcd8378e7f729d5f"
+  },
+  "rows": [
+    {
+      "id": "v000001",
+      "word": "confirm",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000001:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000001:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000002",
+      "word": "attend",
+      "priorLink": {
+        "version": "v053",
+        "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+        "senses": [
+          "v000002:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000002:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000003",
+      "word": "purchase",
+      "priorLink": {
+        "version": "v053",
+        "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+        "senses": [
+          "v000003:s01",
+          "v000003:s02"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "collocationKo": "중요한 구매; 큰 규모의 구매"
+        }
+      },
+      "senses": [
+        {
+          "id": "v000003:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000003:s02",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000004",
+      "word": "available",
+      "priorLink": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "senses": [
+          "v000004:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000004:s01",
+          "pos": "adjective",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000005",
+      "word": "receipt",
+      "priorLink": {
+        "version": "v052",
+        "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+        "senses": [
+          "v000005:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000005:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000006",
+      "word": "deliver",
+      "priorLink": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "senses": [
+          "v000006:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000006:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000007",
+      "word": "eligible",
+      "priorLink": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "senses": [
+          "v000007:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000007:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000008",
+      "word": "complimentary",
+      "priorLink": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "senses": [
+          "v000008:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000008:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000009",
+      "word": "mandatory",
+      "priorLink": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "senses": [
+          "v000009:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000009:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000010",
+      "word": "inventory",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000010:s01",
+          "v000010:s02"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000010:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000010:s02",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000011",
+      "word": "reimburse",
+      "priorLink": {
+        "version": "v052",
+        "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+        "senses": [
+          "v000011:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000011:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000012",
+      "word": "renovate",
+      "priorLink": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "senses": [
+          "v000012:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000012:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000013",
+      "word": "allocate",
+      "priorLink": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "senses": [
+          "v000013:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000013:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000014",
+      "word": "waive",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000014:s01",
+          "v000014:s02"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000014:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000014:s02",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000015",
+      "word": "expedite",
+      "priorLink": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "senses": [
+          "v000015:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000015:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000016",
+      "word": "adhere",
+      "priorLink": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "senses": [
+          "v000016:s01",
+          "v000016:s02"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000016:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000016:s02",
+          "pos": "verb",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000017",
+      "word": "prospective",
+      "priorLink": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "senses": [
+          "v000017:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000017:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000018",
+      "word": "discrepancy",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000018:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000018:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000019",
+      "word": "contingent",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000019:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000019:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000020",
+      "word": "stipulate",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000020:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000020:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000021",
+      "word": "commensurate",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000021:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "exampleKo": "초봉은 관련 경력에 상응하는 수준으로 책정된다."
+        },
+        "reviewer": {
+          "exampleKo": "초봉은 관련 경력에 상응하는 수준으로 책정된다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000021:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000022",
+      "word": "rectify",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000022:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000022:s01",
+          "pos": "verb",
+          "priorGrade": "D",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000023",
+      "word": "mitigate",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000023:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000023:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000024",
+      "word": "prerequisite",
+      "priorLink": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "senses": [
+          "v000024:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "meaningKo": "필수 선행 조건"
+        },
+        "reviewer": {
+          "meaningKo": "필수 선행 조건",
+          "exampleKo": "안전 자격증은 감독자로 승진하기 위한 필수 선행 조건이다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000024:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000025",
+      "word": "schedule",
+      "priorLink": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "senses": [
+          "v000025:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000025:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000026",
+      "word": "appointment",
+      "priorLink": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "senses": [
+          "v000026:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000026:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000027",
+      "word": "reservation",
+      "priorLink": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "senses": [
+          "v000027:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000027:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000028",
+      "word": "customer",
+      "priorLink": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "senses": [
+          "v000028:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "collocationKo": "고객을 응대하다",
+          "exampleKo": "동료가 다음 고객을 응대할 것이다."
+        },
+        "reviewer": {
+          "collocationKo": "고객을 응대하다",
+          "exampleKo": "동료가 다음 고객을 응대할 것이다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000028:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000029",
+      "word": "employee",
+      "priorLink": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "senses": [
+          "v000029:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "exampleKo": "모든 신입 직원에게 출입증이 발급된다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000029:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000030",
+      "word": "manager",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000030:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "meaningKo": "관리자; 부서·조직의 책임자"
+        },
+        "reviewer": {
+          "meaningKo": "관리자; 부서·조직의 책임자"
+        }
+      },
+      "senses": [
+        {
+          "id": "v000030:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000031",
+      "word": "meeting",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000031:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+        },
+        "reviewer": {
+          "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000031:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000032",
+      "word": "notice",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000032:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "collocationKo": "공지문을 게시하다",
+          "exampleKo": "관리자는 엘리베이터 근처에 공지문을 게시했다."
+        },
+        "reviewer": {
+          "collocationKo": "공지문을 게시하다",
+          "exampleKo": "관리자는 엘리베이터 근처에 공지문을 게시했다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000032:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000033",
+      "word": "submit",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000033:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000033:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000034",
+      "word": "request",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000034:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000034:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000035",
+      "word": "approve",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000035:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000035:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000036",
+      "word": "cancel",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000036:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "exampleKo": "상품이 발송되기 전에 주문을 취소할 수 있다."
+        },
+        "reviewer": {
+          "exampleKo": "상품이 발송되기 전에 주문을 취소할 수 있다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000036:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000037",
+      "word": "delay",
+      "priorLink": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "senses": [
+          "v000037:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "exampleKo": "항공편 지연으로 도착 시간이 달라졌다."
+        },
+        "reviewer": {
+          "exampleKo": "항공편 지연이 도착 시간에 영향을 미쳤다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000037:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000038",
+      "word": "discount",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000038:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000038:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000039",
+      "word": "refund",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000039:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000039:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000040",
+      "word": "invoice",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000040:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "collocationKo": "청구 대금을 지급하다"
+        }
+      },
+      "senses": [
+        {
+          "id": "v000040:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000041",
+      "word": "supplier",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000041:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": {
+          "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+        },
+        "reviewer": {
+          "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000041:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "targeted note; see recheck record; full QC pending",
+            "ipa": "targeted note; see recheck record; full QC pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "targeted note; see recheck record; full QC pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000042",
+      "word": "shipment",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000042:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "collocationKo": "배송 상태를 추적하다",
+          "exampleKo": "이 번호로 배송 상태를 추적하세요."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000042:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "targeted note; see recheck record; full QC pending",
+            "ipa": "targeted note; see recheck record; full QC pending",
+            "grammar": "targeted note; see recheck record; full QC pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "targeted note; see recheck record; full QC pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000043",
+      "word": "warehouse",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000043:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000043:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000044",
+      "word": "deadline",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000044:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000044:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000045",
+      "word": "contract",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000045:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000045:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000046",
+      "word": "agreement",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000046:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000046:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "targeted note; see recheck record; full QC pending",
+            "ipa": "targeted note; see recheck record; full QC pending",
+            "grammar": "targeted note; see recheck record; full QC pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000047",
+      "word": "policy",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000047:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000047:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000048",
+      "word": "procedure",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000048:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000048:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000049",
+      "word": "requirement",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000049:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000049:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000050",
+      "word": "qualify",
+      "priorLink": {
+        "version": "v059",
+        "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+        "senses": [
+          "v000050:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v059",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "exampleKo": "소기업은 해당 지원금을 받을 자격이 있을 수 있다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000050:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000051",
+      "word": "application",
+      "priorLink": {
+        "version": "v0510-preflight",
+        "blob": "22a61d3176501397cf0856ecd9c457ed3b99eb64",
+        "senses": [
+          "v000051:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510-preflight",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000051:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000052",
+      "word": "candidate",
+      "priorLink": {
+        "version": "v0510-preflight",
+        "blob": "22a61d3176501397cf0856ecd9c457ed3b99eb64",
+        "senses": [
+          "v000052:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510-preflight",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000052:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000053",
+      "word": "vacancy",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000053:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000053:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000054",
+      "word": "recruit",
+      "priorLink": {
+        "version": "v0510-preflight",
+        "blob": "22a61d3176501397cf0856ecd9c457ed3b99eb64",
+        "senses": [
+          "v000054:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510-preflight",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "meaningKo": "모집하다; 채용하다",
+          "exampleKo": "그 진료기관은 직원을 추가로 채용할 계획이다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000054:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000055",
+      "word": "orientation",
+      "priorLink": {
+        "version": "v0510-preflight",
+        "blob": "22a61d3176501397cf0856ecd9c457ed3b99eb64",
+        "senses": [
+          "v000055:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510-preflight",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000055:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "targeted note; see recheck record; full QC pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000056",
+      "word": "training",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000056:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000056:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000057",
+      "word": "performance",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000057:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000057:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000058",
+      "word": "promotion",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000058:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000058:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000059",
+      "word": "salary",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000059:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000059:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000060",
+      "word": "benefit",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000060:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000060:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000061",
+      "word": "expense",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000061:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000061:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000062",
+      "word": "budget",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000062:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000062:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000063",
+      "word": "revenue",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000063:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000063:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000064",
+      "word": "profit",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000064:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000064:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000065",
+      "word": "estimate",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000065:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "collocationKo": "견적을 제시하다",
+          "exampleKo": "시공업체는 수리 견적을 제시할 것이다."
+        },
+        "reviewer": {
+          "collocationKo": "견적을 제시하다",
+          "exampleKo": "시공업체는 수리 견적을 제시할 것이다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000065:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000066",
+      "word": "quotation",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000066:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000066:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000067",
+      "word": "payment",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000067:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": {
+          "meaningKo": "지불; 결제; 지급액(대금)"
+        }
+      },
+      "senses": [
+        {
+          "id": "v000067:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000068",
+      "word": "balance",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000068:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000068:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000069",
+      "word": "deposit",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000069:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "meaningKo": "보증금; 예약금; 예치금",
+          "collocationKo": "예약금을 내다",
+          "exampleKo": "이용객은 행사장을 예약할 때 예약금을 내야 한다."
+        },
+        "reviewer": {
+          "meaningKo": "보증금; 예약금(선납금)",
+          "exampleKo": "이용객은 행사장을 예약할 때 보증금을 내야 한다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000069:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000070",
+      "word": "transaction",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000070:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000070:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000071",
+      "word": "audit",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000071:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000071:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000072",
+      "word": "expenditure",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000072:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000072:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000073",
+      "word": "forecast",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000073:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": {
+          "exampleKo": "매출 전망은 다음 분기의 수요가 안정적일 것을 전제로 한다."
+        },
+        "reviewer": {
+          "exampleKo": "매출 전망은 다음 분기의 수요가 안정적일 것을 전제로 한다."
+        }
+      },
+      "senses": [
+        {
+          "id": "v000073:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000074",
+      "word": "merger",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000074:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000074:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000075",
+      "word": "acquisition",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000075:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000075:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000076",
+      "word": "facility",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000076:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000076:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000077",
+      "word": "maintenance",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000077:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000077:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000078",
+      "word": "equipment",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000078:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000078:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000079",
+      "word": "inspection",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000079:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000079:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000080",
+      "word": "defect",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000080:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000080:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000081",
+      "word": "warranty",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000081:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000081:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000082",
+      "word": "replacement",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000082:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000082:s01",
+          "pos": "noun",
+          "priorGrade": "D",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000083",
+      "word": "installation",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000083:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000083:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000084",
+      "word": "operate",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000084:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000084:s01",
+          "pos": "verb",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000085",
+      "word": "efficient",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000085:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000085:s01",
+          "pos": "adjective",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "targeted note; see recheck record; full QC pending",
+            "ipa": "targeted note; see recheck record; full QC pending",
+            "grammar": "targeted note; see recheck record; full QC pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000086",
+      "word": "implement",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000086:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000086:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000087",
+      "word": "comply",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000087:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000087:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000088",
+      "word": "regulation",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000088:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000088:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000089",
+      "word": "authorize",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000089:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000089:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000090",
+      "word": "confidential",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000090:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000090:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000091",
+      "word": "disclose",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000091:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000091:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000092",
+      "word": "negotiate",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000092:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000092:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "targeted note; see recheck record; full QC pending",
+            "ipa": "targeted note; see recheck record; full QC pending",
+            "grammar": "targeted note; see recheck record; full QC pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000093",
+      "word": "renew",
+      "priorLink": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "senses": [
+          "v000093:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v058",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000093:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000094",
+      "word": "terminate",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000094:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000094:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000095",
+      "word": "amend",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000095:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000095:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000096",
+      "word": "provision",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000096:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000096:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000097",
+      "word": "obligation",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000097:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000097:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000098",
+      "word": "exempt",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000098:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "targeted field recheck only",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000098:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "targeted note; see recheck record; full QC pending",
+            "ipa": "targeted note; see recheck record; full QC pending",
+            "grammar": "targeted note; see recheck record; full QC pending",
+            "collocation": "targeted note; see recheck record; full QC pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000099",
+      "word": "feasible",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000099:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000099:s01",
+          "pos": "adjective",
+          "priorGrade": "W1",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000100",
+      "word": "substantial",
+      "priorLink": {
+        "version": "v0510",
+        "blob": "634f9cacf527f7d65ab89d788a22d4d9d22e1ee0",
+        "senses": [
+          "v000100:s01"
+        ]
+      },
+      "priorReviewer": "ADR027-review-v0510",
+      "sourceRecheck": "historical record only; source body not rechecked in this revision",
+      "priorProposals": {
+        "editor": null,
+        "reviewer": null
+      },
+      "senses": [
+        {
+          "id": "v000100:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "fields": {
+            "pos": "historical review; new field verification pending",
+            "meaning": "historical review; new field verification pending",
+            "ipa": "historical review; new field verification pending",
+            "grammar": "historical review; new field verification pending",
+            "collocation": "historical review; new field verification pending",
+            "example": "historical review; new field verification pending",
+            "translation": "historical review; new field verification pending",
+            "rights": "historical review; new field verification pending"
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "targeted": [
+    {
+      "id": "v000041",
+      "word": "supplier",
+      "senseId": "v000041:s01",
+      "fields": [
+        "ipa",
+        "meaning",
+        "translation"
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/supplier",
+          "locator": "noun; printed pronunciation",
+          "scope": "rhotic reduced and unreduced endings; supplier includes manufacturers",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/supplier",
+          "locator": "COBUILD count noun; Retail; Accounting",
+          "scope": "business supplier noun; no separate American English section on this page",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/supply",
+          "locator": "American English 1; WNW derived forms",
+          "scope": "derived noun stress; no complete separate IPA",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Cambridge",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/supplier",
+          "locator": "access attempt",
+          "scope": "unavailable; not counted as evidence",
+          "access": "unavailable",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "MW supports rhotic candidates /səˈplaɪər/ and /səˈplaɪr/; Collins derivative confirms stress but separate US IPA remains incomplete. Nonrhotic variant is not a General American default. Meaning includes people as well as companies; retain company sense in this card.",
+      "patchProposal": {
+        "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+      },
+      "result": "partial",
+      "gradeProposal": "retain prior grade; no new W1/W2 assessment",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000042",
+      "word": "shipment",
+      "senseId": "v000042:s01",
+      "fields": [
+        "ipa",
+        "meaning",
+        "grammar",
+        "collocation",
+        "translation"
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/shipment",
+          "locator": "noun 1–2",
+          "scope": "shipping process vs goods",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/shipment",
+          "locator": "American English WNW 1–2; RH 1–3; Retail",
+          "scope": "US pronunciation and goods sense; count/noncount distinction",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "FedEx",
+          "url": "https://www.fedex.com/en-kr/tracking.html",
+          "locator": "Tracking Options; Track Shipment Without Login",
+          "scope": "actual tracking context; same organization as previous FedEx reference, not independent",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Goods sense is countable; shipping process separate. /ˈʃɪpmənt/ printed US supported. Prefer 배송 화물의 상태를 추적하다 over generic 확인; keep tracking action in example. Original shipment is not a synonym for delivery status itself.",
+      "patchProposal": {
+        "collocationKo": "배송 화물의 상태를 추적하다",
+        "exampleKo": "이 번호로 배송 화물의 상태를 추적하세요."
+      },
+      "result": "supported-written-only",
+      "gradeProposal": "retain prior grade; one organization",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000044",
+      "word": "deadline",
+      "senseId": "v000044:s01",
+      "fields": [
+        "collocation"
+      ],
+      "sources": [
+        {
+          "publisher": "Oklahoma Water Resources Board",
+          "url": "https://oklahoma.gov/owrb/financing/american-rescue-plan-act-grants.html",
+          "locator": "Schedule",
+          "scope": "actual meet the deadline and plural inflection in grant/project schedule",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Exact verb-object pattern attested; temporary hiring example remains fictional, not sourced. No historical T recertification.",
+      "patchProposal": null,
+      "result": "supported-context-only",
+      "gradeProposal": "retain prior grade",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000046",
+      "word": "agreement",
+      "senseId": "v000046:s01",
+      "fields": [
+        "ipa",
+        "meaning",
+        "grammar"
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/agreement",
+          "locator": "noun 2a, 3; printed pronunciation",
+          "scope": "arrangement vs legal contract",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/agreement",
+          "locator": "COBUILD 1–2; American English WNW 2–3 and RH 3–4",
+          "scope": "printed US IPA and countable arrangement vs uncountable consensus",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "US /əˈɡrimənt/ supported. Formal arrangement not necessarily legally enforceable; reach an agreement on dates fits countable arrangement. Vowel length symbol difference is notation, not a different phoneme.",
+      "patchProposal": null,
+      "result": "supported-written-only",
+      "gradeProposal": "retain prior grade",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000048",
+      "word": "procedure",
+      "senseId": "v000048:s01",
+      "fields": [
+        "collocation"
+      ],
+      "sources": [
+        {
+          "publisher": "New York State FACE / NIOSH",
+          "url": "https://stacks.cdc.gov/view/cdc/164858/cdc_164858_DS1.pdf",
+          "locator": "report 19NY038, printed p9, recommendation 2; page image checked",
+          "scope": "follow plus standard safety procedure; modifier variation; real maintenance context",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Actual procedure with follow and safety modifier verified; no claim the fictional sentence is a quotation or universal rule.",
+      "patchProposal": null,
+      "result": "supported-context-only",
+      "gradeProposal": "retain prior grade",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000055",
+      "word": "orientation",
+      "senseId": "v000055:s01",
+      "fields": [
+        "grammar",
+        "collocation"
+      ],
+      "sources": [
+        {
+          "publisher": "UMass Amherst HR",
+          "url": "https://www.umass.edu/hr/training/hr-colleagues-network/gic-eligible-payroll-benefits-orientation-dates",
+          "locator": "introductory scheduling paragraphs",
+          "scope": "attend an orientation in employee onboarding; countable event",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Countable event and exact verb-object construction attested; not all orientations occur on first day. Fictional intern example retained.",
+      "patchProposal": null,
+      "result": "supported-context-only",
+      "gradeProposal": "retain prior grade",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000085",
+      "word": "efficient",
+      "senseId": "v000085:s01",
+      "fields": [
+        "ipa",
+        "meaning",
+        "grammar",
+        "collocation"
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/efficient",
+          "locator": "adjective 1; printed pronunciation",
+          "scope": "desired result with limited waste",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/efficient",
+          "locator": "American English WNW adjective; RH 1–2",
+          "scope": "/ɛˈfɪʃənt/ and /ɪˈfɪʃənt/",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Federal Permitting Technology",
+          "url": "https://permitting.innovation.gov/resources/action-plan/functional-requirements/",
+          "locator": "administrative record discussion",
+          "scope": "exact an efficient process in administrative workflow",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Distinguish efficiency from effectiveness; two printed US variants supported. Exact collocation independently observed; no T recertification.",
+      "patchProposal": null,
+      "result": "supported-written-and-context",
+      "gradeProposal": "W1 proposal based on newly verified dictionaries plus one workplace body",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000092",
+      "word": "negotiate",
+      "senseId": "v000092:s01",
+      "fields": [
+        "ipa",
+        "meaning",
+        "grammar",
+        "collocation"
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/negotiate",
+          "locator": "verb; intransitive; transitive 1b; pronunciation label",
+          "scope": "main sh sound, s sound labeled nonstandard",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/negotiate",
+          "locator": "COBUILD 1; American English WNW 1–2; RH 1–2",
+          "scope": "WNW lists both sh and s; RH sh",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Montana Department of Administration",
+          "url": "https://spsd.mt.gov/SHRD/labor-relations/faq",
+          "locator": "question about ending union representation",
+          "scope": "inflected negotiate a contract with employer",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Use /nɪˈɡoʊʃiˌeɪt/ as primary written candidate. /nɪˈɡoʊsiˌeɪt/ listed by WNW but MW marks nonstandard; do not present as unqualified standard. Both transitive and intransitive frames; negotiation does not guarantee agreement.",
+      "patchProposal": null,
+      "result": "supported-written-and-context",
+      "gradeProposal": "W1 proposal based on newly verified dictionaries plus one workplace body",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    },
+    {
+      "id": "v000098",
+      "word": "exempt",
+      "senseId": "v000098:s01",
+      "fields": [
+        "ipa",
+        "meaning",
+        "grammar",
+        "collocation"
+      ],
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/exempt",
+          "locator": "adjective 1; pronunciation",
+          "scope": "ig-ZEM(p)t; optional p indicated",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/exempt",
+          "locator": "COBUILD 1; American English WNW 2 and RH 2",
+          "scope": "initial vowel variants and adjective",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        },
+        {
+          "publisher": "Utah Legislature",
+          "url": "https://le.utah.gov/xcode/Title41/Chapter1a/C41-1a-S1218_2026010120250507.html",
+          "locator": "41-1a-1218(1)(c)",
+          "scope": "actual exempt from the fee; specific registration exemption, not volunteer policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no copied source sentence or audio"
+        }
+      ],
+      "note": "Printed /ɪɡˈzɛmpt/ and /ɛɡˈzɛmpt/ supported. MW indicates optional p; retain note rather than exhaustive variant list. Adjective be exempt from distinct from transitive verb.",
+      "patchProposal": null,
+      "result": "supported-written-and-context",
+      "gradeProposal": "W1 proposal based on newly verified dictionaries plus one workplace body",
+      "applied": false,
+      "releaseReady": false,
+      "humanReviewed": false,
+      "audio": "NOT RUN"
+    }
+  ],
+  "metrics": {
+    "words": 100,
+    "senses": 104,
+    "targetedWords": 9,
+    "historicalOnly": 91,
+    "newW1Proposals": 3,
+    "fullFieldPass": 0,
+    "humanReviewed": 0,
+    "releaseReady": 0,
+    "permanentIdAllocated": 0
+  }
+}
