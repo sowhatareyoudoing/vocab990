@@ -1,0 +1,146 @@
+name: V3.5.0 exact release candidate QA (HOLD)
+on:
+  push:
+    branches: [qa/v3.5.0-rc-validation]
+    paths: ['.github/workflows/v350-release-validation.yml']
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TZ: Asia/Seoul
+      BASE: a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5
+      CANDIDATE: b2c9f5881fad0c55c588791191a53d10b4de978b
+      STABLE: e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
+      DATE_FIX: 9ccff7ee57088c238e7ebcc8abd11c24d9fe816c
+      RELEASE: v3.5.0
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: b2c9f5881fad0c55c588791191a53d10b4de978b
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify frozen scope, exact runtime and eight SW pins
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, pathlib, subprocess, hashlib, re, json
+          base, candidate = os.environ['BASE'], os.environ['CANDIDATE']
+          git=lambda *args:subprocess.check_output(['git',*args])
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          assert git('rev-parse','HEAD').decode().strip()==candidate
+          assert set(git('diff','--name-only',base,candidate).decode().splitlines())=={'index.html','data-safety.js','sw.js'}
+          expected={
+          'index.html':'551b096b52ea784b56e57c36f9808876131990ea979109fb5c19ba7f2da1fbad',
+          'data-safety.js':'04dcbc612ffcea8ae9efbff02eb73db8c71563f08d8794647eb11beaf77135e6',
+          'sw.js':'27c8cdbddfbdf394e65fbe938e0e5499a16b32acf97051ea93dff0931bfbbc29',
+          'manifest.webmanifest':'b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b',
+          'icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8',
+          'engram-xv-icon-512.png':'df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a',
+          'engram-xv-icon-192.png':'790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97',
+          'engram-xv-apple-touch-icon-180.png':'f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1',
+          'engram-xv-icon-maskable-512.png':'95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33'}
+          for f,h in expected.items():
+              b=pathlib.Path(f).read_bytes()
+              assert b==git('show',candidate+':'+f) and sha(b)==h,f
+              if f not in ('index.html','data-safety.js','sw.js'): assert b==git('show',base+':'+f),f
+              print('RC ASSET',f,h)
+          for f in ('index.html','data-safety.js'):
+              assert pathlib.Path(f).read_bytes()==git('show',base+':'+f).replace(b'v3.5.0-ui-4',b'v3.5.0'),f
+          pat=rb'^const ASSET_HASHES=(\{[^\n]+\});$'
+          sw=pathlib.Path('sw.js').read_bytes()
+          pins=json.loads(re.search(pat,sw,re.M)[1])
+          assert pins=={k:v for k,v in expected.items() if k!='sw.js'}
+          old=git('show',base+':sw.js').replace(b'v3.5.0-ui-4',b'v3.5.0')
+          assert sw==re.sub(pat,lambda m:b'const ASSET_HASHES='+json.dumps(pins,separators=(',',':')).encode()+b';',old,flags=re.M)
+          assert b"RELEASE='v3.5.0'" in sw
+          print('PASS exact runtime 9/9, pins 8/8, frozen changes only')
+          PY
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.RELEASE!=='v3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24)process.exit(1)"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Exact candidate date gate (before full regression)
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, subprocess, pathlib
+          p=pathlib.Path('tests/adr008-browser.cjs')
+          original=p.read_text()
+          prefix=original.split('\nfor(const [name,engine] of Object.entries({chromium,webkit})){',1)[0]
+          source=subprocess.check_output(['git','show',os.environ['DATE_FIX']+':tests/adr008-browser.cjs']).decode()
+          anchor="\nfor(const [name,engine] of Object.entries({chromium,webkit})){\n test(name+' BUG-UI-004"
+          assert source.count(anchor)==1
+          target=source[source.index(anchor):]
+          target=target.replace("await p.keyboard.press('ArrowUp');","await p.keyboard.press('ArrowUp');await ready(p);console.log('DATE_PROBE arrow before confirm',name,await storedDate(),await field.inputValue(),JSON.parse(await raw(p,A.KEY)).revision);assert.equal(await raw(p,A.KEY),original,'keyboard edit committed before confirmation');")
+          target=target.replace("await field.fill('2027-04-01');\n     assert.equal","await field.fill('2027-04-01');await ready(p);console.log('DATE_PROBE selection before confirm',name,await storedDate(),JSON.parse(await raw(p,A.KEY)).revision);\n     assert.equal")
+          intro=target.replace('BUG-UI-004 edit','BUG-UI-004 onboarding edit').replace("const settings=()=>p.getByRole('button',{name:'설정',exact:true}).click();","const settings=async()=>{await p.getByRole('button',{name:'설정',exact:true}).click();await p.getByRole('button',{name:'오프닝 다시 보기',exact:true}).click();await p.getByRole('button',{name:'시작하기',exact:true}).click();await ready(p)};").replace("p.locator('.settingsExamInput')","p.getByLabel('시험일 직접 선택',{exact:true})")
+          assert target!=intro
+          pathlib.Path('tests/release-date-target.cjs').write_text(prefix+'\n'+target+'\n'+intro)
+          PY
+          node --test tests/release-date-target.cjs
+      - name: Complete trusted candidate regression (once, no historical reruns)
+        run: |
+          set -euo pipefail
+          npm run check:syntax
+          npm run test:baseline
+          npm test
+          node --test tests/adr008-node.cjs
+          npm run test:baseline:browser
+          npm run test:browser
+          npm run test:pwa
+          node --test tests/adr008-browser.cjs
+          node --test tests/adr012-browser.cjs
+          node --test tests/adr016-browser.cjs
+          node --test tests/adr020-browser.cjs
+          # Preserve original frozen test; copy with the only necessary identity/label substitution.
+          python3 - <<'PY'
+          from pathlib import Path
+          s=Path('tests/adr024-browser.cjs').read_text()
+          assert s.count("newRelease='v3.5.0-ui-4'")==1
+          Path('tests/release-adr024-browser.cjs').write_text(s.replace("newRelease='v3.5.0-ui-4'","newRelease='v3.5.0'").replace('frozen ui-3 vs ui-4 layout','frozen ui-3 vs final release layout'))
+          PY
+          node --test tests/release-adr024-browser.cjs
+          git diff --exit-code
+      - name: Prepare verified isolated baseline and candidate ZIPs (no deploy)
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, subprocess, pathlib, hashlib, json, zipfile, re
+          out=pathlib.Path('release-packages');out.mkdir(exist_ok=False)
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          files=['index.html','data-safety.js','sw.js','manifest.webmanifest','icon.svg']
+          icons=['engram-xv-icon-512.png','engram-xv-icon-192.png','engram-xv-apple-touch-icon-180.png','engram-xv-icon-maskable-512.png']
+          stablehash=['d4bb0290b9f0df0b532ff32be1fd66f7a35b6aef7ee381160cea998cb7b26952','dae6029c052b3923de0a51f0da4222c98958ed11332c4455e7e39486e402ee89','13cc5418010bf9aff5f005a0f08b6a59d08c356f78cab856a03301bb4ea09577','24129458237bbe1e3b27a713eb82b7be38491e3eab937f995e9e5e52379a9de7','5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8']
+          manifest={'status':'ISOLATED QA ONLY / PRODUCTION HOLD','packages':[]}
+          for name,ref,release,paths in [('V3.4.1-baseline',os.environ['STABLE'],'v3.4.1-stability-1',files),('V3.5.0-candidate',os.environ['CANDIDATE'],os.environ['RELEASE'],files+icons)]:
+              data={f:subprocess.check_output(['git','show',ref+':'+f]) for f in paths}
+              hashes={f:sha(b) for f,b in data.items()}
+              if name=='V3.4.1-baseline': assert list(hashes.values())==stablehash
+              else:
+                  for f,b in data.items(): assert b==pathlib.Path(f).read_bytes()
+              for f in files[:3]: assert release.encode() in data[f],f
+              pins=json.loads(re.search(rb'^const ASSET_HASHES=(\{[^\n]+\});$',data['sw.js'],re.M)[1])
+              assert pins=={f:h for f,h in hashes.items() if f!='sw.js'}
+              m=json.loads(data['manifest.webmanifest']);assert m['scope']=='./' and m['start_url']=='./'
+              zpath=out/(name+'.zip')
+              with zipfile.ZipFile(zpath,'x') as z:
+                  for f,b in data.items():
+                      i=zipfile.ZipInfo(f,(1980,1,1,0,0,0));i.create_system=3;i.external_attr=0o100644<<16
+                      z.writestr(i,b,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+              with zipfile.ZipFile(zpath) as z:
+                  assert z.testzip() is None and z.namelist()==paths
+                  for f,b in data.items(): assert z.read(f)==b
+              manifest['packages'].append({'commit':ref,'release':release,'zip':zpath.name,'bytes':zpath.stat().st_size,'sha256':sha(zpath.read_bytes()),'files':hashes})
+          m=out/'SHA256-MANIFEST.json';m.write_text(json.dumps(manifest,indent=2)+'\n');print(m.read_text());print('manifest SHA256',sha(m.read_bytes()))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: v350-exact-isolated-qa-HOLD
+          path: release-packages/
+          if-no-files-found: error
+          retention-days: 7
