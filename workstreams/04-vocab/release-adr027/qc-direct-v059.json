@@ -1,0 +1,907 @@
+{
+  "version": "qc500-v0.5.9",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousDirectBlob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+  "scope": "10 previously unlinked first100 words; 20 directly inspected dictionary bodies and 8 distinct contextual documents; W1 proposals only; no official test reacquired; audio NOT RUN",
+  "records": [
+    {
+      "id": "v000040",
+      "word": "invoice",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/invoice",
+          "locator": "noun 1; printed stress",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/invoice",
+          "locator": "COBUILD 1; US WNW/RH noun 1; secondary stress varies",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Acquisition.gov",
+          "url": "https://www.acquisition.gov/far/52.212-4",
+          "locator": "§52.212-4(g),(i); 청구서 항목 및 지급; 가상 월말 기한 검증 아님",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.acquisition.gov/far/52.212-4"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈɪnˌvɔɪs/",
+        "variantCandidates": [
+          "/ˈɪnvɔɪs/"
+        ],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000040:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "청구서",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "pay an invoice",
+                "ko": "청구서의 금액을 지불하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Please pay the invoice by the end of the month.",
+                "ko": "월말까지 청구 금액을 지불해 주세요."
+              }
+            ]
+          },
+          "priorGrade": "W1",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.acquisition.gov/far/52.212-4"
+          ],
+          "meaningGrammar": "항목별 대금 청구서; 지급 영수증과 구분; 가산 명사 invoice for + goods/services.",
+          "collocationExampleTranslation": "pay an invoice는 청구 대금 지급; by the end of the month의 기한 보존.",
+          "proposedPatch": {
+            "collocationKo": "청구 대금을 지급하다"
+          },
+          "priorTReview": null
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000041",
+      "word": "supplier",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/supplier",
+          "locator": "noun a,b; printed optional schwa",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/supplier",
+          "locator": "COBUILD countable noun; supplier of; US-specific separate entry not checked",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "NIST MEP / Art Thomas",
+          "url": "https://www.nist.gov/blogs/manufacturing-innovation-blog/8-ways-improve-your-supplier-selection-process?trk=article-ssr-frontend-pulse_little-text-block",
+          "locator": "Read up on its quality systems; 부품 공급업체 문맥",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.nist.gov/blogs/manufacturing-innovation-blog/8-ways-improve-your-supplier-selection-process?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/səˈplaɪər/",
+        "variantCandidates": [
+          "/səˈplaɪr/"
+        ],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000041:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "공급업체",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a local supplier",
+                "ko": "지역 공급업체"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We ordered spare parts from a local supplier.",
+                "ko": "우리는 지역 공급업체에 예비 부품을 주문했다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.nist.gov/blogs/manufacturing-innovation-blog/8-ways-improve-your-supplier-selection-process?trk=article-ssr-frontend-pulse_little-text-block"
+          ],
+          "meaningGrammar": "공급자·공급업체; 사람·기업 모두 가능; 부품 공급 문맥에 적합.",
+          "collocationExampleTranslation": "from a local supplier는 지역 공급업체에서; spare parts 예비 부품.",
+          "proposedPatch": {
+            "exampleKo": "우리는 지역 공급업체에서 예비 부품을 주문했다."
+          },
+          "priorTReview": null
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000042",
+      "word": "shipment",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/shipment",
+          "locator": "noun 1,2; printed pronunciation",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/shipment",
+          "locator": "COBUILD 1–2; US WNW 2/RH 2–3",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FedEx Korea English site",
+          "url": "https://www.fedex.com/en-kr/new-customer/how-to-track.html",
+          "locator": "Three easy steps; 추적 번호 사용, 해당 표현 직접 확인",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.fedex.com/en-kr/new-customer/how-to-track.html"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈʃɪpmənt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000042:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "발송된 화물",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "track a shipment",
+                "ko": "발송 화물을 추적하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Use this number to track your shipment.",
+                "ko": "이 번호로 발송 화물을 추적하세요."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.fedex.com/en-kr/new-customer/how-to-track.html"
+          ],
+          "meaningGrammar": "가산 배송 화물·발송분, 불가산 발송 행위; 국제 해상 운송만 의미하지 않음.",
+          "collocationExampleTranslation": "track a shipment은 배송 상태 추적; 기존 번역 정확하나 학습용 자연화.",
+          "proposedPatch": {
+            "collocationKo": "배송 화물의 상태를 추적하다",
+            "exampleKo": "이 번호로 배송 상태를 확인하세요."
+          },
+          "priorTReview": null
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000043",
+      "word": "warehouse",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/warehouse",
+          "locator": "noun; verb separately final /z/ or /s/",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/warehouse",
+          "locator": "COBUILD countable; US WNW noun 1, verb 3",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "OSHA",
+          "url": "https://www.osha.gov/etools/grocery-warehousing/storage",
+          "locator": "Storage opening paragraph; 창고 내 물품 보관",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.osha.gov/etools/grocery-warehousing/storage"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈwɛrˌhaʊs/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000043:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "창고",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a distribution warehouse",
+                "ko": "물류 창고"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The boxes are stored in our distribution warehouse.",
+                "ko": "상자들은 우리 물류 창고에 보관되어 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.osha.gov/etools/grocery-warehousing/storage"
+          ],
+          "meaningGrammar": "물류·판매용 물품 보관 창고; 명사 말음 /s/, 동사 주로 /z/; 명사만 검수.",
+          "collocationExampleTranslation": "distribution warehouse 물류 창고, are stored 수동태 번역 일치.",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000044",
+      "word": "deadline",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/deadline",
+          "locator": "noun 2a; printed pronunciation",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/deadline",
+          "locator": "COBUILD countable; US WNW 3",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns",
+          "locator": "Check out store policies; return deadline; 같은 마감 의미, meet collocation은 사전에서 확인",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈdɛdˌlaɪn/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000044:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "마감 기한",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "meet a deadline",
+                "ko": "기한을 맞추다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We hired temporary staff to meet the deadline.",
+                "ko": "기한을 맞추기 위해 임시 직원을 고용했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns"
+          ],
+          "meaningGrammar": "완료해야 할 마감 시점; deadline for + 명사/동명사; meet a deadline 기한을 지키다.",
+          "collocationExampleTranslation": "임시 직원 채용 목적 정확; 역사적 다른 의미 학습 후보 아님.",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "inherited metadata only; source not reacquired",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p7 Q75(A)",
+                "role": "choice",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000046",
+      "word": "agreement",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/agreement",
+          "locator": "noun 2a,3; printed pronunciation",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/agreement",
+          "locator": "COBUILD 1–3; British 2–3; US-specific stress not independently checked",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Ocean Rig UDW Inc. via SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1447382/000091957418003139/d7875855_ex99-1.htm",
+          "locator": "2018-04-23 Exhibit 99.1 first paragraph; 납품 시점 변경 합의, 과거 발표",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.sec.gov/Archives/edgar/data/1447382/000091957418003139/d7875855_ex99-1.htm"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/əˈɡrimənt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000046:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "합의; 계약",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "reach an agreement",
+                "ko": "합의에 이르다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The two companies reached an agreement on delivery dates.",
+                "ko": "두 회사는 납품 날짜에 대해 합의했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.sec.gov/Archives/edgar/data/1447382/000091957418003139/d7875855_ex99-1.htm"
+          ],
+          "meaningGrammar": "합의·합의서/계약; reach an agreement on + 사안; 모든 합의가 법적 계약은 아님.",
+          "collocationExampleTranslation": "납품 날짜에 합의했다; 문맥상 합의가 적절.",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "inherited metadata only; source not reacquired",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p7 Q77–79",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000047",
+      "word": "policy",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/policy",
+          "locator": "noun (1) 2a,b; noun (2) insurance separate",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/policy",
+          "locator": "COBUILD 1–3; US WNW policy 1 sense 3",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "FTC",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns",
+          "locator": "Check out store policies; Understand return shipping costs; 반품 방침과 영수증",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈpɑləsi/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000047:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "정책; 방침",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a return policy",
+                "ko": "반품 방침"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The return policy is printed on the back of the receipt.",
+                "ko": "반품 방침은 영수증 뒷면에 인쇄되어 있다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://consumer.ftc.gov/consumer-alerts/2023/12/what-know-about-holiday-gift-returns"
+          ],
+          "meaningGrammar": "방침·정책; 보험 증권은 동형 다른 의미; return policy 반품 방침.",
+          "collocationExampleTranslation": "영수증 뒷면 인쇄 예문 적합; 모든 점포의 정책이라는 주장이 아님.",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "inherited metadata only; source not reacquired",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p10 Q103 stem",
+                "role": "question",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000048",
+      "word": "procedure",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/procedure",
+          "locator": "noun 1a,2a; printed pronunciation",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/procedure",
+          "locator": "COBUILD variable noun; US WNW 1–2, both variants",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "NIST MEP / Art Thomas",
+          "url": "https://www.nist.gov/blogs/manufacturing-innovation-blog/8-ways-improve-your-supplier-selection-process?trk=article-ssr-frontend-pulse_little-text-block",
+          "locator": "Visit local companies; inspection procedure; 검사 절차 문맥, safety collocation 자체는 미확인",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.nist.gov/blogs/manufacturing-innovation-blog/8-ways-improve-your-supplier-selection-process?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/prəˈsidʒər/",
+        "variantCandidates": [
+          "/proʊˈsidʒər/"
+        ],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000048:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "절차",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "follow a procedure",
+                "ko": "절차를 따르다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Technicians must follow the safety procedure.",
+                "ko": "기술자들은 안전 절차를 따라야 한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.nist.gov/blogs/manufacturing-innovation-blog/8-ways-improve-your-supplier-selection-process?trk=article-ssr-frontend-pulse_little-text-block"
+          ],
+          "meaningGrammar": "절차·정해진 업무 수행 방식; policy는 방침, procedure는 수행 단계; 가산/불가산 가능.",
+          "collocationExampleTranslation": "follow the safety procedure는 안전 절차를 따르다; 실제 사규 아님.",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000049",
+      "word": "requirement",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/requirement",
+          "locator": "noun a,b; optional schwa",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/requirement",
+          "locator": "COBUILD 1–2; US WNW 2 and RH 1",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US CPSC",
+          "url": "https://www.cpsc.gov/Recalls/2024/Yoocaa-Baby-Loungers-Recalled-Due-to-Suffocation-Risk-and-Fall-and-Entrapment-Hazards-Fails-to-Meet-Safety-Requirements-for-Infant-Sleep-Products-Exclusively-on-Amazon-com-by-Yoocaa-Direct",
+          "locator": "Hazard section, recall date 2023-11-02; 안전 요구 사항 미충족 용례",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.cpsc.gov/Recalls/2024/Yoocaa-Baby-Loungers-Recalled-Due-to-Suffocation-Risk-and-Fall-and-Entrapment-Hazards-Fails-to-Meet-Safety-Requirements-for-Infant-Sleep-Products-Exclusively-on-Amazon-com-by-Yoocaa-Direct"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/rɪˈkwaɪərmənt/",
+        "variantCandidates": [
+          "/rɪˈkwaɪrmənt/"
+        ],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000049:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "요구 사항",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "meet a requirement",
+                "ko": "요구 사항을 충족하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The updated design meets our safety requirements.",
+                "ko": "수정된 설계는 우리의 안전 요구 사항을 충족한다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.cpsc.gov/Recalls/2024/Yoocaa-Baby-Loungers-Recalled-Due-to-Suffocation-Risk-and-Fall-and-Entrapment-Hazards-Fails-to-Meet-Safety-Requirements-for-Infant-Sleep-Products-Exclusively-on-Amazon-com-by-Yoocaa-Direct"
+          ],
+          "meaningGrammar": "요구 사항·필수 조건; meet requirements 충족; needs와 문맥 구분.",
+          "collocationExampleTranslation": "수정된 설계가 안전 요구 사항을 충족한다; 복수 번역 유지.",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "inherited metadata only; source not reacquired",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p15 Q161–164 notice",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000050",
+      "word": "qualify",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/qualify",
+          "locator": "intransitive 1,2; transitive 3a; printed pronunciation",
+          "scope": "meaning/POS, printed US respelling",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/qualify",
+          "locator": "COBUILD verb 2; US WNW printed variants",
+          "scope": "meaning/POS and pronunciation as displayed; scope in locator",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Washington State Legislature",
+          "url": "https://apps.leg.wa.gov/wac/default.aspx?cite=192-560-010",
+          "locator": "WAC 192-560-010(4)(a), 자격 요건 문맥; 법률 조언 아님",
+          "scope": "observed workplace sense; not frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://apps.leg.wa.gov/wac/default.aspx?cite=192-560-010"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈkwɑləˌfaɪ/",
+        "variantCandidates": [
+          "/ˈkwɔləˌfaɪ/"
+        ],
+        "notation": "broad rhotic US; ɛ DRESS; no vowel length",
+        "status": "AI written candidate; full variant/POS and audio review pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000050:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "자격을 갖추다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "qualify for a grant",
+                "ko": "지원금을 받을 자격을 갖추다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Small businesses may qualify for the grant.",
+                "ko": "소기업은 해당 지원금을 받을 자격을 갖출 수 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://apps.leg.wa.gov/wac/default.aspx?cite=192-560-010"
+          ],
+          "meaningGrammar": "자동사 qualify for + 지원금/혜택; qualify to + 동사; qualify someone for 별도; 조건 충족이 지급 보장은 아님.",
+          "collocationExampleTranslation": "may의 가능성을 유지하되 '소기업은 해당 지원금을 받을 자격이 있을 수 있다'가 자연스러움.",
+          "proposedPatch": {
+            "exampleKo": "소기업은 해당 지원금을 받을 자격이 있을 수 있다."
+          },
+          "priorTReview": null
+        }
+      ],
+      "editorReference": {
+        "blob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+        "id": "ADR027-editor-v058"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    }
+  ]
+}
