@@ -1,0 +1,499 @@
+{
+  "version": "v0.5.21-direct",
+  "baseHead": "c71243b3a74b31f8ac9d9f6f8580a755383677fa",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0520.json": "2b62a9071185bc4e5f1d07787c7fc4be6d37cfd7",
+    "release-adr027/remaining-qc-v0520.json": "6e282223417842b7d9ba943d6570f7d93603ebe1"
+  },
+  "scope": "four existing first100 targeted rechecks and two new staging lexical links; historical T retained without exam recertification; all HOLD; no original edits",
+  "evidence": [
+    {
+      "id": "v000031",
+      "word": "meeting",
+      "existing": true,
+      "ipa": [
+        "/ˈmiːtɪŋ/"
+      ],
+      "ipaNote": "US written stress and vowel agree; length mark is project convention. Audio not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/meeting",
+          "locator": "noun 1a",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/meeting",
+          "locator": "US noun 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000031:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "회의",
+          "originalCollocations": [
+            {
+              "en": "hold a meeting",
+              "ko": "회의를 열다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "We will hold a meeting after the morning shift.",
+              "ko": "오전 근무조의 근무가 끝난 뒤 회의를 열 것이다."
+            }
+          ],
+          "editorNote": "가산 명사, 회의 개최 의미; 우연한 만남 및 참석자 집단 의미 제외. hold a meeting 자연스러움.",
+          "reviewerNote": "오전 근무 후 회의라는 자체 예문 자연스러움. 오전 근무조의 근무가 끝난 뒤보다 오전 근무가 끝난 뒤가 간결하며 특정 조를 단정하지 않음. 기존 T 미재인증.",
+          "context": {
+            "publisher": "Tallahassee State College",
+            "url": "https://www.tsc.fl.edu/student-life/student-handbook-and-code-of-conduct/student-resource-manual/",
+            "locator": "Meeting Organization, lines 792–807",
+            "scope": "hold a meeting for organizational discussion",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000032",
+      "word": "notice",
+      "existing": true,
+      "ipa": [
+        "/ˈnoʊtɪs/",
+        "/ˈnoʊtəs/"
+      ],
+      "ipaNote": "Collins US /ɪ/ and MW reduced vowel /ə/; no audio check.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/notice",
+          "locator": "noun 3",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/notice",
+          "locator": "US noun 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000032:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "meaningKo": "공지; 안내문",
+          "originalCollocations": [
+            {
+              "en": "post a notice",
+              "ko": "공지를 게시하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The supervisor posted a notice near the elevator.",
+              "ko": "감독자가 엘리베이터 근처에 공지를 게시했다."
+            }
+          ],
+          "editorNote": "가산 명사로 게시된 공지문; 사전 통보 및 알아차리다 동사와 구별. post a notice 자연스러움.",
+          "reviewerNote": "게시 장소와 직책은 자체 예문 설정. supervisor는 감독자 또는 현장 관리자. 기존 T 미재인증.",
+          "context": {
+            "publisher": "Vanderbilt University",
+            "url": "https://hr.vanderbilt.edu/employee-immigration-services/H-1B-Responsibilities/",
+            "locator": "Responsibility of Departments, lines 169–174",
+            "scope": "post a notice at an employee work site",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000033",
+      "word": "submit",
+      "existing": true,
+      "ipa": [
+        "/səbˈmɪt/"
+      ],
+      "ipaNote": "Both US written forms consistent; no audio check.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/submit",
+          "locator": "transitive 2",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/submit",
+          "locator": "US transitive 3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000033:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "제출하다",
+          "originalCollocations": [
+            {
+              "en": "submit an application",
+              "ko": "신청서를 제출하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Applicants must submit an application by Monday.",
+              "ko": "지원자는 월요일까지 신청서를 제출해야 한다."
+            }
+          ],
+          "editorNote": "타동사 submit + 신청서; submit to 복종하다와 분리. 신청서 제출 의미 정확.",
+          "reviewerNote": "지원자와 마감일이 자연스러움. 월요일까지는 by Monday의 적절한 번역. 실제 채용 마감일 주장이 아님.",
+          "context": {
+            "publisher": "University of Tampa",
+            "url": "https://www.ut.edu/about-utampa/university-services/human-resources/employment-opportunities",
+            "locator": "External Candidates, lines 212–213",
+            "scope": "submit an application for employment",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000034",
+      "word": "request",
+      "existing": true,
+      "ipa": [
+        "/rɪˈkwɛst/"
+      ],
+      "ipaNote": "DRESS /e/ versus /ɛ/ notation only; audio and exhaustive variants not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/request",
+          "locator": "noun 1–2",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/request",
+          "locator": "US noun 1–3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000034:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "요청",
+          "originalCollocations": [
+            {
+              "en": "a written request",
+              "ko": "서면 요청"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Send a written request to the facilities team.",
+              "ko": "시설 관리팀에 서면 요청을 보내세요."
+            }
+          ],
+          "editorNote": "가산 명사로 구체적 서면 요청; on request의 무관사 관용 용법 및 동사와 구별.",
+          "reviewerNote": "시설팀에 요청을 보내는 자체 예문 적합. 열쇠 관련 실제 사례는 해당 명사 용법만 확인.",
+          "context": {
+            "publisher": "SDSU Research Foundation",
+            "url": "https://www.foundation.sdsu.edu/facilities/key_access",
+            "locator": "Lost Keys/Re-Keying, lines 109–110",
+            "scope": "written request to Facilities office",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-036",
+      "word": "contribute",
+      "existing": false,
+      "ipa": [
+        "/kənˈtrɪbjuːt/",
+        "/kənˈtrɪbjət/"
+      ],
+      "ipaNote": "MW reduced vowel alternative, Collins US full vowel; chiefly British initial stress not treated as US variant. Inflected forms separately pending.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/contribute",
+          "locator": "verb 1, intransitive 3",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/contribute",
+          "locator": "COBUILD 1; US verb 1 and intransitive 3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-036:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "기여하다; 기부하다",
+          "originalCollocations": [
+            {
+              "en": "contribute to growth",
+              "ko": "성장에 기여하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The new service contributed to growth.",
+              "ko": "새 서비스는 성장에 기여했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "contribute to + 명사: 성장 등에 기여하다. 금전 기부는 다른 의미/문형으로 구분할 필요. 이번 target은 기여하다로 축소 제안.",
+          "reviewerNote": "자체 예문 및 번역 적합; 사전 양쪽에서 기여 의미 확인, 독립 성장 문맥 본문 접근 실패로 W1 미제안. 금전 기부 의미의 독립 학습 단위는 별도 보류.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": {
+            "meaningKo": "기여하다"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-047",
+      "word": "director",
+      "existing": false,
+      "ipa": [
+        "/dɪˈrɛktər/",
+        "/dəˈrɛktər/",
+        "/daɪˈrɛktər/"
+      ],
+      "ipaNote": "Collins US /ɪ/ and /aɪ/; MW reduced /ə/ and /aɪ/ initial forms. Audio and exhaustive variants not checked.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/director",
+          "locator": "noun a–b",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/director",
+          "locator": "COBUILD 2–3; US noun 2,5",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-047:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "이사; 책임자",
+          "originalCollocations": [
+            {
+              "en": "regional director",
+              "ko": "지역 책임자"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The regional director visited our branch.",
+              "ko": "지역 책임자가 우리 지점을 방문했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "가산 명사. regional director는 지역 책임자; 이사회 이사와 영화 감독은 직책/문맥에 따라 구분.",
+          "reviewerNote": "자체 예문은 지역 책임자 의미 적합; 이사회 이사를 같은 문장에 적용하지 않도록 의미 축소 제안. 공공기관 사례는 회사 지점 방문 자체를 증명하지 않음.",
+          "context": {
+            "publisher": "Virginia Department of Environmental Quality",
+            "url": "https://www.jobs.virginia.gov/jobs/vro-p0044-deputy-regional-director-harrisonburg-virginia-united-states",
+            "locator": "Job Description, lines 28–34",
+            "scope": "regional director responsible for regional operations",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "책임자; 부문 책임자"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "publisher": "SDSU Associated Students",
+      "url": "https://as.sdsu.edu/govt/resources/university/",
+      "word": "meeting",
+      "access": "inaccessible",
+      "counted": false
+    },
+    {
+      "publisher": "IMF",
+      "url": "https://www.elibrary.imf.org/display/book/9798229024938/CH001.xml",
+      "word": "contribute",
+      "access": "inaccessible",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 6,
+    "senses": 6,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 2,
+    "newLinkedSenses": 2,
+    "contextSupported": 5,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
