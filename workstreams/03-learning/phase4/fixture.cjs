@@ -19,4 +19,4 @@ async function seed(name) {
 function oldWriter(name) {
   return old.store({storage:scope(name).storage, locks:navigator.locks, digest:f.sha});
 }
-module.exports = {scope, seed, oldWriter, old, f};
+module.exports = {scope, seed, oldWriter, old, f, recovery: require('./recovery.cjs')};

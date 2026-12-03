@@ -17,7 +17,8 @@ async function child(){
       if(boundary!=='settled')await qa.seed('kill');
       const original=qa.oldWriter('kill').read();
       const receipt=boundary==='before-prepare'?null:await qa.scope('kill').client.prepare(qa.f.words(24));
-      return {original,receipt};
+      const digest=receipt?(await qa.scope('kill').client.exportPrepared(receipt.sourceHash)).sha256:null;
+      return {original,receipt,digest};
     },boundary);
     const finish=new Promise(ok=>process.once('message',ok));
     process.send(expected);await finish;
@@ -42,9 +43,11 @@ async function boundary(mode){
     const observed=await p.evaluate(async expected=>{
       const raw=qa.oldWriter('kill').read();
       let review=null;if(expected.receipt)review=await qa.scope('kill').client.review(expected.receipt.sourceHash);
-      return {exact:Object.keys(raw).every(k=>raw[k]===expected.original[k]),present:Object.fromEntries(Object.entries(raw).map(([k,v])=>[k,v!==null])),review};
+      const rescueMatches=expected.receipt?(await qa.scope('kill').client.exportPrepared(expected.receipt.sourceHash)).sha256===expected.digest:null;
+      return {rescueMatches,exact:Object.keys(raw).every(k=>raw[k]===expected.original[k]),present:Object.fromEntries(Object.entries(raw).map(([k,v])=>[k,v!==null])),review};
     },expected);
     console.log('SIGKILL',mode,JSON.stringify({ownership,observed}));
+    if(expected.receipt)assert.equal(observed.rescueMatches,true);
     assert(observed.exact,'original source bytes lost after process termination');
     if(expected.receipt)assert.equal(observed.review.decision,'HOLD_LEGACY_WRITER');
   } finally{

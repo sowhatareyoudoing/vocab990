@@ -39,8 +39,24 @@ async function writer(host,open) {
   await assert.rejects(a.evaluate(()=>qa.scope('legacy').client.prepare(qa.f.words(24))),/stage conflict/);
   await a.evaluate(()=>localStorage.removeItem(qa.scope('legacy').key(qa.old.KEY)));
   assert.equal((await review()).decision,'HOLD_SOURCE_CHANGED');
-  assert.deepEqual(await a.evaluate(()=>Object.keys(qa.scope('legacy').client)),['prepare','review']);
-  return {receipt,oldWriterRevision:await b.evaluate(()=>historical.current().revision),lostAcknowledgementRetry:'same receipt',activation:'HOLD'};
+  assert.deepEqual(await a.evaluate(()=>Object.keys(qa.scope('legacy').client)),['prepare','review','exportPrepared']);
+  const evidence=await a.evaluate(h=>qa.scope('legacy').client.exportPrepared(h),receipt.sourceHash);
+  // The recovery origin is another loopback port with no shared browser storage.
+  const recoveryHost=await server();
+  try {
+    const target=await ctx.newPage();await target.goto(recoveryHost.url);
+    const recover=(backup,sha)=>target.evaluate(async({backup,sha})=>{
+      const vault=qa.recovery;return vault.importPrepared(backup,sha);
+    },{backup,sha});
+    await assert.rejects(recover(evidence.backup+' ',evidence.sha256),/digest/);
+    const saved=await recover(evidence.backup,evidence.sha256);
+    assert.equal(saved.duplicate,false);
+    assert.equal((await recover(evidence.backup,evidence.sha256)).duplicate,true);
+    assert.equal(await target.evaluate(hash=>qa.recovery.readPrepared(hash),evidence.sha256),evidence.backup);
+    assert.equal(await target.evaluate(()=>localStorage.length),0);
+    assert.equal((await review()).decision,'HOLD_SOURCE_CHANGED');
+  } finally {await recoveryHost.close()}
+  return {receipt,recoveryDigest:evidence.sha256,oldWriterRevision:await b.evaluate(()=>historical.current().revision),lostAcknowledgementRetry:'same receipt',activation:'HOLD'};
 }
 async function cacheEvidence(page){
   return page.evaluate(async()=>{

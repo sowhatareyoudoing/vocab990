@@ -38,7 +38,7 @@ function candidate(name, storage, locks) {
       } finally { h.close(); }
     });
   }
-  async function review(expectedSourceHash) {
+  async function readEvidence(expectedSourceHash, exportRequested) {
     // Hold the existing database open across validation; abort implicit creation on missing evidence.
     const existing = await new Promise((resolve,reject) => {
       const req = indexedDB.open(dbName);
@@ -51,9 +51,14 @@ function candidate(name, storage, locks) {
       h = await open();
       const receipt = await inspect(h);
       if (receipt.sourceHash !== expectedSourceHash) throw Error('preparation identity mismatch');
+      if (exportRequested) {
+        const backup = await h.exportBackup();
+        return {backup, sha256: await database.sha(backup), receipt};
+      }
       return {...receipt, decision: receipt.sourceMatches ? 'HOLD_LEGACY_WRITER' : 'HOLD_SOURCE_CHANGED'};
     } finally { h?.close(); existing.close(); }
   }
-  return Object.freeze({prepare, review});
+  return Object.freeze({prepare, review: hash => readEvidence(hash, false),
+    exportPrepared: hash => readEvidence(hash, true)});
 }
 module.exports = {VERSION, candidate};
