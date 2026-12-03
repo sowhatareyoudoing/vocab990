@@ -1,0 +1,61 @@
+name: ADR-028 lexical engine baseline
+on:
+  push:
+    branches: [feature/lexical-engine-adr028]
+    paths:
+      - '.github/workflows/lexical-engine-adr028.yml'
+      - 'workstreams/04-vocab/lexical-engine/**/*.cjs'
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify checkout and allowed paths
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node -v)" = v22.16.0
+          git diff --name-only 31ef6c6563be2b7298d4454601081d5c1897c554 HEAD | while IFS= read -r p; do
+            case "$p" in
+              workstreams/04-vocab/lexical-engine/*|.github/workflows/lexical-engine-adr028.yml|workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md|workstreams/04-vocab/ADR028_PILOT_REPORT.md) ;;
+              *) echo "Forbidden path: $p"; exit 1 ;;
+            esac
+          done
+      - name: Normal baseline must pass
+        run: node workstreams/04-vocab/lexical-engine/verify-baseline.cjs
+      - name: Tampered temporary copies must fail
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          mkdir -p "$tmp/workstreams/04-vocab/release-adr027"
+          src=workstreams/04-vocab
+          dst="$tmp/$src"
+          cp "$src"/catalog500.{json,csv} "$dst/"
+          cp "$src"/release-adr027/{catalog500-disposition-v0521.json,catalog500-disposition-v0521.csv,remaining-qc-v0521.json,qc-direct-v0521.json} "$dst/release-adr027/"
+          verifier="$src/lexical-engine/verify-baseline.cjs"
+          node "$verifier" "$tmp" > "$tmp/control.json"
+          printf '\n' >> "$dst/catalog500.csv"
+          rc=0
+          node "$verifier" "$tmp" > "$tmp/hash.json" || rc=$?
+          test "$rc" = 1
+          node -e 'const r=require(process.argv[1]); if(r.status!=="FAIL" || r.files["catalog500.csv"].sha256Status!=="FAIL") process.exit(1)' "$tmp/hash.json"
+          echo "PASS: byte tampering rejected"
+          cp "$src/catalog500.csv" "$dst/"
+          node -e 'const fs=require("node:fs"),p=process.argv[1],j=JSON.parse(fs.readFileSync(p)); j.existingEntries[1].id=j.existingEntries[0].id; fs.writeFileSync(p,JSON.stringify(j))' "$dst/catalog500.json"
+          rc=0
+          node "$verifier" "$tmp" > "$tmp/id.json" || rc=$?
+          test "$rc" = 1
+          node -e 'const r=require(process.argv[1]); if(r.status!=="FAIL" || !r.errors.includes("existing: duplicate ID")) process.exit(1)' "$tmp/id.json"
+          echo "PASS: duplicate ID tampering rejected"
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
