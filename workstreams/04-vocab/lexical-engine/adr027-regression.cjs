@@ -29,7 +29,7 @@ if(mode==='frozen'){
  validator('validate');
  const r=run([prefix+'validate.test.cjs'],'13 custom');const cases=JSON.parse(r.stdout);
  a.equal(cases.length,13);a.ok(cases.every(c=>c.result==='PASS'));a.equal(new Set(cases.map(c=>c.name)).size,13);custom=13;console.log('B7_3_CUSTOM '+JSON.stringify(cases));
- validator('validate-v02');suite('validate-v02',40);gate('validate-v02',/release blocked/i);benchmark('benchmark-v02');
+ validator('validate-v02');suite('validate-v02',40);gate('validate-v02',/release\/QC evidence/i);benchmark('benchmark-v02');
  validator('validate-toeic-pilot');suite('validate-toeic-pilot',15);
  validator('validate-toeic-v03');suite('validate-toeic-v03',23);gate('validate-toeic-v03',/release blocked/i);benchmark('benchmark-toeic-v03');
  for(let n=1;n<=4;n++)validator('validate-catalog500',['--batch='+n]);
