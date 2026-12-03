@@ -1,5 +1,12 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-026 최종 실제 CI 증거 및 ADR-027 게이트
+2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
+[CI 46930138499](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46930138499) exact b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b, 전체 FAILURE. preserved-vocab-baseline SUCCESS; frozen-corpus 33/33 및 arithmetic20/20; candidate 21/21 및 합성 scale 6/6 SUCCESS. model setup FAIL: Python3.11.9 x64 unavailable Ubuntu26.04, wheel stage skipped, 실제 모델 NOT RUN. Node22.16.0 Linux x64 AMD EPYC7763, fresh process baseline/candidate elapsed ms 10k41/78, 100k222/452, 1M1606/3751, peak RSS KiB 58032/62300, 81292/100560, 199488/199748. 단일 측정, CPU time/반복/신경망 아님; 4000 pseudo lemmas all POS X, near comparisons0. 실제 언어/기출/일반 중복 탐지 성능 보장 아님. V8 결과 별도 보존. ADR027 exact baseline+신규 회귀, 원본/ID/권리/증거/필드/shortlist gate/JSON CSV/500 actual+4000 synthetic 성능, first100·500 disposition과 QC/human/release-ready 분리. [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 총괄 로그 조회, 시험 재실행 아님.
+
+---
+
+
 ## ADR-018 추가 감사 및 ADR-026 검증 조건 (2026-12-03 KST)
 2026-12-03 KST | 00-2 총괄 | ADR-018 초기 독립 시제품/감사 인정, ADR-026 독립 NLP 개선 승인, 실제 기출 BLOCKED, RELEASE HOLD.
 CI 46826790563 (17fe3480cd4b7412011046c996148a7618fbcba4) 원본 로그: 기존 232 TAP + 13 별도 PASS 및 corpus 33 TAP = 278 PASS. CI 46827332135 (20b624d675ecd4e6f0c2e2dcc6a525a219f965c4) SUCCESS. 최신 c37bec6 exact head 조회 실행 없음; 20/20 V8 추가 산술 감사 보고, 별도 Node/CI 미확인. 진단 38개 AI 작성, 평가 대표성 및 독립 인간 주석 없음. lemma19/28, POS13/28, sense correct7/wrong3/abstain6, norm6/10. 최종 holdout 분리 및 권리/고정 모델/합성 부하 검증 요구. [ADR-026](https://github.com/sowhatareyoudoing/vocab990/blob/37f4c3afdde991b1a366667efcbd3d59d84c6e6c/workstreams/04-vocab/ADR026_NLP_TASK.md). 총괄 조회·판정이며 시험 재실행 아님.

@@ -1,5 +1,12 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## 04-2 최신 상태 — ADR-026 종료 및 ADR-027 재개
+2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
+[최종 연구 보고](https://github.com/sowhatareyoudoing/vocab990/blob/b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b/workstreams/04-vocab/corpus/nlp-v02/VOC03_NLP_V020_REPORT.md); b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b. 최신 실제 Node 33/33+20 산술+21/21 및 6 규모 실행, 전체 CI FAILURE(모델 사전검증). AI holdout 24 lexical/17 sense/10 norm, 개선 lemma23/24 POS22/24 sense13 correct/0 wrong/4 abstain norm10/10. 실제 기출0, 모델 채택 NONE. 신규 독립 QC feature/vocab-release-adr027, 승인 문서 41dcf7b4f93c5aa0891d23c12e8d788836a4564f, base b7b266e6634a05e4bd9de6f739b3dbd238ee5793, [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 기존500/64 연결/81 슬롯/first100 41/legacy24 모두 연결/partial113 미연결; release-ready0/human0/new permanent IDs0. v0.5.8 재개 승인, 목표 v0.6.0-alpha.1, 새 QC 구현/실행 미실시. 기존 03/05/Codex 승인 범위 변경 없음. V3.5.0 HOLD 유지.
+
+---
+
+
 ## 04-2 최신 상태 — ADR-018/026 (2026-12-03 KST)
 2026-12-03 KST | 00-2 총괄 | ADR-018 초기 독립 시제품/감사 인정, ADR-026 독립 NLP 개선 승인, 실제 기출 BLOCKED, RELEASE HOLD.
 feature/vocab-corpus-voc03 c37bec684ac4c46fafe459817a1cd9f56b31a828 동결. 기존 278/278 CI 성공, v0.1.1 V8 통계 20/20 별도; exact head CI 없음 조회. AI 합성 진단 lemma19/28, POS13/28, sense precision7/10 recall7/16, norm6/10. 실제 기출 확보/분석/허가 0, 실제 빈도·순위·커버리지 null. 새 독립 브랜치 feature/vocab-corpus-nlp-adr026, 승인 문서 SHA 37f4c3afdde991b1a366667efcbd3d59d84c6e6c, 목표 v0.2.0-alpha.1; [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/37f4c3afdde991b1a366667efcbd3d59d84c6e6c/workstreams/04-vocab/ADR026_NLP_TASK.md). 아직 구현/시험 미실시. 기존 Catalog500/ADR014 유지, 출시 적격 0, 신규 ID 없음. 현재 사용자 추가 작업 없음.

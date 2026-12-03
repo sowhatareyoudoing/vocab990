@@ -1,5 +1,12 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## 04-2 최신 인수인계 — ADR-027
+2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
+ADR026 부분 종료, 모델 미실행/실패 CI/실제 기출 BLOCKED 보존. ADR014 QC 재개는 신규 feature/vocab-release-adr027에 한정, v0.5.8부터 기존100 및500 전수 검수. [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 원본·ID·기존 시험·출시 gate 유지, 실제 확장/출시/기출/외부 문의·구매 미승인. App Store TOEIC 전용 목표; 사용자 전수검수 및 중간 반복 승인 불필요.
+
+---
+
+
 ## ADR-025 종료 후 인계 우선 사항
 2026-12-03 KST | 00-2 총괄 | ADR-025 승인 업무 종료 인정, 시각 개선 FAIL, QA HOLD. 실행 후보 a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5, 최종 보고서/담당 HEAD 189675e758d074f4fd75bdd1025309262ea59f0b.
 이전 ui-3 사전 검증 상태는 역사적 기록이며 최신 QA는 ui-4. [HTTPS](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46913912224/attempts/2), [최종 보고서](https://github.com/sowhatareyoudoing/vocab990/blob/189675e758d074f4fd75bdd1025309262ea59f0b/workstreams/integration/ADR025_FINAL_VALIDATION.md). 기존 설치에서 흐림 지속(FAIL), 사용자 학습·조작 지장 없음, 데이터 보존·재실행 사용자 확인. BUG-UI-003 OPEN 출시 차단, V3.5.0 HOLD. 추가 실행 수정/재배포/재설치 금지. 현재 사용자 추가 작업 없음. 필요한 신규 설치 시험은 별도 승인; 읽기 전용 진단만 검토 가능. 향후 iOS 패키징에서 별도 확인, 해결 보장 없음. 독립 FSRS·어휘 QA와 기존 Codex 업무 범위 유지. [DECISION_LOG](DECISION_LOG.md), [KNOWN_ISSUES](KNOWN_ISSUES.md), [TEST_CHECKLIST](TEST_CHECKLIST.md).

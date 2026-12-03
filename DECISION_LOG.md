@@ -1,5 +1,12 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-027 — 출시용 어휘 품질 검수 재개
+2026-12-03 KST | 00-2 총괄 | ADR-026 부분 연구 종료 인정, ADR-027 독립 출시용 QC 재개 승인. 운영 통합/출시 미승인.
+ADR026 b2cfb2597ab9cc70c85f66b9a57a98b8f689f85b 동결, [CI](https://github.com/sowhatareyoudoing/vocab990/actions/runs/46930138499) FAILURE: baseline/frozen/candidate SUCCESS, model preflight Python3.11.9 x64 unavailable Ubuntu26.04, stage skipped. 모델 비교/실제 기출 BLOCKED, 모델 채택 NONE. 연구 결과는 보존, 실제 기출 권리 확보를 출시 선행 조건으로 두지 않는다. 신규 독립 feature/vocab-release-adr027 from b7b266e6634a05e4bd9de6f739b3dbd238ee5793, v0.5.8 재개 및 목표 VOC-04 v0.6.0-alpha.1. ADR014 품질/출시 기준 유지, first100 전수 QC 후 기존500까지 중간 승인 없이 진행. 기존 원본/ID/검수 기록 보존, AI QC와 독립 인간 검수 및 출시 적격 구분. 후보 수 강제 금지. 실제 Catalog1000/2000/4000은 단계별 별도 승인. 권리/상표 검토와 출처 지표 분리, 독자 작성 콘텐츠, 실제 기출 빈도 null 유지. [업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/41dcf7b4f93c5aa0891d23c12e8d788836a4564f/workstreams/04-vocab/ADR027_VOC04_RELEASE_QC_TASK.md). 기존 브랜치/main/운영 유지.
+
+---
+
+
 ## ADR-026 — 오프라인 NLP 고도화 승인
 2026-12-03 KST | 00-2 총괄 | ADR-018 초기 독립 시제품/감사 인정, ADR-026 독립 NLP 개선 승인, 실제 기출 BLOCKED, RELEASE HOLD.
 기준 c37bec684ac4c46fafe459817a1cd9f56b31a828, 목표 VOC-03 v0.2.0-alpha.1, feature/vocab-corpus-nlp-adr026. 기존 corpus/어휘 브랜치 동결. 원본 CI 278/278 인정, 추가 V8 20/20 별도, 최신 Node/CI 미확인. 38개 AI 진단 오류 확인. spaCy/Stanza CPU 비교 및 모델별 권리·버전 고정, 별도 sense/abstain, 고정 진단/새 holdout, 합성 4000표제어 및 10k/100k/1M tokens 규모 검증 승인. 운영 NLP 의존성 채택 아님. 실제 기출 처리·외부 문의 발송·구매/계약 미승인. ADR014 동결 유지, 단계 보고 후 재개 판단(기출 확보 필수 전제 아님). 상세 [ADR-026 업무 명세](https://github.com/sowhatareyoudoing/vocab990/blob/37f4c3afdde991b1a366667efcbd3d59d84c6e6c/workstreams/04-vocab/ADR026_NLP_TASK.md). TOEIC 전용 App Store 목표 및 정확성 유지, main/운영 미변경.
