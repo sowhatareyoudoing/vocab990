@@ -1,0 +1,180 @@
+name: ADR-028 D0 metadata-only verification
+on:
+  push:
+    branches: [feature/lexical-engine-adr028-d0]
+    paths:
+      - '.github/workflows/lexical-engine-adr028-d0.yml'
+      - 'workstreams/04-vocab/lexical-engine/**/*.cjs'
+      - 'workstreams/04-vocab/lexical-engine/**/*.mjs'
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify checkout and allowed paths
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node -v)" = v22.16.0
+          git diff --name-only 31ef6c6563be2b7298d4454601081d5c1897c554 HEAD | while IFS= read -r p; do
+            case "$p" in
+              workstreams/04-vocab/lexical-engine/*|.github/workflows/lexical-engine-adr028-d0.yml|.github/workflows/lexical-engine-adr028.yml|workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md|workstreams/04-vocab/ADR028_PILOT_REPORT.md) ;;
+              *) echo "Forbidden path: $p"; exit 1 ;;
+            esac
+          done
+      - name: Normal baseline must pass
+        run: node workstreams/04-vocab/lexical-engine/verify-baseline.cjs
+      - name: Tampered temporary copies must fail
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          mkdir -p "$tmp/workstreams/04-vocab/release-adr027"
+          src=workstreams/04-vocab
+          dst="$tmp/$src"
+          cp "$src"/catalog500.{json,csv} "$dst/"
+          cp "$src"/release-adr027/{catalog500-disposition-v0521.json,catalog500-disposition-v0521.csv,remaining-qc-v0521.json,qc-direct-v0521.json} "$dst/release-adr027/"
+          verifier="$src/lexical-engine/verify-baseline.cjs"
+          node "$verifier" "$tmp" > "$tmp/control.json"
+          printf '\n' >> "$dst/catalog500.csv"
+          rc=0
+          node "$verifier" "$tmp" > "$tmp/hash.json" || rc=$?
+          test "$rc" = 1
+          node -e 'const r=require(process.argv[1]); if(r.status!=="FAIL" || r.files["catalog500.csv"].sha256Status!=="FAIL") process.exit(1)' "$tmp/hash.json"
+          echo "PASS: byte tampering rejected"
+          cp "$src/catalog500.csv" "$dst/"
+          node -e 'const fs=require("node:fs"),p=process.argv[1],j=JSON.parse(fs.readFileSync(p)); j.existingEntries[1].id=j.existingEntries[0].id; fs.writeFileSync(p,JSON.stringify(j))' "$dst/catalog500.json"
+          rc=0
+          node "$verifier" "$tmp" > "$tmp/id.json" || rc=$?
+          test "$rc" = 1
+          node -e 'const r=require(process.argv[1]); if(r.status!=="FAIL" || !r.errors.includes("existing: duplicate ID")) process.exit(1)' "$tmp/id.json"
+          echo "PASS: duplicate ID tampering rejected"
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+      - name: Migration smoke and independent repeat
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          node workstreams/04-vocab/lexical-engine/migrate-baseline.mjs > "$tmp/first.ndjson"
+          node workstreams/04-vocab/lexical-engine/migrate-baseline.mjs > "$tmp/second.ndjson"
+          node --input-type=commonjs -e 'const fs=require("node:fs"),a=require("node:assert/strict"),{createHash}=require("node:crypto"); const b=fs.readFileSync(process.argv[1]),c=fs.readFileSync(process.argv[2]); a.deepEqual(b,c); const rows=b.toString("utf8").trimEnd().split("\n").map(JSON.parse); const count=t=>rows.filter(r=>r.type===t).length; a.equal(count("word-import"),500); a.equal(count("slot-import"),616); a.equal(count("proposal-import"),25); a.equal(count("import-manifest"),1); a.equal(count("import-checkpoint"),1); a.equal(count("source-snapshot"),4); a.equal(rows.length,1147); a.equal(rows.at(-1).type,"import-checkpoint"); a.equal(rows.at(-1).payload.releaseStatus,"HOLD"); a.equal(rows.at(-1).payload.linguisticCertification,false); console.log(JSON.stringify({status:"PASS",words:500,slots:616,proposals:25,events:rows.length,bytes:b.length,sha256:createHash("sha256").update(b).digest("hex"),repeatByteEquality:true,scope:"smoke/counts and repeated bytes only; full field, legacy, CSV and historical pin audit pending"}));' "$tmp/first.ndjson" "$tmp/second.ndjson"
+          node workstreams/04-vocab/lexical-engine/audit-migration.cjs "$tmp/first.ndjson"
+          node workstreams/04-vocab/lexical-engine/audit-csv.cjs "$tmp/first.ndjson"
+          node workstreams/04-vocab/lexical-engine/audit-history.cjs "$tmp/first.ndjson"
+          node workstreams/04-vocab/lexical-engine/test-migration-negative.cjs "$tmp/first.ndjson"
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/replay-genesis.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/validate-review-delta.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/build-risk-queue.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/build-review-packets.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/synthetic-ledger.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/export-review.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/anchored-storage.test.cjs
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  synthetic-scale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Synthetic fixture scale and repeat
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node -v)" = v22.16.0
+          node -v
+          node --test workstreams/04-vocab/lexical-engine/synthetic-scale.test.cjs
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  adr027-frozen-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: candidate
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: b7b266e6634a05e4bd9de6f739b3dbd238ee5793
+          path: frozen
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Replay exact frozen 245 offline criteria
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C candidate rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git -C frozen rev-parse HEAD)" = b7b266e6634a05e4bd9de6f739b3dbd238ee5793
+          test "$(node -v)" = v22.16.0
+          node candidate/workstreams/04-vocab/lexical-engine/adr027-regression.cjs frozen frozen
+          git -C frozen diff --exit-code
+          test -z "$(git -C frozen status --porcelain)"
+          git -C candidate diff --exit-code
+          test -z "$(git -C candidate status --porcelain)"
+  adr027-sidecar-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Replay cumulative 303 criteria and verify original tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node -v)" = v22.16.0
+          git diff --exit-code 31ef6c6563be2b7298d4454601081d5c1897c554 HEAD -- . ':!workstreams/04-vocab/lexical-engine/**' ':!.github/workflows/lexical-engine-adr028.yml' ':!.github/workflows/lexical-engine-adr028-d0.yml' ':!workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md' ':!workstreams/04-vocab/ADR028_PILOT_REPORT.md'
+          node workstreams/04-vocab/lexical-engine/adr027-regression.cjs sidecar .
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+
+  d0-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify unchanged Phase C and B implementation
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node -v)" = v22.16.0
+          git diff --exit-code f5bf50fbeb87a3a3a2a9c7dff3f96e62904c56af HEAD -- . ':!workstreams/04-vocab/lexical-engine/d0-metadata.cjs' ':!workstreams/04-vocab/lexical-engine/d0-metadata.test.cjs' ':!workstreams/04-vocab/lexical-engine/D0_METADATA_CONTRACT.md' ':!workstreams/04-vocab/lexical-engine/D0_METADATA_REPORT.md' ':!.github/workflows/lexical-engine-adr028-d0.yml'
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          node workstreams/04-vocab/lexical-engine/migrate-baseline.mjs > "$tmp/genesis.ndjson"
+          LEXICAL_GENESIS="$tmp/genesis.ndjson" node --test workstreams/04-vocab/lexical-engine/d0-metadata.test.cjs
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
