@@ -1,0 +1,96 @@
+name: Daily development PR
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: daily-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  classify:
+    runs-on: ubuntu-24.04
+    outputs:
+      scope: ${{ steps.diff.outputs.scope }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: diff
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          scope=full
+          if git cat-file -e "$BASE:scripts/pr-gate.cjs"; then
+            git show "$BASE:scripts/pr-gate.cjs" > "$RUNNER_TEMP/policy.cjs"
+            scope=$(node "$RUNNER_TEMP/policy.cjs" classify "$BASE" "$HEAD")
+          fi
+          case "$scope" in docs|full) ;; *) exit 1;; esac
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
+  policy-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --test tests/pr-gate.test.cjs
+  safety:
+    needs: classify
+    if: needs.classify.outputs.scope == 'full'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      TZ: Asia/Seoul
+      BASE: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Candidate syntax, storage, catalog, browser and HTTPS PWA
+        run: |
+          set -euo pipefail
+          node tests/check-syntax.cjs
+          node tests/run-baseline.cjs
+          node --test tests/safety.test.cjs tests/catalog.test.cjs tests/adr008-node.cjs
+          node tests/run-baseline.cjs --browser
+          node --test tests/browser-v340.test.cjs tests/pwa.test.cjs tests/adr008-browser.cjs
+      - name: Retain base branch safety and catalog assertions against candidate runtime
+        run: |
+          set -euo pipefail
+          for test in safety.test.cjs catalog.test.cjs; do
+            git show "$BASE:tests/$test" > "tests/pr-base-$test"
+          done
+          node --test tests/pr-base-safety.test.cjs tests/pr-base-catalog.test.cjs
+  verdict:
+    name: vocab990-pr-gate
+    if: always()
+    needs: [classify, policy-tests, safety]
+    runs-on: ubuntu-24.04
+    env:
+      SCOPE: ${{ needs.classify.outputs.scope }}
+      CLASSIFY: ${{ needs.classify.result }}
+      POLICY: ${{ needs.policy-tests.result }}
+      SAFETY: ${{ needs.safety.result }}
+      BASE: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Require explicit results (bootstrap permits only full success)
+        run: |
+          set -euo pipefail
+          if git cat-file -e "$BASE:scripts/pr-gate.cjs"; then
+            node scripts/pr-gate.cjs gate "$SCOPE" "$CLASSIFY" "$POLICY" "$SAFETY"
+          else
+            test "$SCOPE/$CLASSIFY/$POLICY/$SAFETY" = full/success/success/success
+          fi

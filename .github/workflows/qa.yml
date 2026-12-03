@@ -2,8 +2,7 @@ name: Vocab 990 QA
 on:
   push:
     branches: [feature/data-safety, fix/v3.4.1-stability]
-  pull_request:
-    branches: [main]
+  workflow_dispatch: {}
 permissions:
   contents: read
 concurrency:
@@ -48,6 +47,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
         with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && 'e19e4a8e3b5300d8e8853c403e32cb64c379b3dc' || github.sha }}
           fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
@@ -69,7 +69,7 @@ jobs:
       - run: node --test tests/adr008-node.cjs
       - name: Prepare isolated iPhone QA archives (build only, HOLD)
         env:
-          QA_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          QA_CANDIDATE_SHA: ${{ github.event_name == 'workflow_dispatch' && 'e19e4a8e3b5300d8e8853c403e32cb64c379b3dc' || github.sha }}
         run: node scripts/prepare-qa-packages.cjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
@@ -83,6 +83,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
         with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && 'e19e4a8e3b5300d8e8853c403e32cb64c379b3dc' || github.sha }}
           fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
