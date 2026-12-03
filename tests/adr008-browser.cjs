@@ -89,7 +89,21 @@ for(const [name,engine] of Object.entries({chromium,webkit})){
   assert.equal(await raw(p,A.KEY),original,'unchanged date causes no write');
   async function typeDate(year){
    await field.focus();
-   if(name==='webkit'){await field.press('ControlOrMeta+a');await p.keyboard.type(year+'-03-01')}
+   if(name==='webkit'){
+    await field.press('ControlOrMeta+a');
+    if(process.platform==='win32'){
+     await p.keyboard.type(year+'-03-01');
+    }else{
+     // GTK's native date widget does not accept the Windows port's ISO text sequence.
+     // Exercise the same native field and confirmation boundary with date selections.
+     await field.fill('2027-04-01');
+     assert.equal(await field.inputValue(),'2027-04-01');
+     assert.equal(await raw(p,A.KEY),original,'intermediate selection causes no write');
+     await field.fill(year+'-03-01');
+    }
+    assert.equal(await field.inputValue(),year+'-03-01');
+    assert.equal(await raw(p,A.KEY),original,'WebKit edit remains uncommitted');
+   }
    else{
     // Discover the year segment using real keys (locale ordering varies).
     for(let n=0;n<3;n++)await p.keyboard.press('ArrowLeft');
