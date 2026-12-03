@@ -127,3 +127,8 @@ jobs:
           node workstreams/04-vocab/release-adr027/validate-v0511.cjs
           node --test workstreams/04-vocab/release-adr027/validate-v0511.test.cjs
           if node workstreams/04-vocab/release-adr027/validate-v0511.cjs --release; then exit 1; fi
+      - name: Validate v0512 semantic triage, cumulative projection and locked release
+        run: |
+          node workstreams/04-vocab/release-adr027/validate-v0512.cjs
+          node --test workstreams/04-vocab/release-adr027/validate-v0512.test.cjs
+          if node workstreams/04-vocab/release-adr027/validate-v0512.cjs --release; then exit 1; fi
