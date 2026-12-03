@@ -24,7 +24,15 @@ function audit(file){
   visited.set(name,{expected,data});byBlob.add(expected);active.add(name);
   if(data&&Object.hasOwn(data,'pins')){
    a.ok(data.pins&&typeof data.pins==='object'&&!Array.isArray(data.pins),'bad pin map '+name);pinMaps++;
-   for(const [n,v] of Object.entries(data.pins)){edges.add(JSON.stringify([name,n,v]));load(n,v);}
+   for(const [n,v] of Object.entries(data.pins)){
+    a.ok(/^[A-Za-z0-9_.-]+(?:\/[A-Za-z0-9_.-]+)*$/.test(n)&&!n.split('/').some(s=>s==='.'||s==='..'),'unsafe nested pin');
+    // Older ledgers use both vocabulary-root paths and sibling-relative names.
+    // Resolve only an unambiguous frozen path with the recorded exact blob.
+    const candidates=[...new Set([n,path.posix.join(path.posix.dirname(name),n)])];
+    const matches=candidates.filter(p=>tree.get(p)===v);
+    a.equal(matches.length,1,'unresolved or ambiguous pin '+name+' -> '+n);
+    edges.add(JSON.stringify([name,n,matches[0],v]));load(matches[0],v);
+   }
   }
   active.delete(name);
  }
