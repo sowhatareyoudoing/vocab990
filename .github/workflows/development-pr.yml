@@ -55,21 +55,29 @@ jobs:
           node-version: '22.16.0'
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npx --no-install playwright install --with-deps chromium webkit
-      - name: Candidate syntax, storage, catalog, browser and HTTPS PWA
+      - name: Candidate and mandatory base regression suites
         run: |
           set -euo pipefail
-          node tests/check-syntax.cjs
-          node tests/run-baseline.cjs
-          node --test tests/safety.test.cjs tests/catalog.test.cjs tests/adr008-node.cjs
-          node tests/run-baseline.cjs --browser
-          node --test tests/browser-v340.test.cjs tests/pwa.test.cjs tests/adr008-browser.cjs
-      - name: Retain base branch safety and catalog assertions against candidate runtime
-        run: |
-          set -euo pipefail
-          for test in safety.test.cjs catalog.test.cjs; do
-            git show "$BASE:tests/$test" > "tests/pr-base-$test"
-          done
-          node --test tests/pr-base-safety.test.cjs tests/pr-base-catalog.test.cjs
+          verify_regressions() {
+            node tests/check-syntax.cjs
+            node tests/run-baseline.cjs
+            node --test tests/safety.test.cjs tests/catalog.test.cjs tests/adr008-node.cjs
+            node tests/run-baseline.cjs --browser
+            node --test tests/browser-v340.test.cjs
+            node --test tests/pwa.test.cjs
+            node --test tests/adr008-browser.cjs
+          }
+          verify_regressions
+          # If a PR alters existing tests or adds new regression files, restore the
+          # base tests in this disposable runner and repeat against the candidate.
+          if git diff --quiet "$BASE" HEAD -- tests ':(exclude)tests/pr-gate.test.cjs'; then
+            exit 0
+          else
+            diff_status=$?
+            test "$diff_status" = 1
+          fi
+          git restore --source="$BASE" --worktree -- tests
+          verify_regressions
   verdict:
     name: vocab990-pr-gate
     if: always()
