@@ -15,7 +15,7 @@
 | 최종 실행 | `2b166acf5b05c6ee58b23e420c350c39e32f6b43` · tree `0fbfc984198b3114dd90a3151c599db4eeae55c3` · [실행 47022686929](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47022686929) |
 | 비교한 main | `9fbe2a2f51086868a487c9c2c51f43db53cfbd63` |
 
-실행 변경은 새 전용 workflow `.github/workflows/learning-phase4-qa.yml` 및 `workstreams/03-learning/phase4/` 아래의 `preactivation.cjs`, `recovery.cjs`, `fixture-bundle.cjs`, `fixture.cjs`, `server.cjs`, `browser.cjs`, `crash.cjs`다. 보고 커밋은 본 문서와 [프로토콜](phase4/PROTOCOL.md), [시험 명세](phase4/TEST_MANIFEST.md) 3개만 추가한다. 보고 커밋은 이 문서의 Git 이력에서 식별하며 정확한 SHA는 총괄 인계 메시지에 기록한다.
+실행 변경은 새 전용 workflow `.github/workflows/learning-phase4-qa.yml` 및 `workstreams/03-learning/phase4/` 아래의 `preactivation.cjs`, `recovery.cjs`, `fixture-bundle.cjs`, `fixture.cjs`, `server.cjs`, `browser.cjs`, `crash.cjs`다. 최초 보고 커밋 `2bdf4775baefac4e155c6d5260a9f78f218dc860`은 본 문서와 [프로토콜](phase4/PROTOCOL.md), [시험 명세](phase4/TEST_MANIFEST.md) 3개만 추가한다. 보고 커밋은 이 문서의 Git 이력에서 식별하며 최종 CI 판정을 반영한 문서 수정 SHA는 총괄 인계 메시지에 기록한다.
 
 ## 이관·복구 구현과 실패 원인
 
@@ -43,13 +43,13 @@ Windows 및 Ubuntu의 pinned Chromium과 WebKit에서 임시 프로필과 loopba
 | 서버 종료 후 cold relaunch | worker 응답·두 파일 실제 SHA·준비 증거·페이지 및 worker 캐시 SHA 일치 | 내장 응답·두 파일 실제 SHA·준비 증거 재조회 성공. 페이지와 worker의 cache body는 모두 누락되어 복합 검사 FAIL |
 | offline flag 추가 | PASS | navigation internal error, FAIL |
 | 실제 StorageManager | estimate와 persist/persisted 결과 측정 COMPLETE. false 응답 그대로 기록 | 세 API 미지원, INCOMPLETE |
-| 제한된 저장 압력 | 1차 동일 동결 runner에서 32 MiB 상한 내 native quota 실패 미재현. 최종 실행의 이 항목은 아래 작업 상태 참조. | 32 MiB 상한 내 실제 학습 쓰기 성공. 학습 transaction의 native QuotaExceededError 재현 NOT RUN |
+| 제한된 저장 압력 | 32 MiB 상한 내 학습 쓰기 성공. native QuotaExceededError 재현 NOT RUN. | 32 MiB 상한 내 실제 학습 쓰기 성공. 학습 transaction의 native QuotaExceededError 재현 NOT RUN |
 
 WebKit의 내장 shell은 서버 종료 조건의 부분 개선이다. 실제 Safari, 독립 실행 PWA 및 운영 환경에서 같은 결과가 나오는지는 미검증이다. export 크기를 물리 사용량 또는 quota로 환산하지 않았다. 물리 ENOSPC, OS eviction, 정확한 transaction 진행 중 kill, 실제 전원 차단은 NOT RUN. 실제 iPhone, 운영·QA 배포, 사용자 데이터 이관은 미실행이다.
 
 ## CI와 증거 보존
 
-최종 CI에서 13개 중 12개 작업이 종료됐다. Chromium remaining 작업은 실행기 준비 중이며 이 작업의 최종 판정은 보류한다. 다른 작업에서 이미 원본 및 WebKit 실패를 확인했다. [잔여 작업 원본](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47022686929/job/143968146585)
+최종 CI 47022686929는 2차 시도까지 종료됐으며 종합 판정은 **FAILURE**다. 첫 시도의 Chromium remaining 작업은 Ubuntu 패키지 색인을 받던 중 90분 제한에 도달해 취소됐다. 시험 본문과 결과 파일 생성은 미실행이었다. 해당 작업 하나만 같은 실행 SHA에서 재시도했다. StorageManager와 서버 종료 후 콜드 재실행은 PASS, 최초 SIGKILL 후 원본·표식 무결성 검사는 FAIL이다. 32 MiB 제한에서 실제 학습 쓰기가 성공해 native quota 오류 판정은 NOT RUN이다. [첫 시도 원본](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47022686929/job/143968146585) · [단일 작업 재시도 원본](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47022686929/job/144088792456)
 
 - #77·#78 원본 ZIP 4개를 내려받아 승인 SHA-256 4/4를 재확인했다. [Actions 보존본](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47022686929/artifacts/15679407886)의 외부 SHA-256은 `f1cd98656ff02855e159c22272c760552c8a1607017bd94aee42151eaf2c184a`다. 별도 Windows 폴더 `vocab990-adr023-phase4-evidence`에도 보관하고 원본 각각을 다시 해시했다. [보존 작업](https://github.com/sowhatareyoudoing/vocab990/actions/runs/47022686929/job/143968146241)
 - 원본 artifact ID / SHA-256: 15674449080 / `2763d3be437abea99b4ae69737bbd3311ca7699d9e2a620fee51694ae39ea4c8`, 15674114536 / `b758392939c17c604ecb8a1b4dc57bbec0b73f543addac39f4946365cc0b308c`, 15676466081 / `316259418e022403422a437eb3428f267afb60184663e0d1d19bee03f60b4a88`, 15676510970 / `f3a1d3303d00530e4233fdcc40132aea33cc60f95f6d5b20af3aa607a5259e8a`.
