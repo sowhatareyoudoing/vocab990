@@ -1,0 +1,21 @@
+name: BUG-UI-004 build-only evidence
+on:
+  push:
+    branches: [qa/adr023-ui004-package]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 qa/ui004/build.py "$RUNNER_TEMP/ui004"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ui004-build-only-HOLD
+          path: ${{ runner.temp }}/ui004/
+          if-no-files-found: error
+          retention-days: 7
