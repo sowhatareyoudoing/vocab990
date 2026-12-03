@@ -1,5 +1,11 @@
 # PROJECT_STATUS — 개발 총괄 인수인계
 
+## 03 최신 상태 — ADR-017 담당 종료
+2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
+최종 실행 f56e1e97251b658800c21a60313dd3b9e8eef30f, 보고 a9220323501a593de093864a9eea274af6981679. 독립 구현 및 부분 QA/기술 인계 완료. 명시적 복구 양쪽 PASS; 최초 이관 직후 source/fence 누락 FAIL, WebKit cold offline FAIL/StorageManager INCOMPLETE. 실제 quota/OS eviction/in-flight kill/power cut/iPhone/운영 이관 NOT RUN. 기준 저장/FSRS 증거 유지. 후속 Phase4 별도 승인; 현재 03 대기, 04-2/Codex Phase3 후속 계속. [상세](ADR017_FINAL_COORDINATOR_DECISION.md).
+---
+
+
 ## ADR-023 Phase 3 최신 상태 (2026-12-03 KST)
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
 A #4 d169bb642677c3f1a79251c3f34d33ebfbfff773 CI47011687153 4 jobs SUCCESS, safety114/114, policy3/3. B #5 9ccff7ee57088c238e7ebcc8abd11c24d9fe816c CI47012086834 195/195, Windows100/100 보고, 실기기 NOT RUN. C #3 8e54befcf8bc2825ad790e768a77fee122a9d12c CI46905491913 browser952/952, Windows952 보고. 세 draft open/미병합 확인. A 보완, B build-only 준비, C 조건부 05 반영 승인(실제 미실시). Phase3 이전 일시 중지 상태는 역사 기록으로 대체. [상세](ADR023_PHASE3_COORDINATOR_TASK.md). main/V3.4.1 유지, ui-4 QA/ V3.5.0 HOLD. 03/04 독립 개발 유지.

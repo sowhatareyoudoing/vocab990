@@ -1,5 +1,11 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## 03 ADR-017 최종 기술 인계
+2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
+03 담당 부분 검증 종료 인정, 원 branch 동결, 운영 통합 HOLD. 초기 crash/오프라인/계측 차단 및 잔여 위험 [총괄 판정](ADR017_FINAL_COORDINATOR_DECISION.md), [담당 기술 인계](https://github.com/sowhatareyoudoing/vocab990/blob/a9220323501a593de093864a9eea274af6981679/workstreams/03-learning/ADR017_COORDINATOR_REPORT.md). Phase4 별도 승인 필요. 사용자 추가 시험 없음. 기존 독립 어휘·Codex Phase3 후속 승인 유지.
+---
+
+
 ## ADR-023 Phase 3 완료 후 인계
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
 세 독립 후보 구현·CI 성공, 원격 Draft 3건. A 공통 체계 보완 후 별도 병합 승인, B V3.4.1 날짜 후보 build-only/격리 QA 계획, C 05 독립 PR #3 exact 조건부 merge 승인. [후속 업무 명세](ADR023_PHASE3_COORDINATOR_TASK.md). 사용자 즉시 기기 작업 없음. Phase4/5 미승인, main/운영/기존 QA 불변. 04 ADR027 및 03 기존 승인 지속.

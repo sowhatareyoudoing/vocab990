@@ -1,5 +1,11 @@
 # KNOWN_ISSUES — 결함 및 위험 추적
 
+## ADR-017 통합 차단 위험
+2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
+ADR017-R1 최초 이관 직후 SIGKILL source/fence 누락 두 엔진 FAIL(원인 완전 확정 아님), IDB rescue 및 쓰기 차단 PASS, 별도 복원 PASS이지 초기 문제 수정 아님. R2 WebKit cold offline FAIL, minimal Cache.put keys[]/value null 및 offline flag internal error, literal SW server stop 응답만 성공. R3 계측 INCOMPLETE, R4 quota/eviction/정확한 in-flight kill/power cut NOT RUN. 담당 보고 위험 ID 그대로, 운영 결함 발생 주장 아님. [상세](ADR017_FINAL_COORDINATOR_DECISION.md).
+---
+
+
 ## ADR-023 Phase 3 후속 결함 상태
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
 BUG-UI-004 OPEN: #5 exact 후보 자동화195/195 Ubuntu 및 Windows100/100 보고, 실제 iOS 검증 및 운영 통합 미승인. 수정 완료/출시 해결로 표시 금지. PR #3 독립 Blob offline 대안 데이터 URL 검증 인정, WebKit 내부 원인 미확정 및 실제 iPhone/cold offline 미검증; 05 한정 조건부 병합 승인. 공통 CI 신뢰 경계: 후보 workflow 변조를 동일 이름 gate만으로 차단 불가, 보호 정책 미적용. [상세](ADR023_PHASE3_COORDINATOR_TASK.md). BUG-UI-003/PWA-001/ICON-001 기존 상태 유지.

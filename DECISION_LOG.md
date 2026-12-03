@@ -1,5 +1,11 @@
 # DECISION_LOG — 의사결정 색인
 
+## ADR-017 최종 종료 승인
+2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
+담당 a9220323501a593de093864a9eea274af6981679 종료 인정. #78 명시적 별도 프로필 복원 양쪽 PASS, 초기 source/fence crash 양쪽 FAIL 및 WebKit cold offline FAIL/telemetry INCOMPLETE 유지. 전체 CI FAILURE 보존. 현재 담당 코드 동결 및 반복 시험 중단. Phase4 후속 설계/검증은 별도 승인 전 미실행. 상세 [ADR017_FINAL_COORDINATOR_DECISION](ADR017_FINAL_COORDINATOR_DECISION.md).
+---
+
+
 ## ADR-023 Phase 3 종료 및 후속 적용 판정
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
 A(#4) 공통 체계 방향 채택/보완 승인, main 병합 및 branch protection HOLD. 신규 지식관리 문서 연계, 기준 검사/신뢰 경계·동결 수동 CI 검증, 외부 강제 정책 미확정. B(#5) 독립 iPhone QA 후보 채택, 별도 QA 브랜치 build-only 패키지 및 계획 승인, 기존 ui-4/운영 변경·실제 배포/기기 시험 미승인. C(#3) exact head/base 및 2파일/CI 조건부 feature/visual-05 한정 PR 병합 승인, Codex 담당; 병합 후 CI 및 동일성 보고. 실제 병합 미실시. Phase4/5 미승인. [상세 후속 업무](ADR023_PHASE3_COORDINATOR_TASK.md).

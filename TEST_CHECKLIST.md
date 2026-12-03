@@ -1,5 +1,11 @@
 # TEST_CHECKLIST — 릴리스 검증 기준
 
+## ADR-017 최종 복구 및 잔여 게이트
+2026-12-03 KST | 00-2 총괄 | ADR-017 담당 업무 부분 검증 종료 승인 / QA HOLD / 운영 통합 미승인.
+CI #78 47015851100 exact f56e1e97251b658800c21a60313dd3b9e8eef30f: Chromium143945023328 SUCCESS, WebKit143945023240 FAILURE, beta/browser SKIPPED. 실제 원본 로그 복원 양쪽 PASS, revision4/events2/count1 hash9fba7f107a5a452b6f1e95686ca31ce93dbde276d0af1a069b653eff45aa6e76, duplicate same, next revision5/events3/count2 hash0e504c453044ed50536eaeeb05b15f57b36672cc1895e4f7300df02e822547a3. #77 crash 및 WebKit offline 실패 보존; #78 cache minimal FAIL 및 literal sub-observation 구분. 상세 artifact metadata/만료 및 미검증 [판정 문서](ADR017_FINAL_COORDINATOR_DECISION.md). 총괄 로그/경로 조회만, 시험 재실행/아티팩트 다운로드/실기기 없음.
+---
+
+
 ## ADR-023 Phase 3 원본 로그 확인
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase 3 독립 구현/검증 종료 인정, 아래 후속 범위만 승인. main 병합·운영/기존 QA 배포·보호 규칙 변경 미승인.
 CI47011687153: 4 jobs SUCCESS, safety 13+57+2+8+16+18=114/114, policy3/3 별도. CI47012086834: historical79/79, candidate Node70/70, browser46/46(HTTPS16 포함), 195/195, fail/cancel/skip0. 이전 47011521725 FAILURE 보존. CI46905491913 native SUCCESS, browser raw JSON passed952 failed0 actual loopback HTTP exact source; Windows 결과 담당 보고. 총괄 재실행/Windows 로컬 로그 확인/실제 iPhone 미실시. #4 실제 보호 강제, 의도적 불량 원격 PR, 수동 동결 workflow 실행 여부 미확인. #5 Windows HTTPS 정책 차단 및 실제 iOS date picker 미검증. #3 완전 cold offline/PWA 및 실제 iPhone/CSP 통합 미검증. 후속 gate [상세](ADR023_PHASE3_COORDINATOR_TASK.md).
