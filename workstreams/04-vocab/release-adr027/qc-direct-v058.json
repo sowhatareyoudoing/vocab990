@@ -1,0 +1,711 @@
+{
+  "version": "qc500-v0.5.8",
+  "format": "VOCAB990_ADR027_V058_DIRECT",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousFollowupBlob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+  "scope": "8 first100 previously unlinked; 16 directly accessed dictionaries + 8 workplace documents. All W1 proposals only. Existing T preserved; Texas poster page inaccessible excluded. No actual test material reacquired. No audio or human review.",
+  "records": [
+    {
+      "id": "v000030",
+      "word": "manager",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/manager",
+          "locator": "noun 1a,b",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/manager",
+          "locator": "COBUILD 1; American English noun a and Random House 1",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "City of New York",
+          "url": "https://cityjobs.nyc.gov/job/department-manager-in-brooklyn-jid-35859",
+          "locator": "Department Manager; job description, daily operations, staff performance (archived posting, not current vacancy)",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://cityjobs.nyc.gov/job/department-manager-in-brooklyn-jid-35859"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈmænɪdʒər/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000030:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "관리자",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a department manager",
+                "ko": "부서 관리자"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The department manager approved our request.",
+                "ko": "부서 관리자가 우리 요청을 승인했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": "부서 책임자",
+          "meaningNote": "가산 명사: 조직이나 부서의 운영을 책임지는 사람. 한국 직급 과장·부장과 일대일 대응하지 않는다.",
+          "grammar": "a department manager; the department manager + 단수동사",
+          "translationNote": "부서 책임자/관리자; approved our request와 번역 의미 일치.",
+          "exampleKoPatch": null,
+          "contextRefs": [
+            "https://cityjobs.nyc.gov/job/department-manager-in-brooklyn-jid-35859"
+          ],
+          "priorTReview": {
+            "status": "metadata only; original sample not reaccessed; role/correctness not independently recertified",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p4 Q35–37",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000031",
+      "word": "meeting",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/meeting",
+          "locator": "noun 1a",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/meeting",
+          "locator": "COBUILD 1; American English noun 2",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "SEC archived corporate bylaws exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/1616848/000119312514311960/d772859dex323.htm",
+          "locator": "section 1.14 Electronic Meeting; corporate meeting context, no legal advice",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://www.sec.gov/Archives/edgar/data/1616848/000119312514311960/d772859dex323.htm"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈmitɪŋ/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000031:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "회의",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "hold a meeting",
+                "ko": "회의를 열다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We will hold a meeting after the morning shift.",
+                "ko": "오전 근무조의 근무가 끝난 뒤 회의를 열 것이다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "가산 명사: 업무상 논의·결정 회의. meet의 현재분사와 구별.",
+          "grammar": "hold a meeting; after + the morning shift",
+          "translationNote": "오전 근무조 자체가 아닌 오전 근무 시간대가 끝난 뒤라는 뜻. hold a meeting 적합.",
+          "exampleKoPatch": "오전 근무가 끝난 뒤 회의를 열 것이다.",
+          "contextRefs": [
+            "https://www.sec.gov/Archives/edgar/data/1616848/000119312514311960/d772859dex323.htm"
+          ],
+          "priorTReview": {
+            "status": "metadata only; original sample not reaccessed; role/correctness not independently recertified",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p7 Q77–79",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000032",
+      "word": "notice",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/notice",
+          "locator": "noun 3; noun 1a separate",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/notice",
+          "locator": "COBUILD 2/3; US noun 3; Random House noun 2",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Missouri Department of Labor and Industrial Relations",
+          "url": "https://labor.mo.gov/posters",
+          "locator": "Mandatory Posters/Notices; job discrimination notice posting; legal conditions not universal",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://labor.mo.gov/posters"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈnoʊtɪs/",
+        "variantCandidates": [
+          "/ˈnoʊtəs/"
+        ],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000032:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "공지; 안내문",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "post a notice",
+                "ko": "공지를 게시하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The supervisor posted a notice near the elevator.",
+                "ko": "감독자가 엘리베이터 근처에 공지를 게시했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "가산 명사 게시용 안내문과 불가산 사전 통지 구분. 동사 알아차리다 별도.",
+          "grammar": "post a notice; near + location",
+          "translationNote": "공지문을 게시하다, supervisor는 현장 책임자/관리자 가능.",
+          "exampleKoPatch": "관리자는 엘리베이터 근처에 공지문을 게시했다.",
+          "contextRefs": [
+            "https://labor.mo.gov/posters"
+          ],
+          "priorTReview": {
+            "status": "metadata only; original sample not reaccessed; role/correctness not independently recertified",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p15 Q161–164 notice",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000033",
+      "word": "submit",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/submit",
+          "locator": "transitive verb 2; submitted, submitting",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/submit",
+          "locator": "COBUILD 2; US transitive 1/3",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Supreme Court of Ohio",
+          "url": "https://www.supremecourt.ohio.gov/attorneys/admission-to-the-practice-of-law-in-ohio/admission-applications/candidate-for-admission/",
+          "locator": "Filing an Application FAQ; how to submit an application; actual deadlines not the invented Monday",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://www.supremecourt.ohio.gov/attorneys/admission-to-the-practice-of-law-in-ohio/admission-applications/candidate-for-admission/"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/səbˈmɪt/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000033:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "제출하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "submit an application",
+                "ko": "신청서를 제출하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Applicants must submit an application by Monday.",
+                "ko": "지원자는 월요일까지 신청서를 제출해야 한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "타동사: 심사·결정을 위해 정식으로 제출. submit to (복종하다/받다)는 별도 문형.",
+          "grammar": "submit an application to an office; by Monday; submitted/submitting 겹자음",
+          "translationNote": "Applicants는 지원자/신청자; 신청서 제출 문맥에는 신청자도 가능.",
+          "exampleKoPatch": null,
+          "contextRefs": [
+            "https://www.supremecourt.ohio.gov/attorneys/admission-to-the-practice-of-law-in-ohio/admission-applications/candidate-for-admission/"
+          ],
+          "priorTReview": null
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000034",
+      "word": "request",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/request",
+          "locator": "noun 1–2; printed pronunciation",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/request",
+          "locator": "US Random House noun 1–3; written request",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Department of Agriculture via GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol1/xhtml/CFR-2026-title7-vol1.html",
+          "locator": "7 CFR 1.112(a); written request for records; language context only",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol1/xhtml/CFR-2026-title7-vol1.html"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/rɪˈkwɛst/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000034:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "요청",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a written request",
+                "ko": "서면 요청"
+              }
+            ],
+            "examples": [
+              {
+                "en": "Send a written request to the facilities team.",
+                "ko": "시설 관리팀에 서면 요청을 보내세요."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "가산 명사 요청/요청서. on/upon request는 별도 문형; 동사 request는 별도 후보.",
+          "grammar": "a written request; send a request to + recipient",
+          "translationNote": "시설 관리팀에 서면 요청을 보내세요: 의미 적합.",
+          "exampleKoPatch": null,
+          "contextRefs": [
+            "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol1/xhtml/CFR-2026-title7-vol1.html"
+          ],
+          "priorTReview": null
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000035",
+      "word": "approve",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/approve",
+          "locator": "transitive 2a,2b",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/approve",
+          "locator": "US transitive 3",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "New York City Housing Authority",
+          "url": "https://www.nyc.gov/site/nycha/about/annual-plan-financial-information-archive.page",
+          "locator": "FY 2008 Budget Information; board approval of budget; historical notice",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://www.nyc.gov/site/nycha/about/annual-plan-financial-information-archive.page"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/əˈpruv/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000035:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "승인하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "approve a budget",
+                "ko": "예산을 승인하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The board will approve the budget next week.",
+                "ko": "이사회는 다음 주에 예산을 승인할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "타동사 승인하다; approve of는 찬성하다/좋게 여기다로 별도 문형. 승인과 신청을 혼동하지 않음.",
+          "grammar": "approve a budget; board as decision maker",
+          "translationNote": "이사회가 다음 주에 예산을 승인할 것이라는 자체 예문 적합. 확정된 실제 행사가 아님.",
+          "exampleKoPatch": null,
+          "contextRefs": [
+            "https://www.nyc.gov/site/nycha/about/annual-plan-financial-information-archive.page"
+          ],
+          "priorTReview": {
+            "status": "metadata only; original sample not reaccessed; role/correctness not independently recertified",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p15 Q161–164 notice",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          }
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000036",
+      "word": "cancel",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/cancel",
+          "locator": "verb transitive 1; pronunciation optional t; spelling variants",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cancel",
+          "locator": "US transitive 1–2; US spelling canceled/canceling",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Federal Trade Commission",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2021/06/shopping-online-know-your-retailer-your-rights",
+          "locator": "Shopping online? first paragraph; cancellation option if seller cannot ship on time; conditional",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://consumer.ftc.gov/consumer-alerts/2021/06/shopping-online-know-your-retailer-your-rights"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈkænsəl/",
+        "variantCandidates": [
+          "/ˈkæntsəl/"
+        ],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000036:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "취소하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "cancel an order",
+                "ko": "주문을 취소하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "You may cancel the order before it ships.",
+                "ko": "배송이 시작되기 전에 주문을 취소할 수 있다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "타동사 취소하다: 주문/예약/행사 중단. postpone와 달리 예정 변경만 의미하지 않음.",
+          "grammar": "cancel an order; before it ships; canceled/cancelled 두 철자 허용",
+          "translationNote": "ships는 상품이 발송되는 시점. 모든 주문이 발송 전 취소 가능한 정책이라는 주장이 아님.",
+          "exampleKoPatch": "상품이 발송되기 전에 주문을 취소할 수 있다.",
+          "contextRefs": [
+            "https://consumer.ftc.gov/consumer-alerts/2021/06/shopping-online-know-your-retailer-your-rights"
+          ],
+          "priorTReview": null
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000037",
+      "word": "delay",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/delay",
+          "locator": "noun 1–2; printed pronunciation",
+          "scope": "meaning/POS; US respelling interpreted",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/delay",
+          "locator": "US noun 4–5; US di/dɪ variants",
+          "scope": "meaning/POS; printed US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Department of Transportation",
+          "url": "https://www.transportation.gov/airconsumer/plane-talk-coping-flight-delays",
+          "locator": "Plane Talk: Coping with Flight Delays; flight delay information; not claim about compensation",
+          "scope": "exact or relevant workplace use; reference only",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source definition or sentence reproduced",
+          "documentGroup": "https://www.transportation.gov/airconsumer/plane-talk-coping-flight-delays"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/dɪˈleɪ/",
+        "variantCandidates": [
+          "/diˈleɪ/"
+        ],
+        "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+        "status": "printed US comparison; audio NOT RUN"
+      },
+      "senses": [
+        {
+          "senseId": "v000037:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "지연",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "a flight delay",
+                "ko": "항공편 지연"
+              }
+            ],
+            "examples": [
+              {
+                "en": "A flight delay affected our arrival time.",
+                "ko": "항공편이 지연되어 도착 시간에 영향을 받았다."
+              }
+            ]
+          },
+          "priorGrade": "W1",
+          "proposedGrade": "W1",
+          "proposedMeaningKo": null,
+          "meaningNote": "가산/불가산 명사 지연, 지연된 시간. 동사 postpone/delay + 목적어는 별도.",
+          "grammar": "a flight delay; affect arrival time; a delay of + 기간",
+          "translationNote": "항공편 지연으로 도착 시간이 영향을 받았다: 자연스럽게 '항공편 지연으로 도착 시간이 달라졌다' 제안.",
+          "exampleKoPatch": "항공편 지연으로 도착 시간이 달라졌다.",
+          "contextRefs": [
+            "https://www.transportation.gov/airconsumer/plane-talk-coping-flight-delays"
+          ],
+          "priorTReview": null
+        }
+      ],
+      "editorialStatus": "AI field review; no independent human or blind reviewer",
+      "qc": "HOLD",
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    }
+  ]
+}
