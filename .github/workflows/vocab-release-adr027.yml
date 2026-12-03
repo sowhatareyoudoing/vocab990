@@ -117,3 +117,8 @@ jobs:
           if node workstreams/04-vocab/release-adr027/validate-v059.cjs --release; then exit 1; fi
       - name: Validate v0510 preflight source record structure and HOLD
         run: node --test workstreams/04-vocab/release-adr027/validate-v0510-preflight.test.cjs
+      - name: Validate v0510 first100 cumulative projection and locked release
+        run: |
+          node workstreams/04-vocab/release-adr027/validate-v0510.cjs
+          node --test workstreams/04-vocab/release-adr027/validate-v0510.test.cjs
+          if node workstreams/04-vocab/release-adr027/validate-v0510.cjs --release; then exit 1; fi
