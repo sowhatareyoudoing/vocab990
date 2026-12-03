@@ -1,5 +1,8 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## ADR-028 D0-A 종료 및 D0-R 재개 기준 — 00-3 (2026-12-03 KST)
+[최신 총괄 판정 원문](https://github.com/sowhatareyoudoing/vocab990/blob/4765e3c674da3bc1de520617fc39ddb04d1537b6/DECISION_LOG.md) 우선. D0-A INCOMPLETE 종료 인정, 원 branch 9c33bb685af3685cd3b8f8b4cdfcb5a411ba6db9 동결, 30/35 일치, 정확 원천0, 권리 HOLD. L00에게 D0-R 독립 허용 API 환경 단일 검증만 승인(가능하면 격리 Actions 신규 branch feature/lexical-engine-adr028-d0-r, 정책 확인 선행, meeting 1건 성공 후 한정 조회 최대 총9회, 오류/제한 즉시 중단, 재시도/우회 금지; 상세 상한 판정 원문). 신규 workflow는 해당 독립 진단에만 예외 승인. 아직 실행하지 않음. L01 동결, 요청 B/C HOLD, 실제 D/E 및 F–H 미승인, 엔진 채택 HOLD. 실패 시 추가 접근 중단 및 대체 근거 전략 총괄 결정. ADR027/main/운영/QA/ADR029 기존 상태 유지.
+
 ## ADR-028 D0 종료 및 D0-A 재개 기준 — 00-3 (2026-12-03 KST)
 [최종 총괄 판정 원문](https://github.com/sowhatareyoudoing/vocab990/blob/e692235f3669e8a7b05b26541f3f9f027a684399/DECISION_LOG.md) 우선. L00 준비 COMPLETE WITH HOLD, L01 기술/통합 CI PASS (5/5, 735/735 집계 + 별도 migration23+2), D0 종료 COMPLETE WITH HOLD, 실제 D readiness INCOMPLETE. L01 동결/추가 개발·시험 중단. L00은 원 branch e212bf6d32b55b819d598fff2f2ff56e3f9ea43c에서 D0-A 제한적 공개 메타데이터 접근만 승인(동결 30개 Wiktionary 최대 2 batches, 6개 우선 표제어 Commons 한정 조회 및 제한된 재시도, 상세 상한은 판정 원문). 미확인 권리 HOLD, 접근 불가 시 중단·보고, 신규 원문/음성/데이터셋 취득·AI 전송·실제 비교/참고 기준 작성은 미승인. L00 Request B/C HOLD; L01 Request C와 구분. 원본 30/35 표본, ADR027, main, Phase B/B2, 운영/출시 HOLD 유지. 추가 개발 승인 또는 배포 아님.
 
