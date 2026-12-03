@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 1,
+  "type": "P1_REAL_DRAFT_PROCESS_TRIAL",
+  "approvalCommit": "8922648db1579d1a5fbfb056435b078051f0128e",
+  "approvalBlob": "148226539f0ac502b1c84e66dde4d3f0e2727710",
+  "baseCommit": "7e67e71f607f624bbbe502e66cf41e413e05ce8d",
+  "branch": "feature/lexical-engine-adr028-production-pilot",
+  "asOf": "2026-12-04",
+  "operator": "L00-2",
+  "status": "INCOMPLETE",
+  "scope": {
+    "headwords": 6,
+    "slots": 8,
+    "fullSampleHeadwords": 30,
+    "fullSampleSlots": 35,
+    "catalogHeadwords": 500,
+    "catalogSlots": 616,
+    "c4Blob": "b2f96f420a3a7f4c8f303a69249b93a79de35934",
+    "catalogBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e"
+  },
+  "fieldOrder": [
+    "pos",
+    "meaningKo",
+    "ipaUS",
+    "ipaVariants",
+    "grammar",
+    "collocations",
+    "examples",
+    "translation"
+  ],
+  "commonEvidenceScope": "Existing project-authored meaning/POS and frozen non-expression metadata; AI knowledge not independent evidence. No source body in model. Same scope in both arms; no actual quality reference.",
+  "process": {
+    "model": "ChatGPT GPT-6.2 per session identity; exact serving settings unavailable",
+    "operator": "same L00-2 single conversation",
+    "authoringSequence": [
+      {
+        "headword": "meeting",
+        "first": "OLD",
+        "sequence": [
+          [
+            "OLD",
+            "v000031:s01"
+          ],
+          [
+            "NEW",
+            "v000031:s01"
+          ]
+        ]
+      },
+      {
+        "headword": "contribute",
+        "first": "NEW",
+        "sequence": [
+          [
+            "NEW",
+            "c500-b02-036:t"
+          ],
+          [
+            "OLD",
+            "c500-b02-036:t"
+          ]
+        ]
+      },
+      {
+        "headword": "conduct",
+        "first": "OLD",
+        "sequence": [
+          [
+            "OLD",
+            "c500-b01-009:g"
+          ],
+          [
+            "OLD",
+            "c500-b01-009:t"
+          ],
+          [
+            "NEW",
+            "c500-b01-009:g"
+          ],
+          [
+            "NEW",
+            "c500-b01-009:t"
+          ]
+        ]
+      },
+      {
+        "headword": "present",
+        "first": "NEW",
+        "sequence": [
+          [
+            "NEW",
+            "c500-b01-014:g"
+          ],
+          [
+            "NEW",
+            "c500-b01-014:t"
+          ],
+          [
+            "OLD",
+            "c500-b01-014:g"
+          ],
+          [
+            "OLD",
+            "c500-b01-014:t"
+          ]
+        ]
+      },
+      {
+        "headword": "goods",
+        "first": "NEW",
+        "sequence": [
+          [
+            "NEW",
+            "c500-b03-078:t"
+          ],
+          [
+            "OLD",
+            "c500-b03-078:t"
+          ]
+        ]
+      },
+      {
+        "headword": "bankruptcy",
+        "first": "OLD",
+        "sequence": [
+          [
+            "OLD",
+            "c500-b03-002:t"
+          ],
+          [
+            "NEW",
+            "c500-b03-002:t"
+          ]
+        ]
+      }
+    ],
+    "scopeProjection": {
+      "oldManualTranscription": [
+        [
+          "meeting",
+          "v000031",
+          "v000031:s01",
+          "noun",
+          "회의",
+          "T"
+        ],
+        [
+          "contribute",
+          "c500-b02-036",
+          "c500-b02-036:t",
+          "verb",
+          "기여하다; 기부하다",
+          "U"
+        ],
+        [
+          "conduct",
+          "c500-b01-009",
+          "c500-b01-009:g",
+          "noun",
+          "행동",
+          "U"
+        ],
+        [
+          "conduct",
+          "c500-b01-009",
+          "c500-b01-009:t",
+          "verb",
+          "실시하다",
+          "U"
+        ],
+        [
+          "present",
+          "c500-b01-014",
+          "c500-b01-014:g",
+          "noun",
+          "선물",
+          "U"
+        ],
+        [
+          "present",
+          "c500-b01-014",
+          "c500-b01-014:t",
+          "verb",
+          "제시하다; 발표하다",
+          "U"
+        ],
+        [
+          "goods",
+          "c500-b03-078",
+          "c500-b03-078:t",
+          "noun",
+          "상품; 물품",
+          "U"
+        ],
+        [
+          "bankruptcy",
+          "c500-b03-002",
+          "c500-b03-002:t",
+          "noun",
+          "파산",
+          "U"
+        ]
+      ],
+      "newDeterministicProjection": [
+        [
+          "meeting",
+          "v000031",
+          "v000031:s01",
+          "noun",
+          "회의",
+          "T"
+        ],
+        [
+          "contribute",
+          "c500-b02-036",
+          "c500-b02-036:t",
+          "verb",
+          "기여하다; 기부하다",
+          "U"
+        ],
+        [
+          "conduct",
+          "c500-b01-009",
+          "c500-b01-009:g",
+          "noun",
+          "행동",
+          "U"
+        ],
+        [
+          "conduct",
+          "c500-b01-009",
+          "c500-b01-009:t",
+          "verb",
+          "실시하다",
+          "U"
+        ],
+        [
+          "present",
+          "c500-b01-014",
+          "c500-b01-014:g",
+          "noun",
+          "선물",
+          "U"
+        ],
+        [
+          "present",
+          "c500-b01-014",
+          "c500-b01-014:t",
+          "verb",
+          "제시하다; 발표하다",
+          "U"
+        ],
+        [
+          "goods",
+          "c500-b03-078",
+          "c500-b03-078:t",
+          "noun",
+          "상품; 물품",
+          "U"
+        ],
+        [
+          "bankruptcy",
+          "c500-b03-002",
+          "c500-b03-002:t",
+          "noun",
+          "파산",
+          "U"
+        ]
+      ],
+      "parity": "PASS",
+      "manualInputBytes": 563,
+      "projectedInputBytes": 563,
+      "projectionElapsedMs": 1,
+      "sharedRepoFetchWallMs": 601,
+      "sharedRepoFetchCalls": 2,
+      "oldManualTranscriptionTimeMs": null,
+      "oldManualTranscriptionTimeMissingReason": "AI writing not instrumentable; earlier input already seen",
+      "engineCli": "NOT_RUN: local repo/genesis/dependencies unavailable; existing B4 requires pinned full genesis and B2 is SYNTHETIC_ONLY. No new remote workflow approved. New arm uses actual C4 precomputed metadata artifact plus minimal read-only JS selection; not full engine runtime throughput."
+    },
+    "limitations": "Both arms actual original drafts in same conversation and shared prior context; counterbalanced declared sequence within batches only, not independent or blind. No equal timed budget or per-arm active/wall time available. Prior AI knowledge and first draft may influence second; exploratory process trial only."
+  },
+  "arms": {
+    "OLD": [
+      {
+        "headword": "meeting",
+        "wordId": "v000031",
+        "slotId": "v000031:s01",
+        "pos": "noun",
+        "priorGrade": "T",
+        "targetMeaningBefore": "회의",
+        "meaningKo": "회의",
+        "ipaUS": "/ˈmiːtɪŋ/",
+        "ipaVariants": null,
+        "grammar": [
+          "가산명사; 단수에는 관사 또는 한정사가 필요하다.",
+          "a meeting with + 사람/팀"
+        ],
+        "collocations": [
+          {
+            "en": "schedule a meeting",
+            "ko": "회의 일정을 잡다"
+          },
+          {
+            "en": "attend a meeting",
+            "ko": "회의에 참석하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "We scheduled a meeting with the supplier for Thursday.",
+            "ko": "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+          }
+        ],
+        "translation": [
+          "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "contribute",
+        "wordId": "c500-b02-036",
+        "slotId": "c500-b02-036:t",
+        "pos": "verb",
+        "priorGrade": "U",
+        "targetMeaningBefore": "기여하다; 기부하다",
+        "meaningKo": "기여하다; 기부하다",
+        "ipaUS": "/kənˈtrɪbjuːt/",
+        "ipaVariants": null,
+        "grammar": [
+          "contribute to + 명사/동명사",
+          "contribute + 목적어 + to + 대상"
+        ],
+        "collocations": [
+          {
+            "en": "contribute to a project's success",
+            "ko": "프로젝트의 성공에 기여하다"
+          },
+          {
+            "en": "contribute money to a charity",
+            "ko": "자선단체에 돈을 기부하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The revised delivery schedule contributed to the project's success.",
+            "ko": "수정된 배송 일정은 프로젝트의 성공에 기여했다."
+          },
+          {
+            "en": "The company contributed money to a local charity.",
+            "ko": "회사는 지역 자선단체에 돈을 기부했다."
+          }
+        ],
+        "translation": [
+          "수정된 배송 일정은 프로젝트의 성공에 기여했다.",
+          "회사는 지역 자선단체에 돈을 기부했다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "conduct",
+        "wordId": "c500-b01-009",
+        "slotId": "c500-b01-009:g",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "행동",
+        "meaningKo": "행동; 행실",
+        "ipaUS": "/ˈkɑːndʌkt/",
+        "ipaVariants": null,
+        "grammar": [
+          "이 의미에서는 일반적으로 불가산명사.",
+          "conduct toward + 사람"
+        ],
+        "collocations": [
+          {
+            "en": "professional conduct",
+            "ko": "직업적 행동"
+          },
+          {
+            "en": "employee conduct",
+            "ko": "직원의 행동"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The handbook sets standards for employee conduct.",
+            "ko": "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+          }
+        ],
+        "translation": [
+          "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "conduct",
+        "wordId": "c500-b01-009",
+        "slotId": "c500-b01-009:t",
+        "pos": "verb",
+        "priorGrade": "U",
+        "targetMeaningBefore": "실시하다",
+        "meaningKo": "실시하다; 수행하다",
+        "ipaUS": "/kənˈdʌkt/",
+        "ipaVariants": null,
+        "grammar": [
+          "타동사; conduct + 조사/검사 등 활동을 나타내는 목적어.",
+          "be conducted + by + 행위자"
+        ],
+        "collocations": [
+          {
+            "en": "conduct an audit",
+            "ko": "감사를 실시하다"
+          },
+          {
+            "en": "conduct a survey",
+            "ko": "설문조사를 실시하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "An external team will conduct an audit next month.",
+            "ko": "외부 팀이 다음 달에 감사를 실시할 예정이다."
+          }
+        ],
+        "translation": [
+          "외부 팀이 다음 달에 감사를 실시할 예정이다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "present",
+        "wordId": "c500-b01-014",
+        "slotId": "c500-b01-014:g",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "선물",
+        "meaningKo": "선물",
+        "ipaUS": "/ˈprezənt/",
+        "ipaVariants": null,
+        "grammar": [
+          "가산명사; a present / presents.",
+          "a present for + 사람"
+        ],
+        "collocations": [
+          {
+            "en": "give someone a present",
+            "ko": "누군가에게 선물을 주다"
+          },
+          {
+            "en": "buy a present for someone",
+            "ko": "누군가를 위해 선물을 사다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The team bought a present for a colleague who was retiring.",
+            "ko": "팀은 퇴직하는 동료에게 줄 선물을 샀다."
+          }
+        ],
+        "translation": [
+          "팀은 퇴직하는 동료에게 줄 선물을 샀다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "present",
+        "wordId": "c500-b01-014",
+        "slotId": "c500-b01-014:t",
+        "pos": "verb",
+        "priorGrade": "U",
+        "targetMeaningBefore": "제시하다; 발표하다",
+        "meaningKo": "제시하다; 발표하다",
+        "ipaUS": "/prɪˈzent/",
+        "ipaVariants": [
+          "/prəˈzent/"
+        ],
+        "grammar": [
+          "타동사; present + 제안/결과 등 목적어.",
+          "present + 목적어 + to + 대상"
+        ],
+        "collocations": [
+          {
+            "en": "present a plan",
+            "ko": "계획을 제시하다"
+          },
+          {
+            "en": "present the results to management",
+            "ko": "결과를 경영진에게 발표하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The consultant presented a revised plan to the client.",
+            "ko": "컨설턴트는 고객에게 수정된 계획을 제시했다."
+          },
+          {
+            "en": "We will present the results to management tomorrow.",
+            "ko": "우리는 내일 경영진에게 결과를 발표할 것이다."
+          }
+        ],
+        "translation": [
+          "컨설턴트는 고객에게 수정된 계획을 제시했다.",
+          "우리는 내일 경영진에게 결과를 발표할 것이다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "goods",
+        "wordId": "c500-b03-078",
+        "slotId": "c500-b03-078:t",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "상품; 물품",
+        "meaningKo": "상품; 물품",
+        "ipaUS": "/ɡʊdz/",
+        "ipaVariants": null,
+        "grammar": [
+          "상품·물품 의미의 복수 명사; goods are.",
+          "개별 물품 수는 items 등의 단위를 사용."
+        ],
+        "collocations": [
+          {
+            "en": "ship goods",
+            "ko": "물품을 발송하다"
+          },
+          {
+            "en": "damaged goods",
+            "ko": "손상된 상품"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The carrier will collect the goods from our warehouse at noon.",
+            "ko": "운송업체는 정오에 우리 창고에서 물품을 수거할 것이다."
+          }
+        ],
+        "translation": [
+          "운송업체는 정오에 우리 창고에서 물품을 수거할 것이다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "bankruptcy",
+        "wordId": "c500-b03-002",
+        "slotId": "c500-b03-002:t",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "파산",
+        "meaningKo": "파산(법적 절차 또는 상태)",
+        "ipaUS": "/ˈbæŋkrəptsi/",
+        "ipaVariants": null,
+        "grammar": [
+          "법적 상태/절차 의미에서 통상 불가산; 개별 사건을 셀 때의 용법은 별도 검수.",
+          "file for + bankruptcy"
+        ],
+        "collocations": [
+          {
+            "en": "file for bankruptcy",
+            "ko": "파산을 신청하다"
+          },
+          {
+            "en": "bankruptcy proceedings",
+            "ko": "파산 절차"
+          }
+        ],
+        "examples": [
+          {
+            "en": "After months of financial difficulties, the retailer filed for bankruptcy.",
+            "ko": "수개월간 재정적 어려움을 겪은 뒤 소매업체는 파산을 신청했다."
+          }
+        ],
+        "translation": [
+          "수개월간 재정적 어려움을 겪은 뒤 소매업체는 파산을 신청했다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      }
+    ],
+    "NEW": [
+      {
+        "headword": "meeting",
+        "wordId": "v000031",
+        "slotId": "v000031:s01",
+        "pos": "noun",
+        "priorGrade": "T",
+        "targetMeaningBefore": "회의",
+        "meaningKo": "회의",
+        "ipaUS": "/ˈmiːtɪŋ/",
+        "ipaVariants": null,
+        "grammar": [
+          "가산명사; a meeting / meetings.",
+          "a meeting with + 참석 상대"
+        ],
+        "collocations": [
+          {
+            "en": "arrange a meeting",
+            "ko": "회의를 주선하다"
+          },
+          {
+            "en": "attend a meeting",
+            "ko": "회의에 참석하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The sales team arranged a meeting with the distributor for Friday.",
+            "ko": "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+          }
+        ],
+        "translation": [
+          "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "contribute",
+        "wordId": "c500-b02-036",
+        "slotId": "c500-b02-036:t",
+        "pos": "verb",
+        "priorGrade": "U",
+        "targetMeaningBefore": "기여하다; 기부하다",
+        "meaningKo": "기여하다; 기부하다",
+        "ipaUS": "/kənˈtrɪbjuːt/",
+        "ipaVariants": null,
+        "grammar": [
+          "contribute to + 명사/동명사: ~에 기여하다.",
+          "contribute + 금액/물품 + to + 대상: ~에 기부하다."
+        ],
+        "collocations": [
+          {
+            "en": "contribute to improving service",
+            "ko": "서비스 개선에 기여하다"
+          },
+          {
+            "en": "contribute money to a fund",
+            "ko": "기금에 돈을 기부하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The new booking system contributed to reducing customer wait times.",
+            "ko": "새 예약 시스템은 고객 대기 시간을 줄이는 데 기여했다."
+          },
+          {
+            "en": "Several employees contributed money to the relief fund.",
+            "ko": "직원 몇 명이 구호 기금에 돈을 기부했다."
+          }
+        ],
+        "translation": [
+          "새 예약 시스템은 고객 대기 시간을 줄이는 데 기여했다.",
+          "직원 몇 명이 구호 기금에 돈을 기부했다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "conduct",
+        "wordId": "c500-b01-009",
+        "slotId": "c500-b01-009:g",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "행동",
+        "meaningKo": "행동; 행실",
+        "ipaUS": "/ˈkɑːndʌkt/",
+        "ipaVariants": null,
+        "grammar": [
+          "행동 양식을 뜻할 때 일반적으로 불가산.",
+          "conduct toward + 사람/집단"
+        ],
+        "collocations": [
+          {
+            "en": "professional conduct",
+            "ko": "직업적 행동"
+          },
+          {
+            "en": "appropriate conduct",
+            "ko": "적절한 행동"
+          }
+        ],
+        "examples": [
+          {
+            "en": "All staff members are expected to maintain professional conduct during client visits.",
+            "ko": "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+          }
+        ],
+        "translation": [
+          "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "conduct",
+        "wordId": "c500-b01-009",
+        "slotId": "c500-b01-009:t",
+        "pos": "verb",
+        "priorGrade": "U",
+        "targetMeaningBefore": "실시하다",
+        "meaningKo": "실시하다; 수행하다",
+        "ipaUS": "/kənˈdʌkt/",
+        "ipaVariants": null,
+        "grammar": [
+          "타동사; conduct + 조사/실험/검사.",
+          "be conducted + by + 행위자"
+        ],
+        "collocations": [
+          {
+            "en": "conduct an inspection",
+            "ko": "점검을 실시하다"
+          },
+          {
+            "en": "conduct a survey",
+            "ko": "설문조사를 실시하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The maintenance team will conduct an inspection before the warehouse reopens.",
+            "ko": "정비팀은 창고가 다시 문을 열기 전에 점검을 실시할 것이다."
+          }
+        ],
+        "translation": [
+          "정비팀은 창고가 다시 문을 열기 전에 점검을 실시할 것이다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "present",
+        "wordId": "c500-b01-014",
+        "slotId": "c500-b01-014:g",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "선물",
+        "meaningKo": "선물",
+        "ipaUS": "/ˈprezənt/",
+        "ipaVariants": null,
+        "grammar": [
+          "가산명사; 시간 의미의 present와 구별.",
+          "a present for + 받는 사람"
+        ],
+        "collocations": [
+          {
+            "en": "give someone a present",
+            "ko": "누군가에게 선물을 주다"
+          },
+          {
+            "en": "a retirement present",
+            "ko": "퇴직 선물"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The department bought a retirement present for its longtime manager.",
+            "ko": "부서는 오랫동안 근무한 부서장을 위해 퇴직 선물을 샀다."
+          }
+        ],
+        "translation": [
+          "부서는 오랫동안 근무한 부서장을 위해 퇴직 선물을 샀다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "present",
+        "wordId": "c500-b01-014",
+        "slotId": "c500-b01-014:t",
+        "pos": "verb",
+        "priorGrade": "U",
+        "targetMeaningBefore": "제시하다; 발표하다",
+        "meaningKo": "제시하다; 발표하다",
+        "ipaUS": "/prɪˈzent/",
+        "ipaVariants": [
+          "/prəˈzent/"
+        ],
+        "grammar": [
+          "타동사; present + 자료/제안/결과.",
+          "present + 자료 + to + 청중"
+        ],
+        "collocations": [
+          {
+            "en": "present a proposal",
+            "ko": "제안서를 제시하다"
+          },
+          {
+            "en": "present findings to the board",
+            "ko": "조사 결과를 이사회에 발표하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "Please present your proposal to the purchasing committee on Monday.",
+            "ko": "월요일에 구매위원회에 제안서를 제시해 주세요."
+          },
+          {
+            "en": "The analyst will present the findings to the board this afternoon.",
+            "ko": "분석 담당자는 오늘 오후에 조사 결과를 이사회에 발표할 것이다."
+          }
+        ],
+        "translation": [
+          "월요일에 구매위원회에 제안서를 제시해 주세요.",
+          "분석 담당자는 오늘 오후에 조사 결과를 이사회에 발표할 것이다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "goods",
+        "wordId": "c500-b03-078",
+        "slotId": "c500-b03-078:t",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "상품; 물품",
+        "meaningKo": "상품; 물품",
+        "ipaUS": "/ɡʊdz/",
+        "ipaVariants": null,
+        "grammar": [
+          "상품·물품 의미에서 복수형 명사; 복수 동사와 결합.",
+          "수량을 구체화할 때 items 등 별도 단위를 사용."
+        ],
+        "collocations": [
+          {
+            "en": "damaged goods",
+            "ko": "손상된 상품"
+          },
+          {
+            "en": "deliver goods",
+            "ko": "물품을 배송하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The warehouse returns damaged goods to the supplier every Friday.",
+            "ko": "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          }
+        ],
+        "translation": [
+          "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      },
+      {
+        "headword": "bankruptcy",
+        "wordId": "c500-b03-002",
+        "slotId": "c500-b03-002:t",
+        "pos": "noun",
+        "priorGrade": "U",
+        "targetMeaningBefore": "파산",
+        "meaningKo": "파산(법적 절차 또는 상태)",
+        "ipaUS": "/ˈbæŋkrəptsi/",
+        "ipaVariants": null,
+        "grammar": [
+          "상태/절차의 일반적 용법은 불가산; 사건별 가산 용법은 별도 확인.",
+          "file for + bankruptcy"
+        ],
+        "collocations": [
+          {
+            "en": "file for bankruptcy",
+            "ko": "파산을 신청하다"
+          },
+          {
+            "en": "bankruptcy proceedings",
+            "ko": "파산 절차"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The manufacturer filed for bankruptcy after failing to secure additional financing.",
+            "ko": "제조업체는 추가 자금 조달에 실패한 뒤 파산을 신청했다."
+          }
+        ],
+        "translation": [
+          "제조업체는 추가 자금 조달에 실패한 뒤 파산을 신청했다."
+        ],
+        "draftOrigin": "AI_ORIGINAL_EDITORIAL_DRAFT",
+        "ipaOrigin": "AI_INDEPENDENTLY_AUTHORED_CANDIDATE_NOT_SOURCE_TRANSCRIPTION",
+        "variantCoverage": "HOLD",
+        "status": "HOLD",
+        "productionState": "DRAFT",
+        "humanReviewed": false,
+        "actualUseApproved": false,
+        "releaseReady": false,
+        "reference": null,
+        "actualExamMetrics": {
+          "frequency": null,
+          "rank": null,
+          "coverage": null
+        }
+      }
+    ]
+  },
+  "measurements": {
+    "validation": {
+      "OLD": {
+        "slots": 8,
+        "heads": 6,
+        "populatedFields": 57,
+        "plannedFields": 64,
+        "variantFieldsNull": 7,
+        "examples": 10,
+        "collocations": 16,
+        "status": "PASS_SHAPE_ONLY"
+      },
+      "NEW": {
+        "slots": 8,
+        "heads": 6,
+        "populatedFields": 57,
+        "plannedFields": 64,
+        "variantFieldsNull": 7,
+        "examples": 10,
+        "collocations": 16,
+        "status": "PASS_SHAPE_ONLY"
+      }
+    },
+    "validationElapsedMs": 1,
+    "outputCompactUtf8Bytes": {
+      "OLD": 8801,
+      "NEW": 9132
+    },
+    "authoringActions": {
+      "OLD": 8,
+      "NEW": 8
+    },
+    "authoringActionsDefinition": "Count actual completed slot draft records, not measured distinct timed manual steps; timed manual steps null.",
+    "perArmActiveSeconds": null,
+    "perArmWallSeconds": null,
+    "perArmManualSteps": null,
+    "perArmToolCalls": null,
+    "perArmRetries": null,
+    "perArmReReviewCount": null,
+    "qualityErrorRate": null,
+    "languageQualityComparison": "NOT_RUN"
+  },
+  "independentHumanReviewed": false,
+  "actualComparablePrioritySlots": 0,
+  "actualComparableFullSampleSlots": 0
+}
