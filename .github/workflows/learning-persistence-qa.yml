@@ -138,9 +138,14 @@ jobs:
           npx --no-install playwright install --with-deps ${{ matrix.engine }}
       - name: Actual browser remaining checks only
         shell: bash
+        env:
+          QA_MODE: >-
+            ${{ startsWith(github.event.head_commit.message, 'ADR-017: targeted remaining QA only — crash diagnosis') && 'recovery' || 'all' }}
         run: |
-          set -o pipefail
-          node workstreams/03-learning/persistence/remaining-browser-qa.cjs ${{ matrix.engine }} 2>&1 | tee persistence-remaining-${{ matrix.engine }}.log
+          set -euo pipefail
+          args=()
+          if [ "$QA_MODE" = recovery ]; then args+=(--recovery-diagnostics); fi
+          node workstreams/03-learning/persistence/remaining-browser-qa.cjs ${{ matrix.engine }} "${args[@]}" 2>&1 | tee persistence-remaining-${{ matrix.engine }}.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -148,3 +153,4 @@ jobs:
           path: |
             persistence-remaining-${{ matrix.engine }}.log
             persistence-remaining-${{ matrix.engine }}.json
+            persistence-crash-evidence-${{ matrix.engine }}-*.json
