@@ -1,0 +1,550 @@
+{
+  "version": "v0.5.16-direct",
+  "baseHead": "f47795d58cedb0201b44f72c31954f9a58420cf4",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0514.json": "023f60be48b9a0f5228f0ac6dbdc93a30d3141c7",
+    "release-adr027/remaining-qc-v0515.json": "4f9f3aeab622c66c9d7efa53e9c6bf4d3484b6bc"
+  },
+  "scope": "four existing first100 targeted rechecks and two new staging lexical links; all HOLD; no original edits",
+  "evidence": [
+    {
+      "id": "v000008",
+      "word": "complimentary",
+      "existing": true,
+      "ipa": [
+        "/ˌkɑmpləˈmɛntəri/"
+      ],
+      "ipaNote": "MW optional schwa before r; Collins US written form; DRESS/length convention differences; no audio.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/complimentary",
+          "locator": "adjective 2; printed optional schwa",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/complimentary",
+          "locator": "COBUILD 2; US adj 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000008:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "무료로 제공되는",
+          "originalCollocations": [
+            {
+              "en": "complimentary breakfast",
+              "ko": "무료 아침 식사"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Guests receive a complimentary breakfast on weekdays.",
+              "ko": "투숙객은 평일에 무료 아침 식사를 제공받는다."
+            }
+          ],
+          "editorNote": "무료 제공이라는 수식 용법, complementary(상호 보완적인)와 철자·의미 구별. 평일 무료 조식 자체 예문과 번역 유지.",
+          "reviewerNote": "무료 조식은 숙박료에 포함될 수 있어 모든 서비스 무료라는 함의 없음.",
+          "context": {
+            "publisher": "Hilton",
+            "url": "https://www.hilton.com/en/travel/articles/perks-that-pay-off/",
+            "locator": "section 1, breakfast paragraphs",
+            "scope": "hotel complimentary breakfast",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000009",
+      "word": "mandatory",
+      "existing": true,
+      "ipa": [
+        "/ˈmændəˌtɔri/"
+      ],
+      "ipaNote": "두 사전의 첫 주강세 및 셋째 음절 부강세; 기존 표기 보완 후보; 길이 관례 차이.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/mandatory",
+          "locator": "adjective 1; printed secondary stress",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/mandatory",
+          "locator": "COBUILD 1; US adjective 2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000009:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "의무적인",
+          "originalCollocations": [
+            {
+              "en": "mandatory training",
+              "ko": "의무 교육"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The mandatory training begins at nine.",
+              "ko": "의무 교육은 9시에 시작한다."
+            }
+          ],
+          "editorNote": "mandatory + noun / be mandatory; 규칙상 필수이며 단순 권장과 구별. 의무 교육 및 시작 시각 번역 적합.",
+          "reviewerNote": "직원 의무 교육 문맥 확인. 9시는 자체 예문 설정.",
+          "context": {
+            "publisher": "University of New Mexico HR",
+            "url": "https://hr.unm.edu/mandatory-training-faq.html",
+            "locator": "FAQ Who is required to take these trainings?",
+            "scope": "mandatory employee training",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000011",
+      "word": "reimburse",
+      "existing": true,
+      "ipa": [
+        "/ˌriɪmˈbɜrs/",
+        "/ˌriəmˈbɜrs/"
+      ],
+      "ipaNote": "Collins US 첫 변환 및 MW 약화 모음 표기 변환 후보; 음성 및 완전 변이 검증 미실시.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/reimburse",
+          "locator": "transitive 1–2; printed rē-əm",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/reimburse",
+          "locator": "COBUILD verb; US transitive 1–2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000011:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "지출한 비용을 돌려주다",
+          "originalCollocations": [
+            {
+              "en": "reimburse employees for travel expenses",
+              "ko": "직원들에게 출장비를 돌려주다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The firm will reimburse employees for approved travel expenses.",
+              "ko": "회사는 직원들에게 승인된 출장비를 돌려줄 것이다."
+            }
+          ],
+          "editorNote": "reimburse + person + for + expense / reimburse + expense. 비용을 지출한 사람에게 상환. 승인된 출장비 번역 유지.",
+          "reviewerNote": "보상 일반 의미나 상품 환불과 무조건 동의어 처리하지 않음. 기존 FSRS/visual anchor 불변.",
+          "context": {
+            "publisher": "Lewis-Clark State Controller's Office",
+            "url": "https://www.lcsc.edu/controllers-office/emburse",
+            "locator": "Emburse FAQ: What is Emburse?",
+            "scope": "employee travel expense reimbursement",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000012",
+      "word": "renovate",
+      "existing": true,
+      "ipa": [
+        "/ˈrɛnəˌveɪt/"
+      ],
+      "ipaNote": "두 사전 주강세 첫음절, 마지막 음절 부강세; 기존 표기 보완 후보.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/renovate",
+          "locator": "transitive 1; printed secondary stress",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/renovate",
+          "locator": "COBUILD verb; US transitive 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000012:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "개조하다; 보수하다",
+          "originalCollocations": [
+            {
+              "en": "renovate the lobby",
+              "ko": "로비를 개조하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The owners will renovate the lobby during the winter.",
+              "ko": "소유주들은 겨울 동안 로비를 개조할 것이다."
+            }
+          ],
+          "editorNote": "renovate + building/room; 보수와 개선을 포함, 구조 변경 필수 아님. 로비 개조 예문 및 번역 적합.",
+          "reviewerNote": "정확한 독립 로비 용례 본문 미확인, D만 제안. 자체 문장 보존.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-091",
+      "word": "post",
+      "existing": false,
+      "ipa": [
+        "/poʊst/"
+      ],
+      "ipaNote": "MW pōst와 Collins US poust 표기 대응; 단음절. 음성 미실시.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/post",
+          "locator": "noun(1) 1; noun(3) 2a; verb(1) 1–2a",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/post",
+          "locator": "US post 1 noun 1, verb 7–8; US post 2 noun 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b01-091:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "기둥; 직책",
+          "originalCollocations": [
+            {
+              "en": "a wooden post",
+              "ko": "나무 기둥"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The fence was attached to a wooden post.",
+              "ko": "울타리는 나무 기둥에 고정되어 있었다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "나무 기둥과 직책은 다른 명사 의미. 원 예문은 기둥만 설명. 가산 명사.",
+          "reviewerNote": "기둥으로 좁히는 제안; 직책은 별도 검토 필요, 신규 ID 미발급.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": {
+            "meaningKo": "기둥"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-091:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "게시하다",
+          "originalCollocations": [
+            {
+              "en": "post a notice",
+              "ko": "공지문을 게시하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Staff posted a notice beside the elevator.",
+              "ko": "직원은 엘리베이터 옆에 공지문을 게시했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "post + notice; 게시하다/붙이다. beside는 위치이며 엘리베이터 자체에 부착한다는 뜻 아님.",
+          "reviewerNote": "Staff를 직원들 또는 직원으로 번역 가능. 게시 행위 근거 확인, 원문 유지.",
+          "context": {
+            "publisher": "US Department of Labor",
+            "url": "https://www.dol.gov/general/topics/posters",
+            "locator": "Employee Rights for Workers with Disabilities Paid at Special Minimum Wages, Other Information",
+            "scope": "post a notice for employees; lexical context only",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b01-094",
+      "word": "property",
+      "existing": false,
+      "ipa": [
+        "/ˈprɑpərti/"
+      ],
+      "ipaNote": "Collins US 첫음절 강세, MW 표기 대응; 음성 미실시.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/property",
+          "locator": "noun 1a; 2a",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/property",
+          "locator": "COBUILD 1–3; first US entry 2–4",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b01-094:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "특성",
+          "originalCollocations": [
+            {
+              "en": "a physical property",
+              "ko": "물리적 특성"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "Density is a physical property of matter.",
+              "ko": "밀도는 물질의 물리적 특성이다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "물리적 특성은 가산명사, density 자체 예문 의미·번역 일치.",
+          "reviewerNote": "소유물 의미와 구별; 사전 본문 근거만.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b01-094:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "부동산; 재산",
+          "originalCollocations": [
+            {
+              "en": "commercial property",
+              "ko": "상업용 부동산"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "They leased a commercial property near the station.",
+              "ko": "그들은 역 근처의 상업용 부동산을 임차했다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "재산은 일반적으로 불가산, 개별 부동산은 가산 가능. a commercial property 및 lease + 목적어 자연스러움.",
+          "reviewerNote": "기존 예문은 부동산에 해당. SEC 본문 미접근, D만 제안.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": {
+            "meaningKo": "부동산 (개별 건물·토지); 재산은 별도 문맥 검토"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "word": "renovate",
+      "url": "https://regents.umich.edu/files/meetings/05-24/2024-05-II-2.pdf",
+      "access": "search result only; PDF body not reviewed",
+      "counted": false
+    },
+    {
+      "word": "property",
+      "url": "https://www.sec.gov/Archives/edgar/data/1258361/000153949722000898/n3088_x7-424h.htm",
+      "access": "body unavailable",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 6,
+    "senses": 8,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 2,
+    "newLinkedSenses": 4,
+    "contextSupported": 4,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
