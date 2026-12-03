@@ -103,3 +103,53 @@ jobs:
           node --test workstreams/04-vocab/lexical-engine/synthetic-scale.test.cjs
           git diff --exit-code
           test -z "$(git status --porcelain)"
+
+  adr027-frozen-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: candidate
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: b7b266e6634a05e4bd9de6f739b3dbd238ee5793
+          path: frozen
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Replay exact frozen 245 offline criteria
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C candidate rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git -C frozen rev-parse HEAD)" = b7b266e6634a05e4bd9de6f739b3dbd238ee5793
+          test "$(node -v)" = v22.16.0
+          node candidate/workstreams/04-vocab/lexical-engine/adr027-regression.cjs frozen frozen
+          git -C frozen diff --exit-code
+          test -z "$(git -C frozen status --porcelain)"
+          git -C candidate diff --exit-code
+          test -z "$(git -C candidate status --porcelain)"
+  adr027-sidecar-offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Replay cumulative 303 criteria and verify original tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node -v)" = v22.16.0
+          git diff --exit-code 31ef6c6563be2b7298d4454601081d5c1897c554 HEAD -- . ':!workstreams/04-vocab/lexical-engine/**' ':!.github/workflows/lexical-engine-adr028.yml' ':!workstreams/04-vocab/ADR028_LEXICAL_ENGINE_TASK.md' ':!workstreams/04-vocab/ADR028_PILOT_REPORT.md'
+          node workstreams/04-vocab/lexical-engine/adr027-regression.cjs sidecar .
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
