@@ -1,0 +1,196 @@
+name: V350 one-time isolated Worker deployment (HOLD)
+on:
+  push:
+    branches: [qa/v3.5.0-rc-validation]
+    paths: ['.github/workflows/v350-isolated-deploy-once.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: vocab990-release-qa-only-deploy
+  cancel-in-progress: false
+jobs:
+  isolated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: b02772597b9c82e7f79a18e39994387f17b723eb
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Independently check exact approved Artifact, candidate and runtime contract
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          gh run download 47151731463 --repo sowhatareyoudoing/vocab990 --name v350-exact-isolated-qa-HOLD --dir "$RUNNER_TEMP/v350-approved"
+          python3 - <<'PY'
+          import os, pathlib, hashlib, zipfile, json, subprocess
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'v350-approved'
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          assert set(p.name for p in root.iterdir())=={'V3.4.1-baseline.zip','V3.5.0-candidate.zip','SHA256-MANIFEST.json'}
+          manifest=(root/'SHA256-MANIFEST.json').read_bytes()
+          assert sha(manifest)=='8bf3783ec57ce23bf4b19a06bdab1eff489af75c86dbd846cd82963660d965a7'
+          recs=json.loads(manifest)['packages']
+          r=next(r for r in recs if r['release']=='v3.5.0')
+          assert r['commit']=='78b8cd1a15bf77f335f524aa4d2483a316c59333'
+          p=root/'V3.5.0-candidate.zip'
+          assert p.stat().st_size==316075 and sha(p.read_bytes())=='0c1b6824a69ea2df09c43519fb468b2e4a3beefb53049495f877b2f062f6a22d'
+          names={'index.html','data-safety.js','sw.js','manifest.webmanifest','icon.svg','engram-xv-icon-512.png','engram-xv-icon-192.png','engram-xv-apple-touch-icon-180.png','engram-xv-icon-maskable-512.png'}
+          assert set(r['files'])==names
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None and len(z.namelist())==9 and set(z.namelist())==names
+              for f,h in r['files'].items():
+                  data=z.read(f)
+                  assert sha(data)==h and data==subprocess.check_output(['git','show',r['commit']+':'+f]),f
+                  print('APPROVED ASSET',f,h)
+          print('PASS exact artifact candidate 9/9; no runtime edits')
+          PY
+      - name: One-time asset staging and guarded activation
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_RC_QA_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          python3 -u - <<'PY'
+          import os,json,hashlib,base64,uuid,re,pathlib,zipfile,urllib.request,urllib.error
+          TOKEN=os.environ['CF_TOKEN']
+          assert TOKEN
+          WORKER='vocab990-release-qa'
+          OLD='6b17d2f5-f136-464d-a4c6-5650890552ff'
+          ORIGIN='https://vocab990-release-qa.yoosj07.workers.dev/'
+          API='https://api.cloudflare.com/client/v4'
+          def require(ok,msg):
+              if not ok: raise SystemExit('STOP: '+msg)
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  raise RuntimeError('API redirect prohibited')
+          opener=urllib.request.build_opener(NoRedirect())
+          def api(path,label,method='GET',data=None,ctype='application/json',token=None):
+              if isinstance(data,dict): data=json.dumps(data,separators=(',',':')).encode()
+              req=urllib.request.Request(API+path,data=data,method=method,headers={'Authorization':'Bearer '+(TOKEN if token is None else token),'Accept':'application/json','Content-Type':ctype,'User-Agent':'VOCAB990-QA/1.0'})
+              try:
+                  with opener.open(req,timeout=45) as response:
+                      status=response.status
+                      raw=response.read(4*1024*1024+1)
+              except urllib.error.HTTPError as err:
+                  codes=[]
+                  try: codes=[x['code'] for x in json.loads(err.read(65536)).get('errors',[]) if isinstance(x.get('code'),int)]
+                  except Exception: pass
+                  raise SystemExit(f'STOP {label}: HTTP {err.code}, API codes {codes}; no retry')
+              except Exception:
+                  raise SystemExit(f'STOP {label}: network/protocol failure; mutation outcome may be unknown; no retry')
+              require(len(raw)<=4*1024*1024,label+' response too large')
+              try: result=json.loads(raw)
+              except Exception: raise SystemExit('STOP '+label+' invalid JSON')
+              require(status in (200,201) and result.get('success') is True,label+' API failure')
+              print(method,label,'HTTP',status)
+              return result.get('result'),status
+          def get(path,label): return api(path,label)[0]
+          def fp(obj): return hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+          accounts=get('/accounts?page=1&per_page=5','unique account')
+          require(isinstance(accounts,list) and len(accounts)==1,'account ambiguous')
+          account=accounts[0]['id']
+          require(re.fullmatch('[0-9a-fA-F]{32}',account),'invalid account')
+          base='/accounts/'+account
+          require(get(base+'/tokens/verify','token status').get('status')=='active','token inactive')
+          target=base+'/workers/scripts/'+WORKER
+          beta=base+'/workers/workers/'+WORKER
+          def active():
+              d=get(target+'/deployments','active deployment')
+              rows=d.get('deployments') if isinstance(d,dict) else d
+              require(isinstance(rows,list) and len(rows)>=1,'deployment list absent')
+              row=max(rows,key=lambda x:x['created_on'])
+              vs=row['versions']
+              require(len(vs)==1 and vs[0]['percentage']==100,'not sole 100% deployment')
+              return vs[0]['version_id']
+          def version(id): return get(beta+'/versions/'+id+'?include=modules,sourcemaps','version configuration')
+          def stable_worker(w): return {k:v for k,v in w.items() if k not in ('updated_on','deployed_on')}
+          before_worker=get(beta,'existing Worker')
+          require(before_worker.get('name')==WORKER,'wrong Worker')
+          require(fp(before_worker)=='1a7aaf42c74c74d71f6d85532902e4dbd745a5a76401f2c93ef2a2e1a5c14fdf','Worker changed since preflight')
+          require(before_worker['subdomain']['enabled'] is True and before_worker['subdomain']['previews_enabled'] is False,'subdomain changed')
+          require(before_worker['subdomain']['url'].rstrip('/')==ORIGIN.rstrip('/'),'wrong origin')
+          require(not any(before_worker['references'].values()),'unexpected dependent resources')
+          require(active()==OLD,'baseline no longer active')
+          settings=get(target+'/settings','baseline settings')
+          require(fp(settings)=='ff12823f62e746f9b4f1d665450aa56443770a346f76be40601d88ba94c1a6e4','baseline settings drift')
+          before=version(OLD)
+          require(fp(before)=='8135131c6d7bb54a547a900af666c9e5a7faaddfbd76796358457c26696222b8','version drift')
+          require(not before.get('modules') and not before.get('main_module') and not before.get('bindings') and not before.get('env'),'not static-only')
+          config=before['assets']['config']
+          require(config=={'base_path':'/','html_handling':'auto-trailing-slash','not_found_handling':'none','run_worker_first':False},'asset routing drift')
+          require(before['compatibility_date']=='2026-12-03' and before['usage_model'] in ('standard','bundled','unbound'),'runtime mismatch')
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'v350-approved'
+          with zipfile.ZipFile(root/'V3.5.0-candidate.zip') as z:
+              files={f:z.read(f) for f in z.namelist()}
+          expected=json.loads((root/'SHA256-MANIFEST.json').read_bytes())['packages'][1]['files']
+          require(len(files)==9 and set(files)==set(expected) and all(hashlib.sha256(b).hexdigest()==expected[f] for f,b in files.items()),'asset mismatch')
+          # Cloudflare documented hash = first 32 hex digits of SHA256(base64(bytes)+extension).
+          byhash={}
+          manifest={}
+          mime={'.html':'text/html','.js':'application/javascript','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.png':'image/png'}
+          for f,b in files.items():
+              ext=pathlib.Path(f).suffix
+              encoded=base64.b64encode(b)
+              h=hashlib.sha256(encoded+ext[1:].encode()).hexdigest()[:32]
+              require(h not in byhash,'asset hash collision')
+              byhash[h]=(encoded,mime[ext])
+              manifest['/'+f]={'hash':h,'size':len(b)}
+          print('PASS pre-mutation target, original routing and nine exact asset hashes')
+          session,_=api(target+'/assets-upload-session','stage exact asset manifest','POST',{'manifest':manifest})
+          upload=session.get('jwt')
+          buckets=session.get('buckets')
+          require(isinstance(upload,str) and bool(upload) and isinstance(buckets,list),'invalid upload session')
+          flat=[h for bucket in buckets for h in bucket]
+          require(len(flat)==len(set(flat)) and all(h in byhash for h in flat),'unexpected requested assets')
+          completion=upload if not buckets else None
+          for i,bucket in enumerate(buckets):
+              boundary='v350-'+uuid.uuid4().hex
+              body=bytearray()
+              for h in bucket:
+                  b,mt=byhash[h]
+                  body.extend(('--'+boundary+'\r\nContent-Disposition: form-data; name="'+h+'"; filename="'+h+'"\r\nContent-Type: '+mt+'\r\n\r\n').encode()+b+b'\r\n')
+              body.extend(('--'+boundary+'--\r\n').encode())
+              result,status=api(base+'/workers/assets/upload?base64=true','asset bucket '+str(i+1),'POST',bytes(body),'multipart/form-data; boundary='+boundary,upload)
+              if status==201: completion=(result or {}).get('jwt')
+          require(isinstance(completion,str) and bool(completion),'missing completion token')
+          require(active()==OLD,'baseline changed while staging')
+          # Version create is separate from traffic deployment; no modules or new bindings.
+          payload={'assets':{'config':config,'jwt':completion},'compatibility_date':before['compatibility_date'],'usage_model':before['usage_model'],'annotations':{'workers/message':'V3.5.0 exact isolated QA 78b8cd1 (HOLD)'}}
+          created,_=api(beta+'/versions','create inactive assets-only version','POST',payload)
+          new=created.get('id','')
+          require(re.fullmatch('[0-9a-fA-F-]{36}',new) and new!=OLD,'invalid new version id')
+          print('STAGED VERSION',new)
+          after=version(new)
+          ignored={'id','number','created_on','author_email','author_id','source','urls','annotations','startup_time_ms'}
+          def version_contract(v):
+              return {k:val for k,val in v.items() if k not in ignored}
+          require(version_contract(after)==version_contract(before),'staged version configuration mismatch; do not activate')
+          require(stable_worker(get(beta,'Worker config before activation'))==stable_worker(before_worker),'Worker configuration changed')
+          require(active()==OLD,'active baseline changed before activation')
+          print('PASS staged version routing/runtime/module/configuration unchanged; sole active baseline retained')
+          # One explicit activation request; never retry or force rollback.
+          deployed,_=api(target+'/deployments','activate approved version 100%','POST',{'strategy':'percentage','versions':[{'version_id':new,'percentage':100}]})
+          print('DEPLOYMENT ACCEPTED',deployed.get('id'),'version',new)
+          require(active()==new,'new version not sole active deployment')
+          require(stable_worker(get(beta,'Worker config after activation'))==stable_worker(before_worker),'Worker config mismatch after activation')
+          require(version_contract(version(new))==version_contract(before),'active version configuration mismatch')
+          print('PASS active candidate 100%; preserved Worker and version configuration')
+          PY
+      - name: Final read-only HTTPS 9/9 verification
+        run: |
+          set -euo pipefail
+          python3 -u - <<'PY'
+          import os,sys,pathlib
+          sys.path.insert(0,'qa/release-v350')
+          import verify_https
+          source=pathlib.Path(verify_https.__file__).read_text()
+          old='    client=build_opener(HTTPSHandler(context=ssl.create_default_context()),SameOriginRedirect())'
+          assert source.count(old)==1
+          source=source.replace(old,old+"\n    client.addheaders=[('User-Agent','VOCAB990-QA/1.0 (+https://github.com/sowhatareyoudoing/vocab990)')]")
+          exec(compile(source,verify_https.__file__,'exec'),verify_https.__dict__)
+          verify_https.run('https://vocab990-release-qa.yoosj07.workers.dev/',str(pathlib.Path(os.environ['RUNNER_TEMP'])/'v350-approved'/'SHA256-MANIFEST.json'),'v3.5.0')
+          PY
