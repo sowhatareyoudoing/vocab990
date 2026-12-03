@@ -74,5 +74,6 @@ jobs:
           node workstreams/04-vocab/lexical-engine/audit-history.cjs "$tmp/first.ndjson"
           node workstreams/04-vocab/lexical-engine/test-migration-negative.cjs "$tmp/first.ndjson"
           LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/replay-genesis.test.cjs
+          LEXICAL_GENESIS="$tmp/first.ndjson" node --test workstreams/04-vocab/lexical-engine/validate-review-delta.test.cjs
           git diff --exit-code
           test -z "$(git status --porcelain)"
