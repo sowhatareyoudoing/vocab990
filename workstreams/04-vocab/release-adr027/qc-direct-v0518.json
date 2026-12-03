@@ -1,0 +1,533 @@
+{
+  "version": "v0.5.18-direct",
+  "baseHead": "01b77c851e58b7b156a341a96c5e3a744be6b026",
+  "pins": {
+    "catalog500.json": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "qc-new400-content.json": "2097188bb7fe579d541a04f81bad15f903a8ad5e",
+    "release-adr027/catalog500-disposition-v0517.json": "dd7a62ed8d46564c4352d956d2a9b1d8a03a8375",
+    "release-adr027/remaining-qc-v0517.json": "08878d703820e3b206f411a4e21ae3e69620bbf9"
+  },
+  "scope": "four existing first100 targeted rechecks and two new staging lexical links; all HOLD; no original edits",
+  "evidence": [
+    {
+      "id": "v000019",
+      "word": "contingent",
+      "existing": true,
+      "ipa": [
+        "/kənˈtɪndʒənt/"
+      ],
+      "ipaNote": "Both printed second syllable stress; no audio.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/contingent",
+          "locator": "adjective 1; printed kən-ˈtin-jənt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/contingent",
+          "locator": "COBUILD 3; US first entry adj 5, second adj 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000019:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "~에 달려 있는",
+          "originalCollocations": [
+            {
+              "en": "contingent upon approval",
+              "ko": "승인 여부에 달린"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The purchase is contingent upon approval from the board.",
+              "ko": "구매는 이사회의 승인 여부에 달려 있다."
+            }
+          ],
+          "editorNote": "be contingent on/upon + condition: ~에 달려 있는. 구매와 이사회 승인 간 조건 관계 정확.",
+          "reviewerNote": "명사의 대표단 의미와 구분. 승인 조건의 실제 교육기관 문맥 확인; 구매 정책으로 일반화하지 않음.",
+          "context": {
+            "publisher": "Cornell Legal Information Institute",
+            "url": "https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-228-19",
+            "locator": "§228.19(a)",
+            "scope": "institutional approval contingent upon approval by governing bodies",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000020",
+      "word": "stipulate",
+      "existing": true,
+      "ipa": [
+        "/ˈstɪpjəˌleɪt/"
+      ],
+      "ipaNote": "Both US written forms mark last syllable secondary stress; original retained; botanical adjective excluded.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/stipulate",
+          "locator": "verb transitive 1; printed ˈsti-pyə-ˌlāt",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/stipulate",
+          "locator": "COBUILD verb; US verb first transitive 1, later transitive 2–3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000020:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "명시하다; 규정하다",
+          "originalCollocations": [
+            {
+              "en": "stipulate a condition",
+              "ko": "조건을 명시하다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The lease stipulates a condition for early termination.",
+              "ko": "임대차 계약서는 조기 해지에 관한 조건을 명시한다."
+            }
+          ],
+          "editorNote": "stipulate + condition / that-clause; 계약 조건을 명시·규정하다. lease 및 early termination 번역 적합.",
+          "reviewerNote": "법원 판결문에서 계약의 갱신 조건 명시 문맥 확인. 개별 법적 효력은 단어 의미와 별개; botanical homograph 제외.",
+          "context": {
+            "publisher": "Tennessee Court of Appeals via Justia",
+            "url": "https://law.justia.com/cases/tennessee/court-of-appeals/2000/cgrinvest.html",
+            "locator": "Opinion, paragraph beginning In Norton",
+            "scope": "lease stipulates a renewal condition",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000021",
+      "word": "commensurate",
+      "existing": true,
+      "ipa": [
+        "/kəˈmɛnsərɪt/",
+        "/kəˈmɛnʃʊrɪt/",
+        "/kəˈmɛnʃərɪt/"
+      ],
+      "ipaNote": "Collins US variants explicit; MW adds optional t and schwa/reduced syllable patterns, not exhaustively normalized; ɛ/e notation convention.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/commensurate",
+          "locator": "adjective 1; printed -men(t)s-rət, -men(t)sh-, -men(t)-sə-, -shə-",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/commensurate",
+          "locator": "COBUILD adjective; US first entry 2, second 2–3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000021:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "meaningKo": "~에 상응하는",
+          "originalCollocations": [
+            {
+              "en": "commensurate with experience",
+              "ko": "경력에 상응하는"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The starting salary is commensurate with relevant experience.",
+              "ko": "초봉은 관련 경력에 상응한다."
+            }
+          ],
+          "editorNote": "commensurate with + experience; 수준 또는 정도의 상응, 동일 액수 단정 아님. starting salary=초봉 적합.",
+          "reviewerNote": "채용 공고 급여 문맥 확인. 기존 /s/ 유지, /ʃ/ 후보 별도 기록; 전체 변이 정규화 미완료.",
+          "context": {
+            "publisher": "Frank Phillips College",
+            "url": "https://fpctx.edu/jobs/",
+            "locator": "Groundskeeper, SALARY section",
+            "scope": "salary commensurate with experience and education",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000022",
+      "word": "rectify",
+      "existing": true,
+      "ipa": [
+        "/ˈrɛktəˌfaɪ/"
+      ],
+      "ipaNote": "Both American written forms schwa and secondary stress. Existing /ɪ/ not asserted wrong globally; separate US candidate only.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/rectify",
+          "locator": "transitive 1 and 3; printed ˈrek-tə-ˌfī",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/rectify",
+          "locator": "COBUILD verb; both US entries transitive 1",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "v000022:s01",
+          "pos": "verb",
+          "priorGrade": "D",
+          "meaningKo": "시정하다",
+          "originalCollocations": [
+            {
+              "en": "rectify an error",
+              "ko": "오류를 바로잡다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The technician returned to rectify an error in the installation.",
+              "ko": "기술자는 설치 오류를 바로잡기 위해 돌아왔다."
+            }
+          ],
+          "editorNote": "rectify + error/problem; 시정하다, 바로잡다. 설치 오류라는 자체 예문과 번역 적합.",
+          "reviewerNote": "독립 구매업무 자료에서 영수증 오류 시정 문맥 확인; 전기·증류의 기술적 의미는 다른 범위.",
+          "context": {
+            "publisher": "Brown University Strategic Procurement and Contracts",
+            "url": "https://procurement.brown.edu/procurement-operations/procurement-faq",
+            "locator": "FAQ about error on a recent receipt",
+            "scope": "rectify an error in procurement documentation",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-012",
+      "word": "authorization",
+      "existing": false,
+      "ipa": [
+        "/ˌɔθərɪˈzeɪʃən/",
+        "/ˌɔθərəˈzeɪʃən/"
+      ],
+      "ipaNote": "Collins two US forms; MW also indicates optional reduced syllable; no complete variant or audio verification.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/authorization",
+          "locator": "noun 1–2; printed ˌȯ-th(ə-)rə-ˈzā-shən",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/authorization",
+          "locator": "British noun 1–2; US first noun 1–2, second 1–2",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-012:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "승인; 권한 부여",
+          "originalCollocations": [
+            {
+              "en": "written authorization",
+              "ko": "서면 승인"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "You need written authorization to enter.",
+              "ko": "들어가려면 서면 승인이 필요하다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "written authorization=서면 승인/허가. 권한 부여 행위와 승인 문서 구분, 해당 예문은 입장 허가.",
+          "reviewerNote": "불가산 permission 용법으로 관사 없는 원문 적합; 승인 문서 자체일 때 가산 가능. 원문 유지.",
+          "context": {
+            "publisher": "Maryland Institute College of Art",
+            "url": "https://www.mica.edu/about-mica/offices-divisions/human-resources/guidelines-procedures/policies/additional-policies/camus-building-access/",
+            "locator": "Campus Building Access, written authorization bullet",
+            "scope": "written authorization for access to a building or area",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": {
+            "meaningKo": "승인; 허가 (문맥에 따라 권한 부여 또는 승인 문서)"
+          },
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "c500-b02-014",
+      "word": "award",
+      "existing": false,
+      "ipa": [
+        "/əˈwɔrd/"
+      ],
+      "ipaNote": "Shared noun/verb stress in both US entries, no noun/verb stress split. Audio pending.",
+      "ipaStatus": "written candidates only; exhaustive variants and audio NOT RUN",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/award",
+          "locator": "verb transitive 1–2; noun 1; printed ə-ˈwȯrd",
+          "scope": "selected sense, POS and written pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/award",
+          "locator": "COBUILD noun 1; US first verb 2/noun 4, second verb 1–2/noun 3",
+          "scope": "selected sense, POS and US pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference only; no source sentences or audio reproduced"
+        }
+      ],
+      "senses": [
+        {
+          "senseId": "c500-b02-014:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "meaningKo": "상",
+          "originalCollocations": [
+            {
+              "en": "a literary award",
+              "ko": "문학상"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The writer received a literary award.",
+              "ko": "작가는 문학상을 받았다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "a literary award=문학상; 가산 명사, receive an award 적합. 법적 판정·보상금 뜻은 본 슬롯 아님.",
+          "reviewerNote": "자체 일반 예문 의미와 번역 유지. 독립 문학상 자료 미확인; D만 제안.",
+          "context": null,
+          "gradeProposal": "D",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "senseId": "c500-b02-014:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "meaningKo": "수여하다; 계약을 맡기다",
+          "originalCollocations": [
+            {
+              "en": "award a contract",
+              "ko": "계약을 맡기다"
+            }
+          ],
+          "originalExamples": [
+            {
+              "en": "The committee awarded the contract to a local firm.",
+              "ko": "위원회는 현지 업체에 계약을 맡겼다.",
+              "rights": "original-editorial"
+            }
+          ],
+          "editorNote": "award a contract to a firm=업체에 계약을 수여하다/맡기다. 타동사, to 수령자. prize 수여 의미도 존재하나 원 예문은 계약.",
+          "reviewerNote": "독립 건설 계약 수주 발표에서 같은 의미 확인. 계약 체결의 법률적 효력은 별개. 기존 번역 자연스러움.",
+          "context": {
+            "publisher": "Fermilab",
+            "url": "https://news.fnal.gov/2023/01/construction-contract-awarded-for-particle-accelerator-complex-at-fermilab/",
+            "locator": "Opening paragraphs, Dec 2022 award",
+            "scope": "construction company awarded a construction contract",
+            "access": "body",
+            "accessed": "2026-12-03",
+            "rights": "reference only; no source sentences or audio reproduced"
+          },
+          "gradeProposal": "W1",
+          "patchProposal": null,
+          "applied": false,
+          "disposition": "HOLD",
+          "aiQCPassProposed": false,
+          "humanReviewed": false,
+          "releaseReady": false,
+          "permanentIdAllocated": false,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "independentHuman": false,
+      "rightsCleared": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ],
+  "sourceAttempts": [
+    {
+      "word": "contingent",
+      "url": "https://trustees.uky.edu/file/4721/download?token=5y09CwOS",
+      "access": "search result only; PDF body not reviewed",
+      "counted": false
+    },
+    {
+      "word": "stipulate",
+      "url": "https://portal.ct.gov/doh/-/media/doh/publishedrapplan2015pdf.pdf?hash=998F9D949387EC4B0A44821F40330BB2&rev=05bdb0551078433581b488cdafe7be1a",
+      "access": "search result only; PDF body not reviewed",
+      "counted": false
+    }
+  ],
+  "metrics": {
+    "words": 6,
+    "senses": 7,
+    "first100NewRechecks": 4,
+    "newLinkedWords": 2,
+    "newLinkedSenses": 3,
+    "contextSupported": 6,
+    "fullFieldPass": 0,
+    "releaseReady": 0
+  }
+}
