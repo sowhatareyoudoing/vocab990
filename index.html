@@ -318,7 +318,7 @@ button:active:not(:disabled){transform:scale(.965);opacity:.82}
  });
 })();
 </script><dialog id="openingDialog" aria-label="오프닝" hidden style="padding:0;border:0;background:#000;color:#F5F5F7;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0">
-<video playsinline muted hidden style="width:100%;height:100%;object-fit:contain"></video><img hidden alt="ENGRAM XV" src="./engram-xv-icon-192.png?v=1"><button type="button" style="position:absolute;right:1rem;bottom:max(1rem,env(safe-area-inset-bottom));min-height:44px">건너뛰기</button></dialog>
+<video playsinline muted hidden style="width:100%;height:100%;object-fit:contain"></video><img hidden alt="ENGRAM XV" src="./engram-xv-icon-192.png?v=1"><button type="button" style="position:absolute;right:1rem;bottom:max(1rem,env(safe-area-inset-bottom));min-height:44px">건너뛰기</button><button type="button" data-opening-audio aria-pressed="false" style="position:absolute;left:1rem;bottom:max(1rem,env(safe-area-inset-bottom));min-height:44px">소리 켜기</button></dialog>
 <script id="openingController">
 (()=>{
 'use strict';
@@ -366,11 +366,23 @@ function createOpening({video,overlay,skip,logo,finish,read=readOptional,clock=(
 const dialog=document.getElementById('openingDialog');
 if(!dialog||typeof dialog.showModal!=='function')return;
 const video=dialog.querySelector('video'),skip=dialog.querySelector('button'),logo=dialog.querySelector('img');
+const audio=dialog.querySelector('[data-opening-audio]');
 let active=null,last=null;
+audio.addEventListener('click',e=>{
+ if(!e.isTrusted||!dialog.open||navigator.userActivation?.isActive===false)return;
+ video.muted=!video.muted;audio.textContent=video.muted?'소리 켜기':'소리 끄기';audio.setAttribute('aria-pressed',String(!video.muted));
+});
 function prepare(){
  if(active)return;
  const gate=createOpening({video,overlay:dialog,logo,skip,finish:report=>{
-   last=report;if(dialog.open)dialog.close();active=null;
+   last=report;active=null;
+   if(dialog.open){
+     dialog.close();
+     if(document.activeElement===document.body){
+       const target=document.querySelector('#bootStatus:not([hidden]),#app:not([hidden])');
+       if(target){target.tabIndex=-1;target.focus({preventScroll:true})}
+     }
+   }
  }});
  active=gate;gate.prepare().catch(()=>gate.stop());
 }
@@ -378,8 +390,8 @@ function launch(manual){
  if(!active)return;
  const nav=performance.getEntriesByType('navigation')[0]?.type||'navigate';
  const gate=active;
- try{if(gate.launch({navigation:manual?'navigate':nav,sound:manual&&navigator.userActivation?.isActive===true})){
-   dialog.showModal();skip.focus();
+ try{if(gate.launch({navigation:manual?'navigate':nav,sound:false})){
+   audio.textContent='소리 켜기';audio.setAttribute('aria-pressed','false');dialog.showModal();skip.focus();
  }}catch{gate.stop()}
 }
 dialog.addEventListener('cancel',e=>{e.preventDefault();active?.stop()});

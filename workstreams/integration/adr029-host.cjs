@@ -2,11 +2,13 @@
 const {test}=require('node:test'), assert=require('node:assert/strict'),fs=require('node:fs'),http=require('node:http'),crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process');
 const engine=process.argv[2]||process.env.ENGINE||'chromium';
-const { [engine]:type }=require('playwright');
+const type=require('playwright')[engine==='chrome'?'chromium':engine];
+const alternate=process.env.SYNTHETIC_VP9==='1';
+const mediaDir=process.env.RUNNER_TEMP+'/adr029-fixtures/assets/';
 const out='test-results/adr029-'+engine;fs.mkdirSync(out,{recursive:true});
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-const media=fs.readFileSync(process.env.RUNNER_TEMP+'/adr029-fixtures/assets/synthetic-FHD.mp4'),sha=hash(media);
-const four=fs.readFileSync(process.env.RUNNER_TEMP+'/adr029-fixtures/assets/synthetic-4K.mp4');
+const media=fs.readFileSync(mediaDir+(alternate?'vp9':'synthetic')+'-FHD.mp4'),sha=hash(media);
+const four=fs.readFileSync(mediaDir+(alternate?'vp9':'synthetic')+'-4K.mp4');
 const routes=new Set(['index.html','data-safety.js','sw.js','manifest.webmanifest','icon.svg',...fs.readdirSync('.').filter(n=>/^engram-xv-.*\.png$/.test(n))]);
 const receipt=p=>p.evaluate(()=>window.VocabOpening.report());
 test('actual host, synthetic FHD and user record protection', {timeout:120000},async()=>{
@@ -18,7 +20,7 @@ test('actual host, synthetic FHD and user record protection', {timeout:120000},a
    res.setHeader('Content-Type',name.endsWith('html')?'text/html; charset=utf-8':name.endsWith('js')?'application/javascript':name.endsWith('png')?'image/png':'application/json');res.end(body);
  });
  await new Promise(ok=>srv.listen(0,'127.0.0.1',ok));
- let b;try{b=await type.launch();const ctx=await b.newContext({serviceWorkers:'block',viewport:{width:390,height:844}});
+ let b;try{b=await type.launch(engine==='chrome'?{channel:'chrome'}:{});const ctx=await b.newContext({serviceWorkers:'block',viewport:{width:390,height:844}});
  const p=await ctx.newPage();p.on('pageerror',e=>console.log('HOST ERROR',e.message));const url='http://127.0.0.1:'+srv.address().port+'/';await p.goto(url);
  await p.waitForFunction(()=>VocabOpening.report()?.phase==='done');
  assert.equal((await receipt(p)).events.at(-1).reason,'not-ready');
@@ -27,23 +29,31 @@ test('actual host, synthetic FHD and user record protection', {timeout:120000},a
  await p.evaluate(()=>introFinish());await p.waitForFunction(()=>intro===-1&&!introBusy);
  for(const w of [320,375,390,430,844]){await p.setViewportSize({width:w,height:w===844?390:844});assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))}
  await p.setViewportSize({width:390,height:844});
+ await p.addStyleTag({content:'html {font-size:125%}'});
+ assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  const before=await p.evaluate(()=>localStorage.getItem(VocabSafety.KEY));assert.ok(before);
- for(const mode of ['ended','skip','background','denied','protect']){
+ for(const mode of ['ended','skip','background','denied','stall','media-error','protect']){
    await p.evaluate(()=>{go('settings')});await p.waitForFunction(()=>['ready','unavailable','done'].includes(VocabOpening.report()?.phase));
    const prep=await receipt(p);console.log('PREP',mode,JSON.stringify(prep),await p.evaluate(()=>({allowed:allowed(),visible:document.visibilityState,tab,intro,boot:VocabBoot.diagnostic(),codec:document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E, mp4a.40.2"')})));assert.equal(prep.phase,'ready');
+   if(mode==='stall')await p.evaluate(()=>{window.originalPlay=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=()=>new Promise(()=>{})});
    if(mode==='denied')await p.evaluate(()=>{window.originalPlay=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){return Promise.reject(new DOMException('QA','NotAllowedError'))}});
    await p.getByRole('button',{name:'오프닝 다시 보기'}).click();
    if(mode!=='denied')assert.equal(await p.locator('#openingDialog').evaluate(d=>d.open),true);
    if(mode==='ended')await p.screenshot({path:out+'/synthetic-opening.png'});
-   if(mode==='skip')await p.keyboard.press('Escape');
+   if(mode==='skip'){
+     assert.equal(await p.locator('#openingDialog video').evaluate(v=>v.muted),true);
+     await p.locator('[data-opening-audio]').click();assert.equal(await p.locator('#openingDialog video').evaluate(v=>v.muted),false);
+     await p.keyboard.press('Escape');
+   }
+   if(mode==='media-error')await p.locator('#openingDialog video').evaluate(v=>v.dispatchEvent(new Event('error')));
    if(mode==='background')await p.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide')));
    if(mode==='protect')await p.evaluate(()=>VocabBoot.fail('RENDER_ERROR'));
    await p.waitForFunction(()=>VocabOpening.report()?.phase==='done');
    const r=await receipt(p);console.log('MEDIA',mode,JSON.stringify(r));assert.equal(r.finishCount,1);assert.equal(r.chosen,'FHD');assert.equal(await p.locator('#openingDialog').evaluate(d=>d.open),false);
    assert.equal(await p.evaluate(()=>localStorage.getItem(VocabSafety.KEY)),before);
    const reason=r.events.at(-1).reason;
-   if(mode==='ended')assert.ok(['ended','deadline'].includes(reason));else assert.equal(reason,{skip:'skip',protect:'host-stop',background:'pagehide',denied:'play-rejected'}[mode]);
-   if(mode==='denied')await p.evaluate(()=>{HTMLMediaElement.prototype.play=originalPlay});
+   if(mode==='ended')assert.ok(['ended','deadline'].includes(reason));else assert.equal(reason,{stall:'deadline','media-error':'media-error',skip:'skip',protect:'host-stop',background:'pagehide',denied:'play-rejected'}[mode]);
+   if(mode==='denied'||mode==='stall')await p.evaluate(()=>{HTMLMediaElement.prototype.play=originalPlay});
    if(mode==='protect'){await p.screenshot({path:out+'/protected.png'});await p.reload();await p.waitForFunction(()=>VocabOpening.report()?.phase==='done')}
    await p.waitForFunction(()=>!introBusy);await p.evaluate(()=>{intro=-1;render()});
  }

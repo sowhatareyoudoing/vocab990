@@ -279,6 +279,12 @@ jobs:
             browser) npm run test:baseline:browser && npm run test:browser && node --test tests/adr008-browser.cjs ;;
             pwa) npm run test:pwa && node workstreams/integration/adr029-update.cjs ;;
             ui) node --test tests/adr012-browser.cjs tests/adr016-browser.cjs tests/adr020-browser.cjs && node --test --test-name-pattern='real HTTP' tests/adr024-browser.cjs ;;
+            chromium)
+              for pair in FHD:1080x1920 4K:2160x3840; do
+                ffmpeg -v error -y -f lavfi -i "color=c=blue:s=${pair#*:}:r=60" -t 4.9 -pix_fmt yuv420p -c:v libvpx-vp9 -deadline realtime -cpu-used 8 -threads 2 -row-mt 1 "$RUNNER_TEMP/adr029-fixtures/assets/vp9-${pair%%:*}.mp4"
+              done
+              SYNTHETIC_VP9=1 node workstreams/integration/adr029-host.cjs chromium
+              node workstreams/integration/adr029-host.cjs chrome ;;
             *) node workstreams/integration/adr029-host.cjs "$SUITE" ;;
           esac
       - if: always() && (matrix.suite == 'chromium' || matrix.suite == 'webkit' || matrix.suite == 'node')
