@@ -1,0 +1,3613 @@
+{
+  "version": "qc500-v0.5.8-review",
+  "scope": "49 linked words, separate same-AI editorial reviewer pass; not blind or independent human. Historical direct sources not recertified. All HOLD.",
+  "records": [
+    {
+      "id": "v000001",
+      "word": "confirm",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/confirm",
+            "locator": "transitive 2; confirm an order",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/confirm",
+            "locator": "COBUILD 3 arrangement/appointment",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/kənˈfɝm/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000001:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "예약을 confirm은 확인/확정 양쪽 가능. 이 예문은 확정 의미일 수도 있으므로 한 의미로만 단정하지 말 것. prior T 재인증 불가.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000001:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p14 Q152–153 message",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000002",
+      "word": "attend",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v053",
+        "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/attend",
+            "locator": "transitive verb 1; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/us/dictionary/english/attend",
+            "locator": "COBUILD 1; American English transitive 5; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+          "ipaCandidate": "/əˈtɛnd/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000002:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "회의 참석 타동사 문형 및 오후 회의 번역 수용. attend to와 별도.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000002:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p11 Q131–134 email",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000003",
+      "word": "purchase",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v053",
+        "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/purchase",
+            "locator": "verb 1a; noun 1/2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/us/dictionary/english/purchase",
+            "locator": "COBUILD 1–3; American English verb 1 noun 5/6; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+          "ipaCandidate": "/ˈpɝtʃəs/",
+          "variantCandidate": "/ˈpɝtʃɪs/"
+        },
+        "proposals": [
+          {
+            "id": "v000003:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          },
+          {
+            "id": "v000003:s02",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "a major purchase를 '큰 금액의 구매'만으로 한정하면 의미 좁아짐. '중요하거나 큰 구매' 검토; 두 품사 동일 주강세 후보, 구매품 별도 검토.",
+        "decision": "revision-proposed",
+        "editorPatch": null,
+        "reviewerPatch": {
+          "collocationKo": "중요한 구매; 큰 규모의 구매"
+        },
+        "disagreement": "a major purchase를 '큰 금액의 구매'만으로 한정하면 의미 좁아짐. '중요하거나 큰 구매' 검토; 두 품사 동일 주강세 후보, 구매품 별도 검토.",
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000003:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p4 Q32–34",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000003:s02",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p4 Q32–34",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000004",
+      "word": "available",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/available",
+            "locator": "adjective 1, 2a/b; headword pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/us/dictionary/english/available",
+            "locator": "COBUILD 1/2; US adjective 1/2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/əˈveɪləbəl/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000004:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": {
+              "exampleKo": "오전 셔틀에는 이용할 수 있는 좌석이 세 개뿐이다."
+            }
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "좌석 수 예문 적합; v054의 '이용할 수 있는' 및 원본 모두 자연스러움. T 근거 역할은 별도.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000004:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p15 Q161–164 notice",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000005",
+      "word": "receipt",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v052",
+        "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/receipt",
+            "locator": "MW noun 1a vs 2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/receipt",
+            "locator": "Collins US noun 3 (WNW), 1 (Random House); Retail/Hospitality pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+          "ipaCandidate": "/rɪˈsit/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000005:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "receipt p 묵음; 영수증 의미와 수령 의미의 ID 분리 검토. 현재 예문 보존.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000005:s01",
+          "priorGrade": "W1",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000006",
+      "word": "deliver",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/deliver",
+            "locator": "transitive verb 2a; headword di-/dē-",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/us/dictionary/english/deliver",
+            "locator": "US WNW transitive 5; Random House transitive 1; US pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/dɪˈlɪvər/",
+          "variantCandidate": "/diˈlɪvər/"
+        },
+        "proposals": [
+          {
+            "id": "v000006:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "deliver의 배송 용법 적합. 배송 기사와 배송하다 반복은 어색하지만 오류 아님; '소포를 안내 데스크에 전달할 것이다' 후보.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000006:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000007",
+      "word": "eligible",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/eligible",
+            "locator": "adjective 1a; headword pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/eligible",
+            "locator": "COBUILD 1 and +for; US WNW adjective 1; Random House adjective 2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈɛlɪdʒəbəl/",
+          "variantCandidate": "/ˈɛlədʒəbəl/"
+        },
+        "proposals": [
+          {
+            "id": "v000007:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "eligible for a refund를 '환불받을 자격이 있다'로 다듬을 수 있음. within thirty days가 구매일 기준인지는 명시 안 됨. 가상 정책.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000007:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000008",
+      "word": "complimentary",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/complimentary",
+            "locator": "adjective 2 versus 1; headword pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/complimentary",
+            "locator": "US WNW adjective 2; Random House adjective 2, optional reduced syllable",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˌkɑmpləˈmɛntəri/",
+          "variantCandidate": "/ˌkɑmpləˈmɛntri/"
+        },
+        "proposals": [
+          {
+            "id": "v000008:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "무료 조식 적합; 칭찬 의미와 complementary 별도, 축약 발음 후보 유지.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000008:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000009",
+      "word": "mandatory",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v054",
+        "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/mandatory",
+            "locator": "adjective 1; headword pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/mandatory",
+            "locator": "COBUILD 1; US WNW adjective 2; Random House adjective 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈmændəˌtɔri/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000009:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "mandatory는 required의 의미; 가상 교육 예문 적합.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000009:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000010",
+      "word": "inventory",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/inventory",
+            "locator": "noun 1a,2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/inventory",
+            "locator": "COBUILD 1–2, US pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈɪnvənˌtɔri/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000010:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          },
+          {
+            "id": "v000010:s02",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "재고와 재고 목록 두 뜻 모두 유지; 두 카드 기억 상태 공유 금지. an inventory of 장비는 장비 목록으로 해석 가능.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000010:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000010:s02",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000011",
+      "word": "reimburse",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v052",
+        "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/reimburse",
+            "locator": "MW transitive verb 1/2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/reimburse",
+            "locator": "Collins US transitive 1/2 (WNW and Random House); US pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive",
+          "ipaCandidate": "/ˌriɪmˈbɝs/",
+          "variantCandidate": "/ˌriəmˈbɝs/"
+        },
+        "proposals": [
+          {
+            "id": "v000011:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "reimburse 사람 for 비용 문형 적합; 승인된 비용만 환급, 실제 규정 아님. 강세/모음 변이 보류.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000011:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000012",
+      "word": "renovate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/renovate",
+            "locator": "transitive 1; headword pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/renovate",
+            "locator": "COBUILD; US WNW 1 and Random House 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈrɛnəˌveɪt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000012:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": "(건물 등을) 보수하다; 개조하다",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "보수하다·개조하다의 범위 적합; 단순 수리보다 개선이라는 의미 보완 검토.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000012:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000013",
+      "word": "allocate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/allocate",
+            "locator": "transitive 1/2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/allocate",
+            "locator": "COBUILD V n + for/to; US WNW 1/2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈæləˌkeɪt/",
+          "variantCandidate": "/ˈæloʊˌkeɪt/"
+        },
+        "proposals": [
+          {
+            "id": "v000013:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": "배정하다; 배분하다",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "배분·배정 의미 수용; to customer support 번역 정확. 이전 변이 /æloʊ/ 재확인 필요.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000013:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000014",
+      "word": "waive",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/waive",
+            "locator": "transitive 1a and 1b",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/waive",
+            "locator": "COBUILD 1 and 2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/weɪv/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000014:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          },
+          {
+            "id": "v000014:s02",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "waive fee와 waive right 별도; 수수료 면제와 권리 포기 정확. 법률 문맥 고위험, 정확한 조건 문서 추가 필요.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000014:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000014:s02",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000015",
+      "word": "expedite",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/expedite",
+            "locator": "transitive 1/2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/expedite",
+            "locator": "COBUILD formal; US WNW 1/2 and Random House 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈɛkspəˌdaɪt/",
+          "variantCandidate": "/ˈɛkspɪˌdaɪt/"
+        },
+        "proposals": [
+          {
+            "id": "v000015:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "expedite delivery 예문 적합; 과거 문서가 조달 처리 용례이므로 배송 연어의 직접 증거로 과장 금지.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000015:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000016",
+      "word": "adhere",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/adhere",
+            "locator": "intransitive 3 and 1; pronunciation variants",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/adhere",
+            "locator": "COBUILD 1/3; US WNW pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ədˈhɪr/",
+          "variantCandidate": "/ædˈhɪr/"
+        },
+        "proposals": [
+          {
+            "id": "v000016:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          },
+          {
+            "id": "v000016:s02",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "adhere to 물리적 부착과 규범 준수 분리. T는 부착 의미에만 연결된 기록, 확장 금지.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000016:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        },
+        {
+          "id": "v000016:s02",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p18 Q196–200 advertisement",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000017",
+      "word": "prospective",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v055",
+        "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/prospective",
+            "locator": "adjective 1,2a/b; headword variants",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/prospective",
+            "locator": "COBUILD 1/2; US WNW pronunciation and sense 2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/prəˈspɛktɪv/",
+          "variantCandidate": "/proʊˈspɛktɪv/"
+        },
+        "proposals": [
+          {
+            "id": "v000017:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "prospective client는 잠재 고객; potential과 완전 동의어로 단정하지 않음.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000017:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000018",
+      "word": "discrepancy",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/discrepancy",
+            "locator": "noun 1–2; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/discrepancy",
+            "locator": "COBUILD variable noun; US WNW noun; Random House 1–2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/dɪˈskrɛpənsi/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000018:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": "불일치; (일치해야 할 수치·정보 사이의) 차이",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "일치해야 하는 정보 사이 불일치로 좁히는 표현 수용. a discrepancy between 두 청구서 문형 적합.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000018:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000019",
+      "word": "contingent",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/contingent",
+            "locator": "adjective 1; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/contingent",
+            "locator": "US WNW adjective 5; Random House adjective 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/kənˈtɪndʒənt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000019:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "contingent upon approval 의미 적합. 과거 SEC 문서가 이사회 승인 예문 자체를 검증한 것은 아님.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000019:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000020",
+      "word": "stipulate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/stipulate",
+            "locator": "transitive verb 1; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/stipulate",
+            "locator": "COBUILD noun/that-clause; US WNW transitive 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈstɪpjəˌleɪt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000020:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "stipulates a condition 어색하지 않으나 stipulates that / stipulates the conditions 문형도 고려. 법률 효과 확정 아님.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000020:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000021",
+      "word": "commensurate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/commensurate",
+            "locator": "adjective 1; s/sh and optional t pronunciation variants",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/commensurate",
+            "locator": "COBUILD with; US WNW adjective 2; Random House 2–3",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/kəˈmɛnsərɪt/",
+          "variantCandidate": "/kəˈmɛnʃʊrɪt/"
+        },
+        "proposals": [
+          {
+            "id": "v000021:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": {
+              "exampleKo": "초봉은 관련 경력에 따라 책정된다."
+            }
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "과거 v056 '경력에 따라 책정된다'는 정도의 상응을 약화. v058 편집 제안 '관련 경력에 상응하는 수준으로 책정된다' 수용; 이전 제안 보존하고 이견 기록.",
+        "decision": "revision-proposed",
+        "editorPatch": {
+          "exampleKo": "초봉은 관련 경력에 상응하는 수준으로 책정된다."
+        },
+        "reviewerPatch": {
+          "exampleKo": "초봉은 관련 경력에 상응하는 수준으로 책정된다."
+        },
+        "disagreement": "과거 v056 '경력에 따라 책정된다'는 정도의 상응을 약화. v058 편집 제안 '관련 경력에 상응하는 수준으로 책정된다' 수용; 이전 제안 보존하고 이견 기록.",
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000021:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000022",
+      "word": "rectify",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/rectify",
+            "locator": "transitive verb 1 and 3; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/rectify",
+            "locator": "COBUILD; US WNW transitive 1; Random House 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈrɛktəˌfaɪ/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000022:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "오류를 시정하다/바로잡다 적합. 기존 D 유지; 과거 W1 제안이 설치 문맥을 직접 확인한 것은 아님.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000022:s01",
+          "priorGrade": "D",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000023",
+      "word": "mitigate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/mitigate",
+            "locator": "transitive verb; pronunciation; kids definition",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/mitigate",
+            "locator": "COBUILD; US WNW 1; Random House 1–2 and pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈmɪtəˌɡeɪt/",
+          "variantCandidate": "/ˈmɪtɪˌɡeɪt/"
+        },
+        "proposals": [
+          {
+            "id": "v000023:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "mitigate는 완화/감소, 제거 아님. NTRS 초록만으로 전문 확인 주장 금지. W2 이전 제안 재검토 필요.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000023:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000024",
+      "word": "prerequisite",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v056",
+        "blob": "0eace26402aa117bcb5a834e4e02d831ba9a7c4d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/prerequisite",
+            "locator": "noun; headword pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/prerequisite",
+            "locator": "COBUILD countable noun + for/of; US WNW noun 2, Random House 2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˌpriˈrɛkwəzɪt/",
+          "variantCandidate": "/prɪˈrɛkwəzɪt/"
+        },
+        "proposals": [
+          {
+            "id": "v000024:s01",
+            "gradeProposal": "D",
+            "meaningPatch": "필수 선행 조건",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "필수 선행 조건의 어순 수용. 예문도 같은 용어로 '안전 자격증은 감독자로 승진하기 위한 필수 선행 조건이다.' 제안. W1 미확보.",
+        "decision": "revision-proposed",
+        "editorPatch": {
+          "meaningKo": "필수 선행 조건"
+        },
+        "reviewerPatch": {
+          "meaningKo": "필수 선행 조건",
+          "exampleKo": "안전 자격증은 감독자로 승진하기 위한 필수 선행 조건이다."
+        },
+        "disagreement": "필수 선행 조건의 어순 수용. 예문도 같은 용어로 '안전 자격증은 감독자로 승진하기 위한 필수 선행 조건이다.' 제안. W1 미확보.",
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000024:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000025",
+      "word": "schedule",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/schedule",
+            "locator": "noun 1–3; printed pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/schedule",
+            "locator": "COBUILD 1; US WNW 3–4; Random House 1–3",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈskɛdʒul/",
+          "variantCandidate": "/ˈskɛdʒəl/"
+        },
+        "proposals": [
+          {
+            "id": "v000025:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "기존 /skedʒuːl/와 v057 /skɛdʒul/은 표기 관례 차이 포함. 변이 전수 확인 필요.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000025:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000026",
+      "word": "appointment",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/appointment",
+            "locator": "noun 1; printed pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/appointment",
+            "locator": "COBUILD 3; US WNW 4; Random House 1–2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/əˈpɔɪntmənt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000026:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": "(방문·면담 등의) 예약; 약속",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "방문·면담 시간 예약 의미 수용. 예약·약속 일반 의미의 과확장 주의.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000026:s01",
+          "priorGrade": "W1",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000027",
+      "word": "reservation",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/reservation",
+            "locator": "noun 1c; printed pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/reservation",
+            "locator": "COBUILD 2; US WNW 1d; Random House 5; Hospitality entry",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˌrɛzərˈveɪʃən/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000027:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "온라인 취소는 모든 예약의 실제 정책이 아님. W1 유지 후보, Marriott 본문 미확보 기록 유지.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000027:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000028",
+      "word": "customer",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/customer",
+            "locator": "noun 1; printed pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/customer",
+            "locator": "COBUILD 1; US WNW 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ˈkʌstəmər/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000028:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": {
+              "exampleKo": "동료가 다음 고객을 응대할 것이다."
+            }
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "assist a customer를 '고객을 응대하다'로 통일 가능하나 '고객을 돕다'도 정확; 서비스 문맥 자연화 제안 수용.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": {
+          "collocationKo": "고객을 응대하다",
+          "exampleKo": "동료가 다음 고객을 응대할 것이다."
+        },
+        "reviewerPatch": {
+          "collocationKo": "고객을 응대하다",
+          "exampleKo": "동료가 다음 고객을 응대할 것이다."
+        },
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000028:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p6 Q74–76",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000029",
+      "word": "employee",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v057",
+        "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/employee",
+            "locator": "noun; printed stress variants; Kids Definition",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/employee",
+            "locator": "COBUILD countable noun; US WNW and Random House printed variants",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 2,
+        "pronunciation": {
+          "status": "AI broad US IPA candidate; not approved; variants not exhaustive; audio not reviewed",
+          "ipaCandidate": "/ɪmˌplɔɪˈi/",
+          "variantCandidate": "/ɪmˈplɔɪˌi/"
+        },
+        "proposals": [
+          {
+            "id": "v000029:s01",
+            "gradeProposal": "W2",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "each를 '신입 직원마다 출입증을 받는다'보다 '모든 신입 직원에게 출입증이 발급된다'로 자연화 검토. 주강세 두 후보 별도 유지.",
+        "decision": "revision-proposed",
+        "editorPatch": null,
+        "reviewerPatch": {
+          "exampleKo": "모든 신입 직원에게 출입증이 발급된다."
+        },
+        "disagreement": "each를 '신입 직원마다 출입증을 받는다'보다 '모든 신입 직원에게 출입증이 발급된다'로 자연화 검토. 주강세 두 후보 별도 유지.",
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000029:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p11 Q131–134 email",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000030",
+      "word": "manager",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/manager",
+            "locator": "noun 1a,b",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/manager",
+            "locator": "COBUILD 1; American English noun a and Random House 1",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/ˈmænɪdʒər/",
+          "variantCandidates": [],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000030:s01",
+            "meaningPatch": "부서 책임자",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "부서 책임자 의미 수용. 원본 번역 관리자도 가능; 직급 등치 금지. expired NYC job is lexical evidence only.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": {
+          "meaningKo": "관리자; 부서·조직의 책임자"
+        },
+        "reviewerPatch": {
+          "meaningKo": "관리자; 부서·조직의 책임자"
+        },
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000030:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p4 Q35–37",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000031",
+      "word": "meeting",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/meeting",
+            "locator": "noun 1a",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/meeting",
+            "locator": "COBUILD 1; American English noun 2",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/ˈmitɪŋ/",
+          "variantCandidates": [],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000031:s01",
+            "meaningPatch": null,
+            "fieldPatch": "오전 근무가 끝난 뒤 회의를 열 것이다."
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "오전 근무가 끝난 뒤는 의미 자연화 수용. hold a meeting의 주어·미래 시점 보존.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": {
+          "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+        },
+        "reviewerPatch": {
+          "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+        },
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000031:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p7 Q77–79",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000032",
+      "word": "notice",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/notice",
+            "locator": "noun 3; noun 1a separate",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/notice",
+            "locator": "COBUILD 2/3; US noun 3; Random House noun 2",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/ˈnoʊtɪs/",
+          "variantCandidates": [
+            "/ˈnoʊtəs/"
+          ],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000032:s01",
+            "meaningPatch": null,
+            "fieldPatch": "관리자는 엘리베이터 근처에 공지문을 게시했다."
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "공지문 게시 의미 수용. supervisor를 관리자로 옮기면 맥락상 가능하지만 manager와 동일 직위가 아님.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": {
+          "collocationKo": "공지문을 게시하다",
+          "exampleKo": "관리자는 엘리베이터 근처에 공지문을 게시했다."
+        },
+        "reviewerPatch": {
+          "collocationKo": "공지문을 게시하다",
+          "exampleKo": "관리자는 엘리베이터 근처에 공지문을 게시했다."
+        },
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000032:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p15 Q161–164 notice",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000033",
+      "word": "submit",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/submit",
+            "locator": "transitive verb 2; submitted, submitting",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/submit",
+            "locator": "COBUILD 2; US transitive 1/3",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/səbˈmɪt/",
+          "variantCandidates": [],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000033:s01",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "Applicants를 지원자 또는 신청자, application은 신청서/지원서 상황에 맞춤. 제출 문형과 과거형 겹자음 적합.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000033:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000034",
+      "word": "request",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/request",
+            "locator": "noun 1–2; printed pronunciation",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/request",
+            "locator": "US Random House noun 1–3; written request",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/rɪˈkwɛst/",
+          "variantCandidates": [],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000034:s01",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "written request는 서면 요청 또는 요청서; 원문 뜻 보존. on request와 무조건 복수 가산으로 취급하지 않음.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000034:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000035",
+      "word": "approve",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/approve",
+            "locator": "transitive 2a,2b",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/approve",
+            "locator": "US transitive 3",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/əˈpruv/",
+          "variantCandidates": [],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000035:s01",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "approve a budget의 형식적 승인 의미 적합. approve of는 별도 용법, T는 상속 기록.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000035:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p15 Q161–164 notice",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000036",
+      "word": "cancel",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/cancel",
+            "locator": "verb transitive 1; pronunciation optional t; spelling variants",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/cancel",
+            "locator": "US transitive 1–2; US spelling canceled/canceling",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/ˈkænsəl/",
+          "variantCandidates": [
+            "/ˈkæntsəl/"
+          ],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000036:s01",
+            "meaningPatch": null,
+            "fieldPatch": "상품이 발송되기 전에 주문을 취소할 수 있다."
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "'상품이 발송되기 전에' 번역 개선 수용; FTC의 실제 지연 배송 취소 조건과 자체 예문 다름. /t/ 선택적 음가의 표기 규약 추가 검토.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": {
+          "exampleKo": "상품이 발송되기 전에 주문을 취소할 수 있다."
+        },
+        "reviewerPatch": {
+          "exampleKo": "상품이 발송되기 전에 주문을 취소할 수 있다."
+        },
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000036:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000037",
+      "word": "delay",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v058",
+        "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/delay",
+            "locator": "noun 1–2; printed pronunciation",
+            "access": "body",
+            "accessed": "2026-12-03"
+          },
+          {
+            "publisher": "Collins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/delay",
+            "locator": "US noun 4–5; US di/dɪ variants",
+            "access": "body",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "ipaCandidate": "/dɪˈleɪ/",
+          "variantCandidates": [
+            "/diˈleɪ/"
+          ],
+          "notation": "broad rhotic US; ɛ for DRESS; no vowel length; not exhaustive",
+          "status": "printed US comparison; audio NOT RUN"
+        },
+        "proposals": [
+          {
+            "id": "v000037:s01",
+            "meaningPatch": null,
+            "fieldPatch": "항공편 지연으로 도착 시간이 달라졌다."
+          }
+        ],
+        "accessStatus": "direct this batch"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "'도착 시간이 달라졌다'는 영향의 방향·내용을 확정할 수 없어 원본보다 강해질 수 있음. '항공편 지연으로 도착 시간에 차질이 생겼다'도 방향 함의; '항공편 지연이 도착 시간에 영향을 미쳤다' 제안.",
+        "decision": "revision-proposed",
+        "editorPatch": {
+          "exampleKo": "항공편 지연으로 도착 시간이 달라졌다."
+        },
+        "reviewerPatch": {
+          "exampleKo": "항공편 지연이 도착 시간에 영향을 미쳤다."
+        },
+        "disagreement": "'도착 시간이 달라졌다'는 영향의 방향·내용을 확정할 수 없어 원본보다 강해질 수 있음. '항공편 지연으로 도착 시간에 차질이 생겼다'도 방향 함의; '항공편 지연이 도착 시간에 영향을 미쳤다' 제안.",
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000037:s01",
+          "priorGrade": "W1",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000038",
+      "word": "discount",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/discount",
+            "locator": "noun 1a; verb variants; price sense",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/discount",
+            "locator": "COBUILD 1–3 pronunciation distinction",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈdɪsˌkaʊnt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000038:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "명사 discount와 동사 강세 차이는 사전 변이도 있으므로 일률 강세 규칙 금지. 지역 주민 할인 예문 적합.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000038:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000039",
+      "word": "refund",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/refund",
+            "locator": "noun 1–2; verb1 2; two verb pronunciations",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/refund",
+            "locator": "COBUILD 1–2 and pronunciation note",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 1,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈriˌfʌnd/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000039:s01",
+            "gradeProposal": "W1",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "명사 refund와 동사 refund 발음 분리 후보. 선택지 역할만 있는 T에 정답 여부 미확인, 가상 5일 조건.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000039:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p5 Q34(D)",
+                "role": "choice",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000045",
+      "word": "contract",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/contract",
+            "locator": "noun 1–2; verb pronunciation by sense, transitive 2a",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/contract",
+            "locator": "COBUILD noun and verb pronunciation note",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈkɑnˌtrækt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000045:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "계약서 서명 의미 적합; 계약/문서 구분, 동사 수축하다·계약하다의 강세 별도. 법률 문맥 고위험.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000045:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "script p7 Q77–79",
+                "role": "script",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000053",
+      "word": "vacancy",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/vacancy",
+            "locator": "noun 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/vacancy",
+            "locator": "COBUILD 1–2",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈveɪkənsi/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000053:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "fill a vacancy 공석에 사람을 채용하다; '공석을 채우다'도 적합. 회계 부서 문맥.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000053:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000059",
+      "word": "salary",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/salary",
+            "locator": "noun; regular fixed compensation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/salary",
+            "locator": "COBUILD noun and usage note",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈsæləri/",
+          "variantCandidate": "/ˈsælri/"
+        },
+        "proposals": [
+          {
+            "id": "v000059:s01",
+            "gradeProposal": "D",
+            "meaningPatch": "정기적으로 지급되는 고정 급여",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "정기 고정 급여 제안 수용. wage와 절대 배타적인 구분 금지. annual salary 연봉.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000059:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000060",
+      "word": "benefit",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/benefit",
+            "locator": "noun 2c; intransitive verb",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/benefit",
+            "locator": "American English n.3 and n.2 example; COBUILD verb 3",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈbɛnəfɪt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000060:s01",
+            "gradeProposal": "D",
+            "meaningPatch": "복리후생 혜택 (주로 복수 benefits)",
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "복리후생은 주로 복수 benefits; 한 카드에서 일반 혜택과 구분. 예문 복수 정확.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000060:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000065",
+      "word": "estimate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/estimate",
+            "locator": "noun 1a,2; verb 1a–c; pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/estimate",
+            "locator": "COBUILD verb 1 and noun/verb pronunciation note",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈɛstəmət/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000065:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "견적을 제시하다 자연화 수용. 동사와 명사 estimate는 주강세 대개 첫 음절 같고 마지막 모음 차이가 중요; 편집의 '강세 및 어미 발음 구분' 중 강세 차이 단정 삭제.",
+        "decision": "revision-proposed",
+        "editorPatch": {
+          "collocationKo": "견적을 제시하다",
+          "exampleKo": "시공업체는 수리 견적을 제시할 것이다."
+        },
+        "reviewerPatch": {
+          "collocationKo": "견적을 제시하다",
+          "exampleKo": "시공업체는 수리 견적을 제시할 것이다."
+        },
+        "disagreement": "견적을 제시하다 자연화 수용. 동사와 명사 estimate는 주강세 대개 첫 음절 같고 마지막 모음 차이가 중요; 편집의 '강세 및 어미 발음 구분' 중 강세 차이 단정 삭제.",
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000065:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p16 Q176–180 advertisement",
+                "role": "passage",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000066",
+      "word": "quotation",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/quotation",
+            "locator": "noun 2b market prices; not exact furniture quote",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/quotation",
+            "locator": "COBUILD noun 2 work price",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/kwoʊˈteɪʃən/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000066:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "quotation 견적 의미와 인용문 분리. 이전 직접 기록의 부분 근거 보완 필요.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000066:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000068",
+      "word": "balance",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/balance",
+            "locator": "noun 5a/c; transitive 1b",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/balance",
+            "locator": "COBUILD 9–10; accounting noun",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈbæləns/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000068:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "balance 잔액과 미지급 잔금은 문맥 구분. 남은 대금을 납부하라는 의미 적합; 단순 균형과 분리.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000068:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000075",
+      "word": "acquisition",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/acquisition",
+            "locator": "noun 1 act of acquiring",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/acquisition",
+            "locator": "COBUILD 1 company purchase",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˌækwəˈzɪʃən/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000075:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "acquisition 인수 의미 적합. 일반 획득 의미 별도; 이전 직접 기록의 일부 의미 범위 미해결.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000075:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000086",
+      "word": "implement",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/implement",
+            "locator": "verb 1; noun/verb pronunciation",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/implement",
+            "locator": "COBUILD pronunciation note and verb 1",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/ˈɪmpləˌmɛnt/",
+          "variantCandidate": null
+        },
+        "proposals": [
+          {
+            "id": "v000086:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "implement 정책 시행 적합. 명사 도구와 분리; IPA 후보만 유지.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000086:s01",
+          "priorGrade": "U",
+          "priorTReview": null,
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    },
+    {
+      "id": "v000093",
+      "word": "renew",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "priorEvidence": {
+        "version": "v051",
+        "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+        "sources": [
+          {
+            "publisher": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/dictionary/renew",
+            "locator": "transitive 7a license; pronunciation variants",
+            "access": "body",
+            "accessed": "2026-12-02"
+          },
+          {
+            "publisher": "Collins / HarperCollins",
+            "url": "https://www.collinsdictionary.com/dictionary/english/renew",
+            "locator": "COBUILD 3; US -nu",
+            "access": "body",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "contextCount": 0,
+        "pronunciation": {
+          "status": "AI broad US transcription from direct dictionary pronunciation; not approved IPA or exhaustive variant verification",
+          "ipaCandidate": "/rɪˈnu/",
+          "variantCandidate": "/rɪˈnju/"
+        },
+        "proposals": [
+          {
+            "id": "v000093:s01",
+            "gradeProposal": "D",
+            "meaningPatch": null,
+            "fieldPatch": null
+          }
+        ],
+        "accessStatus": "historical source link; not newly accessed"
+      },
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v058",
+        "independentHuman": false,
+        "blinded": false,
+        "meaningGrammarCollocationExampleTranslation": "renew license 갱신 적합. /nu/·/nju/ 미국식 변이 후보의 범위 재확인 필요; T 상속만.",
+        "decision": "review-note-retain-or-pending",
+        "editorPatch": null,
+        "reviewerPatch": null,
+        "disagreement": null,
+        "ipa": "candidate compared with prior original and historical source record; audio/complete variant certification pending",
+        "rights": "reference only, own fields declared; no final legal clearance"
+      },
+      "senses": [
+        {
+          "id": "v000093:s01",
+          "priorGrade": "T",
+          "priorTReview": {
+            "status": "inherited metadata only; no protected source reacquired; exact role/answer status pending",
+            "records": [
+              {
+                "publisher": "ETS",
+                "locator": "p5 Q32(D)",
+                "role": "choice",
+                "kind": "official-sample"
+              }
+            ]
+          },
+          "actualFrequency": null,
+          "actualRank": null,
+          "actualCoverage": null
+        }
+      ],
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false
+    }
+  ]
+}
