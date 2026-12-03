@@ -259,6 +259,15 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - if: matrix.suite != 'node'
         run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Prepare synthetic video and retain frozen gate tests
+        if: matrix.suite == 'chromium' || matrix.suite == 'webkit'
+        run: |
+          sudo apt-get install -y ffmpeg
+          mkdir -p "$RUNNER_TEMP/adr029-source"
+          git archive 1459701b6080fe7cc5145d2161e05ead87d4d598 workstreams/02-opening | tar -x -C "$RUNNER_TEMP/adr029-source"
+          python3 "$RUNNER_TEMP/adr029-source/workstreams/02-opening/synthetic-ci.py" "$RUNNER_TEMP/adr029-fixtures"
+          cd "$RUNNER_TEMP/adr029-fixtures"
+          node --test gate-test.mjs gate-v2-test.mjs cache-prime-test.mjs
       - name: Candidate tests
         env:
           SUITE: ${{ matrix.suite }}
