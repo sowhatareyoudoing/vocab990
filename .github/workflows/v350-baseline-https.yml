@@ -32,4 +32,19 @@ jobs:
           with open('/tmp/baseline-manifest.json','w') as f:
               json.dump({'status':'ISOLATED QA ONLY / PRODUCTION HOLD','packages':[{'commit':ref,'release':'v3.4.1-stability-1','files':files}]},f)
           PY
-          python3 -u qa/release-v350/verify_https.py 'https://vocab990-release-qa.yoosj07.workers.dev/' /tmp/baseline-manifest.json v3.4.1-stability-1
+          python3 -u - <<'PY'
+          import sys
+          from urllib.error import HTTPError
+          sys.path.insert(0,'qa/release-v350')
+          from verify_https import run
+          try:
+              run('https://vocab990-release-qa.yoosj07.workers.dev/', '/tmp/baseline-manifest.json', 'v3.4.1-stability-1')
+          except HTTPError as e:
+              print('HTTP ERROR', e.code, 'URL', e.geturl())
+              for key in ('Server','CF-Ray','CF-Mitigated','Content-Type','Cache-Control','WWW-Authenticate'):
+                  print(key, str(e.headers.get(key,''))[:200])
+              body=e.read(8192).decode('utf-8',errors='replace').lower()
+              for marker in ('error 1010','error 1020','error 1003','error 1101','error 1102','cloudflare access','attention required','just a moment','forbidden','access denied','blocked','request blocked'):
+                  if marker in body: print('ERROR BODY MARKER',marker)
+              raise SystemExit(1)
+          PY
