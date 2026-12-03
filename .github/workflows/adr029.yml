@@ -1,0 +1,286 @@
+name: ADR-029 isolated integration QA
+on:
+  push:
+    branches: [integration/v3.5.0-opening-adr029]
+    paths-ignore: ['workstreams/integration/ADR029_REPORT.md']
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 2c8696b82f05e8f38ba540ffcfce0a44ec52019b
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Historical runtime freeze
+        run: |
+          set -euo pipefail
+          for file in index.html data-safety.js sw.js manifest.webmanifest icon.svg; do
+            git show 95634d8e58e20a1a84c85544ec3154fc5949930d:"$file" | cmp - "$file"
+          done
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - name: Frozen ADR-007 diagnostics (11 reproduction tests)
+        run: |
+          git show 8b7ec18f37b1aa40b14926c8760e281cd4427531:tests/adr007-node.cjs > tests/adr007-node.cjs
+          git show 8b7ec18f37b1aa40b14926c8760e281cd4427531:tests/adr007-browser.cjs > tests/adr007-browser.cjs
+          node --test tests/adr007-node.cjs tests/adr007-browser.cjs
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          ref: a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22.16.0'
+      - name: ADR-024 exact path scope and release identity
+        run: |
+          set -euo pipefail
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-4')process.exit(1)"
+          git diff --name-only a298f336196328dc30a14e0ac9ff28c3ab5c07b4 HEAD | while read -r file; do
+            case "$file" in index.html|data-safety.js|sw.js|tests/pwa.test.cjs|tests/adr016-browser.cjs|tests/adr020-browser.cjs|tests/adr024-browser.cjs|.github/workflows/adr024.yml|scripts/prepare-qa-packages.cjs|workstreams/integration/ADR024*) ;; *) echo "Unapproved path $file"; exit 1;; esac
+          done
+          git show a298f336196328dc30a14e0ac9ff28c3ab5c07b4:index.html | sed 's/<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">//;s/v3.5.0-ui-3/v3.5.0-ui-4/g' | cmp - index.html
+          git show a298f336196328dc30a14e0ac9ff28c3ab5c07b4:data-safety.js | sed 's/v3.5.0-ui-3/v3.5.0-ui-4/g' | cmp - data-safety.js
+          for file in manifest.webmanifest icon.svg engram-xv-*.png workstreams/integration/engram-xv-icon-1024.png; do
+            git show a298f336196328dc30a14e0ac9ff28c3ab5c07b4:"$file" | cmp - "$file"
+          done
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - name: Prepare isolated iPhone QA archives (build only, HOLD)
+        env:
+          QA_CANDIDATE_SHA: a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5
+        run: node scripts/prepare-qa-packages.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: vocab990-iphone-qa-packages-HOLD
+          path: qa-packages/
+          if-no-files-found: error
+          retention-days: 7
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+        with:
+          ref: a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+        if: success() || failure()
+      - name: Candidate startup and UI fault injection
+        if: success() || failure()
+        run: node --test tests/adr008-browser.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: failure()
+        with:
+          name: pwa-diagnostic-traces
+          path: test-results/*.zip
+          if-no-files-found: ignore
+          retention-days: 7
+
+  stable341:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 9fbe2a2f51086868a487c9c2c51f43db53cfbd63
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+
+  frozen350:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a9bf0865b172b632311f279cf8fcd8acda973233
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+      - run: node --test tests/adr012-browser.cjs
+
+  frozen-ui2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: aa6060ea15cc0463f999a91a8c3105be97defed9
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+      - run: node --test tests/adr012-browser.cjs
+      - run: node --test tests/adr016-browser.cjs
+
+  frozen-ui3:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a298f336196328dc30a14e0ac9ff28c3ab5c07b4
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+      - run: node --test tests/adr012-browser.cjs
+      - run: node --test tests/adr016-browser.cjs
+      - run: node --test tests/adr020-browser.cjs
+
+  integrated-ui:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: node --test tests/adr012-browser.cjs
+      - name: ADR-016 isolated header compositing, lifecycle and geometry probes
+        run: node --test tests/adr016-browser.cjs
+      - name: ADR-020 read-only diagnostics and synthetic geometry experiments
+        run: node --test tests/adr020-browser.cjs
+      - name: ADR-024 exact runtime diff and independent HTTP layout comparison
+        run: node --test tests/adr024-browser.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: v350-screenshots-HOLD
+          path: test-results/v350-*.png
+          if-no-files-found: warn
+          retention-days: 7
+  candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [node, browser, pwa, ui, chromium, webkit]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify candidate scope and identity
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git merge-base --is-ancestor 1e8d346127a733aa79d80af1549476096bc06e0f HEAD
+          git diff --exit-code a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5 HEAD -- . ':!index.html' ':!sw.js' ':!data-safety.js' ':!.github/workflows/adr029.yml' ':!workstreams/integration/ADR029*' ':!workstreams/integration/adr029-*'
+          git show a31f39af:data-safety.js | sed s/v3.5.0-ui-4/v3.5.0-ui-5/g | cmp - data-safety.js
+          node -e "const c=require('crypto'),f=require('fs'),a=JSON.parse(f.readFileSync('sw.js','utf8').match(/^const ASSET_HASHES=(.*);$/m)[1]);for(const [p,v] of Object.entries(a))if(c.createHash('sha256').update(f.readFileSync(p)).digest('hex')!==v)throw Error(p)"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - if: matrix.suite != 'node'
+        run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Candidate tests
+        env:
+          SUITE: ${{ matrix.suite }}
+          TZ: Asia/Seoul
+        run: |
+          set -eu
+          case "$SUITE" in
+            node) npm run check:syntax && npm run test:baseline && npm test && node --test tests/adr008-node.cjs ;;
+            browser) npm run test:baseline:browser && npm run test:browser && node --test tests/adr008-browser.cjs ;;
+            pwa) npm run test:pwa && node workstreams/integration/adr029-update.cjs ;;
+            ui) node --test tests/adr012-browser.cjs tests/adr016-browser.cjs tests/adr020-browser.cjs && node --test --test-name-pattern='real HTTP' tests/adr024-browser.cjs ;;
+            *) node workstreams/integration/adr029-host.cjs "$SUITE" ;;
+          esac
+      - if: always() && (matrix.suite == 'chromium' || matrix.suite == 'webkit' || matrix.suite == 'node')
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: adr029-${{ matrix.suite }}
+          path: |
+            test-results/adr029-*/*.png
+            index.html
+            data-safety.js
+            sw.js
+            manifest.webmanifest
+            icon.svg
+            engram-xv-*.png
