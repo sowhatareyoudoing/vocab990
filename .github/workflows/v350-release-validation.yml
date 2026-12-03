@@ -12,14 +12,14 @@ jobs:
     env:
       TZ: Asia/Seoul
       BASE: a31f39afaf5fa1a7fa9707d5bf734aa27cd898e5
-      CANDIDATE: b2c9f5881fad0c55c588791191a53d10b4de978b
+      CANDIDATE: 78b8cd1a15bf77f335f524aa4d2483a316c59333
       STABLE: e19e4a8e3b5300d8e8853c403e32cb64c379b3dc
       DATE_FIX: 9ccff7ee57088c238e7ebcc8abd11c24d9fe816c
       RELEASE: v3.5.0
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: b2c9f5881fad0c55c588791191a53d10b4de978b
+          ref: 78b8cd1a15bf77f335f524aa4d2483a316c59333
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -36,9 +36,9 @@ jobs:
           assert git('rev-parse','HEAD').decode().strip()==candidate
           assert set(git('diff','--name-only',base,candidate).decode().splitlines())=={'index.html','data-safety.js','sw.js'}
           expected={
-          'index.html':'551b096b52ea784b56e57c36f9808876131990ea979109fb5c19ba7f2da1fbad',
+          'index.html':'3ee2e1f5af426b4c3691a8b5018be3e27ef1479ef9867c915e5922d8bf9fd02c',
           'data-safety.js':'04dcbc612ffcea8ae9efbff02eb73db8c71563f08d8794647eb11beaf77135e6',
-          'sw.js':'27c8cdbddfbdf394e65fbe938e0e5499a16b32acf97051ea93dff0931bfbbc29',
+          'sw.js':'50ffc4a6df93c6899e562fcae415d89b2c2da875bfa6f9123b81088fe7a39b63',
           'manifest.webmanifest':'b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b',
           'icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8',
           'engram-xv-icon-512.png':'df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a',
@@ -50,8 +50,22 @@ jobs:
               assert b==git('show',candidate+':'+f) and sha(b)==h,f
               if f not in ('index.html','data-safety.js','sw.js'): assert b==git('show',base+':'+f),f
               print('RC ASSET',f,h)
-          for f in ('index.html','data-safety.js'):
-              assert pathlib.Path(f).read_bytes()==git('show',base+':'+f).replace(b'v3.5.0-ui-4',b'v3.5.0'),f
+          assert pathlib.Path('data-safety.js').read_bytes()==git('show',base+':data-safety.js').replace(b'v3.5.0-ui-4',b'v3.5.0')
+          expected_html=git('show',base+':index.html').replace(b'v3.5.0-ui-4',b'v3.5.0')
+          pattern=rb'/^v\d+\.\d+\.\d+(?:-[a-z0-9]+)+$/'
+          assert expected_html.count(pattern)==1
+          expected_html=expected_html.replace(pattern,rb'/^v\d+\.\d+\.\d+(?:-[a-z0-9]+)*$/')
+          approved=git('show',os.environ['DATE_FIX']+':index.html')
+          anchor=b"function noExam(){chooseDate('')}"
+          start=approved.index(b'// Native pickers signal a completed selection with change.')
+          finish=approved.index(anchor,start)
+          block=approved[start:finish]
+          oldattr=b'onchange="chooseDate(this.value)"'
+          newattr=b'onkeydown="examDateKey(event)" onblur="finishExamDate(this)" onchange="examDateChanged(this)"'
+          assert approved.count(newattr)==2 and expected_html.count(anchor)==1 and expected_html.count(oldattr)==2
+          expected_html=expected_html.replace(anchor,block+anchor).replace(oldattr,newattr)
+          assert pathlib.Path('index.html').read_bytes()==expected_html
+          print('PASS exact PR #5 date-only selection and suffix-free diagnostic identity; no other HTML changes')
           pat=rb'^const ASSET_HASHES=(\{[^\n]+\});$'
           sw=pathlib.Path('sw.js').read_bytes()
           pins=json.loads(re.search(pat,sw,re.M)[1])
@@ -59,7 +73,7 @@ jobs:
           old=git('show',base+':sw.js').replace(b'v3.5.0-ui-4',b'v3.5.0')
           assert sw==re.sub(pat,lambda m:b'const ASSET_HASHES='+json.dumps(pins,separators=(',',':')).encode()+b';',old,flags=re.M)
           assert b"RELEASE='v3.5.0'" in sw
-          print('PASS exact runtime 9/9, pins 8/8, frozen changes only')
+          print('PASS exact runtime 9/9, pins 8/8, authorized bounded changes only')
           PY
           node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.RELEASE!=='v3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24)process.exit(1)"
       - run: npm ci --ignore-scripts --no-audit --no-fund
@@ -78,6 +92,26 @@ jobs:
           target=source[source.index(anchor):]
           target=target.replace("await p.keyboard.press('ArrowUp');","await p.keyboard.press('ArrowUp');await ready(p);console.log('DATE_PROBE arrow before confirm',name,await storedDate(),await field.inputValue(),JSON.parse(await raw(p,A.KEY)).revision);assert.equal(await raw(p,A.KEY),original,'keyboard edit committed before confirmation');")
           target=target.replace("await field.fill('2027-04-01');\n     assert.equal","await field.fill('2027-04-01');await ready(p);console.log('DATE_PROBE selection before confirm',name,await storedDate(),JSON.parse(await raw(p,A.KEY)).revision);\n     assert.equal")
+          confirm="await field.press('Enter');await ready(p);assert.equal(await storedDate(),'2028-03-01');"
+          assert target.count(confirm)==1
+          target=target.replace(confirm,confirm+"""
+  const afterConfirm=await raw(p,A.KEY),a=JSON.parse(afterConfirm),o=JSON.parse(original);
+  assert.equal(a.revision,o.revision+1,'one revision for confirmed date');
+  assert.equal(await raw(p,A.PREV),original,'previous snapshot retained');
+  assert.equal(await raw(p,A.LEGACY),legacy,'legacy retained');
+  const withoutDate=d=>{const x=JSON.parse(JSON.stringify(d));for(const k of ['exam','examPeriod','examUnset'])delete x.settings[k];return x};
+  assert.deepEqual(withoutDate(a.data),withoutDate(o.data),'unrelated data unchanged');
+""")
+          clear="await settings();await field.fill('');"
+          assert target.count(clear)==1
+          target=target.replace(clear,"await settings();const beforeClear=await raw(p,A.KEY);await field.fill('');")
+          endclear="await ready(p);assert.equal(await storedDate(),'');"
+          assert target.count(endclear)==2
+          target=target.replace(endclear,endclear+"""
+  const cleared=JSON.parse(await raw(p,A.KEY));assert.equal(cleared.revision,JSON.parse(beforeClear).revision+1,'one revision for clear');
+  assert.equal(await raw(p,A.PREV),beforeClear);assert.equal(await raw(p,A.LEGACY),legacy);
+  assert.deepEqual(withoutDate(cleared.data),withoutDate(JSON.parse(beforeClear).data));
+""",1)
           intro=target.replace('BUG-UI-004 edit','BUG-UI-004 onboarding edit').replace("const settings=()=>p.getByRole('button',{name:'설정',exact:true}).click();","const settings=async()=>{await p.getByRole('button',{name:'설정',exact:true}).click();await p.getByRole('button',{name:'오프닝 다시 보기',exact:true}).click();await p.getByRole('button',{name:'시작하기',exact:true}).click();await ready(p)};").replace("p.locator('.settingsExamInput')","p.getByLabel('시험일 직접 선택',{exact:true})")
           assert target!=intro
           pathlib.Path('tests/release-date-target.cjs').write_text(prefix+'\n'+target+'\n'+intro)
@@ -93,16 +127,44 @@ jobs:
           npm run test:baseline:browser
           npm run test:browser
           npm run test:pwa
-          node --test tests/adr008-browser.cjs
+          # Retain original ADR008 test. Use the reviewed PR #5 explicit date confirmation boundary in a derived test only.
+          python3 - <<'PY'
+          from pathlib import Path
+          s=Path('tests/adr008-browser.cjs').read_text()
+          old="await p.locator('.settingsExamInput').fill('2027-04-01');await ready(p);assert.equal(A.state(await raw(p,A.KEY)).data.settings.exam,'2027-04-01');"
+          new="""const examField=p.locator('.settingsExamInput');
+            await examField.fill('2027-04-01');
+            if(await examField.evaluate(field=>field===document.activeElement))await p.keyboard.press('Enter');
+            await p.waitForFunction(key=>VocabSafety.state(localStorage.getItem(key)).data.settings.exam==='2027-04-01',A.KEY);
+            await ready(p);assert.equal(A.state(await raw(p,A.KEY)).data.settings.exam,'2027-04-01');"""
+          assert s.count(old)==1
+          Path('tests/release-adr008-browser.cjs').write_text(s.replace(old,new))
+          PY
+          node --test tests/release-adr008-browser.cjs
           node --test tests/adr012-browser.cjs
           node --test tests/adr016-browser.cjs
           node --test tests/adr020-browser.cjs
-          # Preserve original frozen test; copy with the only necessary identity/label substitution.
+          # Preserve the frozen original. Derived ADR024 assertion adds ONLY exact authorized HTML transformations.
           python3 - <<'PY'
+          import os,subprocess,json
           from pathlib import Path
           s=Path('tests/adr024-browser.cjs').read_text()
           assert s.count("newRelease='v3.5.0-ui-4'")==1
-          Path('tests/release-adr024-browser.cjs').write_text(s.replace("newRelease='v3.5.0-ui-4'","newRelease='v3.5.0'").replace('frozen ui-3 vs ui-4 layout','frozen ui-3 vs final release layout'))
+          s=s.replace("newRelease='v3.5.0-ui-4'","newRelease='v3.5.0'").replace('frozen ui-3 vs ui-4 layout','frozen ui-3 vs final release layout')
+          approved=subprocess.check_output(['git','show',os.environ['DATE_FIX']+':index.html']).decode()
+          anchor="function noExam(){chooseDate('')}"
+          start=approved.index('// Native pickers signal a completed selection with change.')
+          block=approved[start:approved.index(anchor,start)]
+          oldattr='onchange="chooseDate(this.value)"'
+          newattr='onkeydown="examDateKey(event)" onblur="finishExamDate(this)" onchange="examDateChanged(this)"'
+          old="assert.equal(candidate['index.html'].toString(),oldHTML.replace(tag,'').replaceAll(oldRelease,newRelease));"
+          assert s.count(old)==1
+          terms=[(r'/^v\d+\.\d+\.\d+(?:-[a-z0-9]+)+$/',r'/^v\d+\.\d+\.\d+(?:-[a-z0-9]+)*$/'),(anchor,block+anchor),(oldattr,newattr)]
+          expr="oldHTML.replace(tag,'').replaceAll(oldRelease,newRelease)"
+          for i,(a,b) in enumerate(terms):
+              expr+=('.replaceAll(' if i==2 else '.replace(')+json.dumps(a)+','+json.dumps(b)+')'
+          s=s.replace(old,"assert.equal(candidate['index.html'].toString(),"+expr+");")
+          Path('tests/release-adr024-browser.cjs').write_text(s)
           PY
           node --test tests/release-adr024-browser.cjs
           git diff --exit-code
