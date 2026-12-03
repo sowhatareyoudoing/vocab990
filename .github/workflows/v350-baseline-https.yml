@@ -36,7 +36,17 @@ jobs:
           import sys
           from urllib.error import HTTPError
           sys.path.insert(0,'qa/release-v350')
-          from verify_https import run
+          # Cloudflare workers.dev documented client identification; no browser impersonation or security changes.
+          from pathlib import Path
+          import urllib.request
+          import verify_https
+          source=Path(verify_https.__file__).read_text()
+          old='    client=build_opener(HTTPSHandler(context=ssl.create_default_context()),SameOriginRedirect())'
+          assert source.count(old)==1
+          source=source.replace(old,old+"\n    client.addheaders=[('User-Agent','VOCAB990-QA/1.0 (+https://github.com/sowhatareyoudoing/vocab990)')]")
+          exec(compile(source,verify_https.__file__,'exec'),verify_https.__dict__)
+          run=verify_https.run
+          print('QA client identification: VOCAB990-QA/1.0; unchanged hash, MIME and scope checks')
           try:
               run('https://vocab990-release-qa.yoosj07.workers.dev/', '/tmp/baseline-manifest.json', 'v3.4.1-stability-1')
           except HTTPError as e:
