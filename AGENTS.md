@@ -36,3 +36,11 @@ main은 운영 기준이다. feature와 fix는 담당자의 승인 범위, integ
 일상 PR은 development-pr.yml에서 기준 브랜치의 정책으로 경로를 판정한다. 정책이 없는 최초 PR은 전체 회귀를 실행한다. 과거 릴리스 재현은 qa.yml의 수동 실행에서 고정된 V3.4.1과 역사적 후보를 사용한다. README·명세의 과거 버전 설명과 운영 상태가 다르면 PROJECT_STATUS의 최신 출시 ADR과 실제 바이트를 대조한다.
 
 main 보호 제안은 PR 경유와 vocab990-pr-gate 성공, 직접·강제 푸시 및 삭제 제한이다. 단독 운영에서는 필수 타인 승인 0명과 00의 SHA별 결정을 병행한다. 검사기·워크플로 자체의 무결성에는 PR 외부에서 관리되는 필수 워크플로 또는 독립 검증 주체가 필요하다. 같은 이름의 상태 검사만으로 정책 변조를 막을 수 없다. GitHub 보호 설정은 아직 적용하지 않는다.
+
+## 영구 지식과 현재 결정
+00-2가 관리하는 [MASTER_HANDOVER.md](https://github.com/sowhatareyoudoing/vocab990/blob/docs/knowledge-management/MASTER_HANDOVER.md)에서 담당과 다음 작업을 확인하고, [DECISION_LOG.md](https://github.com/sowhatareyoudoing/vocab990/blob/docs/knowledge-management/DECISION_LOG.md)에서 해당 ADR과 권한을 확인한다. 결함 상태는 [KNOWN_ISSUES.md](https://github.com/sowhatareyoudoing/vocab990/blob/docs/knowledge-management/KNOWN_ISSUES.md), 사용자 요구와 승인 경계는 [USER_REQUIREMENTS.md](https://github.com/sowhatareyoudoing/vocab990/blob/docs/knowledge-management/USER_REQUIREMENTS.md)를 따른다. 시작 시 이 네 파일의 실제 브랜치 SHA를 기록한다. 관리 원문을 작업 브랜치에 중복 복사하지 않는다.
+
+## PR 검사 신뢰 경계
+핵심 관리 문서 삭제·이동, 정책·검사기·Actions·잠금 파일 변경은 전체 검사와 00 검토 대상이다. 기준 SHA에서 읽은 정책 판정과 기준 시험을 보존한다. PR 코드와 함께 실행되는 러너, 도구, 의존성, 워크플로 자체까지 이 방식으로 검증할 수는 없다. AGENTS.md는 작업 지침이며 접근제어는 GitHub가 담당한다.
+
+외부 강제 적용 전까지 검사는 advisory로 운용한다. 00은 정확한 base/head와 diff, 사용한 workflow SHA, 원본 로그를 별도 조회하고 재시도·취소·누락을 구분해 승인한다. 정책 변경은 같은 PR의 성공 표시만으로 승인하지 않는다. 후속 후보는 별도 보호되는 정책 저장소의 required workflow 또는 독립 GitHub App이다. 검증기는 기준 저장소·SHA와 필수 검사 목록을 고정하고 후보 실행을 무비밀·읽기 전용 일회용 환경에 격리한다. 상태 게시 권한은 제어부에만 둔다. 권한·플랜은 실제 적용 전 확인한다. 단독 운영에서 검증기가 중단되면 병합을 보류하고 검증기를 복구한 후 같은 SHA를 재검증한다. 실패를 성공으로 바꾸거나 상시 예외·별도 유료 서비스를 설정하지 않는다.
