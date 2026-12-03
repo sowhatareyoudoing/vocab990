@@ -1,0 +1,4310 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "ADR028_D0_REFERENCE_REQUIREMENTS_ONLY",
+  "basisCommit": "f5bf50fbeb87a3a3a2a9c7dff3f96e62904c56af",
+  "asOf": "2026-12-03",
+  "inputs": [
+    {
+      "path": "lexical-engine/c4-pilot-preregistration-v1.json",
+      "blob": "b2f96f420a3a7f4c8f303a69249b93a79de35934"
+    },
+    {
+      "path": "release-adr027/remaining-qc-v0521.json",
+      "blob": "14f5d2647cf755b15243773f9bd1b1f6a3477895"
+    },
+    {
+      "path": "lexical-engine/c3-evidence-link-map-v1.json",
+      "blob": "df34d351ff0e8043439926adf1cadecba0f8ecd7"
+    },
+    {
+      "path": "lexical-engine/source-rights-registry-v1.json",
+      "blob": "b540b72f6d2be0f181eb35bc025020c69e8550c9"
+    }
+  ],
+  "sampleFreeze": "8b4713d7275a414506375ed7048c703fe2a207f6",
+  "counts": {
+    "words": 30,
+    "slots": 35,
+    "enhancedWords": 21,
+    "enhancedSlots": 26,
+    "pronunciationPriorityWords": 12,
+    "wordnetCandidateSlots": 32,
+    "cmuCandidateWords": 30,
+    "matchedMetadataPlannedSlots": 35,
+    "lexicalComparableNowSlots": 0,
+    "exactWiktionaryVersions": 0,
+    "independentAudioFilesConfirmed": 0
+  },
+  "scope": "Planning only. No language judgment, source body/audio acquisition, permissions upgrade, actual reference answer or new evaluation. Enhanced gate is conservative planning and never lowers ADR027. All original field states preserved verbatim as metadata; no new grades.",
+  "comparisonPolicy": {
+    "metadataCandidateCounts": "Same 30/35 fixed historical metadata planned both arms, no measured result",
+    "lexical": "INCOMPLETE for all 35 now; exact shared authorized direct evidence, independent reference and D approval missing",
+    "b2": "6 fixture-only, 29 not admitted; actual new arm not authorized",
+    "historical": "Prior link is not matched reference or measurement; exact same field/source/rights/version required",
+    "actualExamMetrics": {
+      "frequency": null,
+      "rank": null,
+      "coverage": null
+    }
+  },
+  "referencePlan": {
+    "status": "NOT_RUN",
+    "wordUnits": 30,
+    "slotUnits": 35,
+    "proposalReferences": 4,
+    "referenceAuthor": "Separate from both arm editors; identity/model to be recorded before D",
+    "referenceReviewer": "Separate AI if feasible; actual human NOT_RUN; no independence claim without evidence",
+    "freezeRequiredBeforeArmEvaluation": true,
+    "requiredFields": [
+      "sourceKey",
+      "version",
+      "sourceLocator",
+      "recordDigest",
+      "documentGroup",
+      "upstream",
+      "exactSlotPOS",
+      "operationRights",
+      "projectApproval",
+      "AITransferScope",
+      "fieldCriterion",
+      "referenceFinding",
+      "reviewerIdentity"
+    ],
+    "candidateAnswer": null
+  },
+  "rows": [
+    {
+      "wordId": "v000031",
+      "headword": "meeting",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "meeting",
+        "candidateLocator": "https://en.wiktionary.org/wiki/meeting#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000031:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "SYNTHETIC_ONLY",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "historical exact-list nonmatch; no frequency inference"
+          ],
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "wordnetPosCandidateCount": 6,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_FIXTURE_ONLY"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000033",
+      "headword": "submit",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "submit",
+        "candidateLocator": "https://en.wiktionary.org/wiki/submit#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000033:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "wordnetPosCandidateCount": 10,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_FIXTURE_ONLY"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000001",
+      "headword": "confirm",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "confirm",
+        "candidateLocator": "https://en.wiktionary.org/wiki/confirm#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000001:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope directly checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; exact context checked",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference only; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 5,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000002",
+      "headword": "attend",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "attend",
+        "candidateLocator": "https://en.wiktionary.org/wiki/attend#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000002:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope directly checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; exact context checked",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference only; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v053",
+            "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+            "path": "qc-direct-followup-v053.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 5,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000006",
+      "headword": "deliver",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "deliver",
+        "candidateLocator": "https://en.wiktionary.org/wiki/deliver#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000006:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope directly checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; exact context checked",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference only; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v054",
+            "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+            "path": "qc-direct-followup-v054.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 12,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-036",
+      "headword": "contribute",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "contribute",
+        "candidateLocator": "https://en.wiktionary.org/wiki/contribute#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-036:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "originalFieldStates": {
+            "pos": "same AI reread; two direct lexical sources",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written candidates; complete variants/audio pending",
+            "collocation": "same AI reread; workplace body pending",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference only; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v0521",
+            "blob": "aef0cf8da0889e1ee6c11d8972abcc14ef3c8404",
+            "path": "release-adr027/qc-direct-v0521.json"
+          },
+          "sourceCandidateKeys": [
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "wordnetPosCandidateCount": 4,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_FIXTURE_ONLY"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-060",
+      "headword": "expertise",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "expertise",
+        "candidateLocator": "https://en.wiktionary.org/wiki/expertise#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-060:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 1,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-061",
+      "headword": "feedback",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "feedback",
+        "candidateLocator": "https://en.wiktionary.org/wiki/feedback#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-061:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-063",
+      "headword": "franchise",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": "D0 conservative domain scope escalation; not a language finding or change of stratum",
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "franchise",
+        "candidateLocator": "https://en.wiktionary.org/wiki/franchise#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-063:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 3,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SCOPE_CHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-073",
+      "headword": "interview",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "STANDARD_MINIMUM",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "interview",
+        "candidateLocator": "https://en.wiktionary.org/wiki/interview#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-073:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "DIRECT_PRIMARY_AND_INDEPENDENT_LEXICAL_CROSSCHECK"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "APPLICABILITY_TO_CONFIRM",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000034",
+      "headword": "request",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [
+        "pilot-012"
+      ],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": true,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "request",
+        "candidateLocator": "https://en.wiktionary.org/wiki/request#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000034:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_FIXTURE_ONLY"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000032",
+      "headword": "notice",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "notice",
+        "candidateLocator": "https://en.wiktionary.org/wiki/notice#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000032:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "SYNTHETIC_ONLY",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "wordnetPosCandidateCount": 7,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_FIXTURE_ONLY"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000003",
+      "headword": "purchase",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "purchase",
+        "candidateLocator": "https://en.wiktionary.org/wiki/purchase#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000003:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "AI reread; evidence link not final certification",
+            "meaning": "AI reread; exact sense proof pending if unresolved",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "AI reread",
+            "example": "AI reread",
+            "translation": "AI reread",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v053",
+            "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+            "path": "qc-direct-followup-v053.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 1,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        },
+        {
+          "slotId": "v000003:s02",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "AI reread; evidence link not final certification",
+            "meaning": "AI reread; exact sense proof pending if unresolved",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "AI reread",
+            "example": "AI reread",
+            "translation": "AI reread",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v053",
+            "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+            "path": "qc-direct-followup-v053.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 4,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000038",
+      "headword": "discount",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [
+        "pilot-011"
+      ],
+      "screeningFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "discount",
+        "candidateLocator": "https://en.wiktionary.org/wiki/discount#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000038:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "AI reread; evidence link not final certification",
+            "meaning": "AI reread; exact sense proof pending if unresolved",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "AI reread",
+            "example": "AI reread",
+            "translation": "AI reread",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online"
+          ],
+          "wordnetPosCandidateCount": 4,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000039",
+      "headword": "refund",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [
+        "pilot-001"
+      ],
+      "screeningFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "refund",
+        "candidateLocator": "https://en.wiktionary.org/wiki/refund#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000039:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "AI reread; evidence link not final certification",
+            "meaning": "AI reread; exact sense proof pending if unresolved",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "AI reread",
+            "example": "AI reread",
+            "translation": "AI reread",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online"
+          ],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-047",
+      "headword": "director",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 4,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "director",
+        "candidateLocator": "https://en.wiktionary.org/wiki/director#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b02-047:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "originalFieldStates": {
+            "pos": "same AI reread; two direct lexical sources",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written candidates; complete variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference only; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v0521",
+            "blob": "aef0cf8da0889e1ee6c11d8972abcc14ef3c8404",
+            "path": "release-adr027/qc-direct-v0521.json"
+          },
+          "sourceCandidateKeys": [
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "wordnetPosCandidateCount": 5,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_FIXTURE_ONLY"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b04-092",
+      "headword": "appropriate",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "appropriate",
+        "candidateLocator": "https://en.wiktionary.org/wiki/appropriate#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b04-092:g",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment",
+            "general draft AI reread only; source/field QC pending"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b04-092:t",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 1,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "ATTRIBUTIVE_PREDICATIVE_PATTERN_IF_APPLICABLE",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "adjective",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b01-005",
+      "headword": "address",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "address",
+        "candidateLocator": "https://en.wiktionary.org/wiki/address#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b01-005:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "general draft AI reread only; source/field QC pending"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 8,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-005:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 10,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "conduct",
+        "candidateLocator": "https://en.wiktionary.org/wiki/conduct#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b01-009:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "general draft AI reread only; source/field QC pending"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 6,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b01-014",
+      "headword": "present",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 3,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "present",
+        "candidateLocator": "https://en.wiktionary.org/wiki/present#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b01-014:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "general draft AI reread only; source/field QC pending"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 3,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 13,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000035",
+      "headword": "approve",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": true,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "approve",
+        "candidateLocator": "https://en.wiktionary.org/wiki/approve#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000035:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "AI reread; evidence link not final certification",
+            "meaning": "AI reread; exact sense proof pending if unresolved",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "AI reread",
+            "example": "AI reread",
+            "translation": "AI reread",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000005",
+      "headword": "receipt",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [
+        "pilot-006"
+      ],
+      "screeningFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "receipt",
+        "candidateLocator": "https://en.wiktionary.org/wiki/receipt#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000005:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "AI reread; evidence link not final certification",
+            "meaning": "AI reread; exact sense proof pending if unresolved",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "AI reread",
+            "example": "AI reread",
+            "translation": "AI reread",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v052",
+            "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+            "path": "qc-direct-followup-v052.json"
+          },
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online"
+          ],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY",
+            "SIBLING_SENSE_POS_DISTINCTION"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000009",
+      "headword": "mandatory",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "mandatory",
+        "candidateLocator": "https://en.wiktionary.org/wiki/mandatory#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000009:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v054",
+            "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+            "path": "qc-direct-followup-v054.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "wordnetPosCandidateCount": 1,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "ATTRIBUTIVE_PREDICATIVE_PATTERN_IF_APPLICABLE",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "adjective",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000011",
+      "headword": "reimburse",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "reimburse",
+        "candidateLocator": "https://en.wiktionary.org/wiki/reimburse#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000011:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v052",
+            "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+            "path": "qc-direct-followup-v052.json"
+          },
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online"
+          ],
+          "wordnetPosCandidateCount": 2,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000013",
+      "headword": "allocate",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "allocate",
+        "candidateLocator": "https://en.wiktionary.org/wiki/allocate#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "v000013:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "same AI reread with two direct dictionaries",
+            "meaning": "selected scope checked; full QC pending",
+            "ipa": "written forms and stress checked; variants/audio pending",
+            "collocation": "same AI reread; scoped workplace body",
+            "example": "same AI reread; original retained",
+            "translation": "same AI reread; original retained or unapplied proposal",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v055",
+            "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+            "path": "qc-direct-followup-v055.json"
+          },
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online"
+          ],
+          "wordnetPosCandidateCount": 1,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "TRANSITIVITY_COMPLEMENTS",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "verb",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-078",
+      "headword": "goods",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": true
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "goods",
+        "candidateLocator": "https://en.wiktionary.org/wiki/goods#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b03-078:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 0,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "WORDNET_POS_CANDIDATE_EMPTY",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-095",
+      "headword": "retail",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": true
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "retail",
+        "candidateLocator": "https://en.wiktionary.org/wiki/retail#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b03-095:t",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 0,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "ATTRIBUTIVE_PREDICATIVE_PATTERN_IF_APPLICABLE",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "WORDNET_POS_CANDIDATE_EMPTY",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "adjective",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b04-095",
+      "headword": "despite",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": true
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "despite",
+        "candidateLocator": "https://en.wiktionary.org/wiki/despite#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b04-095:t",
+          "pos": "preposition",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "printed IPA candidate in linked ledger; POS-specific complete variants/audio pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "exact current workplace context not rechecked in this revision",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN"
+          ],
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 0,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COMPLEMENT_AND_USAGE",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "WORDNET_POS_CANDIDATE_EMPTY",
+            "HISTORICAL_DIRECT_LINK_PRESERVE_ONLY",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "preposition",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-002",
+      "headword": "bankruptcy",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": true,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "POS_OR_VARIANT_PRIORITY",
+        "cmuCandidateCount": 2,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "bankruptcy",
+        "candidateLocator": "https://en.wiktionary.org/wiki/bankruptcy#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b03-002:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 3,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-031",
+      "headword": "insurance",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "proposalIds": [],
+      "screeningFlags": {
+        "finance": true,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "referenceReviewPlan": "ENHANCED_CONSERVATIVE",
+      "screeningNote": null,
+      "pronunciation": {
+        "requiredChecks": [
+          "US_IPA",
+          "PRIMARY_STRESS",
+          "SECONDARY_STRESS_IF_APPLICABLE",
+          "VARIANTS",
+          "POS_SENSE_ASSOCIATION",
+          "INDEPENDENT_SOURCE",
+          "AUDIO_REVIEW_WHERE_REQUIRED"
+        ],
+        "priority": "BASELINE",
+        "cmuCandidateCount": 1,
+        "cmuSourceKey": "cmudict-7479086",
+        "independentFile": null,
+        "independentVersion": null,
+        "independentLicense": null,
+        "status": "HOLD"
+      },
+      "wiktionary": {
+        "candidateTitle": "insurance",
+        "candidateLocator": "https://en.wiktionary.org/wiki/insurance#English",
+        "locatorStatus": "UNVERIFIED_CANDIDATE",
+        "pageId": null,
+        "revisionId": null,
+        "revisionTimestamp": null,
+        "revisionSha1": null,
+        "entryLicense": null,
+        "lineage": "UNKNOWN",
+        "aiInput": "UNKNOWN",
+        "accessStatus": "METADATA_QUERY_FAILED",
+        "effectiveStatus": "HOLD"
+      },
+      "slots": [
+        {
+          "slotId": "c500-b03-031:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "originalFieldStates": {
+            "pos": "pending new review",
+            "meaning": "pending new review",
+            "ipa": "direct POS-specific IPA pending",
+            "collocation": "pending separate AI review",
+            "example": "pending separate AI review",
+            "translation": "pending separate AI review",
+            "rights": "reference-only / historical own-authored declaration; release rights pending",
+            "human": "NOT RUN"
+          },
+          "originalBlockers": [
+            "direct exact-sense dictionary evidence pending",
+            "complete POS-specific written IPA/variant and audio review pending",
+            "independent field/source quality gate pending",
+            "final release rights pending",
+            "independent human review NOT RUN",
+            "unlinked partial lexical assessment"
+          ],
+          "historicalLink": null,
+          "sourceCandidateKeys": [],
+          "wordnetPosCandidateCount": 3,
+          "requiredChecks": [
+            "EXACT_SENSE",
+            "EXACT_POS",
+            "GRAMMAR_PATTERN",
+            "COLLOCATION",
+            "ORIGINAL_EXAMPLE",
+            "KOREAN_MEANING_AND_TRANSLATION",
+            "SOURCE_INDEPENDENCE",
+            "USE_RIGHTS",
+            "SEPARATE_EDITOR_REVIEWER",
+            "COUNTABILITY_NUMBER",
+            "TWO_INDEPENDENT_DIRECT_LEXICAL_SOURCES",
+            "EXACT_CONTEXT",
+            "DOMAIN_SENSE_BOUNDARY"
+          ],
+          "gaps": [
+            "DIRECT_PRIMARY_RIGHTS_AND_VERSION_UNCLEARED",
+            "INDEPENDENT_LEXICAL_SOURCE_UNCLEARED",
+            "INDEPENDENT_US_PRONUNCIATION_UNCLEARED",
+            "REFERENCE_NOT_FROZEN",
+            "PROJECT_ACTUAL_REVIEW_NOT_APPROVED",
+            "SECOND_DIRECT_LEXICAL_AND_EXACT_CONTEXT_UNCLEARED",
+            "HISTORICAL_DIRECT_LINK_ABSENT",
+            "B2_NOT_ADMITTED"
+          ],
+          "requiredEvidence": {
+            "primaryDirect": "UNRESOLVED",
+            "secondOrCrosscheck": "UNRESOLVED",
+            "exactContext": "REQUIRED_UNRESOLVED",
+            "wiktionarySection": {
+              "language": "English",
+              "pos": "noun",
+              "senseLocator": null
+            },
+            "approvedActualEvidenceRefs": []
+          },
+          "comparison": {
+            "metadata": "PLANNED_MATCHED_SCOPE_NOT_RUN",
+            "lexical": "INCOMPLETE",
+            "historicalMeasurement": "MATCH_NOT_VERIFIED",
+            "reference": null
+          },
+          "status": "HOLD"
+        }
+      ],
+      "status": "HOLD"
+    }
+  ]
+}
