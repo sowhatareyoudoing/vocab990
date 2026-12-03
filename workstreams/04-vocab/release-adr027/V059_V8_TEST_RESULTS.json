@@ -1,0 +1,90 @@
+{
+  "ref": "5889c8463577499043d385c13cba519e23cbec7b",
+  "environment": "connector V8; not node:test or CI; GitHub reported blob IDs",
+  "pins": {
+    "validate-v059.cjs": "8e682ca82f32b6849a658f46105e85bf4b5e2058",
+    "validate-v059.test.cjs": "0e69a564b9f572a4a3ecd85cdb6c1bbc89f7d684",
+    "catalog500-disposition-v058.json": "622a606bd96e8dce5cb5b74e7bb098c8c5cb348f",
+    "first100-editor-v058.json": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+    "qc-direct-v059.json": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+    "first100-review-v059.json": "563a514fdde5a347e6d9d0aae7d0b14892c7155f",
+    "catalog500-disposition-v059.json": "9098d0f587a138ef2453f9e4b52342da7fbc307b",
+    "catalog500-disposition-v059.csv": "97c404aec25b424d88018b7581265121a6c00409"
+  },
+  "results": [
+    {
+      "name": "exact v059 ledger and CSV reproduction",
+      "pass": true
+    },
+    {
+      "name": "frozen input hash drift",
+      "pass": true
+    },
+    {
+      "name": "duplicate word in batch",
+      "pass": true
+    },
+    {
+      "name": "overlap prior linked word",
+      "pass": true
+    },
+    {
+      "name": "actual frequency fabrication",
+      "pass": true
+    },
+    {
+      "name": "premature QC proposal",
+      "pass": true
+    },
+    {
+      "name": "source excerpt not direct",
+      "pass": true
+    },
+    {
+      "name": "same publisher used twice",
+      "pass": true
+    },
+    {
+      "name": "source context scope mismatch",
+      "pass": true
+    },
+    {
+      "name": "original example changed",
+      "pass": true
+    },
+    {
+      "name": "new permanent ID patch",
+      "pass": true
+    },
+    {
+      "name": "human review falsely claimed",
+      "pass": true
+    },
+    {
+      "name": "T claim recertified without evidence",
+      "pass": true
+    },
+    {
+      "name": "reviewer disagreement hidden",
+      "pass": true
+    },
+    {
+      "name": "old unrelated ledger row altered",
+      "pass": true
+    },
+    {
+      "name": "ledger release override",
+      "pass": true
+    },
+    {
+      "name": "CSV drift",
+      "pass": true
+    },
+    {
+      "name": "no new partial resolution claimed",
+      "pass": true
+    }
+  ],
+  "passed": 18,
+  "total": 18
+}
