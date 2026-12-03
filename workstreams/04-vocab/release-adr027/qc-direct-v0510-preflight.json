@@ -1,0 +1,415 @@
+{
+  "version": "qc500-v0.5.10-preflight",
+  "status": "PARTIAL; not projected into v059 ledger; new Node/CI regression pending",
+  "baseHead": "3668980acc1192c50108e9f2d6e478b1e7a9b4a7",
+  "priorLedgerBlob": "9098d0f587a138ef2453f9e4b52342da7fbc307b",
+  "baselineBlob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+  "previousDirectBlob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+  "records": [
+    {
+      "id": "v000051",
+      "word": "application",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/application",
+          "locator": "noun 2a/2b; printed US stress",
+          "scope": "exact POS/sense and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/application",
+          "locator": "COBUILD 1; American English WNW printed IPA and RH noun 4/5",
+          "scope": "exact POS/sense and printed pronunciation; US section read",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Office of Personnel Management",
+          "url": "https://piv.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/hiring-process-analysis-tool/review-applications-schedule-and-conduct-interviews-check-references-make-selection-and-return-certificate/",
+          "locator": "Step 10, application review by hiring manager; exact review applications context",
+          "scope": "workplace sense only; no actual TOEIC frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://piv.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/hiring-process-analysis-tool/review-applications-schedule-and-conduct-interviews-check-references-make-selection-and-return-certificate/"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˌæpləˈkeɪʃən/",
+        "variantCandidates": [
+          "/ˌæplɪˈkeɪʃən/"
+        ],
+        "notation": "broad rhotic US; no vowel length; source notation normalized by AI",
+        "note": "MW reduced vowel vs Collins US /ɪ/; retain both as written candidates.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000051:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "신청서; 지원서",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "review an application",
+                "ko": "신청서를 검토하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The committee will review your application tomorrow.",
+                "ko": "위원회가 내일 귀하의 신청서를 검토할 것이다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://piv.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/hiring-process-analysis-tool/review-applications-schedule-and-conduct-interviews-check-references-make-selection-and-return-certificate/"
+          ],
+          "meaningGrammar": "가산 명사: 채용·가입 등의 신청 문서. application for + 대상; application to + 동사도 가능. 적용 및 소프트웨어 뜻은 이 슬롯에 섞지 않는다.",
+          "collocationExampleTranslation": "review an application은 실제 문서 용법과 일치. 자체 예문 위원회/내일/귀하의 신청서 정보 유지.",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v0510-preflight",
+        "independentHuman": false,
+        "blinded": false,
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "meaningGrammarCollocationExampleTranslation": "신청서와 신청 행위가 문맥에 따라 다르므로 현재 문서 의미는 유지한다. 위원회가 내일 검토한다는 예문 번역도 일치한다. 발음의 약모음 차이를 삭제하지 않는다.",
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "rights": "reference-only; baseline historical own-authored declaration; release clearance pending",
+        "ipa": "written candidates only; audio NOT RUN"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000052",
+      "word": "candidate",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/candidate",
+          "locator": "noun 1a; printed US variants",
+          "scope": "exact POS/sense and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/candidate",
+          "locator": "COBUILD 1; American English WNW noun 1 and RH noun 1/2; printed IPA variants",
+          "scope": "exact POS/sense and printed pronunciation; US section read",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Office of Personnel Management",
+          "url": "https://piv.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/hiring-process-analysis-tool/review-applications-schedule-and-conduct-interviews-check-references-make-selection-and-return-certificate/",
+          "locator": "Step 10, eligible job candidates selected after interviews; interview a candidate exact singular phrase not established",
+          "scope": "workplace sense only; no actual TOEIC frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://piv.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/hiring-process-analysis-tool/review-applications-schedule-and-conduct-interviews-check-references-make-selection-and-return-certificate/"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˈkændəˌdeɪt/",
+        "variantCandidates": [
+          "/ˈkændədət/",
+          "/ˈkænəˌdeɪt/",
+          "/ˈkændɪˌdeɪt/",
+          "/ˈkændɪdɪt/"
+        ],
+        "notation": "broad rhotic US; no vowel length; source notation normalized by AI",
+        "note": "MW and Collins US show full and reduced final syllable; MW also reduced medial consonant variant; combined forms not asserted exhaustive.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000052:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "지원자; 후보자",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "interview a candidate",
+                "ko": "지원자를 면접하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "We interviewed three candidates for the position.",
+                "ko": "우리는 그 직책에 지원한 세 명을 면접했다."
+              }
+            ]
+          },
+          "priorGrade": "T",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://piv.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/hiring-process-analysis-tool/review-applications-schedule-and-conduct-interviews-check-references-make-selection-and-return-certificate/"
+          ],
+          "meaningGrammar": "가산 명사. candidate for + 직책, 직무 후보자 또는 지원자. 실제 지원하지 않은 지명 후보도 가능하므로 문맥에 따라 구별.",
+          "collocationExampleTranslation": "interview a candidate 및 자체 예문의 세 명/직책 정보 적절. '지원자'는 이 예문에서 자연스럽지만 모든 후보자에 적용 불가.",
+          "proposedPatch": null,
+          "priorTReview": {
+            "status": "historical T retained; not reacquired or recertified"
+          }
+        }
+      ],
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v0510-preflight",
+        "independentHuman": false,
+        "blinded": false,
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "meaningGrammarCollocationExampleTranslation": "기존 IPA의 약화형만으로는 미국식 대표 변이를 충분히 설명하지 못한다. 완전형과 약화형을 모두 후보로 보존. 예문은 채용 문맥이므로 지원자 번역 유지.",
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "rights": "reference-only; baseline historical own-authored declaration; release clearance pending",
+        "ipa": "written candidates only; audio NOT RUN"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000054",
+      "word": "recruit",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/recruit",
+          "locator": "verb transitive 1c/1d; intransitive and noun separate; printed US stress",
+          "scope": "exact POS/sense and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/recruit",
+          "locator": "COBUILD 1; American English WNW transitive 3b; US printed IPA",
+          "scope": "exact POS/sense and printed pronunciation; US section read",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "Indiana Family and Social Services Administration",
+          "url": "https://www.in.gov/fssa/dmha/certified-community-behavioral-health-clinic/",
+          "locator": "FAQ workforce shortage; clinical staff recruitment and retention context; hiring and recruiting discussed separately",
+          "scope": "workplace sense only; no actual TOEIC frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.in.gov/fssa/dmha/certified-community-behavioral-health-clinic/"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/rɪˈkrut/",
+        "variantCandidates": [],
+        "notation": "broad rhotic US; no vowel length; source notation normalized by AI",
+        "note": "Broad US no vowel length; printed stress agreement, full variants/audio pending.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000054:s01",
+          "pos": "verb",
+          "baselineMeaningKo": "채용하다",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "recruit staff",
+                "ko": "직원을 채용하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "The clinic plans to recruit additional staff.",
+                "ko": "그 병원은 직원을 추가로 채용할 계획이다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.in.gov/fssa/dmha/certified-community-behavioral-health-clinic/"
+          ],
+          "meaningGrammar": "타동사 recruit + 사람/직원; 채용하다, 모집하다. 문맥상 모집 과정이며 채용 완료를 반드시 함축하지 않는다.",
+          "collocationExampleTranslation": "recruit staff 자연스러움. 기존 clinic은 병원으로만 고정하기보다 진료기관/의원 가능. 추가 직원 채용 계획이라는 번역은 의미상 적합.",
+          "proposedPatch": {
+            "meaningKo": "모집하다; 채용하다"
+          },
+          "priorTReview": null
+        }
+      ],
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v0510-preflight",
+        "independentHuman": false,
+        "blinded": false,
+        "priorEditorPatch": null,
+        "directPatch": {
+          "meaningKo": "모집하다; 채용하다"
+        },
+        "reviewerPatch": {
+          "meaningKo": "모집하다; 채용하다",
+          "exampleKo": "그 진료기관은 직원을 추가로 채용할 계획이다."
+        },
+        "meaningGrammarCollocationExampleTranslation": "모집과 채용이 모두 가능한 사전 근거 확인. 기존 예문은 계획이므로 채용하다도 유지 가능. clinic은 기관 규모 미정이므로 진료기관 번역이 더 중립적이다.",
+        "decision": "revision-proposed",
+        "disagreement": "reviewer adds neutral Korean clinic rendering; not applied",
+        "rights": "reference-only; baseline historical own-authored declaration; release clearance pending",
+        "ipa": "written candidates only; audio NOT RUN"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    },
+    {
+      "id": "v000055",
+      "word": "orientation",
+      "editorLedgerBlob": "412cf117dcc2f3f486ef79d6a901dda889f08ff0",
+      "sources": [
+        {
+          "publisher": "Merriam-Webster",
+          "url": "https://www.merriam-webster.com/dictionary/orientation",
+          "locator": "noun 1a and new-employee usage; printed US variants",
+          "scope": "exact POS/sense and printed pronunciation",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        },
+        {
+          "publisher": "Collins",
+          "url": "https://www.collinsdictionary.com/dictionary/english/orientation",
+          "locator": "COBUILD 3; American English WNW noun 3b and RH noun 3; printed IPA variants",
+          "scope": "exact POS/sense and printed pronunciation; US section read",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced"
+        }
+      ],
+      "contexts": [
+        {
+          "publisher": "US Office of Personnel Management",
+          "url": "https://www.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/",
+          "locator": "Orientation section; employee onboarding as extended process, not necessarily one-day session",
+          "scope": "workplace sense only; no actual TOEIC frequency or universal policy",
+          "access": "body",
+          "accessed": "2026-12-03",
+          "rights": "reference-only; original notes; no source passage reproduced",
+          "documentGroup": "https://www.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/"
+        }
+      ],
+      "pronunciation": {
+        "ipaCandidate": "/ˌɔriənˈteɪʃən/",
+        "variantCandidates": [
+          "/ˌɔriɛnˈteɪʃən/",
+          "/ˌoriənˈteɪʃən/"
+        ],
+        "notation": "broad rhotic US; no vowel length; source notation normalized by AI",
+        "note": "MW and Collins US attest weak-vowel and fuller variant; RH also alternate first vowel notation, normalization remains provisional.",
+        "status": "written candidates; full variants and audio NOT RUN; pending"
+      },
+      "senses": [
+        {
+          "senseId": "v000055:s01",
+          "pos": "noun",
+          "baselineMeaningKo": "신규 구성원 대상 안내 교육",
+          "originalFields": {
+            "collocations": [
+              {
+                "en": "attend an orientation",
+                "ko": "안내 교육에 참석하다"
+              }
+            ],
+            "examples": [
+              {
+                "en": "New interns attend an orientation on their first day.",
+                "ko": "신입 인턴은 첫날 안내 교육에 참석한다."
+              }
+            ]
+          },
+          "priorGrade": "U",
+          "proposedGrade": "W1",
+          "contextRefs": [
+            "https://www.opm.gov/policy-data-oversight/human-capital-management/hiring-reform/"
+          ],
+          "meaningGrammar": "명사: 신규 구성원 적응 안내 및 교육 과정. 불가산 과정 의미와 특정 행사 해석 구별; 가산 행사 용법은 추가 직접 문형 확인 필요.",
+          "collocationExampleTranslation": "attend an orientation 문형은 자연스러운 행사 해석이지만 본 업무 문서의 정확한 연어는 미확인. 예문의 첫날은 자체 상황이며 실제 정책 일반화 금지.",
+          "proposedPatch": null,
+          "priorTReview": null
+        }
+      ],
+      "reviewPass": {
+        "actor": "AI same assistant separate sequential pass",
+        "id": "ADR027-review-v0510-preflight",
+        "independentHuman": false,
+        "blinded": false,
+        "priorEditorPatch": null,
+        "directPatch": null,
+        "reviewerPatch": null,
+        "meaningGrammarCollocationExampleTranslation": "안내 교육을 단 하루의 행사로 한정하지 않는다. 현재 예문은 가능하나 a/an 가산 행사 및 정확 연어의 독립 직접 근거가 부족해 HOLD.",
+        "decision": "retain-or-pending",
+        "disagreement": null,
+        "rights": "reference-only; baseline historical own-authored declaration; release clearance pending",
+        "ipa": "written candidates only; audio NOT RUN"
+      },
+      "disposition": "HOLD",
+      "aiQCPassProposed": false,
+      "humanReviewed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "actualFrequency": null,
+      "actualRank": null,
+      "actualCoverage": null
+    }
+  ]
+}
