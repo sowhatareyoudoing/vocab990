@@ -92,3 +92,21 @@ jobs:
           node workstreams/04-vocab/validate-qc-direct-v057.cjs
           node --test workstreams/04-vocab/validate-qc-direct-v057.test.cjs
           if node workstreams/04-vocab/validate-qc-direct-v057.cjs --release; then exit 1; fi
+  voc04-sidecar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Validate ADR027 exact source pins and staging ledger
+        run: |
+          node workstreams/04-vocab/release-adr027/validate-v058.cjs
+          node --test workstreams/04-vocab/release-adr027/validate-v058.test.cjs
+          node workstreams/04-vocab/release-adr027/validate-v058.cjs --benchmark
+      - name: Require closed release gate
+        run: |
+          if node workstreams/04-vocab/release-adr027/validate-v058.cjs --release; then exit 1; fi
