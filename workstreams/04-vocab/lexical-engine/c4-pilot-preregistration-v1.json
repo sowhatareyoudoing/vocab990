@@ -1,0 +1,1647 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "ADR028_C4_PREREGISTERED_SAMPLE",
+  "status": "FROZEN_BEFORE_EVALUATION",
+  "asOf": "2026-12-03",
+  "basisCommit": "834e7388934e74941b3f6c9499c2a72d5a97aac1",
+  "inputs": [
+    {
+      "path": "catalog500.json",
+      "blob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e"
+    },
+    {
+      "path": "lexical-engine/c3-evidence-link-map-v1.json",
+      "blob": "df34d351ff0e8043439926adf1cadecba0f8ecd7"
+    },
+    {
+      "path": "release-adr027/remaining-qc-v0521.json",
+      "blob": "14f5d2647cf755b15243773f9bd1b1f6a3477895"
+    },
+    {
+      "path": "release-adr027/catalog500-disposition-v0521.json",
+      "blob": "06d905b2a1d6a859c71fe984507095cdd54d8c38"
+    },
+    {
+      "path": "lexical-engine/build-risk-queue.cjs",
+      "blob": "87a6821229658abeb1dd43b7b40a5eee5703b10a"
+    }
+  ],
+  "registryBlob": "b540b72f6d2be0f181eb35bc025020c69e8550c9",
+  "genesisSha256": "5be1ff1342f849e34303a50bad32a193ef33f9f8c3aee6ee1d0588522a90538a",
+  "selection": {
+    "method": "Deterministic purposive engineering sample, not random or representative. 5 FIRST100 + 5 STAGING400 per stratum; selected by rules in order, no replacement.",
+    "flags": "C4 screening proxy, not B3 execution or linguistic finding. finance/legal: B3 exact headword set, original topic and B3 EN/KO regex on existing slot/proposal meaning and collocation/example en fields. posPron: B3 set or proposal pattern stress/강세. Other flags from pinned slot/proposal/variant/count metadata. Proposal parent exact existingWordId or null parent matching normalized NFKC trim lowercase headword. Priority = min original queue priority among sibling slots.",
+    "order": "Process ORDINARY then POLYSEMY_PRONUNCIATION then SPECIALIST_UNRESOLVED, FIRST100 then STAGING400 in each. Remove prior selections. Tie-break original min priority asc then wordId ASCII asc.",
+    "ordinary": "single slot, no proposals/multiple POS/POS-pron/CMU>1/recorded IPA variants/distinct-sense, no finance/legal cue, no WordNet POS gap. Rank B2 eligible desc then priority/id.",
+    "poly": "any multiSlot/proposal/multiPos/posPron/multipleCmu/recordedIpaVariants/distinctSense; exclude WordNet gaps. Rank B2 desc, posPron desc, multiPos desc, multiSlot desc, proposal desc, priority/id. Overlap with specialist allowed but disjoint selection.",
+    "specialist": "finance or legal cue or WordNet POS gap. Rank gap desc, B2 desc, both finance+legal desc, priority/id.",
+    "poolCounts": {
+      "ORDINARY_FIRST100": 29,
+      "ORDINARY_STAGING400": 171,
+      "POLYSEMY_PRONUNCIATION_FIRST100": 39,
+      "POLYSEMY_PRONUNCIATION_STAGING400": 174,
+      "SPECIALIST_UNRESOLVED_FIRST100": 44,
+      "SPECIALIST_UNRESOLVED_STAGING400": 114
+    },
+    "allSiblingSlots": true,
+    "proposalPolicy": "Include historical proposal IDs as references only; not additional existing slots or new assignments. No post-outcome replacement; pre-evaluation amendments require explicit approval and preserved original."
+  },
+  "counts": {
+    "words": 30,
+    "slots": 35,
+    "strata": {
+      "ORDINARY": 10,
+      "POLYSEMY_PRONUNCIATION": 10,
+      "SPECIALIST_UNRESOLVED": 10
+    },
+    "cohorts": {
+      "FIRST100": 15,
+      "STAGING400": 15
+    },
+    "b2Classes": {
+      "SYNTHETIC_ONLY": 6,
+      "HISTORICAL_LINK_NOT_ADMITTED": 15,
+      "NO_DIRECT_LINK": 14
+    },
+    "priorGrades": {
+      "T": 8,
+      "U": 26,
+      "W1": 1
+    },
+    "proposalReferences": 4
+  },
+  "evaluationStatus": "NOT_RUN",
+  "rights": "All HOLD. Conditional A metadata-only after freeze; no original data acquisition or external transfer, no language review until D approved.",
+  "sample": [
+    {
+      "wordId": "v000031",
+      "headword": "meeting",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "office",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000031:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "SYNTHETIC_ONLY",
+          "sourceState": "new direct lexical and scoped workplace body",
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "wordnetPosCandidateCount": 6,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000033",
+      "headword": "submit",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "hr",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000033:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "sourceState": "new direct lexical and scoped workplace body",
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "wordnetPosCandidateCount": 10,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000001",
+      "headword": "confirm",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "travel",
+      "usageRelation": null,
+      "legacyId": 0,
+      "legacyPack": 0,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000001:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "wordnetPosCandidateCount": 5,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000002",
+      "headword": "attend",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "office",
+      "usageRelation": null,
+      "legacyId": 1,
+      "legacyPack": 0,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000002:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v053",
+            "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+            "path": "qc-direct-followup-v053.json"
+          },
+          "wordnetPosCandidateCount": 5,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000006",
+      "headword": "deliver",
+      "cohort": "FIRST100",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "logistics",
+      "usageRelation": null,
+      "legacyId": 5,
+      "legacyPack": 0,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000006:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v054",
+            "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+            "path": "qc-direct-followup-v054.json"
+          },
+          "wordnetPosCandidateCount": 12,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-036",
+      "headword": "contribute",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 3,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b02-036:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "sourceState": "new direct dictionary only",
+          "historicalLink": {
+            "version": "v0521",
+            "blob": "aef0cf8da0889e1ee6c11d8972abcc14ef3c8404",
+            "path": "release-adr027/qc-direct-v0521.json"
+          },
+          "wordnetPosCandidateCount": 4,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-060",
+      "headword": "expertise",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b02-060:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 1,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-061",
+      "headword": "feedback",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b02-061:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-063",
+      "headword": "franchise",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b02-063:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 3,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-073",
+      "headword": "interview",
+      "cohort": "STAGING400",
+      "stratum": "ORDINARY",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b02-073:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000034",
+      "headword": "request",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": true,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "office",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [
+        "pilot-012"
+      ],
+      "slots": [
+        {
+          "slotId": "v000034:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "sourceState": "new direct lexical and scoped workplace body",
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000032",
+      "headword": "notice",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "office",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000032:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "SYNTHETIC_ONLY",
+          "sourceState": "new direct lexical and scoped workplace body",
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "wordnetPosCandidateCount": 7,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000003",
+      "headword": "purchase",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "sales",
+      "usageRelation": null,
+      "legacyId": 2,
+      "legacyPack": 0,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000003:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v053",
+            "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+            "path": "qc-direct-followup-v053.json"
+          },
+          "wordnetPosCandidateCount": 1,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        },
+        {
+          "slotId": "v000003:s02",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v053",
+            "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+            "path": "qc-direct-followup-v053.json"
+          },
+          "wordnetPosCandidateCount": 4,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000038",
+      "headword": "discount",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "sales",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [
+        "pilot-011"
+      ],
+      "slots": [
+        {
+          "slotId": "v000038:s01",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "wordnetPosCandidateCount": 4,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000039",
+      "headword": "refund",
+      "cohort": "FIRST100",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "service",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [
+        "pilot-001"
+      ],
+      "slots": [
+        {
+          "slotId": "v000039:s01",
+          "pos": "noun",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b02-047",
+      "headword": "director",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 3,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b02-047:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "SYNTHETIC_ONLY",
+          "sourceState": "new direct lexical and scoped workplace body",
+          "historicalLink": {
+            "version": "v0521",
+            "blob": "aef0cf8da0889e1ee6c11d8972abcc14ef3c8404",
+            "path": "release-adr027/qc-direct-v0521.json"
+          },
+          "wordnetPosCandidateCount": 5,
+          "cmuHeadwordVariantCount": 4,
+          "sourceCandidateKeys": [
+            "collins-online",
+            "merriam-webster-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b04-092",
+      "headword": "appropriate",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "distinct-sense-candidate",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b04-092:g",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        },
+        {
+          "slotId": "c500-b04-092:t",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 1,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b01-005",
+      "headword": "address",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "originalPriority": 2,
+      "topic": null,
+      "usageRelation": "distinct-sense-candidate",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b01-005:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 8,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        },
+        {
+          "slotId": "c500-b01-005:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 10,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "originalPriority": 2,
+      "topic": null,
+      "usageRelation": "distinct-sense-candidate",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b01-009:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        },
+        {
+          "slotId": "c500-b01-009:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 6,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b01-014",
+      "headword": "present",
+      "cohort": "STAGING400",
+      "stratum": "POLYSEMY_PRONUNCIATION",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": true,
+        "proposal": false,
+        "multiPos": true,
+        "posPron": true,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": true,
+        "wordnetGap": false
+      },
+      "originalPriority": 2,
+      "topic": null,
+      "usageRelation": "distinct-sense-candidate",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b01-014:g",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 3,
+          "cmuHeadwordVariantCount": 3,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        },
+        {
+          "slotId": "c500-b01-014:t",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 13,
+          "cmuHeadwordVariantCount": 3,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000035",
+      "headword": "approve",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": true,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "finance",
+      "usageRelation": null,
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000035:s01",
+          "pos": "verb",
+          "priorGrade": "T",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v058",
+            "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+            "path": "release-adr027/qc-direct-v058.json"
+          },
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000005",
+      "headword": "receipt",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": true,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": true,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "service",
+      "usageRelation": null,
+      "legacyId": 4,
+      "legacyPack": 0,
+      "proposalIds": [
+        "pilot-006"
+      ],
+      "slots": [
+        {
+          "slotId": "v000005:s01",
+          "pos": "noun",
+          "priorGrade": "W1",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v052",
+            "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+            "path": "qc-direct-followup-v052.json"
+          },
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000009",
+      "headword": "mandatory",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": false,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "hr",
+      "usageRelation": null,
+      "legacyId": 8,
+      "legacyPack": 1,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000009:s01",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v054",
+            "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+            "path": "qc-direct-followup-v054.json"
+          },
+          "wordnetPosCandidateCount": 1,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000011",
+      "headword": "reimburse",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "finance",
+      "usageRelation": null,
+      "legacyId": 10,
+      "legacyPack": 1,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000011:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v052",
+            "blob": "1f63c511a1307174ff8d2eb2d6e51642879d5ef5",
+            "path": "qc-direct-followup-v052.json"
+          },
+          "wordnetPosCandidateCount": 2,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "ahd-online",
+            "cambridge-online",
+            "collins-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "v000013",
+      "headword": "allocate",
+      "cohort": "FIRST100",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": true,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 0,
+      "topic": "finance",
+      "usageRelation": null,
+      "legacyId": 12,
+      "legacyPack": 2,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "v000013:s01",
+          "pos": "verb",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v055",
+            "blob": "b2f3ccea901e8879896c66cb55fea87f99f78d75",
+            "path": "qc-direct-followup-v055.json"
+          },
+          "wordnetPosCandidateCount": 1,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [
+            "cambridge-online",
+            "collins-online"
+          ],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-078",
+      "headword": "goods",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": true
+      },
+      "originalPriority": 3,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b03-078:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "wordnetPosCandidateCount": 0,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-095",
+      "headword": "retail",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": true
+      },
+      "originalPriority": 3,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b03-095:t",
+          "pos": "adjective",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "wordnetPosCandidateCount": 0,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b04-095",
+      "headword": "despite",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": false,
+        "legal": false,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": true
+      },
+      "originalPriority": 3,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b04-095:t",
+          "pos": "preposition",
+          "priorGrade": "U",
+          "b2Class": "HISTORICAL_LINK_NOT_ADMITTED",
+          "sourceState": "historical direct link; not recertified",
+          "historicalLink": {
+            "version": "v051",
+            "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+            "path": "qc-direct-followup-v051.json"
+          },
+          "wordnetPosCandidateCount": 0,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-002",
+      "headword": "bankruptcy",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": true,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": true,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b03-002:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 3,
+          "cmuHeadwordVariantCount": 2,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    },
+    {
+      "wordId": "c500-b03-031",
+      "headword": "insurance",
+      "cohort": "STAGING400",
+      "stratum": "SPECIALIST_UNRESOLVED",
+      "selectionFlags": {
+        "finance": true,
+        "legal": true,
+        "multiSlot": false,
+        "proposal": false,
+        "multiPos": false,
+        "posPron": false,
+        "multipleCmu": false,
+        "recordedIpaVariants": false,
+        "distinctSense": false,
+        "wordnetGap": false
+      },
+      "originalPriority": 1,
+      "topic": null,
+      "usageRelation": "general-sense-in-toeic-context",
+      "legacyId": null,
+      "legacyPack": null,
+      "proposalIds": [],
+      "slots": [
+        {
+          "slotId": "c500-b03-031:t",
+          "pos": "noun",
+          "priorGrade": "U",
+          "b2Class": "NO_DIRECT_LINK",
+          "sourceState": "no direct link",
+          "historicalLink": null,
+          "wordnetPosCandidateCount": 3,
+          "cmuHeadwordVariantCount": 1,
+          "sourceCandidateKeys": [],
+          "rightsStatus": "HOLD",
+          "reviewStatus": "NOT_RUN"
+        }
+      ],
+      "actualExamMetrics": {
+        "frequency": null,
+        "rank": null,
+        "coverage": null
+      },
+      "status": "HOLD"
+    }
+  ]
+}
