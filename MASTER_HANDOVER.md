@@ -1,5 +1,11 @@
 # MASTER_HANDOVER — 통합 업무 인수인계
 
+## 12:43 KST 재개 기준
+2026-12-03 12:43 KST | 00-2 총괄 | 사용자 보고 Codex 한도 도달, 06-2 완료. 원격 검토에 따른 일시 중지/종료 기록; 신규 구현·통합·배포 승인 아님.
+[상태 체크포인트](STATUS_20261203_1243.md) 참고. Codex 같은 branch/최종 CI 확인 후 재개, 06-2 및05 승인 업무 종료, 04-3 ADR027 계속.
+---
+
+
 ## Codex Phase4 최신 승인
 2026-12-03 KST | 00-2 총괄 | ADR-023 Phase3 후속 업무 종료 인정, Phase4 독립 저장 안전성 개선 승인. 운영 통합/출시/main 병합/보호 설정 미승인.
 [Phase4 업무 명세](ADR023_PHASE4_PERSISTENCE_TASK.md) 우선. Phase3 종료, #4/#5 Draft, #3 feature/visual-05 병합 완료. Codex 신규 독립 codex/adr023-phase4-persistence from a9220323501a593de093864a9eea274af6981679; 기존 03 동결, 04-3 계속. 운영/실기기/Phase5 미승인.
