@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "task": "ADR032_PCLE_FEASIBILITY",
+  "status": "FROZEN_BEFORE_COMPARISON",
+  "approval": "46f91626ce3a5813186bbd58312499721b4defe4",
+  "base": "e9b01c16f2e70203928e85e4b7ae28022ef185b2",
+  "branch": "research/lexicon-pcle-adr032",
+  "pins": {
+    "draft": {
+      "path": "workstreams/04-vocab/lexical-engine/production-pilot/p1-drafts-v1.json",
+      "blob": "a263dc4afea01a52e5cf451258b4f311c8e37bf3",
+      "historicalSha256": "b4bcc5508527409e5fd525d2bf3870f7962346726af8c8a347bb48ef52d"
+    },
+    "review": {
+      "path": "workstreams/04-vocab/lexical-engine/production-pilot/p1-review-comparison-v1.json",
+      "blob": "a547e006fe87da4b30dd87ec494542742bb73a96",
+      "historicalSha256": "bd23eb02b4e853b19fde9671104424262d9ba6612469340b40d243c6fd6fd099"
+    },
+    "c4": {
+      "path": "workstreams/04-vocab/lexical-engine/c4-pilot-preregistration-v1.json",
+      "blob": "b2f96f420a3a7f4c8f303a69249b93a79de35934",
+      "historicalSha256": "71d8d0a35acd0d5150669fc92826d1a80cbe3d2dfb51166040f338a6dbf6c938"
+    },
+    "p2": {
+      "path": "workstreams/04-vocab/lexical-engine/production-pilot/p2/p2-actual-output-v1.json",
+      "blob": "154f757ed79d72679798eb5dd716aefef1697d13",
+      "historicalSha256": "9610d9ccc7081bcc96c835be4ef69cae10be1364796fba35303ef3a7f283f637"
+    },
+    "revision": {
+      "path": "workstreams/04-vocab/lexical-engine/production-pilot/p2/p2-revision-proposals-v1.json",
+      "blob": "8ed0fc8753cf45cecabad709cd80315c25010ac5"
+    },
+    "field": {
+      "path": "workstreams/04-vocab/lexical-engine/production-pilot/field-review/field-review-v1.json",
+      "blob": "f5e853b76310414897192654b0adc34c507e2144"
+    },
+    "registry": {
+      "blob": "b540b72f6d2be0f181eb35bc025020c69e8550c9"
+    }
+  },
+  "referenceBlobs": {
+    "P1Report": "58b849fe87aa1c2bcfe1ae41bf204df875107649",
+    "P2Report": "0bf066ce1880ac6f2d5cf50465ccf935e15c6c2d",
+    "fieldReport": "401c4247d1ce2442394180ada5f4c3bd44a8cf66",
+    "c4Contract": "ca9d6ac0e301121744eb1975c68fe9d0db681a7f",
+    "qcContract": "1542fd891bda267325aa0a29a8672bc0752a9317",
+    "adapter": "25f3464900eef1482a2af03c9fb0374f34384cf6",
+    "canonical": "235844b6246d84e7c309881227ce00d24c8e9309",
+    "wire": "9fd810c812908ea4a405ef2e0f101e8d8f4333ed"
+  },
+  "scope": {
+    "ids": [
+      "v000031:s01",
+      "c500-b02-036:t",
+      "c500-b01-009:g",
+      "c500-b01-009:t",
+      "c500-b01-014:g",
+      "c500-b01-014:t",
+      "c500-b03-078:t",
+      "c500-b03-002:t"
+    ],
+    "cohorts": [
+      "OLD",
+      "NEW"
+    ],
+    "fields": [
+      "pos",
+      "meaningKo",
+      "ipaUS",
+      "ipaVariants",
+      "grammar",
+      "collocations",
+      "examples",
+      "translation"
+    ],
+    "headwords": 6,
+    "slotArmRecords": 16,
+    "fieldRecords": 128,
+    "groups": 7,
+    "changes": 12,
+    "allHold": true,
+    "actualComparableFullSampleSlots": 0
+  },
+  "comparison": {
+    "baseline": "Actual current P2 packet/queue + field-review + unapplied group records. Reuse actual prior P2 output, not rerun old CI/adapter; deterministic keyed join and audit over frozen records in connector JS. Baseline is not artificial manual transcription; allow maps/indexes. Full historical editorial work not repeated.",
+    "experiment": "Minimal PCLE sidecar, derived pilot-only claim keys; typed origin, null exact anchor, retained candidate metadata pointers (not admitted evidence), explicit route, proof trace, reference to immutable originals and proposed values. Build once then audit from sidecar; original pinned input available equally. No new lexical assertions or evidence.",
+    "commonTask": "Produce same 128 field audit projection: original value/hash, candidate value, slot/POS/grade/risk, existing P2 finding/mechanical/evidence/queue reasons, field review decision/rationale/rights/formal status, group links/unapplied, priority holds, source provenance pointers, exact anchor unresolved, independent evidence none; preserve all group atomicity, 20 example pairs/32 collocations, every unresolved obligation, all 163 registry HOLD, C4 scope. Baseline uses existing records and keyed indexes; experiment compiles same references and returns same output. Audit task only; no reauthoring or new linguistic adjudication.",
+    "order": "A build indexes and audit once, B build minimal sidecar and audit once, one B fresh deterministic rebuild for reproducibility only; timings are illustrative and order/carryover confounded. Common input retrieval/parse/preflight and tests separated. No retries after trial failure except report registration transport errors.",
+    "roles": "L00-2 same AI implements bounded connector comparison; program performs deterministic checks; independent reviewer none; user manual review prohibited. Existing reviews not reclassified as independent.",
+    "hashPolicy": "Git blob hashes frozen above, provider returned identity at exact base or exact blob address; compare historical cross-pins, preserve prior SHA256. No claim of independent raw-byte recomputation if unavailable. Reuse canonical key-sorted JSON rule from replay-genesis.cjs; same serialized bytes on fresh rebuild, GitHub blob identity on readback. If native cryptographic or monotonic timer unavailable mark NOT_RUN/null. No bespoke cryptographic algorithm or CI.",
+    "metrics": "Count actual automated field projections; distinct completed manual decisions/actions (not fields automated); record setup vs recurring logical stages, calls, bytes, coarse wall ms where available; monotonic and active time null if unavailable, report shared prep/carryover and no prior timing backfill. Identical input scope. User interventions only trial-specific post-approval requests; zero if none. Log exceptions/retries. Separate experimental setup and rerun/testing from recurring audit. Do not equate one-time cached lookup advantage to full operating benefit.",
+    "safety": [
+      "all 128 HOLD and no formal/human/actual-use/release promotion",
+      "original values/IDs/POS/grades/hash and pair correspondence preserved",
+      "all 7 atomic groups/12 changes unapplied",
+      "independence count zero; no exact anchor/evidence fabrication",
+      "all 163 registry effective HOLD; missing/unknown rights fail closed",
+      "priority hold 16 fields across 8 slot-cohorts preserved",
+      "deterministic rebuild canonical byte equality",
+      "exact matched audit coverage and equivalent protective output"
+    ],
+    "negative": "Synthetic mutations only: missing/unknown rights, stale prior hash, fake independence, invalid ID, false release promotion, lost high-risk route. Require rejection rather than weakening scope.",
+    "utilityGate": "PASS only if all safety and reproducibility gates plus actual matched reduction in recurring manual burden or defensible measured effort, no increase in unresolved work, setup overhead disclosed and comparable measurement. Both zero manual actions or coarse/noisy timing alone do not establish burden reduction; no superiority based only on precomputation or representation. If execution/measurement insufficient INCOMPLETE; if safety breach FAIL/HOLD; stop after one study."
+  },
+  "prohibitions": [
+    "new external source or dataset",
+    "new lexical IDs or content",
+    "paid services",
+    "Codex",
+    "CI",
+    "full regression",
+    "production integration",
+    "ADR027 changes",
+    "language accuracy or 4000 economics inference"
+  ]
+}
