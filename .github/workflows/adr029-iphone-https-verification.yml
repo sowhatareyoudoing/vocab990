@@ -14,7 +14,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import urllib.request, urllib.parse, urllib.error, hashlib, json, struct, re, concurrent.futures
-          origin='https://vocab990-apotheosis-qa.yoosj07.workers.dev'
+          origin='https://vocab990-apotheosis-iphone-qa.pages.dev'
           prefix='/adr029-private-qa/'
           release='v3.5.1-rc.1'
           pins={
