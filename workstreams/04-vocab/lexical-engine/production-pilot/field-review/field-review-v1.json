@@ -1,0 +1,3151 @@
+{
+  "schemaVersion": 1,
+  "type": "ADR028_ACTUAL_FIELD_REVIEW",
+  "asOf": "2026-12-04",
+  "operator": "L00-2",
+  "branch": "feature/lexical-engine-adr028-field-review",
+  "baseCommit": "1ff1698545238e655147007148822a135bd11252",
+  "decisionCommit": "fadf8afde1d0c9241fd14a75d8a147586968695f",
+  "decisionBlob": "ad2aa7439aeb6619bd833f90208757b6258b06b3",
+  "pins": {
+    "draft": "a263dc4afea01a52e5cf451258b4f311c8e37bf3",
+    "revision": "8ed0fc8753cf45cecabad709cd80315c25010ac5",
+    "p2Output": "154f757ed79d72679798eb5dd716aefef1697d13",
+    "registry": "b540b72f6d2be0f181eb35bc025020c69e8550c9",
+    "checkpoint": "b9a495843b7e0c116fc9dc7f708f37d3ae6b36b300e57af8f7baddecbc0306cf"
+  },
+  "status": "INCOMPLETE",
+  "workstream": "PAUSE",
+  "reviewMode": "SAME_AI_SAME_CONVERSATION_ACTUAL_EDITORIAL_REVIEW_NOT_INDEPENDENT",
+  "counts": {
+    "slotArmRecords": 16,
+    "fieldRecords": 128,
+    "standardFieldRecords": 32,
+    "groupCount": 7,
+    "proposedFields": 12,
+    "editorialRecommend": 12,
+    "editorialUncertain": 40,
+    "editorialRetain": 76,
+    "examplePairs": 20,
+    "collocationPairs": 32,
+    "independentDirect": 0,
+    "independentContext": 0,
+    "independentHumanAudio": 0,
+    "formalPass": 0,
+    "applied": 0
+  },
+  "groups": [
+    {
+      "proposalGroup": 1,
+      "arm": "OLD",
+      "slotId": "v000031:s01",
+      "wordId": "v000031",
+      "headword": "meeting",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "영문 schedule 및 회의 날짜·상대·주체가 유지되고 번역이 간결해졌다. 예문 ko와 별도 translation 값이 동일하므로 함께 채택 권고.",
+      "changes": [
+        {
+          "field": "translation",
+          "priorSha256": "e03d8ccdd592fe32806ba7626b42791420683e7b8cdee9e80f24c1c22f107eb5",
+          "originalValue": [
+            "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+          ],
+          "proposedValue": [
+            "우리는 공급업체와의 회의를 목요일로 잡았다."
+          ],
+          "reviewedCandidateValue": [
+            "우리는 공급업체와의 회의를 목요일로 잡았다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        },
+        {
+          "field": "examples",
+          "priorSha256": "adec58a26961010c807a6f916fe12e2c8c0a9652badbd8e7cb93e5467afdad10",
+          "originalValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 공급업체와의 회의를 목요일로 잡았다."
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 공급업체와의 회의를 목요일로 잡았다."
+            }
+          ],
+          "trigger": "COUPLED_TRANSLATION_SYNC",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    },
+    {
+      "proposalGroup": 2,
+      "arm": "OLD",
+      "slotId": "c500-b01-009:g",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "professional conduct는 직업인으로서의 행동을 가리키는 문맥에 맞는다. 직업윤리 그 자체로 좁히지 않아 원 의미 보존. 다소 딱딱하지만 학습용 연어 풀이로 수용 가능.",
+      "changes": [
+        {
+          "field": "collocations",
+          "priorSha256": "5d9aa278ed86833e7461a9bfcaf9ec11f91115008c9de51ce74346b53166fc23",
+          "originalValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업적 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    },
+    {
+      "proposalGroup": 3,
+      "arm": "OLD",
+      "slotId": "c500-b01-009:g",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "handbook의 직원 안내서 번역이 규정 문맥에 적절하다. sets standards를 기준이 명시된 것으로 옮기는 것은 문맥상 허용 가능한 후보이나 직역은 아니다. 영어 문장 및 기준의 대상 유지.",
+      "changes": [
+        {
+          "field": "translation",
+          "priorSha256": "391efb7ede29eb39667b833a4e16c028f50eeeca73eadfa3d27d4353a0743c9c",
+          "originalValue": [
+            "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+          ],
+          "proposedValue": [
+            "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+          ],
+          "reviewedCandidateValue": [
+            "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        },
+        {
+          "field": "examples",
+          "priorSha256": "114ccdf902f9bc5d0d69f3d82951a13cee9dbadd29ee616a80a45344bccb684e",
+          "originalValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+            }
+          ],
+          "trigger": "COUPLED_TRANSLATION_SYNC",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    },
+    {
+      "proposalGroup": 4,
+      "arm": "NEW",
+      "slotId": "v000031:s01",
+      "wordId": "v000031",
+      "headword": "meeting",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "arrange의 일정 마련 의미, 금요일 및 유통업체가 유지된다. 원문보다 번역이 간결하고 두 번역 필드 동기화가 적절하다.",
+      "changes": [
+        {
+          "field": "translation",
+          "priorSha256": "178eb4a4dc66d7de33003db881a132431857674da4d023d43696669030a76186",
+          "originalValue": [
+            "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+          ],
+          "proposedValue": [
+            "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+          ],
+          "reviewedCandidateValue": [
+            "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        },
+        {
+          "field": "examples",
+          "priorSha256": "f3841396751cbd81a4fd6d849e189df15c7b57c39e519e92239c7fb44b0269b4",
+          "originalValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+            }
+          ],
+          "trigger": "COUPLED_TRANSLATION_SYNC",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    },
+    {
+      "proposalGroup": 5,
+      "arm": "NEW",
+      "slotId": "c500-b01-009:g",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "직업인으로서의 행동이라는 설명은 professional conduct의 문맥을 보존한다. 적절한 행동이라는 별도 연어도 유지된다.",
+      "changes": [
+        {
+          "field": "collocations",
+          "priorSha256": "fea65ad808e2edac25bfc753747aba1059a4de048f273853a37aae25908215fc",
+          "originalValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업적 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    },
+    {
+      "proposalGroup": 6,
+      "arm": "NEW",
+      "slotId": "c500-b01-009:g",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "직원이 고객을 방문한다는 한 가지 상황으로 명시해 모호성을 제거했다. 원문의 두 가능한 방향 중 하나를 선택한 자체 예문 수정이며 원문 번역의 유일한 정답으로 보지 않는다. expected의 요구 뉘앙스는 업무 규범 문맥에서 허용 가능한 후보.",
+      "changes": [
+        {
+          "field": "examples",
+          "priorSha256": "2418d27423d7e1b2ff5cd5def09284667bd241999109e662554d57882f41ba85",
+          "originalValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct during client visits.",
+              "ko": "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct when they visit clients.",
+              "ko": "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct when they visit clients.",
+              "ko": "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        },
+        {
+          "field": "translation",
+          "priorSha256": "5ae4e9571db4dbf5ffbb3fae1202c2d1ab97341e6118554872223fce71adc7b5",
+          "originalValue": [
+            "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+          ],
+          "proposedValue": [
+            "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+          ],
+          "reviewedCandidateValue": [
+            "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    },
+    {
+      "proposalGroup": 7,
+      "arm": "NEW",
+      "slotId": "c500-b03-078:t",
+      "wordId": "c500-b03-078",
+      "headword": "goods",
+      "decision": "RECOMMEND_ATOMIC_CANDIDATE_ONLY",
+      "rationale": "시설을 주어로 쓴 환유 대신 직원을 주어로 구체화했다. staff return의 복수 일치와 상품 반송이라는 의미, 매주 금요일 및 공급업체를 유지한다.",
+      "changes": [
+        {
+          "field": "examples",
+          "priorSha256": "452a3601bd15c3c2fe5ff6c81f2bab2efa908361c6a4f2c20b3c35fa72118c0f",
+          "originalValue": [
+            {
+              "en": "The warehouse returns damaged goods to the supplier every Friday.",
+              "ko": "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "Warehouse staff return damaged goods to the supplier every Friday.",
+              "ko": "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "reviewedCandidateValue": [
+            {
+              "en": "Warehouse staff return damaged goods to the supplier every Friday.",
+              "ko": "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        },
+        {
+          "field": "translation",
+          "priorSha256": "c9c46f7814e65cd806d8c56a8452a7b986797c1d0d6f4b1870ff8fe5869ef498",
+          "originalValue": [
+            "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "proposedValue": [
+            "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "reviewedCandidateValue": [
+            "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "editorialDecision": "RECOMMEND_CANDIDATE",
+          "status": "HOLD",
+          "applied": false
+        }
+      ],
+      "applied": false,
+      "independentEvidence": false,
+      "humanReviewed": false,
+      "status": "HOLD"
+    }
+  ],
+  "rows": [
+    {
+      "arm": "OLD",
+      "wordId": "v000031",
+      "headword": "meeting",
+      "slotId": "v000031:s01",
+      "pos": "noun",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "회의라는 사건 명사. a meeting 및 복수 meetings와 일치하는 명사 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "회의",
+          "priorSha256": "09d1d5d4817811fc13fdf85453ed745f658d1906daed5f39ea8191088b244b42",
+          "reviewedCandidateValue": "회의",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "업무 회의라는 기존 목표 의미와 예문이 일치. 우연한 만남 등 다른 의미 추가하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈmiːtɪŋ/",
+          "priorSha256": "20b515a7480078af0582da61d00b8997c4c8a0e5ac87e8d0502d3ac6b85875fb",
+          "reviewedCandidateValue": "/ˈmiːtɪŋ/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "첫 음절 강세의 두 음절 후보. P1 좁은 CMU 대응 일치 기록만 보조적으로 참고; 미국식 표기와 실제 발음 독립 미검증.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "null은 변이 부재가 아닌 완전성 미확정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "가산명사; 단수에는 관사 또는 한정사가 필요하다.",
+            "a meeting with + 사람/팀"
+          ],
+          "priorSha256": "8ff37729dffd209b05b3dae09a86d0ce992c9d8abd911422d631712227684f3d",
+          "reviewedCandidateValue": [
+            "가산명사; 단수에는 관사 또는 한정사가 필요하다.",
+            "a meeting with + 사람/팀"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "회의 의미의 가산명사 및 with 참석 상대 구조 적절한 초안. 한정사 설명은 단수 일반 명사 용법에 한정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "schedule a meeting",
+              "ko": "회의 일정을 잡다"
+            },
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "priorSha256": "5e542c138abc2219fcab474b58c8604bbcc368bae379f827e488e337895ca4c3",
+          "reviewedCandidateValue": [
+            {
+              "en": "schedule a meeting",
+              "ko": "회의 일정을 잡다"
+            },
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "schedule/arrange와 attend는 회의를 잡거나 참석한다는 각각 다른 행위를 나타냄. 한국어 풀이와 대응.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+            }
+          ],
+          "priorSha256": "adec58a26961010c807a6f916fe12e2c8c0a9652badbd8e7cb93e5467afdad10",
+          "reviewedCandidateValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 공급업체와의 회의를 목요일로 잡았다."
+            }
+          ],
+          "proposalGroup": 1,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "공급업체/유통업체와 회의를 특정 요일에 마련하는 자체 업무 문장. 수정안은 영문 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+          ],
+          "priorSha256": "e03d8ccdd592fe32806ba7626b42791420683e7b8cdee9e80f24c1c22f107eb5",
+          "reviewedCandidateValue": [
+            "우리는 공급업체와의 회의를 목요일로 잡았다."
+          ],
+          "proposalGroup": 1,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "회사의 회의 주체·상대·요일 및 일정 잡기 의미 유지. 수정안의 간결한 한국어 후보 권고.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b02-036",
+      "headword": "contribute",
+      "slotId": "c500-b02-036:t",
+      "pos": "verb",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "verb",
+          "priorSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "reviewedCandidateValue": "verb",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "기여와 기부의 동사 용법을 각각 목적어 없는 to 구조와 직접 목적어 구조로 보여 줌.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "기여하다; 기부하다",
+          "priorSha256": "28d7c6a3fff4f6b9b6b700b17d71455dd4e750a76b3f703935a3c1f4ed9d8f49",
+          "reviewedCandidateValue": "기여하다; 기부하다",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "기여하다와 기부하다 두 기존 의미가 각 예문에 대응. 기여는 원인·도움, 기부는 자원 제공 맥락으로 구분.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/kənˈtrɪbjuːt/",
+          "priorSha256": "8312aa49c1a9b65b005d4b0e610d9148dc7ace3288c2d5509d2e2de53f6d1ad4",
+          "reviewedCandidateValue": "/kənˈtrɪbjuːt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "두 번째 음절 강세 후보는 P1 좁은 CMU 대응 일치 기록이 있으나 독립 미국식 사전·음성 및 다른 강세 변이 미검증.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "강세 위치 차이를 포함한 가능한 변이의 범위·빈도 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "contribute to + 명사/동명사",
+            "contribute + 목적어 + to + 대상"
+          ],
+          "priorSha256": "e32012323dda955cc2a2977d595423a4da63376531acd2d8dec3aeb63a3245ea",
+          "reviewedCandidateValue": [
+            "contribute to + 명사/동명사",
+            "contribute + 목적어 + to + 대상"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "to는 전치사로 명사·동명사와 결합하는 기여 구조; 기부 용법은 금액 등의 직접 목적어 및 수혜 대상 to. 두 의미를 섞지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "contribute to a project's success",
+              "ko": "프로젝트의 성공에 기여하다"
+            },
+            {
+              "en": "contribute money to a charity",
+              "ko": "자선단체에 돈을 기부하다"
+            }
+          ],
+          "priorSha256": "5c0eee789f40a2017eaaf787db3d77c0ff868c4bf854d09e6273a5459dd1833c",
+          "reviewedCandidateValue": [
+            {
+              "en": "contribute to a project's success",
+              "ko": "프로젝트의 성공에 기여하다"
+            },
+            {
+              "en": "contribute money to a charity",
+              "ko": "자선단체에 돈을 기부하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "프로젝트 성공/서비스 개선에 기여와 자선단체/기금에 돈 기부를 구별한 자연스러운 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The revised delivery schedule contributed to the project's success.",
+              "ko": "수정된 배송 일정은 프로젝트의 성공에 기여했다."
+            },
+            {
+              "en": "The company contributed money to a local charity.",
+              "ko": "회사는 지역 자선단체에 돈을 기부했다."
+            }
+          ],
+          "priorSha256": "b427b6ba7cc5a374d9c68acafdb010396496d181faa35fc75754da4d72d8b83c",
+          "reviewedCandidateValue": [
+            {
+              "en": "The revised delivery schedule contributed to the project's success.",
+              "ko": "수정된 배송 일정은 프로젝트의 성공에 기여했다."
+            },
+            {
+              "en": "The company contributed money to a local charity.",
+              "ko": "회사는 지역 자선단체에 돈을 기부했다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "각각 두 예문이 기여·기부 의미를 독립적으로 나타냄. NEW contributed to reducing은 to 뒤 동명사 구조 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "수정된 배송 일정은 프로젝트의 성공에 기여했다.",
+            "회사는 지역 자선단체에 돈을 기부했다."
+          ],
+          "priorSha256": "f5daeb8ae5d50201d2028b3f6dda70e57edbef51558e24b0a79c36006f8b05c3",
+          "reviewedCandidateValue": [
+            "수정된 배송 일정은 프로젝트의 성공에 기여했다.",
+            "회사는 지역 자선단체에 돈을 기부했다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 배송 일정·프로젝트·지역 자선단체, NEW 예약 시스템·대기 시간·구호 기금 및 several의 수량 정보 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "slotId": "c500-b01-009:g",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "행동 양식을 나타내는 명사로 실시 동사와 구별.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "행동; 행실",
+          "priorSha256": "00213f1cb0761e8217eceb2d5603df0f4c3f395c79007b55232a94c38ed8a557",
+          "reviewedCandidateValue": "행동; 행실",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "행동·행실은 사람의 행동 양식 의미에 적합한 후보; 관리/수행의 다른 명사 의미는 추가하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈkɑːndʌkt/",
+          "priorSha256": "87ba767c943f7c8ed5bbfc85e4071238a2ec25815a00926ca06b722aae763372",
+          "reviewedCandidateValue": "/ˈkɑːndʌkt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "명사 첫 음절 강세 후보. P1 headword encoding match는 명사 대응 증명이 아님; 동사 대비 강세는 AI 판단만.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "명사의 모든 변이와 품사 연결 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "이 의미에서는 일반적으로 불가산명사.",
+            "conduct toward + 사람"
+          ],
+          "priorSha256": "c3327a17a32b4a4421977d6541cd487139e85d74e24a6438917da2eaa85f9269",
+          "reviewedCandidateValue": [
+            "이 의미에서는 일반적으로 불가산명사.",
+            "conduct toward + 사람"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "행동 양식 의미에서 불가산이라는 범위 한정이 적절한 후보. toward 상대 구조는 다른 뜻으로 일반화하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업적 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "priorSha256": "5d9aa278ed86833e7461a9bfcaf9ec11f91115008c9de51ce74346b53166fc23",
+          "reviewedCandidateValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "proposalGroup": 2,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "professional conduct의 한국어 풀이 개선 후보 권고; employee/appropriate conduct 의미 구별 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+            }
+          ],
+          "priorSha256": "114ccdf902f9bc5d0d69f3d82951a13cee9dbadd29ee616a80a45344bccb684e",
+          "reviewedCandidateValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+            }
+          ],
+          "proposalGroup": 3,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "OLD 직원 안내서의 행동 기준; NEW 직원이 고객을 방문할 때의 행동 규범으로 수정해 모호성 감소.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+          ],
+          "priorSha256": "391efb7ede29eb39667b833a4e16c028f50eeeca73eadfa3d27d4353a0743c9c",
+          "reviewedCandidateValue": [
+            "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+          ],
+          "proposalGroup": 3,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "OLD handbook 번역 개선 및 NEW 방문 주체 명시 후보 권고. 두 번역 필드 동기화 확인.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "slotId": "c500-b01-009:t",
+      "pos": "verb",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "verb",
+          "priorSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "reviewedCandidateValue": "verb",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "조사·점검·감사를 목적어로 취하는 동사 후보. 명사와 구분.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "실시하다; 수행하다",
+          "priorSha256": "663e635f3bf12806ab70e805356393260221d250a3ea1dd5d80d9c6a6b81b1a3",
+          "reviewedCandidateValue": "실시하다; 수행하다",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "실시하다·수행하다의 활동 의미 범위 유지; 인도하거나 전도한다는 다른 의미 제외.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/kənˈdʌkt/",
+          "priorSha256": "94d56794975f954f93078d168c48ac2cdb8fac8936a593db20313a13f1b88d5d",
+          "reviewedCandidateValue": "/kənˈdʌkt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "AI 판단상 동사 후행 음절 강세가 명사와 대비되는 후보이나 P1 정확 일치 미확인. 첫 모음·강세·실제 POS 대응을 독립 확인하지 못함; 수정값 추정 금지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "동사 변이의 실제 개수 및 품사 대응 미확정. CMU 순번을 품사에 대응하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "타동사; conduct + 조사/검사 등 활동을 나타내는 목적어.",
+            "be conducted + by + 행위자"
+          ],
+          "priorSha256": "04c110587200ce1a2e41f890220b4a814ae7b4ba7a3e247cd3e407f126e26537",
+          "reviewedCandidateValue": [
+            "타동사; conduct + 조사/검사 등 활동을 나타내는 목적어.",
+            "be conducted + by + 행위자"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "조사/점검/감사 직접 목적어 및 행위자 by 수동 구조 후보 적절.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "conduct an audit",
+              "ko": "감사를 실시하다"
+            },
+            {
+              "en": "conduct a survey",
+              "ko": "설문조사를 실시하다"
+            }
+          ],
+          "priorSha256": "2c9e56b34badebdb649e7de11ecc3208195d9ff91b5774ab7ef1ebf8175c21c5",
+          "reviewedCandidateValue": [
+            {
+              "en": "conduct an audit",
+              "ko": "감사를 실시하다"
+            },
+            {
+              "en": "conduct a survey",
+              "ko": "설문조사를 실시하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD audit/survey, NEW inspection/survey는 실시·수행 의미에 맞는 활동 목적어 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "An external team will conduct an audit next month.",
+              "ko": "외부 팀이 다음 달에 감사를 실시할 예정이다."
+            }
+          ],
+          "priorSha256": "6868b56c19c2223c343f0a50f712252c7ff0c4aeaedb29b8c6d85c94b6e12bab",
+          "reviewedCandidateValue": [
+            {
+              "en": "An external team will conduct an audit next month.",
+              "ko": "외부 팀이 다음 달에 감사를 실시할 예정이다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 외부 팀 감사 및 NEW 재개장 전 정비팀 점검, 시점과 행위자 명확.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "외부 팀이 다음 달에 감사를 실시할 예정이다."
+          ],
+          "priorSha256": "70c2f0b239a8f4a324f0d1d750e464ac4cc1a8103b0aa8af1014bb595ec09cea",
+          "reviewedCandidateValue": [
+            "외부 팀이 다음 달에 감사를 실시할 예정이다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "감사·점검을 실시하다로 구별하고 시점과 행위자를 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b01-014",
+      "headword": "present",
+      "slotId": "c500-b01-014:g",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "선물을 나타내는 가산명사 후보; 시간 또는 동사 용법과 분리.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "선물",
+          "priorSha256": "57b13d18af3ebd88c6c3a6b6c72a5f81561f064f631fbd2b0c530a8124963ff6",
+          "reviewedCandidateValue": "선물",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "선물이라는 고정 목표 의미 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈprezənt/",
+          "priorSha256": "7437bd0ad59b8881796d041f54dc2d109770285a06dad8b4637c3e6dddd99ccf",
+          "reviewedCandidateValue": "/ˈprezənt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "명사 첫 음절 강세 후보. P1 headword encoding match만 보조; 정확 POS별 독립 발음 미확인.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "변이 완전성 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "가산명사; a present / presents.",
+            "a present for + 사람"
+          ],
+          "priorSha256": "90a8eb1761321a77b5a4c8f519cd2c25d59daed98c47681c5b2101b614b72cc9",
+          "reviewedCandidateValue": [
+            "가산명사; a present / presents.",
+            "a present for + 사람"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "가산 및 for 수령자 구조가 예문과 대응. give의 이중 목적어 구조는 연어에 표시.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "give someone a present",
+              "ko": "누군가에게 선물을 주다"
+            },
+            {
+              "en": "buy a present for someone",
+              "ko": "누군가를 위해 선물을 사다"
+            }
+          ],
+          "priorSha256": "102c69c64a25e8a731d02a2313aa545c5ef929b0c4c13b1529f163b0a7f65bab",
+          "reviewedCandidateValue": [
+            {
+              "en": "give someone a present",
+              "ko": "누군가에게 선물을 주다"
+            },
+            {
+              "en": "buy a present for someone",
+              "ko": "누군가를 위해 선물을 사다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "give a present, buy a present, retirement present의 선물 의미 일관.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The team bought a present for a colleague who was retiring.",
+              "ko": "팀은 퇴직하는 동료에게 줄 선물을 샀다."
+            }
+          ],
+          "priorSha256": "9921d5cbdcf9bd6bd5036e836907fa95fcb4f6e06348e35c1fcb95e5b5c924cc",
+          "reviewedCandidateValue": [
+            {
+              "en": "The team bought a present for a colleague who was retiring.",
+              "ko": "팀은 퇴직하는 동료에게 줄 선물을 샀다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "퇴직 동료/오랫동안 근무한 관리자에게 선물을 사는 자체 문장.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "팀은 퇴직하는 동료에게 줄 선물을 샀다."
+          ],
+          "priorSha256": "6caef9345d79c0fa898c1f81eee57e8a29c8e222c7200e8ffd22eae394be7131",
+          "reviewedCandidateValue": [
+            "팀은 퇴직하는 동료에게 줄 선물을 샀다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 퇴직 예정 동료, NEW 부서와 longtime manager의 정보 보존. '부서장'은 manager의 문맥별 후보 번역이며 직급 단정 금지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b01-014",
+      "headword": "present",
+      "slotId": "c500-b01-014:t",
+      "pos": "verb",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "verb",
+          "priorSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "reviewedCandidateValue": "verb",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "자료·계획·제안을 목적어로 취하는 동사 후보. 선물 명사와 분리.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "제시하다; 발표하다",
+          "priorSha256": "378b22ba5be95a6c3a399726c38673fe65adc5cc3371642840709d2b3026033b",
+          "reviewedCandidateValue": "제시하다; 발표하다",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "제시하다·발표하다 의미 범위 내에서 각각 예문 대응.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/prɪˈzent/",
+          "priorSha256": "d287a0606e63d2975b68d78c75b11b1a604fd6f963e757a9e93171e7ae1db6db",
+          "reviewedCandidateValue": "/prɪˈzent/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "AI 판단상 동사 두 번째 음절 강세 후보. P1 선언한 좁은 변환 기준 불일치 원인 미확정; 명사와의 강세 대비 및 첫 모음 독립 확인 필요.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": [
+            "/prəˈzent/"
+          ],
+          "priorSha256": "ab9187996ec4de7adda9d80102aa6689fb5070e5b2b1304996b7d7420e2c417d",
+          "reviewedCandidateValue": [
+            "/prəˈzent/"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "기본·추가 후보 모두 P1 정확 일치 미확인. 두 표기의 실제 미국식 변이 인정 범위 및 우선순위를 확정하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "타동사; present + 제안/결과 등 목적어.",
+            "present + 목적어 + to + 대상"
+          ],
+          "priorSha256": "70bb85dacc7972cd1b03a0a0d509cb8601c6c48ac2e57af4dcbdd344f2350d67",
+          "reviewedCandidateValue": [
+            "타동사; present + 제안/결과 등 목적어.",
+            "present + 목적어 + to + 대상"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "자료 직접 목적어 + to 청중/대상 구조 후보 적절.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "present a plan",
+              "ko": "계획을 제시하다"
+            },
+            {
+              "en": "present the results to management",
+              "ko": "결과를 경영진에게 발표하다"
+            }
+          ],
+          "priorSha256": "260638a51cc2c72d1a26dd574c122efbd273b9f4569b90e6645d44ac1bf42be2",
+          "reviewedCandidateValue": [
+            {
+              "en": "present a plan",
+              "ko": "계획을 제시하다"
+            },
+            {
+              "en": "present the results to management",
+              "ko": "결과를 경영진에게 발표하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "계획/제안 제시 및 결과 발표라는 학습 맥락 구별 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The consultant presented a revised plan to the client.",
+              "ko": "컨설턴트는 고객에게 수정된 계획을 제시했다."
+            },
+            {
+              "en": "We will present the results to management tomorrow.",
+              "ko": "우리는 내일 경영진에게 결과를 발표할 것이다."
+            }
+          ],
+          "priorSha256": "0402516f9e220edc8f779962f1fe4b3dbea04a764c4eaded49e2da6537a2181b",
+          "reviewedCandidateValue": [
+            {
+              "en": "The consultant presented a revised plan to the client.",
+              "ko": "컨설턴트는 고객에게 수정된 계획을 제시했다."
+            },
+            {
+              "en": "We will present the results to management tomorrow.",
+              "ko": "우리는 내일 경영진에게 결과를 발표할 것이다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 고객 계획과 경영진 발표, NEW 구매위원회 제안 및 이사회 결과 발표로 두 의미 표현.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "컨설턴트는 고객에게 수정된 계획을 제시했다.",
+            "우리는 내일 경영진에게 결과를 발표할 것이다."
+          ],
+          "priorSha256": "bf713049248d851b65f2d63f64e7b4d0f29db6868f78ade9960052def23a1840",
+          "reviewedCandidateValue": [
+            "컨설턴트는 고객에게 수정된 계획을 제시했다.",
+            "우리는 내일 경영진에게 결과를 발표할 것이다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "상대·자료·시점과 원문의 요청 또는 미래 행위를 보존.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b03-078",
+      "headword": "goods",
+      "slotId": "c500-b03-078:t",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "상품·물품 의미의 복수형 명사 후보. 개별 good과 동일한 문법으로 무제한 일반화하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "상품; 물품",
+          "priorSha256": "037eb1b9be9c5f3809ef0829e4becf49231adbfd443628d98d723a775556916d",
+          "reviewedCandidateValue": "상품; 물품",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "거래·운송 대상인 물품/상품 의미로 한정. 다른 goods의 의미는 범위 밖. 정확 독립 사전과 실제 문맥 미확보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ɡʊdz/",
+          "priorSha256": "b3385061a7ce391299d7d1e13e7e19f5d9a5923798b88b8ef82c2235017b65fb",
+          "reviewedCandidateValue": "/ɡʊdz/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "P1 headword encoding 일치 보조 기록. 실제 미국식 발음 및 변이 독립 미확정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "변이 없음 단정 불가; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "상품·물품 의미의 복수 명사; goods are.",
+            "개별 물품 수는 items 등의 단위를 사용."
+          ],
+          "priorSha256": "fe16e1f9c243b0c6a4a261f2c7c93bf3d38c9163a406f9d6a5c2df213bb47f3e",
+          "reviewedCandidateValue": [
+            "상품·물품 의미의 복수 명사; goods are.",
+            "개별 물품 수는 items 등의 단위를 사용."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "상업적 goods에서 복수 동사 결합 및 items 등의 별도 단위 사용을 학습 후보로 유지. 모든 수량 표현을 금지한다는 주장이 아님; 독립 근거 없음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "ship goods",
+              "ko": "물품을 발송하다"
+            },
+            {
+              "en": "damaged goods",
+              "ko": "손상된 상품"
+            }
+          ],
+          "priorSha256": "1788da10319a406e1aa1c68244a1d7691a74e7693e3dcc579f1514c8cdc7f66c",
+          "reviewedCandidateValue": [
+            {
+              "en": "ship goods",
+              "ko": "물품을 발송하다"
+            },
+            {
+              "en": "damaged goods",
+              "ko": "손상된 상품"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "ship/deliver goods와 damaged goods는 운송 및 손상품 의미의 일관된 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The carrier will collect the goods from our warehouse at noon.",
+              "ko": "운송업체는 정오에 우리 창고에서 물품을 수거할 것이다."
+            }
+          ],
+          "priorSha256": "7556b01e879674f823a0f30af9e624bc9af07fa6495b13605a10b656dec8a636",
+          "reviewedCandidateValue": [
+            {
+              "en": "The carrier will collect the goods from our warehouse at noon.",
+              "ko": "운송업체는 정오에 우리 창고에서 물품을 수거할 것이다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 운송업체 수거 문장은 행위자 명확. NEW warehouse staff return으로 환유를 해소한 후보 권고; 복수형 일치 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "운송업체는 정오에 우리 창고에서 물품을 수거할 것이다."
+          ],
+          "priorSha256": "fedd38ccf70781a61354817b4b8e4022c42933340d94c78bc2fa5317073c7abf",
+          "reviewedCandidateValue": [
+            "운송업체는 정오에 우리 창고에서 물품을 수거할 것이다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "수거와 반송 의미 구분, 정오/매주 금요일 및 위치·상대 정보 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "OLD",
+      "wordId": "c500-b03-002",
+      "headword": "bankruptcy",
+      "slotId": "c500-b03-002:t",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "법률 및 재무 문맥에서 상태·절차·사건을 지시할 수 있는 명사 후보. 정확 관할권별 용법은 미검증.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "파산(법적 절차 또는 상태)",
+          "priorSha256": "81ae700962dc1352c719d650d49b97be456333ec0ad0c97e58e9951cafedeab5",
+          "reviewedCandidateValue": "파산(법적 절차 또는 상태)",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "기존 파산 의미 유지. 지급불능·파산신청·파산 결정·절차 종료를 동일시하지 않음. 미국 연방법 구체 문맥 접근 실패로 법적 범위 미확정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈbæŋkrəptsi/",
+          "priorSha256": "39116ec518dd21437498ea5816a81248532d840888eaf67e3017d162939efeff",
+          "reviewedCandidateValue": "/ˈbæŋkrəptsi/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "P1 좁은 CMU 대응 일치 보조 기록. 실제 변이·발음 독립 확인 없음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "P1 후보 외 변이 범위 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "법적 상태/절차 의미에서 통상 불가산; 개별 사건을 셀 때의 용법은 별도 검수.",
+            "file for + bankruptcy"
+          ],
+          "priorSha256": "7fbec7c86d64f4e001d377e6b4ab09a11bfd296e069c857a3e645d036ca00935",
+          "reviewedCandidateValue": [
+            "법적 상태/절차 의미에서 통상 불가산; 개별 사건을 셀 때의 용법은 별도 검수.",
+            "file for + bankruptcy"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "file for bankruptcy의 무관사 용례와 개별 사건의 가산 가능성을 구분하는 초안. 법적 상태와 절차 전반의 가산성 확정 금지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "file for bankruptcy",
+              "ko": "파산을 신청하다"
+            },
+            {
+              "en": "bankruptcy proceedings",
+              "ko": "파산 절차"
+            }
+          ],
+          "priorSha256": "77b885151b27e32c87fb3daa9ac4a2a1d7b8111d65ca0629ac2169acd3882194",
+          "reviewedCandidateValue": [
+            {
+              "en": "file for bankruptcy",
+              "ko": "파산을 신청하다"
+            },
+            {
+              "en": "bankruptcy proceedings",
+              "ko": "파산 절차"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "file for bankruptcy는 신청 행위, bankruptcy proceedings는 절차라는 구별을 유지; 법률적 효력 인증 아님.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "After months of financial difficulties, the retailer filed for bankruptcy.",
+              "ko": "수개월간 재정적 어려움을 겪은 뒤 소매업체는 파산을 신청했다."
+            }
+          ],
+          "priorSha256": "34d3ac4ce5b8d87e646c6aa2b7073b78d7e87deba77f9ed39f8b6149ce9dfb5e",
+          "reviewedCandidateValue": [
+            {
+              "en": "After months of financial difficulties, the retailer filed for bankruptcy.",
+              "ko": "수개월간 재정적 어려움을 겪은 뒤 소매업체는 파산을 신청했다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 재정난 후 신청, NEW 자금 조달 실패 후 신청으로 결과·면책 등 주장 없음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "수개월간 재정적 어려움을 겪은 뒤 소매업체는 파산을 신청했다."
+          ],
+          "priorSha256": "ee85fbfd37f2d968f39126a160a059bcf4db91dc132bafecc2db18a373c8d440",
+          "reviewedCandidateValue": [
+            "수개월간 재정적 어려움을 겪은 뒤 소매업체는 파산을 신청했다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "두 문장 모두 파산 신청으로 번역하여 파산 확정과 구별하며 재정적 원인과 주체 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "v000031",
+      "headword": "meeting",
+      "slotId": "v000031:s01",
+      "pos": "noun",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "회의라는 사건 명사. a meeting 및 복수 meetings와 일치하는 명사 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "회의",
+          "priorSha256": "09d1d5d4817811fc13fdf85453ed745f658d1906daed5f39ea8191088b244b42",
+          "reviewedCandidateValue": "회의",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "업무 회의라는 기존 목표 의미와 예문이 일치. 우연한 만남 등 다른 의미 추가하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈmiːtɪŋ/",
+          "priorSha256": "20b515a7480078af0582da61d00b8997c4c8a0e5ac87e8d0502d3ac6b85875fb",
+          "reviewedCandidateValue": "/ˈmiːtɪŋ/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "첫 음절 강세의 두 음절 후보. P1 좁은 CMU 대응 일치 기록만 보조적으로 참고; 미국식 표기와 실제 발음 독립 미검증.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "null은 변이 부재가 아닌 완전성 미확정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "가산명사; a meeting / meetings.",
+            "a meeting with + 참석 상대"
+          ],
+          "priorSha256": "0db283f3f694bf86d2299cfe522b165fb4dcc2e53197ee27553c055682691309",
+          "reviewedCandidateValue": [
+            "가산명사; a meeting / meetings.",
+            "a meeting with + 참석 상대"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "회의 의미의 가산명사 및 with 참석 상대 구조 적절한 초안. 한정사 설명은 단수 일반 명사 용법에 한정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "arrange a meeting",
+              "ko": "회의를 주선하다"
+            },
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "priorSha256": "6cbd99864a8bd47bbda6ad01b0b287c9321b7454e8338d676a156670402238c0",
+          "reviewedCandidateValue": [
+            {
+              "en": "arrange a meeting",
+              "ko": "회의를 주선하다"
+            },
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "schedule/arrange와 attend는 회의를 잡거나 참석한다는 각각 다른 행위를 나타냄. 한국어 풀이와 대응.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+            }
+          ],
+          "priorSha256": "f3841396751cbd81a4fd6d849e189df15c7b57c39e519e92239c7fb44b0269b4",
+          "reviewedCandidateValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+            }
+          ],
+          "proposalGroup": 4,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "공급업체/유통업체와 회의를 특정 요일에 마련하는 자체 업무 문장. 수정안은 영문 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+          ],
+          "priorSha256": "178eb4a4dc66d7de33003db881a132431857674da4d023d43696669030a76186",
+          "reviewedCandidateValue": [
+            "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+          ],
+          "proposalGroup": 4,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "회사의 회의 주체·상대·요일 및 일정 잡기 의미 유지. 수정안의 간결한 한국어 후보 권고.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b02-036",
+      "headword": "contribute",
+      "slotId": "c500-b02-036:t",
+      "pos": "verb",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "verb",
+          "priorSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "reviewedCandidateValue": "verb",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "기여와 기부의 동사 용법을 각각 목적어 없는 to 구조와 직접 목적어 구조로 보여 줌.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "기여하다; 기부하다",
+          "priorSha256": "28d7c6a3fff4f6b9b6b700b17d71455dd4e750a76b3f703935a3c1f4ed9d8f49",
+          "reviewedCandidateValue": "기여하다; 기부하다",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "기여하다와 기부하다 두 기존 의미가 각 예문에 대응. 기여는 원인·도움, 기부는 자원 제공 맥락으로 구분.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/kənˈtrɪbjuːt/",
+          "priorSha256": "8312aa49c1a9b65b005d4b0e610d9148dc7ace3288c2d5509d2e2de53f6d1ad4",
+          "reviewedCandidateValue": "/kənˈtrɪbjuːt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "두 번째 음절 강세 후보는 P1 좁은 CMU 대응 일치 기록이 있으나 독립 미국식 사전·음성 및 다른 강세 변이 미검증.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "강세 위치 차이를 포함한 가능한 변이의 범위·빈도 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "contribute to + 명사/동명사: ~에 기여하다.",
+            "contribute + 금액/물품 + to + 대상: ~에 기부하다."
+          ],
+          "priorSha256": "377c7201b37bfa2916624960e1e38fac910c02c9c792aea89d63cc63e95d23f2",
+          "reviewedCandidateValue": [
+            "contribute to + 명사/동명사: ~에 기여하다.",
+            "contribute + 금액/물품 + to + 대상: ~에 기부하다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "to는 전치사로 명사·동명사와 결합하는 기여 구조; 기부 용법은 금액 등의 직접 목적어 및 수혜 대상 to. 두 의미를 섞지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "contribute to improving service",
+              "ko": "서비스 개선에 기여하다"
+            },
+            {
+              "en": "contribute money to a fund",
+              "ko": "기금에 돈을 기부하다"
+            }
+          ],
+          "priorSha256": "c5f8d9d0630f19889ce06cab8acd248c7997518dd8734bd45723e1f6f63adcbc",
+          "reviewedCandidateValue": [
+            {
+              "en": "contribute to improving service",
+              "ko": "서비스 개선에 기여하다"
+            },
+            {
+              "en": "contribute money to a fund",
+              "ko": "기금에 돈을 기부하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "프로젝트 성공/서비스 개선에 기여와 자선단체/기금에 돈 기부를 구별한 자연스러운 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The new booking system contributed to reducing customer wait times.",
+              "ko": "새 예약 시스템은 고객 대기 시간을 줄이는 데 기여했다."
+            },
+            {
+              "en": "Several employees contributed money to the relief fund.",
+              "ko": "직원 몇 명이 구호 기금에 돈을 기부했다."
+            }
+          ],
+          "priorSha256": "e9a2c82cef6a8be74e3dc1af0ca43ca0e246bb165249854cf3a5732f81da206e",
+          "reviewedCandidateValue": [
+            {
+              "en": "The new booking system contributed to reducing customer wait times.",
+              "ko": "새 예약 시스템은 고객 대기 시간을 줄이는 데 기여했다."
+            },
+            {
+              "en": "Several employees contributed money to the relief fund.",
+              "ko": "직원 몇 명이 구호 기금에 돈을 기부했다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "각각 두 예문이 기여·기부 의미를 독립적으로 나타냄. NEW contributed to reducing은 to 뒤 동명사 구조 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "새 예약 시스템은 고객 대기 시간을 줄이는 데 기여했다.",
+            "직원 몇 명이 구호 기금에 돈을 기부했다."
+          ],
+          "priorSha256": "63550f3149e9e9c7bfb3d82af8acb73b63ecae34aaedea56ca934d2de5cf79d7",
+          "reviewedCandidateValue": [
+            "새 예약 시스템은 고객 대기 시간을 줄이는 데 기여했다.",
+            "직원 몇 명이 구호 기금에 돈을 기부했다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 배송 일정·프로젝트·지역 자선단체, NEW 예약 시스템·대기 시간·구호 기금 및 several의 수량 정보 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "slotId": "c500-b01-009:g",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "행동 양식을 나타내는 명사로 실시 동사와 구별.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "행동; 행실",
+          "priorSha256": "00213f1cb0761e8217eceb2d5603df0f4c3f395c79007b55232a94c38ed8a557",
+          "reviewedCandidateValue": "행동; 행실",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "행동·행실은 사람의 행동 양식 의미에 적합한 후보; 관리/수행의 다른 명사 의미는 추가하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈkɑːndʌkt/",
+          "priorSha256": "87ba767c943f7c8ed5bbfc85e4071238a2ec25815a00926ca06b722aae763372",
+          "reviewedCandidateValue": "/ˈkɑːndʌkt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "명사 첫 음절 강세 후보. P1 headword encoding match는 명사 대응 증명이 아님; 동사 대비 강세는 AI 판단만.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "명사의 모든 변이와 품사 연결 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "행동 양식을 뜻할 때 일반적으로 불가산.",
+            "conduct toward + 사람/집단"
+          ],
+          "priorSha256": "92be034657c7c735814b21dc2f90730218909b01252d53a3e453a749c4fb92d4",
+          "reviewedCandidateValue": [
+            "행동 양식을 뜻할 때 일반적으로 불가산.",
+            "conduct toward + 사람/집단"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "행동 양식 의미에서 불가산이라는 범위 한정이 적절한 후보. toward 상대 구조는 다른 뜻으로 일반화하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업적 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "priorSha256": "fea65ad808e2edac25bfc753747aba1059a4de048f273853a37aae25908215fc",
+          "reviewedCandidateValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "proposalGroup": 5,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "professional conduct의 한국어 풀이 개선 후보 권고; employee/appropriate conduct 의미 구별 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct during client visits.",
+              "ko": "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+            }
+          ],
+          "priorSha256": "2418d27423d7e1b2ff5cd5def09284667bd241999109e662554d57882f41ba85",
+          "reviewedCandidateValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct when they visit clients.",
+              "ko": "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+            }
+          ],
+          "proposalGroup": 6,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "OLD 직원 안내서의 행동 기준; NEW 직원이 고객을 방문할 때의 행동 규범으로 수정해 모호성 감소.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+          ],
+          "priorSha256": "5ae4e9571db4dbf5ffbb3fae1202c2d1ab97341e6118554872223fce71adc7b5",
+          "reviewedCandidateValue": [
+            "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+          ],
+          "proposalGroup": 6,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "OLD handbook 번역 개선 및 NEW 방문 주체 명시 후보 권고. 두 번역 필드 동기화 확인.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b01-009",
+      "headword": "conduct",
+      "slotId": "c500-b01-009:t",
+      "pos": "verb",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "verb",
+          "priorSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "reviewedCandidateValue": "verb",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "조사·점검·감사를 목적어로 취하는 동사 후보. 명사와 구분.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "실시하다; 수행하다",
+          "priorSha256": "663e635f3bf12806ab70e805356393260221d250a3ea1dd5d80d9c6a6b81b1a3",
+          "reviewedCandidateValue": "실시하다; 수행하다",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "실시하다·수행하다의 활동 의미 범위 유지; 인도하거나 전도한다는 다른 의미 제외.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/kənˈdʌkt/",
+          "priorSha256": "94d56794975f954f93078d168c48ac2cdb8fac8936a593db20313a13f1b88d5d",
+          "reviewedCandidateValue": "/kənˈdʌkt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "AI 판단상 동사 후행 음절 강세가 명사와 대비되는 후보이나 P1 정확 일치 미확인. 첫 모음·강세·실제 POS 대응을 독립 확인하지 못함; 수정값 추정 금지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "동사 변이의 실제 개수 및 품사 대응 미확정. CMU 순번을 품사에 대응하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "타동사; conduct + 조사/실험/검사.",
+            "be conducted + by + 행위자"
+          ],
+          "priorSha256": "e8c66606e7c04516d86afb7cc6987ee428486f12f38ddd93b01c919e779746a3",
+          "reviewedCandidateValue": [
+            "타동사; conduct + 조사/실험/검사.",
+            "be conducted + by + 행위자"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "조사/점검/감사 직접 목적어 및 행위자 by 수동 구조 후보 적절.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "conduct an inspection",
+              "ko": "점검을 실시하다"
+            },
+            {
+              "en": "conduct a survey",
+              "ko": "설문조사를 실시하다"
+            }
+          ],
+          "priorSha256": "2c9dc214a66563d725beef49418c4ef4cddcb034e573418840efbadb72784552",
+          "reviewedCandidateValue": [
+            {
+              "en": "conduct an inspection",
+              "ko": "점검을 실시하다"
+            },
+            {
+              "en": "conduct a survey",
+              "ko": "설문조사를 실시하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD audit/survey, NEW inspection/survey는 실시·수행 의미에 맞는 활동 목적어 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The maintenance team will conduct an inspection before the warehouse reopens.",
+              "ko": "정비팀은 창고가 다시 문을 열기 전에 점검을 실시할 것이다."
+            }
+          ],
+          "priorSha256": "ec7b7efb24d774a51a24a15a592a1be0041faa4696b5f4bb9aa59b0e45062a49",
+          "reviewedCandidateValue": [
+            {
+              "en": "The maintenance team will conduct an inspection before the warehouse reopens.",
+              "ko": "정비팀은 창고가 다시 문을 열기 전에 점검을 실시할 것이다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 외부 팀 감사 및 NEW 재개장 전 정비팀 점검, 시점과 행위자 명확.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "정비팀은 창고가 다시 문을 열기 전에 점검을 실시할 것이다."
+          ],
+          "priorSha256": "820504996f7c5094fd0c78b40d81e256cd4ecbdbe3a52cca4267703466d7a212",
+          "reviewedCandidateValue": [
+            "정비팀은 창고가 다시 문을 열기 전에 점검을 실시할 것이다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "감사·점검을 실시하다로 구별하고 시점과 행위자를 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b01-014",
+      "headword": "present",
+      "slotId": "c500-b01-014:g",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "선물을 나타내는 가산명사 후보; 시간 또는 동사 용법과 분리.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "선물",
+          "priorSha256": "57b13d18af3ebd88c6c3a6b6c72a5f81561f064f631fbd2b0c530a8124963ff6",
+          "reviewedCandidateValue": "선물",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "선물이라는 고정 목표 의미 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈprezənt/",
+          "priorSha256": "7437bd0ad59b8881796d041f54dc2d109770285a06dad8b4637c3e6dddd99ccf",
+          "reviewedCandidateValue": "/ˈprezənt/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "명사 첫 음절 강세 후보. P1 headword encoding match만 보조; 정확 POS별 독립 발음 미확인.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "변이 완전성 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "가산명사; 시간 의미의 present와 구별.",
+            "a present for + 받는 사람"
+          ],
+          "priorSha256": "3fbf245ea10d76813404ac745ff5af5973ee36f769a2dd0e44765e8d6558ed77",
+          "reviewedCandidateValue": [
+            "가산명사; 시간 의미의 present와 구별.",
+            "a present for + 받는 사람"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "가산 및 for 수령자 구조가 예문과 대응. give의 이중 목적어 구조는 연어에 표시.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "give someone a present",
+              "ko": "누군가에게 선물을 주다"
+            },
+            {
+              "en": "a retirement present",
+              "ko": "퇴직 선물"
+            }
+          ],
+          "priorSha256": "d37c4e519dbb881669bacea89b3dfadf332e20495feff85c313ad56b2df17dc4",
+          "reviewedCandidateValue": [
+            {
+              "en": "give someone a present",
+              "ko": "누군가에게 선물을 주다"
+            },
+            {
+              "en": "a retirement present",
+              "ko": "퇴직 선물"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "give a present, buy a present, retirement present의 선물 의미 일관.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The department bought a retirement present for its longtime manager.",
+              "ko": "부서는 오랫동안 근무한 부서장을 위해 퇴직 선물을 샀다."
+            }
+          ],
+          "priorSha256": "2a0acb578d612a3403442cd402d4c7b9dd6f437314b866f2e33ef9c29428e1de",
+          "reviewedCandidateValue": [
+            {
+              "en": "The department bought a retirement present for its longtime manager.",
+              "ko": "부서는 오랫동안 근무한 부서장을 위해 퇴직 선물을 샀다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "퇴직 동료/오랫동안 근무한 관리자에게 선물을 사는 자체 문장.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "부서는 오랫동안 근무한 부서장을 위해 퇴직 선물을 샀다."
+          ],
+          "priorSha256": "5530545f2b2ad3ac3a3d923905cbc847d3e65911c6f9cb8c69b074ca2301d21b",
+          "reviewedCandidateValue": [
+            "부서는 오랫동안 근무한 부서장을 위해 퇴직 선물을 샀다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 퇴직 예정 동료, NEW 부서와 longtime manager의 정보 보존. '부서장'은 manager의 문맥별 후보 번역이며 직급 단정 금지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b01-014",
+      "headword": "present",
+      "slotId": "c500-b01-014:t",
+      "pos": "verb",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "verb",
+          "priorSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "reviewedCandidateValue": "verb",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "자료·계획·제안을 목적어로 취하는 동사 후보. 선물 명사와 분리.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "제시하다; 발표하다",
+          "priorSha256": "378b22ba5be95a6c3a399726c38673fe65adc5cc3371642840709d2b3026033b",
+          "reviewedCandidateValue": "제시하다; 발표하다",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "제시하다·발표하다 의미 범위 내에서 각각 예문 대응.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/prɪˈzent/",
+          "priorSha256": "d287a0606e63d2975b68d78c75b11b1a604fd6f963e757a9e93171e7ae1db6db",
+          "reviewedCandidateValue": "/prɪˈzent/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "AI 판단상 동사 두 번째 음절 강세 후보. P1 선언한 좁은 변환 기준 불일치 원인 미확정; 명사와의 강세 대비 및 첫 모음 독립 확인 필요.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": [
+            "/prəˈzent/"
+          ],
+          "priorSha256": "ab9187996ec4de7adda9d80102aa6689fb5070e5b2b1304996b7d7420e2c417d",
+          "reviewedCandidateValue": [
+            "/prəˈzent/"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "기본·추가 후보 모두 P1 정확 일치 미확인. 두 표기의 실제 미국식 변이 인정 범위 및 우선순위를 확정하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "타동사; present + 자료/제안/결과.",
+            "present + 자료 + to + 청중"
+          ],
+          "priorSha256": "0e27c8f1573dd3e746e2963c5682ac0014b5b033e2ffb14c0ef051a50931566e",
+          "reviewedCandidateValue": [
+            "타동사; present + 자료/제안/결과.",
+            "present + 자료 + to + 청중"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "자료 직접 목적어 + to 청중/대상 구조 후보 적절.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "present a proposal",
+              "ko": "제안서를 제시하다"
+            },
+            {
+              "en": "present findings to the board",
+              "ko": "조사 결과를 이사회에 발표하다"
+            }
+          ],
+          "priorSha256": "586e7edf7356017f7c52538165fa7c09f5731f6422f7b013c23e5c48fbe017af",
+          "reviewedCandidateValue": [
+            {
+              "en": "present a proposal",
+              "ko": "제안서를 제시하다"
+            },
+            {
+              "en": "present findings to the board",
+              "ko": "조사 결과를 이사회에 발표하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "계획/제안 제시 및 결과 발표라는 학습 맥락 구별 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "Please present your proposal to the purchasing committee on Monday.",
+              "ko": "월요일에 구매위원회에 제안서를 제시해 주세요."
+            },
+            {
+              "en": "The analyst will present the findings to the board this afternoon.",
+              "ko": "분석 담당자는 오늘 오후에 조사 결과를 이사회에 발표할 것이다."
+            }
+          ],
+          "priorSha256": "e9f3371da8cff32eac96e7cb6767335775ea37f763026f6de85626dab2ef788d",
+          "reviewedCandidateValue": [
+            {
+              "en": "Please present your proposal to the purchasing committee on Monday.",
+              "ko": "월요일에 구매위원회에 제안서를 제시해 주세요."
+            },
+            {
+              "en": "The analyst will present the findings to the board this afternoon.",
+              "ko": "분석 담당자는 오늘 오후에 조사 결과를 이사회에 발표할 것이다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 고객 계획과 경영진 발표, NEW 구매위원회 제안 및 이사회 결과 발표로 두 의미 표현.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "월요일에 구매위원회에 제안서를 제시해 주세요.",
+            "분석 담당자는 오늘 오후에 조사 결과를 이사회에 발표할 것이다."
+          ],
+          "priorSha256": "3454a7693854d5608bc85354ed46fe7e209af876c98b61aefa7ab73386e66b81",
+          "reviewedCandidateValue": [
+            "월요일에 구매위원회에 제안서를 제시해 주세요.",
+            "분석 담당자는 오늘 오후에 조사 결과를 이사회에 발표할 것이다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "상대·자료·시점과 원문의 요청 또는 미래 행위를 보존.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b03-078",
+      "headword": "goods",
+      "slotId": "c500-b03-078:t",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "상품·물품 의미의 복수형 명사 후보. 개별 good과 동일한 문법으로 무제한 일반화하지 않음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "상품; 물품",
+          "priorSha256": "037eb1b9be9c5f3809ef0829e4becf49231adbfd443628d98d723a775556916d",
+          "reviewedCandidateValue": "상품; 물품",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "거래·운송 대상인 물품/상품 의미로 한정. 다른 goods의 의미는 범위 밖. 정확 독립 사전과 실제 문맥 미확보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ɡʊdz/",
+          "priorSha256": "b3385061a7ce391299d7d1e13e7e19f5d9a5923798b88b8ef82c2235017b65fb",
+          "reviewedCandidateValue": "/ɡʊdz/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "P1 headword encoding 일치 보조 기록. 실제 미국식 발음 및 변이 독립 미확정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "변이 없음 단정 불가; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "상품·물품 의미에서 복수형 명사; 복수 동사와 결합.",
+            "수량을 구체화할 때 items 등 별도 단위를 사용."
+          ],
+          "priorSha256": "b94c4b3b83f474aac22bafc5dfdb40753a69fba9c6c1d7b795fdc89da35da160",
+          "reviewedCandidateValue": [
+            "상품·물품 의미에서 복수형 명사; 복수 동사와 결합.",
+            "수량을 구체화할 때 items 등 별도 단위를 사용."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "상업적 goods에서 복수 동사 결합 및 items 등의 별도 단위 사용을 학습 후보로 유지. 모든 수량 표현을 금지한다는 주장이 아님; 독립 근거 없음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "damaged goods",
+              "ko": "손상된 상품"
+            },
+            {
+              "en": "deliver goods",
+              "ko": "물품을 배송하다"
+            }
+          ],
+          "priorSha256": "aba3f62da19167dba64884dcb28c1256cf16537c235a6548796e2e8905e361e0",
+          "reviewedCandidateValue": [
+            {
+              "en": "damaged goods",
+              "ko": "손상된 상품"
+            },
+            {
+              "en": "deliver goods",
+              "ko": "물품을 배송하다"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "ship/deliver goods와 damaged goods는 운송 및 손상품 의미의 일관된 후보.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The warehouse returns damaged goods to the supplier every Friday.",
+              "ko": "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "priorSha256": "452a3601bd15c3c2fe5ff6c81f2bab2efa908361c6a4f2c20b3c35fa72118c0f",
+          "reviewedCandidateValue": [
+            {
+              "en": "Warehouse staff return damaged goods to the supplier every Friday.",
+              "ko": "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "proposalGroup": 7,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "OLD 운송업체 수거 문장은 행위자 명확. NEW warehouse staff return으로 환유를 해소한 후보 권고; 복수형 일치 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "priorSha256": "c9c46f7814e65cd806d8c56a8452a7b986797c1d0d6f4b1870ff8fe5869ef498",
+          "reviewedCandidateValue": [
+            "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "proposalGroup": 7,
+          "editorialDecision": "RECOMMEND_P2_CANDIDATE",
+          "rationale": "수거와 반송 의미 구분, 정오/매주 금요일 및 위치·상대 정보 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    },
+    {
+      "arm": "NEW",
+      "wordId": "c500-b03-002",
+      "headword": "bankruptcy",
+      "slotId": "c500-b03-002:t",
+      "pos": "noun",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "humanReviewed": false,
+      "actualUseApproved": false,
+      "releaseReady": false,
+      "fields": [
+        {
+          "field": "pos",
+          "originalValue": "noun",
+          "priorSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "reviewedCandidateValue": "noun",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "법률 및 재무 문맥에서 상태·절차·사건을 지시할 수 있는 명사 후보. 정확 관할권별 용법은 미검증.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "meaningKo",
+          "originalValue": "파산(법적 절차 또는 상태)",
+          "priorSha256": "81ae700962dc1352c719d650d49b97be456333ec0ad0c97e58e9951cafedeab5",
+          "reviewedCandidateValue": "파산(법적 절차 또는 상태)",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "기존 파산 의미 유지. 지급불능·파산신청·파산 결정·절차 종료를 동일시하지 않음. 미국 연방법 구체 문맥 접근 실패로 법적 범위 미확정.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaUS",
+          "originalValue": "/ˈbæŋkrəptsi/",
+          "priorSha256": "39116ec518dd21437498ea5816a81248532d840888eaf67e3017d162939efeff",
+          "reviewedCandidateValue": "/ˈbæŋkrəptsi/",
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "P1 좁은 CMU 대응 일치 보조 기록. 실제 변이·발음 독립 확인 없음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "ipaVariants",
+          "originalValue": null,
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "reviewedCandidateValue": null,
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "P1 후보 외 변이 범위 미확정; null 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "grammar",
+          "originalValue": [
+            "상태/절차의 일반적 용법은 불가산; 사건별 가산 용법은 별도 확인.",
+            "file for + bankruptcy"
+          ],
+          "priorSha256": "98a0c9a620b8b1a5afc693ecd81100aae3e5da93eeec06f70d19359bc1aae8d3",
+          "reviewedCandidateValue": [
+            "상태/절차의 일반적 용법은 불가산; 사건별 가산 용법은 별도 확인.",
+            "file for + bankruptcy"
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_UNCERTAIN_DRAFT",
+          "rationale": "file for bankruptcy의 무관사 용례와 개별 사건의 가산 가능성을 구분하는 초안. 법적 상태와 절차 전반의 가산성 확정 금지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "collocations",
+          "originalValue": [
+            {
+              "en": "file for bankruptcy",
+              "ko": "파산을 신청하다"
+            },
+            {
+              "en": "bankruptcy proceedings",
+              "ko": "파산 절차"
+            }
+          ],
+          "priorSha256": "77b885151b27e32c87fb3daa9ac4a2a1d7b8111d65ca0629ac2169acd3882194",
+          "reviewedCandidateValue": [
+            {
+              "en": "file for bankruptcy",
+              "ko": "파산을 신청하다"
+            },
+            {
+              "en": "bankruptcy proceedings",
+              "ko": "파산 절차"
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "file for bankruptcy는 신청 행위, bankruptcy proceedings는 절차라는 구별을 유지; 법률적 효력 인증 아님.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "examples",
+          "originalValue": [
+            {
+              "en": "The manufacturer filed for bankruptcy after failing to secure additional financing.",
+              "ko": "제조업체는 추가 자금 조달에 실패한 뒤 파산을 신청했다."
+            }
+          ],
+          "priorSha256": "e022871c7095044e577f5d75f615544bdac261361b1baaac69a021db2f4252a9",
+          "reviewedCandidateValue": [
+            {
+              "en": "The manufacturer filed for bankruptcy after failing to secure additional financing.",
+              "ko": "제조업체는 추가 자금 조달에 실패한 뒤 파산을 신청했다."
+            }
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "OLD 재정난 후 신청, NEW 자금 조달 실패 후 신청으로 결과·면책 등 주장 없음.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        },
+        {
+          "field": "translation",
+          "originalValue": [
+            "제조업체는 추가 자금 조달에 실패한 뒤 파산을 신청했다."
+          ],
+          "priorSha256": "afce078d011a0dfb61169864d2c2059db94fad23837f580d8a454b38e855597c",
+          "reviewedCandidateValue": [
+            "제조업체는 추가 자금 조달에 실패한 뒤 파산을 신청했다."
+          ],
+          "proposalGroup": null,
+          "editorialDecision": "RETAIN_EDITORIAL_CANDIDATE",
+          "rationale": "두 문장 모두 파산 신청으로 번역하여 파산 확정과 구별하며 재정적 원인과 주체 유지.",
+          "independentEvidence": [],
+          "formalQC": "NOT_RUN",
+          "status": "HOLD",
+          "rights": "HOLD_ACTUAL_USE_NOT_ADMITTED"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "key": "merriam-webster-online",
+      "targets": [
+        "meeting",
+        "contribute",
+        "conduct",
+        "present",
+        "goods",
+        "bankruptcy"
+      ],
+      "policy": "https://www.merriam-webster.com/i/terms-of-use",
+      "policyVersion": "2024-10-23; §1 Use of Content",
+      "access": "POLICY_READ_ONLY",
+      "consultation": "EXCLUDED",
+      "reason": "개인 비상업 사용 범위 및 AI/computer analysis 목적 추출의 서면 동의 조건. 이번 상업용 프로젝트에 대한 허가 없음.",
+      "aiInput": "NOT_ADMITTED",
+      "derivative": "NOT_ADMITTED",
+      "distribution": "NOT_ADMITTED",
+      "entryReads": 0,
+      "lineage": "mw-editorial-unverified"
+    },
+    {
+      "key": "collins-online",
+      "targets": [
+        "meeting",
+        "contribute",
+        "conduct",
+        "present",
+        "goods",
+        "bankruptcy"
+      ],
+      "policy": "https://www.collinsdictionary.com/terms-and-conditions",
+      "policyVersion": "access date 2026-12-04; Content and Intellectual Property / AI Assistant",
+      "access": "POLICY_READ_ONLY",
+      "consultation": "EXCLUDED",
+      "reason": "개인 비상업 용도 제한 및 AI 서비스에 콘텐츠 편입 금지. 별도 서면 권한 없음.",
+      "aiInput": "NOT_ADMITTED",
+      "derivative": "NOT_ADMITTED",
+      "distribution": "NOT_ADMITTED",
+      "entryReads": 0,
+      "lineage": "collins-editorial-unverified"
+    },
+    {
+      "key": "host:trade.gov",
+      "targets": [
+        "goods"
+      ],
+      "policy": "https://www.trade.gov/blog-legal-information",
+      "candidate": "https://www.trade.gov/common-export-documents",
+      "access": "POLICY_SEARCH_RESULT_ONLY",
+      "consultation": "EXCLUDED",
+      "reason": "블로그 공개영역 정책은 비블로그 대상 문서에 자동 적용 불가. 정확 저작권 및 AI 수신 조건 미확정; 본문 요청 0.",
+      "aiInput": "NOT_ADMITTED",
+      "derivative": "NOT_ADMITTED",
+      "distribution": "NOT_ADMITTED",
+      "entryReads": 0,
+      "lineage": "trade.gov-unresolved"
+    },
+    {
+      "key": "us-federal-law-text / host:govinfo.gov",
+      "targets": [
+        "bankruptcy"
+      ],
+      "policy": "https://www.govinfo.gov/about/policies",
+      "candidate": "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/html/USCODE-2024-title11-chap3-subchapI-sec301.htm",
+      "access": "ONE_TARGETED_OFFICIAL_STATUTE_REQUEST_FAILED",
+      "consultation": "NOT_RUN_NO_BODY",
+      "reason": "등록된 연방법 원천 범주에서 11 USC §301 (2024) 공식 법문만 선택. GPO 공개영역 정책의 연방 공적 저작물 예외 조건 확인 후 법문 한 차례 요청했으나 도구 접근 불가. URL 실재/본문 미검증, HTTP 상태 불명, 재시도 0. 법문과 제3자 주석/해외 배포 권리를 분리.",
+      "aiInput": "NO_BODY_RECEIVED",
+      "derivative": "NOT_ADMITTED",
+      "distribution": "NOT_ADMITTED",
+      "entryReads": 0,
+      "attempts": 1,
+      "lineage": "US official law; exact body unverified"
+    },
+    {
+      "key": "meeting historical SEC corporate bylaws",
+      "targets": [
+        "meeting"
+      ],
+      "candidate": "https://www.sec.gov/Archives/edgar/data/1616848/000119312514311960/d772859dex323.htm",
+      "access": "EXISTING_C4_METADATA_ONLY",
+      "consultation": "EXCLUDED",
+      "reason": "민간 기업 작성 원문, SEC 호스팅은 권리 허가 아님; 별도 허가 미확보.",
+      "entryReads": 0,
+      "aiInput": "NOT_ADMITTED",
+      "derivative": "NOT_ADMITTED",
+      "distribution": "NOT_ADMITTED"
+    },
+    {
+      "key": "contribute historical context",
+      "targets": [
+        "contribute"
+      ],
+      "access": "NO_REGISTERED_EXACT_CONTEXT",
+      "consultation": "NOT_RUN",
+      "reason": "C4 역사 링크 문맥 null, 새 광범위 조사 미승인.",
+      "entryReads": 0
+    },
+    {
+      "key": "cmudict-7479086",
+      "targets": [
+        "meeting",
+        "contribute",
+        "conduct",
+        "present",
+        "goods",
+        "bankruptcy"
+      ],
+      "access": "P1_RETAINED_METADATA_ONLY",
+      "consultation": "AUXILIARY_ONLY",
+      "reason": "기존 6/8 기본 후보·6/9 전체 후보의 좁은 대응 기록 재사용; 새로운 원본 조회 없음. 독립 사람 음성 또는 품사별 사전 근거로 인정하지 않음.",
+      "entryReads": 0,
+      "lineage": "cmudict"
+    },
+    {
+      "key": "registered human pronunciation candidates",
+      "targets": [
+        "meeting",
+        "contribute",
+        "conduct",
+        "present"
+      ],
+      "access": "NO_EXACT_LICENSED_ASSET",
+      "consultation": "NOT_RUN",
+      "reason": "개별 화자·파일·라이선스·POS/변이 대응 미확보. Commons/Wiktionary 반복 금지. TTS 또는 AI 기억을 독립 인간 음성으로 인정하지 않음.",
+      "entryReads": 0
+    }
+  ],
+  "measurements": {
+    "stage": "final assembly readback subset only",
+    "connectorCalls": 3,
+    "connectorFetchWallMs": 1710,
+    "inputBytes": 138304,
+    "assemblyAndChecksMs": 1,
+    "reviewedSlots": 16,
+    "reviewedFields": 128,
+    "groupDecisions": 7,
+    "sourcePolicyDocumentsRead": 3,
+    "sourcePolicySearches": 1,
+    "sourcePolicyFinds": 3,
+    "webInvocations": 4,
+    "exactSourceRequests": 1,
+    "exactSourceSuccess": 0,
+    "sourceBodyReads": 0,
+    "manualActiveSeconds": null,
+    "aiReviewActiveSeconds": null,
+    "reason": "Same-session AI review; no reliable separate active-time instrumentation. Connector subset wall and assembly only; no speed claim."
+  },
+  "limits": [
+    "All 128 fields reviewed editorially, not independent verification; 32 STANDARD field records included.",
+    "Seven P2 groups are candidate recommendations, not applied changes. 12 fields include 3 linked translations/example synchronization.",
+    "Source rights policies inspected only as needed; no dictionary entry/body or audio accessed. GovInfo exact request failed. No independent evidence admitted, no new source data. No legal certification or general claim that lawful free sources cannot exist.",
+    "No new engine/code/CI/test or original edits. No retrospective reference. All original grades/IDs, 30/35 and 500/616 preserved."
+  ],
+  "formal": {
+    "actualComparableFullSampleSlots": 0,
+    "actualComparablePrioritySlots": 0,
+    "referenceFrozen": false,
+    "independentHumanReviewed": false,
+    "requestBRemaining": "HOLD",
+    "requestC": "HOLD",
+    "formalD": "NOT_RUN",
+    "formalE": "NOT_RUN",
+    "FtoH": "UNAPPROVED",
+    "adoption": "HOLD",
+    "releaseReady": 0
+  },
+  "decision": "Close INCOMPLETE and PAUSE L00-2. Coordinator choice: preserve HOLD, separately approve concrete cost/rights, or formally revise quality protocol without claiming existing ADR028 PASS."
+}
