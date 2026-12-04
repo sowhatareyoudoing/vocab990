@@ -8,7 +8,7 @@ const adapter=require('node:path').join(__dirname,'draft-adapter.cjs');
 const {data,bytes}=readInputs();
 const tests=[];
 function check(name,fn){try{fn();tests.push({name,status:'PASS'});}catch(e){tests.push({name,status:'FAIL',code:e.code??e.message});}}
-function reject(name,edit,code){check(name,()=>{const x=structuredClone(data);edit(x);a.throws(()=>validate(x),new RegExp('^'+code+'$'));});}
+function reject(name,edit,code){check(name,()=>{const x=structuredClone(data);edit(x);a.throws(()=>validate(x),e=>e.message===code);});}
 const row=x=>x.draft.arms.OLD[0],find=x=>x.review.review.findings.OLD[0];
 reject('wrong slot ID',x=>row(x).slotId='invalid:slot','DRAFT_SLOT');
 reject('duplicate slot',x=>x.draft.arms.OLD[1]=structuredClone(row(x)),'DRAFT_SLOT');
@@ -36,7 +36,7 @@ reject('stale draft lineage',x=>x.review.draftBlob='bad','LINEAGE');
 reject('C4 changed count',x=>x.c4.sample.pop(),'C4_SCOPE');
 reject('invented exam metric',x=>row(x).actualExamMetrics.frequency=1,'EXAM_METRIC');
 reject('formal phase promotion',x=>x.review.formal.formalD='PASS','FORMAL_PROMOTION');
-check('wrong input bytes',()=>a.throws(()=>verifyPin(Buffer.concat([bytes.draft,Buffer.from(' ')]),PINS.draft.blob),/^INPUT_PIN$/));
+check('wrong input bytes',()=>a.throws(()=>verifyPin(Buffer.concat([bytes.draft,Buffer.from(' ')]),PINS.draft.blob),e=>e.message==='INPUT_PIN'));
 check('production write command blocked',()=>{const r=spawnSync(process.execPath,[adapter,'apply'],{encoding:null});a.equal(r.status,1);a.equal(r.stdout.length,0);a.match(r.stderr.toString(),/COMMAND_NOT_ALLOWED/);});
 const t=performance.now();
 const first=spawnSync(process.execPath,[adapter,'process'],{maxBuffer:2*1024*1024});
@@ -54,7 +54,7 @@ check('checkpoint and packet hashes',()=>{
  for(const p of output.packets){const {packetId,...b}=p;a.equal(packetId,'p2-'+hash(wire(b)));}
  a.equal(hash(first.stdout),metrics.outputSha256);
 });
-check('tampered output rejected',()=>a.throws(()=>verifyResult(Buffer.concat([first.stdout,Buffer.from(' ')]),first.stdout),/^RESULT_MISMATCH$/));
+check('tampered output rejected',()=>a.throws(()=>verifyResult(Buffer.concat([first.stdout,Buffer.from(' ')]),first.stdout),e=>e.message==='RESULT_MISMATCH'));
 const v0=performance.now(),second=spawnSync(process.execPath,[adapter,'verify'],{input:first.stdout,maxBuffer:2*1024*1024}),verifyWall=performance.now()-v0;
 check('fresh process deterministic verification',()=>{a.equal(second.status,0);a.deepEqual(JSON.parse(second.stdout),{sha256:metrics.outputSha256,status:'PASS_EXACT_RESULT'});a.equal(JSON.parse(second.stderr).outputSha256,metrics.outputSha256);});
 check('source bytes unchanged after run',()=>{const r=readInputs();for(const k of Object.keys(bytes))a.ok(bytes[k].equals(r.bytes[k]));});
