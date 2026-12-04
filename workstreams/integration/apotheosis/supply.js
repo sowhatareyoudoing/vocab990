@@ -33,7 +33,7 @@ async function unpack(file){
 async function run(clear){
  buttons.forEach(b=>b.disabled=true);status.dataset.result='pending';
  try{
-   check(isSecureContext&&location.pathname==='/adr029-private-qa/supply.html','격리된 보안 QA 경로 필요');
+   check((isSecureContext && (location.origin==='https://vocab990-adr029-iphone-qa.pages.dev' || ['127.0.0.1','localhost'].includes(location.hostname))) && ['/adr029-private-qa/supply.html','/adr029-private-qa/supply'].includes(location.pathname),'격리된 보안 QA 경로 필요');
    check(!['vocab990-qa.pages.dev','sowhatareyoudoing.github.io'].includes(location.hostname),'기존 QA/운영 origin 금지');
    const files=clear?null:await unpack(document.querySelector('#archive').files[0]);
    const selected=clear?[]:pins.filter(pin=>document.querySelector('#mode').value!=='fhd'||pin!==pins[0]);
