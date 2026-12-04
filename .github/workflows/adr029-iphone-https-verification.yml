@@ -1,0 +1,75 @@
+name: ADR029 isolated iPhone HTTPS read-only verification
+on:
+  push:
+    branches: [qa/adr029-iphone-https-verification]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify exact public QA shell only
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, urllib.error, hashlib, json, struct, re, concurrent.futures
+          origin='https://vocab990-apotheosis-qa.yoosj07.workers.dev'
+          prefix='/adr029-private-qa/'
+          release='v3.5.1-rc.1'
+          pins={
+            'index.html':'32921d955555845e5320c2b4e800ed5fb69b3ee31f7cbff6ec649795153801f2',
+            'data-safety.js':'6693cf59302a0c0819d0218fc3922c51d966202274dbc2541804be4bc48c3867',
+            'sw.js':'26fd5bda0fba47c6a4156309775eaaf51aa43b768c67fe751c7d41c8360fb6b0',
+            'manifest.webmanifest':'b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b',
+            'icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8',
+            'engram-xv-icon-512.png':'df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a',
+            'engram-xv-icon-192.png':'790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97',
+            'engram-xv-apple-touch-icon-180.png':'f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1',
+            'engram-xv-icon-maskable-512.png':'95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33',
+            'supply.html':'640003863e660dca60bd16b00bf5ad097e41e105379f81ed4e9fab0a58414e06',
+            'supply.js':'b828969335f4a9ab4fd7cfe3b9580449b974cb7f2b38bb968531b71960d3dd45',
+            'supply-store.js':'8cad87efae6f84c5080776270dac768fde64c3d0e3b22800c4045901be122cd1',
+            'SHA256.json':'40764dc30cdffc1a012bba3ae14cb17a7a9e8be3d3acaead7d28b40fe01e9ecb'
+          }
+          class ScopedRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, req, fp, code, msg, headers, newurl):
+              u=urllib.parse.urlsplit(newurl)
+              assert u.scheme=='https' and u.netloc==urllib.parse.urlsplit(origin).netloc and u.path.startswith(prefix), 'redirect outside exact QA origin/path'
+              return super().redirect_request(req,fp,code,msg,headers,newurl)
+          def check(item):
+            path,name=item
+            try:
+              req=urllib.request.Request(origin+prefix+path,headers={'User-Agent':'VOCAB990-QA-HTTPS-verifier/1.0','Accept-Encoding':'identity','Cache-Control':'no-cache'})
+              with urllib.request.build_opener(ScopedRedirect()).open(req,timeout=15) as res:
+                data=res.read(500001)
+                u=urllib.parse.urlsplit(res.geturl())
+                digest=hashlib.sha256(data).hexdigest()
+                mime=res.headers.get_content_type()
+                print(f'GET {path or "(directory)"} HTTP {res.status} final={u.path} mime={mime} bytes={len(data)} sha256={digest}',flush=True)
+                assert res.status==200 and digest==pins[name], 'HTTP or digest mismatch'
+                assert u.scheme=='https' and u.netloc==urllib.parse.urlsplit(origin).netloc and u.path.startswith(prefix)
+                if name.endswith('.html'): assert mime=='text/html'
+                if name.endswith('.js'): assert mime in ('application/javascript','text/javascript','application/x-javascript')
+                if name.endswith('.png'):
+                  assert mime=='image/png' and data[:8]==b'\x89PNG\r\n\x1a\n'
+                  n=int(re.search(r'-(\d+)\.png$',name)[1]); assert struct.unpack('>II',data[16:24])==(n,n)
+                if name=='icon.svg': assert mime=='image/svg+xml'
+                if name=='manifest.webmanifest':
+                  assert mime in ('application/manifest+json','application/json')
+                  m=json.loads(data); assert m['scope']==m['start_url']=='./'
+                if name=='SHA256.json': assert json.loads(data)=={k:v for k,v in pins.items() if k!=name}
+                if name=='sw.js':
+                  assert u.path==prefix+'sw.js' and res.headers.get('Service-Worker-Allowed') in (None,prefix)
+                  assert release.encode() in data
+                  for k in ('index.html','data-safety.js','manifest.webmanifest','icon.svg','engram-xv-icon-512.png','engram-xv-icon-192.png','engram-xv-apple-touch-icon-180.png','engram-xv-icon-maskable-512.png'): assert pins[k].encode() in data
+                if name=='supply.html': assert u.path in (prefix+'supply',prefix+'supply.html') and b"connect-src 'none'" in data
+                print('PASS',path or '(directory)',flush=True)
+                return True
+            except Exception as e:
+              print('FAIL',path,type(e).__name__,str(e)[:250],flush=True); return False
+          items=[(k,k) for k in pins]+[('', 'index.html'),('supply','supply.html'),('data-safety.js?release='+release,'data-safety.js')]+[(k+'?v=1',k) for k in pins if k.endswith('.png')]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,items))
+          print('SUMMARY',sum(results),'/',len(results),flush=True)
+          assert all(results)
+          PY
