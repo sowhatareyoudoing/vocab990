@@ -1,0 +1,33 @@
+name: ADR-028 P2 draft-only adapter verification
+on:
+  push:
+    branches: [feature/lexical-engine-adr028-production-pilot-p2]
+    paths:
+      - '.github/workflows/lexical-engine-p2.yml'
+permissions:
+  contents: read
+jobs:
+  p2-actual-draft:
+    if: github.run_attempt == 1 && github.ref == 'refs/heads/feature/lexical-engine-adr028-production-pilot-p2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check isolated scope and fixed inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = eb51655959a3fc6aacc88a1c1edcc1368a411795
+          test "$(git hash-object workstreams/04-vocab/lexical-engine/production-pilot/p2/draft-adapter.cjs)" = 25f3464900eef1482a2af03c9fb0374f34384cf6
+          test "$(git hash-object workstreams/04-vocab/lexical-engine/production-pilot/p2/draft-adapter.test.cjs)" = 10511087caa48e30c98b64fe5268120ab0277234
+          test "$(git diff --name-only c3e52f81032447edece2001baaa42ac2b8027c86 HEAD)" = "$(printf '%s\n' '.github/workflows/lexical-engine-p2.yml' 'workstreams/04-vocab/lexical-engine/production-pilot/p2/draft-adapter.cjs' 'workstreams/04-vocab/lexical-engine/production-pilot/p2/draft-adapter.test.cjs')"
+          node --version
+      - name: Execute actual P1 processing and targeted P2 checks
+        run: node workstreams/04-vocab/lexical-engine/production-pilot/p2/draft-adapter.test.cjs
+      - name: Verify tracked source preservation
+        run: git diff --exit-code && test -z "$(git status --porcelain)"
