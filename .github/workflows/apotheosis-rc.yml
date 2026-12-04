@@ -1,0 +1,68 @@
+name: V3.5.1 APOTHEOSIS candidate
+on:
+  push:
+    branches: [integration/v3.5.1-apotheosis]
+    paths-ignore: ['workstreams/integration/apotheosis/REPORT.md']
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [node, browser, pwa, ui, chromium, webkit]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - if: matrix.suite != 'node'
+        run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Prepare synthetic video and retain frozen gate tests
+        if: matrix.suite == 'chromium' || matrix.suite == 'webkit'
+        run: |
+          sudo apt-get install -y ffmpeg
+          mkdir -p "$RUNNER_TEMP/adr029-source"
+          git archive 1459701b6080fe7cc5145d2161e05ead87d4d598 workstreams/02-opening | tar -x -C "$RUNNER_TEMP/adr029-source"
+          python3 "$RUNNER_TEMP/adr029-source/workstreams/02-opening/synthetic-ci.py" "$RUNNER_TEMP/adr029-fixtures"
+          cd "$RUNNER_TEMP/adr029-fixtures"
+          test -s assets/synthetic-FHD.mp4
+      - name: Candidate tests
+        env:
+          SUITE: ${{ matrix.suite }}
+          TZ: Asia/Seoul
+        run: |
+          set -eu
+          case "$SUITE" in
+            node) node workstreams/integration/apotheosis/package.cjs "$RUNNER_TEMP/kit" && npm run check:syntax && npm run test:baseline && npm test && node --test tests/adr008-node.cjs ;;
+            browser) npm run test:baseline:browser && npm run test:browser && python3 workstreams/integration/apotheosis/release-tests.py && node --test tests/release-date-target.cjs tests/release-adr008-browser.cjs ;;
+            pwa) npm run test:pwa && node workstreams/integration/apotheosis/update.cjs ;;
+            ui) node --test tests/adr012-browser.cjs tests/adr016-browser.cjs tests/adr020-browser.cjs && python3 workstreams/integration/apotheosis/release-tests.py && node --test tests/release-adr024-browser.cjs ;;
+            chromium)
+              for pair in FHD:1080x1920 4K:2160x3840; do
+                ffmpeg -v error -y -f lavfi -i "color=c=blue:s=${pair#*:}:r=60" -t 4.9 -pix_fmt yuv420p -c:v libvpx-vp9 -deadline realtime -cpu-used 8 -threads 2 -row-mt 1 "$RUNNER_TEMP/adr029-fixtures/assets/vp9-${pair%%:*}.mp4"
+              done
+              SYNTHETIC_VP9=1 node workstreams/integration/apotheosis/host.cjs chromium
+              node workstreams/integration/apotheosis/host.cjs chrome ;;
+            *) node workstreams/integration/apotheosis/host.cjs "$SUITE" ;;
+          esac
+      - if: always() && (matrix.suite == 'chromium' || matrix.suite == 'webkit' || matrix.suite == 'node')
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: adr029-${{ matrix.suite }}
+          path: |
+            test-results/adr029-*/*.png
+            ${{ runner.temp }}/kit/adr029-private-qa/
+            index.html
+            data-safety.js
+            sw.js
+            manifest.webmanifest
+            icon.svg
+            engram-xv-*.png
