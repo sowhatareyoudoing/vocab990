@@ -1,0 +1,90 @@
+name: V350 production HTTPS verification (read only)
+on:
+  push:
+    branches: [qa/v3.5.0-production-verification]
+    paths: ['.github/workflows/v350-production-verification.yml']
+permissions:
+  contents: read
+jobs:
+  verify-production:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 31153245cba0f67b375e33cdf0c44085ac57bc27
+          persist-credentials: false
+      - name: Verify approved commit and exact production HTTPS bytes
+        run: |
+          set -euo pipefail
+          python3 -u - <<'PY'
+          import hashlib,json,re,ssl,struct,subprocess
+          from pathlib import Path
+          from urllib.parse import urljoin,urlsplit
+          from urllib.request import Request,build_opener,HTTPSHandler,HTTPRedirectHandler
+          base='https://sowhatareyoudoing.github.io/vocab990/'
+          sha='31153245cba0f67b375e33cdf0c44085ac57bc27'
+          tree='2081221503d78fe92008c34513a0c7260b8bbd06'
+          assert subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()==sha
+          assert subprocess.check_output(['git','rev-parse','HEAD^{tree}'],text=True).strip()==tree
+          expected={
+            'index.html':'3ee2e1f5af426b4c3691a8b5018be3e27ef1479ef9867c915e5922d8bf9fd02c',
+            'data-safety.js':'04dcbc612ffcea8ae9efbff02eb73db8c71563f08d8794647eb11beaf77135e6',
+            'sw.js':'50ffc4a6df93c6899e562fcae415d89b2c2da875bfa6f9123b81088fe7a39b63',
+            'manifest.webmanifest':'b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b',
+            'icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8',
+            'engram-xv-icon-512.png':'df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a',
+            'engram-xv-icon-192.png':'790165f5a62367e3a2c3b6f45eece5b498c9da3b29b82037ba13e29b0234ea97',
+            'engram-xv-apple-touch-icon-180.png':'f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1',
+            'engram-xv-icon-maskable-512.png':'95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33'}
+          sizes={'engram-xv-icon-512.png':512,'engram-xv-icon-192.png':192,'engram-xv-apple-touch-icon-180.png':180,'engram-xv-icon-maskable-512.png':512}
+          mime={'index.html':{'text/html'},'data-safety.js':{'application/javascript','text/javascript'},'sw.js':{'application/javascript','text/javascript'},'manifest.webmanifest':{'application/manifest+json','application/json'},'icon.svg':{'image/svg+xml'}}
+          for f,h in expected.items():
+              assert hashlib.sha256(Path(f).read_bytes()).hexdigest()==h,f
+          print('PASS checked-out approved commit/tree and runtime9/9',sha,tree)
+          class ExactRedirect(HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  if req.full_url==base.rstrip('/') and newurl==base:
+                      return super().redirect_request(req,fp,code,msg,headers,newurl)
+                  raise ValueError('Unexpected redirect '+req.full_url+' -> '+newurl)
+          client=build_opener(HTTPSHandler(context=ssl.create_default_context()),ExactRedirect())
+          def get(f,url,final):
+              req=Request(url,headers={'Accept-Encoding':'identity','Cache-Control':'no-cache','Pragma':'no-cache'},method='GET')
+              with client.open(req,timeout=15) as r:
+                  assert r.status==200 and r.geturl()==final and not r.headers.get('Content-Range'),(url,r.status,r.geturl())
+                  mt=r.headers.get_content_type()
+                  assert mt in mime.get(f,{'image/png'}),(url,mt)
+                  b=r.read(8*1024*1024+1)
+                  assert len(b)<=8*1024*1024
+                  h=hashlib.sha256(b).hexdigest()
+                  assert h==expected[f],(f,h,expected[f])
+                  if f in sizes:
+                      assert b[:8]==bytes([137,80,78,71,13,10,26,10]) and b[12:16]==b'IHDR' and struct.unpack('>II',b[16:24])==(sizes[f],sizes[f]) and b[24:26]==bytes([8,2]),f
+                  print('HTTPS PASS',f,'HTTP',r.status,'URL',url,'FINAL',r.geturl(),'MIME',mt,'BYTES',len(b),'SHA256',h,'CACHE',r.headers.get('Cache-Control'),'WORKER_ALLOWED',r.headers.get('Service-Worker-Allowed'))
+                  return b
+          bodies={}
+          errors=[]
+          for f in expected:
+              url=base+('' if f=='index.html' else f+('?release=v3.5.0' if f=='data-safety.js' else '?v=1' if f in sizes else ''))
+              try:
+                  bodies[f]=get(f,url,url)
+              except Exception as exc:
+                  errors.append(f)
+                  print('HTTPS FAIL',f,repr(exc))
+          print('PRODUCTION HASH RESULT',len(bodies),'of',len(expected),'errors',errors)
+          assert not errors,errors
+          get('index.html',base+'index.html',base+'index.html')
+          get('index.html',base.rstrip('/'),base)
+          man=json.loads(bodies['manifest.webmanifest'])
+          assert urljoin(base,man['scope'])==base and urljoin(base,man['start_url'])==base
+          html=bodies['index.html'].decode()
+          module=bodies['data-safety.js'].decode()
+          sw=bodies['sw.js'].decode()
+          assert 'data-vocab-release="v3.5.0"' in html and 'data-safety.js?release=v3.5.0' in html
+          assert "RELEASE='v3.5.0'" in module and "RELEASE='v3.5.0'" in sw
+          assert "navigator.serviceWorker.register('./sw.js'" in html
+          pins=json.loads(re.search(r'^const ASSET_HASHES=(\{[^\n]+\});$',sw,re.M)[1])
+          assert pins=={f:h for f,h in expected.items() if f!='sw.js'}
+          print('PASS PRODUCTION HTTPS9/9 aliases2/2 PNG4/4 scope/start_url/worker path SW8/8')
+          print('SERVER ONLY: no device or user-data test')
+          PY
