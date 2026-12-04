@@ -60,31 +60,53 @@ async function writer(host,open) {
 }
 async function cacheEvidence(page){
   return page.evaluate(async()=>{
-    const pageHashes={};for(const path of ['/','/fixture.js']){const r=await caches.match(path,{cacheName:'phase4-shell-v1'});pageHashes[path]=r?await qa.f.sha(await r.text()):null}
+    const pageHashes={};for(const path of ['/','/fixture.js']){const r=await caches.match(path,{cacheName:'phase4-shell-v1'});pageHashes[path]=r?Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await r.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join(''):null}
     const worker=await new Promise((ok,bad)=>{const channel=new MessageChannel();const t=setTimeout(()=>{channel.port1.close();bad(Error('worker probe timeout'))},8000);
       channel.port1.onmessage=e=>{clearTimeout(t);channel.port1.close();ok(e.data)};navigator.serviceWorker.controller.postMessage('probe',[channel.port2])});
     return {page:pageHashes,worker};
   });
 }
-async function offline(host,open,flag){
+async function preparedDigest(page,hash){
+  return page.evaluate(async h=>(await qa.scope('cold').client.exportPrepared(h)).sha256,hash);
+}
+async function offline(host,open,flag,rejectCache=false){
   let ctx=await open(),page=await ctx.newPage();await page.goto(host.url);
   const receipt=await page.evaluate(async()=>{await qa.seed('cold');return qa.scope('cold').client.prepare(qa.f.words(24))});
+  const staged=await preparedDigest(page,receipt.sourceHash);
+  if(rejectCache)host.rejectShellFetches();
   await page.evaluate(async()=>{await navigator.serviceWorker.register('/sw.js');await navigator.serviceWorker.ready});
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   const online=await cacheEvidence(page);
+  if(rejectCache)assert.ok(host.rejected()>0,'cache install must receive HTTP 503');
   await ctx.close();await host.close();ctx=await open();if(flag)await ctx.setOffline(true);
   page=await ctx.newPage();const nav=await page.goto(host.url,{timeout:20000});
   assert.equal(nav.headers()['x-phase4-source'],'worker-embedded');
-  const actual=await page.evaluate(async()=>{const out={};for(const p of ['/','/fixture.js']){const r=await fetch(p);if(r.headers.get('x-phase4-source')!=='worker-embedded')throw Error('shell provenance');out[p]=await qa.f.sha(await r.text())}return out});
+  const actual=await page.evaluate(async()=>{
+    const result={};
+    for(const path of ['/','/fixture.js']){
+      const response=await fetch(path);
+      if(response.headers.get('x-phase4-source')!=='worker-embedded')throw Error('shell provenance');
+      const hash=await crypto.subtle.digest('SHA-256',await response.arrayBuffer());
+      result[path]=Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('');
+    }
+    return result;
+  });
   assert.deepEqual(actual,host.hashes);
   const result=await page.evaluate(h=>qa.scope('cold').client.review(h),receipt.sourceHash);
   assert.equal(result.decision,'HOLD_LEGACY_WRITER');
+  const reopened=await preparedDigest(page,receipt.sourceHash);assert.equal(reopened,staged);
   const cold=await cacheEvidence(page);
-  console.log(JSON.stringify({flag,online,cold,actual,expected:host.hashes,embeddedShell:'PASS'}));
+  console.log(JSON.stringify({flag,rejectCache,rejected:host.rejected(),staged,reopened,online,cold,actual,expected:host.hashes,embeddedShell:'PASS'}));
+  if(rejectCache){const absent={'/':null,'/fixture.js':null};for(const probe of [online,cold]){assert.deepEqual(probe.page,absent);assert.deepEqual(probe.worker,absent)}return}
   for(const probe of [online,cold]) {assert.deepEqual(probe.page,host.hashes);assert.deepEqual(probe.worker,host.hashes)}
 }
 (async()=>{
-  for(const [name,test] of [['writer',writer],['storage',async(host,open)=>{const ctx=await open(),p=await ctx.newPage();await p.goto(host.url);const r=await p.evaluate(()=>qa.f.storageTelemetry());console.log('STORAGE',JSON.stringify(r));if(r.status!=='COMPLETE')throw Error('storage capability incomplete');}],['cold-server-stop',(h,o)=>offline(h,o,false)],['cold-emulation',(h,o)=>offline(h,o,true)]]){
+  const cases=[['writer',writer],['storage',async(host,open)=>{const ctx=await open(),p=await ctx.newPage();await p.goto(host.url);const r=await p.evaluate(()=>qa.f.storageTelemetry());console.log('STORAGE',JSON.stringify(r));if(r.status!=='COMPLETE')throw Error('storage capability incomplete');}],['cold-server-stop',(h,o)=>offline(h,o,false)],['cold-emulation',(h,o)=>offline(h,o,true)]];
+  const selected=process.argv.slice(3);
+  if(selected.length)cases.push(['cache-install-503',(h,o)=>offline(h,o,false,true)]);
+  for(const name of selected)if(!cases.some(([id])=>id===name))throw Error('unknown test '+name);
+  for(const [name,test] of cases){
+    if(selected.length&&!selected.includes(name))continue;
     try{console.log(name,'PASS',JSON.stringify(await profile(test)))}catch(e){console.error(name,'FAIL',e);process.exitCode=1}
   }
 })().catch(e=>{console.error(e);process.exitCode=1});
