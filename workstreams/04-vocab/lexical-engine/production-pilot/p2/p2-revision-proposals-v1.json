@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 1,
+  "type": "P2_REAL_DRAFT_REVISION_PROPOSALS",
+  "asOf": "2026-12-04",
+  "operator": "L00-2",
+  "approvalCommit": "49e4b297f727f59b3ac33a500faeabbbec4ad8df",
+  "basisCommit": "c3e52f81032447edece2001baaa42ac2b8027c86",
+  "p1DraftBlob": "a263dc4afea01a52e5cf451258b4f311c8e37bf3",
+  "p1ReviewBlob": "a547e006fe87da4b30dd87ec494542742bb73a96",
+  "p2OutputBlob": "154f757ed79d72679798eb5dd716aefef1697d13",
+  "p2OutputSha256": "9610d9ccc7081bcc96c835be4ef69cae10be1364796fba35303ef3a7f283f637",
+  "checkpointSha256": "b9a495843b7e0c116fc9dc7f708f37d3ae6b36b300e57af8f7baddecbc0306cf",
+  "priorHashRule": "SHA256(existing canonical JSON field value, UTF8, no LF); actual P2 packet verified field hashes",
+  "status": "HOLD",
+  "mode": "PROPOSAL_ONLY_NOT_B2_DELTA",
+  "reviewContext": "SAME_AI_EDITORIAL_FOLLOWUP_NO_INDEPENDENT_REFERENCE",
+  "counts": {
+    "proposalGroups": 7,
+    "originalSuggestionFields": 9,
+    "changedFieldProposals": 12,
+    "linkedConsistencyFields": 3,
+    "priorityHoldSlotArms": 8,
+    "priorityHoldFields": 16,
+    "applied": 0,
+    "humanReviewed": 0,
+    "releaseReady": 0
+  },
+  "groups": [
+    {
+      "proposalGroup": 1,
+      "arm": "OLD",
+      "wordId": "v000031",
+      "slotId": "v000031:s01",
+      "headword": "meeting",
+      "pos": "noun",
+      "priorGrade": "T",
+      "rationale": "회의 일정 번역을 간결하게 유지. 영어 예문 유지; 이중 저장된 한국어 번역 동기화.",
+      "changes": [
+        {
+          "field": "translation",
+          "priorSha256": "e03d8ccdd592fe32806ba7626b42791420683e7b8cdee9e80f24c1c22f107eb5",
+          "priorValue": [
+            "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+          ],
+          "proposedValue": [
+            "우리는 공급업체와의 회의를 목요일로 잡았다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        },
+        {
+          "field": "examples",
+          "priorSha256": "adec58a26961010c807a6f916fe12e2c8c0a9652badbd8e7cb93e5467afdad10",
+          "priorValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 목요일에 공급업체와 회의할 일정을 잡았다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "We scheduled a meeting with the supplier for Thursday.",
+              "ko": "우리는 공급업체와의 회의를 목요일로 잡았다."
+            }
+          ],
+          "trigger": "COUPLED_TRANSLATION_SYNC",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    },
+    {
+      "proposalGroup": 2,
+      "arm": "OLD",
+      "wordId": "c500-b01-009",
+      "slotId": "c500-b01-009:g",
+      "headword": "conduct",
+      "pos": "noun",
+      "priorGrade": "U",
+      "rationale": "professional conduct를 직업 윤리 자체로 과도하게 한정하지 않고 직업인으로서의 행동으로 표현.",
+      "changes": [
+        {
+          "field": "collocations",
+          "priorSha256": "5d9aa278ed86833e7461a9bfcaf9ec11f91115008c9de51ce74346b53166fc23",
+          "priorValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업적 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "employee conduct",
+              "ko": "직원의 행동"
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    },
+    {
+      "proposalGroup": 3,
+      "arm": "OLD",
+      "wordId": "c500-b01-009",
+      "slotId": "c500-b01-009:g",
+      "headword": "conduct",
+      "pos": "noun",
+      "priorGrade": "U",
+      "rationale": "handbook의 직원 지침 문맥을 자연스럽게 표현. 영어 예문 유지; 번역 동기화.",
+      "changes": [
+        {
+          "field": "translation",
+          "priorSha256": "391efb7ede29eb39667b833a4e16c028f50eeeca73eadfa3d27d4353a0743c9c",
+          "priorValue": [
+            "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+          ],
+          "proposedValue": [
+            "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        },
+        {
+          "field": "examples",
+          "priorSha256": "114ccdf902f9bc5d0d69f3d82951a13cee9dbadd29ee616a80a45344bccb684e",
+          "priorValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 수첩에는 직원 행동에 관한 기준이 명시되어 있다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "The handbook sets standards for employee conduct.",
+              "ko": "직원 안내서에는 직원의 행동 기준이 명시되어 있다."
+            }
+          ],
+          "trigger": "COUPLED_TRANSLATION_SYNC",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    },
+    {
+      "proposalGroup": 4,
+      "arm": "NEW",
+      "wordId": "v000031",
+      "slotId": "v000031:s01",
+      "headword": "meeting",
+      "pos": "noun",
+      "priorGrade": "T",
+      "rationale": "회의 날짜를 정한 행위를 간결하게 번역. 영어 예문 유지; 번역 동기화.",
+      "changes": [
+        {
+          "field": "translation",
+          "priorSha256": "178eb4a4dc66d7de33003db881a132431857674da4d023d43696669030a76186",
+          "priorValue": [
+            "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+          ],
+          "proposedValue": [
+            "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        },
+        {
+          "field": "examples",
+          "priorSha256": "f3841396751cbd81a4fd6d849e189df15c7b57c39e519e92239c7fb44b0269b4",
+          "priorValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 금요일에 유통업체와 회의를 하도록 일정을 잡았다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "The sales team arranged a meeting with the distributor for Friday.",
+              "ko": "영업팀은 유통업체와의 회의를 금요일로 잡았다."
+            }
+          ],
+          "trigger": "COUPLED_TRANSLATION_SYNC",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    },
+    {
+      "proposalGroup": 5,
+      "arm": "NEW",
+      "wordId": "c500-b01-009",
+      "slotId": "c500-b01-009:g",
+      "headword": "conduct",
+      "pos": "noun",
+      "priorGrade": "U",
+      "rationale": "professional conduct의 한국어 연어를 다듬되 윤리·규정 준수로 의미를 임의로 좁히지 않음.",
+      "changes": [
+        {
+          "field": "collocations",
+          "priorSha256": "fea65ad808e2edac25bfc753747aba1059a4de048f273853a37aae25908215fc",
+          "priorValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업적 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "professional conduct",
+              "ko": "직업인으로서의 행동"
+            },
+            {
+              "en": "appropriate conduct",
+              "ko": "적절한 행동"
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    },
+    {
+      "proposalGroup": 6,
+      "arm": "NEW",
+      "wordId": "c500-b01-009",
+      "slotId": "c500-b01-009:g",
+      "headword": "conduct",
+      "pos": "noun",
+      "priorGrade": "U",
+      "rationale": "client visits의 방문 주체를 직원으로 명확화. 기대/요구 표현 및 전체 직원 범위를 유지하고 번역 동기화.",
+      "changes": [
+        {
+          "field": "examples",
+          "priorSha256": "2418d27423d7e1b2ff5cd5def09284667bd241999109e662554d57882f41ba85",
+          "priorValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct during client visits.",
+              "ko": "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "All staff members are expected to maintain professional conduct when they visit clients.",
+              "ko": "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        },
+        {
+          "field": "translation",
+          "priorSha256": "5ae4e9571db4dbf5ffbb3fae1202c2d1ab97341e6118554872223fce71adc7b5",
+          "priorValue": [
+            "모든 직원은 고객 방문 중 직업인으로서 적절한 행동을 유지해야 한다."
+          ],
+          "proposedValue": [
+            "모든 직원은 고객을 방문할 때 직업인으로서 적절하게 행동해야 한다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    },
+    {
+      "proposalGroup": 7,
+      "arm": "NEW",
+      "wordId": "c500-b03-078",
+      "slotId": "c500-b03-078:t",
+      "headword": "goods",
+      "pos": "noun",
+      "priorGrade": "U",
+      "rationale": "시설 자체가 행위자인 warehouse 표현을 직원으로 구체화. 상품 의미의 복수형 goods 유지; 예문과 번역 동기화.",
+      "changes": [
+        {
+          "field": "examples",
+          "priorSha256": "452a3601bd15c3c2fe5ff6c81f2bab2efa908361c6a4f2c20b3c35fa72118c0f",
+          "priorValue": [
+            {
+              "en": "The warehouse returns damaged goods to the supplier every Friday.",
+              "ko": "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "proposedValue": [
+            {
+              "en": "Warehouse staff return damaged goods to the supplier every Friday.",
+              "ko": "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+            }
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        },
+        {
+          "field": "translation",
+          "priorSha256": "c9c46f7814e65cd806d8c56a8452a7b986797c1d0d6f4b1870ff8fe5869ef498",
+          "priorValue": [
+            "창고는 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "proposedValue": [
+            "창고 직원들은 매주 금요일 손상된 상품을 공급업체에 반송한다."
+          ],
+          "trigger": "P1_REVISION_SUGGESTED",
+          "status": "HOLD",
+          "provenance": "AI_ORIGINAL_EDITORIAL_PROPOSAL",
+          "actualUseApproved": false
+        }
+      ],
+      "atomicGroup": true,
+      "status": "HOLD",
+      "applied": false,
+      "humanReviewed": false,
+      "independentReviewer": false
+    }
+  ],
+  "priorityHolds": [
+    {
+      "arm": "OLD",
+      "slotId": "c500-b01-009:t",
+      "headword": "conduct",
+      "fields": [
+        {
+          "field": "ipaUS",
+          "priorSha256": "94d56794975f954f93078d168c48ac2cdb8fac8936a593db20313a13f1b88d5d",
+          "priorValue": "/kənˈdʌkt/",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "ipaVariants",
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "priorValue": null,
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "P1 기본 IPA 후보가 선언한 좁은 대응 규칙에서 CMU 고정 레코드와 정확 일치하지 않음. D0-B2 변이 구조는 강세 차이를 확인했지만 음소열의 품사별 연결은 확정하지 않음. P1 대응 규칙은 완전한 미국식 IPA 변환기가 아니므로 불일치만으로 초안 오류 또는 교정값을 확정할 수 없음.",
+      "disposition": "P1 IPA 후보 원문 유지; 변이 완전성 및 정확 POS 대응 HOLD. 강세와 모음의 독립 직접 근거 필요.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "NEW",
+      "slotId": "c500-b01-009:t",
+      "headword": "conduct",
+      "fields": [
+        {
+          "field": "ipaUS",
+          "priorSha256": "94d56794975f954f93078d168c48ac2cdb8fac8936a593db20313a13f1b88d5d",
+          "priorValue": "/kənˈdʌkt/",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "ipaVariants",
+          "priorSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "priorValue": null,
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "P1 기본 IPA 후보가 선언한 좁은 대응 규칙에서 CMU 고정 레코드와 정확 일치하지 않음. D0-B2 변이 구조는 강세 차이를 확인했지만 음소열의 품사별 연결은 확정하지 않음. P1 대응 규칙은 완전한 미국식 IPA 변환기가 아니므로 불일치만으로 초안 오류 또는 교정값을 확정할 수 없음.",
+      "disposition": "P1 IPA 후보 원문 유지; 변이 완전성 및 정확 POS 대응 HOLD. 강세와 모음의 독립 직접 근거 필요.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "OLD",
+      "slotId": "c500-b01-014:t",
+      "headword": "present",
+      "fields": [
+        {
+          "field": "ipaUS",
+          "priorSha256": "d287a0606e63d2975b68d78c75b11b1a604fd6f963e757a9e93171e7ae1db6db",
+          "priorValue": "/prɪˈzent/",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "ipaVariants",
+          "priorSha256": "ab9187996ec4de7adda9d80102aa6689fb5070e5b2b1304996b7d7420e2c417d",
+          "priorValue": [
+            "/prəˈzent/"
+          ],
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "P1 동사 기본 및 추가 IPA 후보 모두 좁은 대응 규칙상 정확 일치 미확인. D0-B2 3개 headword 변이는 품사와 의미에 자동 연결할 수 없음.",
+      "disposition": "두 후보는 검증되지 않은 초안으로 유지; 정확한 동사 강세·변이 및 독립 음성 근거 HOLD.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "NEW",
+      "slotId": "c500-b01-014:t",
+      "headword": "present",
+      "fields": [
+        {
+          "field": "ipaUS",
+          "priorSha256": "d287a0606e63d2975b68d78c75b11b1a604fd6f963e757a9e93171e7ae1db6db",
+          "priorValue": "/prɪˈzent/",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "ipaVariants",
+          "priorSha256": "ab9187996ec4de7adda9d80102aa6689fb5070e5b2b1304996b7d7420e2c417d",
+          "priorValue": [
+            "/prəˈzent/"
+          ],
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "P1 동사 기본 및 추가 IPA 후보 모두 좁은 대응 규칙상 정확 일치 미확인. D0-B2 3개 headword 변이는 품사와 의미에 자동 연결할 수 없음.",
+      "disposition": "두 후보는 검증되지 않은 초안으로 유지; 정확한 동사 강세·변이 및 독립 음성 근거 HOLD.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "OLD",
+      "slotId": "c500-b03-078:t",
+      "headword": "goods",
+      "fields": [
+        {
+          "field": "meaningKo",
+          "priorSha256": "037eb1b9be9c5f3809ef0829e4becf49231adbfd443628d98d723a775556916d",
+          "priorValue": "상품; 물품",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "grammar",
+          "priorSha256": "fe16e1f9c243b0c6a4a261f2c7c93bf3d38c9163a406f9d6a5c2df213bb47f3e",
+          "priorValue": [
+            "상품·물품 의미의 복수 명사; goods are.",
+            "개별 물품 수는 items 등의 단위를 사용."
+          ],
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "상품·물품 의미의 복수 명사 사용 후보는 유지. 단위 수량 표현 및 복수 동사 결합은 해당 상업적 의미 범위의 초안으로만 유지; 다른 good의 의미나 모든 문맥에 일반화하지 않음. 기존 WordNet 후보 0; 정확한 독립 직접 및 문맥 근거 없음.",
+      "disposition": "두 arm의 의미·문법 원문 유지. 신규 arm 예문/번역만 위 수정안에서 개선; 독립 근거 HOLD.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "NEW",
+      "slotId": "c500-b03-078:t",
+      "headword": "goods",
+      "fields": [
+        {
+          "field": "meaningKo",
+          "priorSha256": "037eb1b9be9c5f3809ef0829e4becf49231adbfd443628d98d723a775556916d",
+          "priorValue": "상품; 물품",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "grammar",
+          "priorSha256": "b94c4b3b83f474aac22bafc5dfdb40753a69fba9c6c1d7b795fdc89da35da160",
+          "priorValue": [
+            "상품·물품 의미에서 복수형 명사; 복수 동사와 결합.",
+            "수량을 구체화할 때 items 등 별도 단위를 사용."
+          ],
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "상품·물품 의미의 복수 명사 사용 후보는 유지. 단위 수량 표현 및 복수 동사 결합은 해당 상업적 의미 범위의 초안으로만 유지; 다른 good의 의미나 모든 문맥에 일반화하지 않음. 기존 WordNet 후보 0; 정확한 독립 직접 및 문맥 근거 없음.",
+      "disposition": "두 arm의 의미·문법 원문 유지. 신규 arm 예문/번역만 위 수정안에서 개선; 독립 근거 HOLD.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "OLD",
+      "slotId": "c500-b03-002:t",
+      "headword": "bankruptcy",
+      "fields": [
+        {
+          "field": "meaningKo",
+          "priorSha256": "81ae700962dc1352c719d650d49b97be456333ec0ad0c97e58e9951cafedeab5",
+          "priorValue": "파산(법적 절차 또는 상태)",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "grammar",
+          "priorSha256": "7fbec7c86d64f4e001d377e6b4ab09a11bfd296e069c857a3e645d036ca00935",
+          "priorValue": [
+            "법적 상태/절차 의미에서 통상 불가산; 개별 사건을 셀 때의 용법은 별도 검수.",
+            "file for + bankruptcy"
+          ],
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "파산이라는 기존 목표 의미를 유지하되 법적 절차·상태·개별 사건 및 관할권별 정의의 정확성은 미확정. 지급불능과 법적 파산을 동일시하거나 신청을 파산 확정으로 해석하지 않음. 일반적 불가산 용법 및 개별 사건을 세는 용법은 독립 근거 없이 인증하지 않음.",
+      "disposition": "P1 의미·가산성 설명 원문을 초안으로 유지. 해당 법률 의미 및 가산성 HOLD; 법률 또는 언어 정답을 추정하지 않음.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    },
+    {
+      "arm": "NEW",
+      "slotId": "c500-b03-002:t",
+      "headword": "bankruptcy",
+      "fields": [
+        {
+          "field": "meaningKo",
+          "priorSha256": "81ae700962dc1352c719d650d49b97be456333ec0ad0c97e58e9951cafedeab5",
+          "priorValue": "파산(법적 절차 또는 상태)",
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        },
+        {
+          "field": "grammar",
+          "priorSha256": "98a0c9a620b8b1a5afc693ecd81100aae3e5da93eeec06f70d19359bc1aae8d3",
+          "priorValue": [
+            "상태/절차의 일반적 용법은 불가산; 사건별 가산 용법은 별도 확인.",
+            "file for + bankruptcy"
+          ],
+          "proposedValue": null,
+          "action": "NO_CHANGE_PENDING_EVIDENCE",
+          "status": "HOLD"
+        }
+      ],
+      "finding": "파산이라는 기존 목표 의미를 유지하되 법적 절차·상태·개별 사건 및 관할권별 정의의 정확성은 미확정. 지급불능과 법적 파산을 동일시하거나 신청을 파산 확정으로 해석하지 않음. 일반적 불가산 용법 및 개별 사건을 세는 용법은 독립 근거 없이 인증하지 않음.",
+      "disposition": "P1 의미·가산성 설명 원문을 초안으로 유지. 해당 법률 의미 및 가산성 HOLD; 법률 또는 언어 정답을 추정하지 않음.",
+      "sourceBasis": "P1 actual findings and D0-B2 preserved metadata; no new source body/independent evidence",
+      "status": "HOLD",
+      "actualUseApproved": false,
+      "independence": "UNKNOWN"
+    }
+  ],
+  "sourceUse": {
+    "newExternalSourceRequests": 0,
+    "newDatasetDownloads": 0,
+    "newCMULookups": 0,
+    "reason": "P1 already performed narrow local CMU comparison; existing exact independent evidence not approved. Do not repeat source diagnostics or substitute a guessed correction. No new independent field validation claimed.",
+    "rights": "HOLD",
+    "actualUseApproved": false
+  },
+  "validation": {
+    "outputCheckpoint": true,
+    "scope": true,
+    "triggerParity": true,
+    "uniqueFields": true,
+    "groupCount": true,
+    "changedFields": true,
+    "linkedFields": true,
+    "priorHashes": true,
+    "hold": true,
+    "priorityHolds": true
+  },
+  "limits": "Original P1 arms preserved. These are actual original editorial revision proposals; not independent accuracy certification, not a new B2 delta, no applied revisions or human review. Coupled changes must be considered together in a future approval.",
+  "formal": {
+    "actualComparableFullSampleSlots": 0,
+    "formalD": "NOT_RUN",
+    "formalE": "NOT_RUN",
+    "adoption": "HOLD",
+    "requestBRemaining": "HOLD",
+    "requestC": "HOLD"
+  }
+}
