@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "type": "P2_ACTUAL_EXECUTION_RESULTS",
+  "approvalCommit": "49e4b297f727f59b3ac33a500faeabbbec4ad8df",
+  "approvalBlob": "acbe6962934fe0d4a5e4da6c0ba82a20e3b6be08",
+  "baseCommit": "c3e52f81032447edece2001baaa42ac2b8027c86",
+  "executionSha": "c9c33abee4bd03e13e5e02df9d6a34ca8bb62902",
+  "runId": 47265027495,
+  "jobId": 144813443963,
+  "attempt": 1,
+  "conclusion": "SUCCESS",
+  "outputCommit": "cf50b0f8d663ae4220b2fad4b21ce25799106a0d",
+  "outputSha256": "9610d9ccc7081bcc96c835be4ef69cae10be1364796fba35303ef3a7f283f637",
+  "checkpointSha256": "b9a495843b7e0c116fc9dc7f708f37d3ae6b36b300e57af8f7baddecbc0306cf",
+  "connectorReadbackChecks": {
+    "output": true,
+    "bytes": true,
+    "canonical": true,
+    "checkpoint": true,
+    "packets": true,
+    "prior": true
+  },
+  "runnerResults": {
+    "tests": [
+      {
+        "name": "wrong slot ID",
+        "status": "PASS"
+      },
+      {
+        "name": "duplicate slot",
+        "status": "PASS"
+      },
+      {
+        "name": "missing slot",
+        "status": "PASS"
+      },
+      {
+        "name": "extra slot",
+        "status": "PASS"
+      },
+      {
+        "name": "wrong word ID",
+        "status": "PASS"
+      },
+      {
+        "name": "POS change",
+        "status": "PASS"
+      },
+      {
+        "name": "grade promotion",
+        "status": "PASS"
+      },
+      {
+        "name": "missing draft provenance",
+        "status": "PASS"
+      },
+      {
+        "name": "unapproved source transcription",
+        "status": "PASS"
+      },
+      {
+        "name": "bad IPA shape",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid example pair",
+        "status": "PASS"
+      },
+      {
+        "name": "extra draft field",
+        "status": "PASS"
+      },
+      {
+        "name": "rights promotion",
+        "status": "PASS"
+      },
+      {
+        "name": "source permission promotion",
+        "status": "PASS"
+      },
+      {
+        "name": "field rights promotion",
+        "status": "PASS"
+      },
+      {
+        "name": "release promotion",
+        "status": "PASS"
+      },
+      {
+        "name": "human review claim",
+        "status": "PASS"
+      },
+      {
+        "name": "review independence claim",
+        "status": "PASS"
+      },
+      {
+        "name": "non HOLD review",
+        "status": "PASS"
+      },
+      {
+        "name": "duplicate field",
+        "status": "PASS"
+      },
+      {
+        "name": "missing field",
+        "status": "PASS"
+      },
+      {
+        "name": "extra finding key",
+        "status": "PASS"
+      },
+      {
+        "name": "stale draft lineage",
+        "status": "PASS"
+      },
+      {
+        "name": "C4 changed count",
+        "status": "PASS"
+      },
+      {
+        "name": "invented exam metric",
+        "status": "PASS"
+      },
+      {
+        "name": "formal phase promotion",
+        "status": "PASS"
+      },
+      {
+        "name": "wrong input bytes",
+        "status": "PASS"
+      },
+      {
+        "name": "production write command blocked",
+        "status": "PASS"
+      },
+      {
+        "name": "actual CLI process",
+        "status": "PASS"
+      },
+      {
+        "name": "actual P1 coverage and summary",
+        "status": "PASS"
+      },
+      {
+        "name": "checkpoint and packet hashes",
+        "status": "PASS"
+      },
+      {
+        "name": "tampered output rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "fresh process deterministic verification",
+        "status": "PASS"
+      },
+      {
+        "name": "source bytes unchanged after run",
+        "status": "PASS"
+      },
+      {
+        "name": "manual revision-selection parity only",
+        "status": "PASS"
+      }
+    ],
+    "total": 35,
+    "passed": 35,
+    "failed": 0,
+    "actualMetrics": {
+      "node": "v22.23.5",
+      "readCalls": 6,
+      "initialReadCalls": 3,
+      "preservationReadCalls": 3,
+      "inputBytes": 175707,
+      "localBytesRead": 351414,
+      "outputBytes": 77726,
+      "outputSha256": "9610d9ccc7081bcc96c835be4ef69cae10be1364796fba35303ef3a7f283f637",
+      "readParseMs": 2.8446320000000007,
+      "validateMs": 3.7421240000000004,
+      "projectSerializeMs": 8.053835999999997,
+      "preservationMs": 0.20837999999999823,
+      "totalMs": 14.848971999999996,
+      "slotRecords": 16,
+      "fieldRecords": 128,
+      "packets": 2,
+      "sourceWrites": 0
+    },
+    "processWallMs": 51.48300800000001,
+    "verificationWallMs": 51.116838,
+    "verificationMetrics": {
+      "node": "v22.23.5",
+      "readCalls": 6,
+      "initialReadCalls": 3,
+      "preservationReadCalls": 3,
+      "inputBytes": 175707,
+      "localBytesRead": 351414,
+      "outputBytes": 77726,
+      "outputSha256": "9610d9ccc7081bcc96c835be4ef69cae10be1364796fba35303ef3a7f283f637",
+      "readParseMs": 2.872484,
+      "validateMs": 3.6134030000000017,
+      "projectSerializeMs": 7.264395999999998,
+      "preservationMs": 0.20425200000000387,
+      "totalMs": 13.954535000000003,
+      "slotRecords": 16,
+      "fieldRecords": 128,
+      "packets": 2,
+      "sourceWrites": 0
+    },
+    "manualComparator": {
+      "selectionRecords": 9,
+      "scope": "revision-target selection only; manual transcription from actual P1 findings before execution; no timed human/AI comparator",
+      "manualPayloadBytes": 343,
+      "adapterEquivalentPayloadBytes": 343,
+      "manualActiveMs": null,
+      "manualWallMs": null,
+      "manualSteps": null,
+      "manualToolCalls": null,
+      "automationFullRunMs": 14.848971999999996,
+      "parity": true
+    }
+  },
+  "comparisonStatus": "INCOMPLETE",
+  "qualityComparison": "NOT_RUN",
+  "manualComparatorLimit": "Manual revision target list transcribed from observed P1 findings (9 entries), verified equivalent to adapter selection. No instrumented separate manual baseline or matched full processing comparator. No claimed speedup. Payload compact JSON bytes not actual token/billing.",
+  "unmeasured": [
+    "per-arm human/AI active and wall time",
+    "manual step count",
+    "manual tool calls",
+    "whole production speed",
+    "lexical accuracy"
+  ],
+  "sourceRights": "HOLD",
+  "actualComparableFullSampleSlots": 0
+}
