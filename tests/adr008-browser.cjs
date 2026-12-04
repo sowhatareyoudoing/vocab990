@@ -3,6 +3,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const {chromium,webkit}=require('playwright'),A=require('../data-safety.js');
 const legacy=JSON.stringify({goal:10,target:990,exam:'2027-03-01',r:{0:{state:'known',due:null}},days:{},session:null,introDone:true,visuals:true});
 const routes={'/vocab990/':['index.html','text/html'],'/vocab990/data-safety.js':['data-safety.js','application/javascript'],'/vocab990/sw.js':['sw.js','application/javascript'],'/vocab990/manifest.webmanifest':['manifest.webmanifest','application/manifest+json'],'/vocab990/icon.svg':['icon.svg','image/svg+xml']};
+for(const file of ["engram-xv-icon-512.png","engram-xv-icon-192.png","engram-xv-apple-touch-icon-180.png","engram-xv-icon-maskable-512.png"])routes['/vocab990/'+file]=[file,'image/png'];
 async function fixture(engine,fn,options={}){
  const server=http.createServer((req,res)=>{const f=routes[new URL(req.url,'http://localhost').pathname];if(!f){res.writeHead(404).end();return}res.writeHead(200,{'Content-Type':f[1]+'; charset=utf-8','Cache-Control':'no-store'}).end(fs.readFileSync(f[0]))});
  await new Promise((r,j)=>{server.once('error',j);server.listen(0,'127.0.0.1',r)});let browser;

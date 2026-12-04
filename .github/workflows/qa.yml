@@ -1,13 +1,13 @@
 name: Vocab 990 QA
 on:
   push:
-    branches: [feature/data-safety, fix/v3.4.1-stability]
+    branches: [feature/data-safety, fix/v3.4.1-stability, integration/v3.5.0-ui, fix/v3.5.0-qa]
   pull_request:
     branches: [main]
 permissions:
   contents: read
 concurrency:
-  group: qa-${{ github.ref }}
+  group: qa-${{ github.ref }}${{ github.ref == 'refs/heads/integration/v3.5.0-ui' && github.sha || '' }}
   cancel-in-progress: true
 jobs:
   historical:
@@ -53,6 +53,7 @@ jobs:
         with:
           node-version: '22.16.0'
       - name: ADR-008 approved patch scope and release identity
+        if: github.ref != 'refs/heads/integration/v3.5.0-ui' && github.ref != 'refs/heads/fix/v3.5.0-qa' && !(github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep')
         shell: bash
         run: |
           set -euo pipefail
@@ -63,13 +64,37 @@ jobs:
           git diff --name-only a109d0e965ec69900ea1468addd24fb21ae3bb84 HEAD | while read -r file; do
             case "$file" in index.html|data-safety.js|sw.js|tests/*|.github/workflows/qa.yml|.github/workflows/adr007-diagnostic.yml|scripts/prepare-qa-packages.cjs|V341_STABILITY_PLAN.md|V341_IMPLEMENTATION_REPORT.md|PROJECT_STATUS.md|ROADMAP.md|CHANGELOG.md) ;; *) echo "Unapproved path $file"; exit 1;; esac
           done
+      - name: Verify exact V3.5.0 merge tree and frozen runtime
+        if: github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep'
+        run: python3 scripts/v350-release-gate.py verify
+      - name: ADR-012 integration scope and release identity
+        if: github.ref == 'refs/heads/integration/v3.5.0-ui'
+        run: |
+          set -euo pipefail
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-1')process.exit(1)"
+          git diff --name-only 9fbe2a2f51086868a487c9c2c51f43db53cfbd63 HEAD | while read -r file; do
+            case "$file" in index.html|data-safety.js|sw.js|manifest.webmanifest|engram-xv-*.png|tests/*|.github/workflows/qa.yml|scripts/prepare-qa-packages.cjs|workstreams/integration/*) ;; *) echo "Unapproved path $file"; exit 1;; esac
+          done
+          git show 9fbe2a2f51086868a487c9c2c51f43db53cfbd63:icon.svg | cmp - icon.svg
+      - name: ADR-020 exact patch scope and release identity
+        if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+        run: |
+          set -euo pipefail
+          node -e "const a=require('./data-safety.js');if(a.APP!=='3.5.0'||a.VERSION!==2||a.DATASET!=='legacy24-v1'||a.IDS.length!==24||a.RELEASE!=='v3.5.0-ui-3')process.exit(1)"
+          git diff --name-only aa6060ea15cc0463f999a91a8c3105be97defed9 HEAD | while read -r file; do
+            case "$file" in index.html|data-safety.js|sw.js|.github/workflows/qa.yml|tests/pwa.test.cjs|tests/adr020-browser.cjs|scripts/prepare-qa-packages.cjs|workstreams/integration/ADR020*) ;; *) echo "Unapproved path $file"; exit 1;; esac
+          done
+          for file in manifest.webmanifest icon.svg engram-xv-*.png workstreams/integration/engram-xv-icon-1024.png; do
+            git show a9bf0865b172b632311f279cf8fcd8acda973233:"$file" | cmp - "$file"
+          done
+          git show aa6060ea15cc0463f999a91a8c3105be97defed9:data-safety.js | sed "s/v3.5.0-ui-2/v3.5.0-ui-3/g" | cmp - data-safety.js
       - run: npm run check:syntax
       - run: npm run test:baseline
       - run: npm test
       - run: node --test tests/adr008-node.cjs
       - name: Prepare isolated iPhone QA archives (build only, HOLD)
         env:
-          QA_CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          QA_CANDIDATE_SHA: ${{ (github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep') && '78b8cd1a15bf77f335f524aa4d2483a316c59333' || github.event.pull_request.head.sha || github.sha }}
         run: node scripts/prepare-qa-packages.cjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
@@ -79,7 +104,7 @@ jobs:
           retention-days: 7
   browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: ${{ (github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep') && 45 || 20 }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
         with:
@@ -87,18 +112,142 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '22.16.0'
+      - name: Verify exact V3.5.0 merge tree and frozen runtime
+        if: github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep'
+        run: python3 scripts/v350-release-gate.py verify
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npx --no-install playwright install --with-deps chromium webkit
+      - name: V3.5.0 exact candidate date gate
+        if: github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep'
+        run: |
+          set -euo pipefail
+          trap 'rm -f tests/release-date-target.cjs' EXIT
+          python3 scripts/v350-release-gate.py date
+          node --test tests/release-date-target.cjs
       - run: npm run test:baseline:browser
       - run: npm run test:browser
       - run: npm run test:pwa
+        if: success() || (failure() && !(github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep'))
       - name: Candidate startup and UI fault injection
-        if: success() || failure()
+        if: (success() || failure()) && !(github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep')
         run: node --test tests/adr008-browser.cjs
+      - name: V3.5.0 approved browser fault injection and integrated regression
+        if: success() && (github.event_name == 'pull_request' && github.head_ref == 'release/v3.5.0-merge-prep')
+        run: |
+          set -euo pipefail
+          trap 'rm -f tests/release-adr008-browser.cjs tests/release-adr024-browser.cjs' EXIT
+          python3 scripts/v350-release-gate.py adr008
+          node --test tests/release-adr008-browser.cjs
+          node --test tests/adr012-browser.cjs
+          node --test tests/adr016-browser.cjs
+          node --test tests/adr020-browser.cjs
+          python3 scripts/v350-release-gate.py adr024
+          node --test tests/release-adr024-browser.cjs
+          git diff --exit-code
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: failure()
         with:
           name: pwa-diagnostic-traces
           path: test-results/*.zip
           if-no-files-found: ignore
+          retention-days: 7
+
+  stable341:
+    if: github.ref == 'refs/heads/integration/v3.5.0-ui' || github.ref == 'refs/heads/fix/v3.5.0-qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 9fbe2a2f51086868a487c9c2c51f43db53cfbd63
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+
+  frozen350:
+    if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a9bf0865b172b632311f279cf8fcd8acda973233
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+      - run: node --test tests/adr012-browser.cjs
+
+  frozen-ui2:
+    if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: aa6060ea15cc0463f999a91a8c3105be97defed9
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: npm run check:syntax
+      - run: npm run test:baseline
+      - run: npm test
+      - run: node --test tests/adr008-node.cjs
+      - run: npm run test:baseline:browser
+      - run: npm run test:browser
+      - run: npm run test:pwa
+      - run: node --test tests/adr008-browser.cjs
+      - run: node --test tests/adr012-browser.cjs
+      - run: node --test tests/adr016-browser.cjs
+
+  integrated-ui:
+    if: github.ref == 'refs/heads/integration/v3.5.0-ui' || github.ref == 'refs/heads/fix/v3.5.0-qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: node --test tests/adr012-browser.cjs
+      - name: ADR-016 isolated header compositing, lifecycle and geometry probes
+        if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+        run: node --test tests/adr016-browser.cjs
+      - name: ADR-020 read-only diagnostics and synthetic geometry experiments
+        if: github.ref == 'refs/heads/fix/v3.5.0-qa'
+        run: node --test tests/adr020-browser.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: v350-screenshots-HOLD
+          path: test-results/v350-*.png
+          if-no-files-found: warn
           retention-days: 7

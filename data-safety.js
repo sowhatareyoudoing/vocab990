@@ -1,7 +1,7 @@
 /* ADR-002: independent validation and storage contract. No DOM or implicit writes. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.VocabSafety=api})(globalThis,function(){
 'use strict';
-const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.4.1',RELEASE='v3.4.1-stability-1',MAX=10*1024*1024;
+const LEGACY='vocab990-v3',KEY='vocab990-state-v2',PREV='vocab990-state-v2-prev',LOCK=KEY+'-write',VERSION=2,DATASET='legacy24-v1',APP='3.5.0',RELEASE='v3.5.0',MAX=10*1024*1024;
 const WORDS=Object.freeze('confirm attend purchase available receipt deliver eligible complimentary mandatory inventory reimburse renovate allocate waive expedite adhere prospective discrepancy contingent stipulate commensurate rectify mitigate prerequisite'.split(' '));
 const IDS=Object.freeze(WORDS.map((_,i)=>'v'+String(i+1).padStart(6,'0'))),known=new Set(IDS);
 function buildCatalog(rows){
@@ -61,7 +61,7 @@ function migration(raw,{repairGoal=false,closeSession=false}={}){
 }
 function envelope(data,revision,digest,now){validate(data);check(integer(revision),'revision');const v={format:'VOCAB990_STATE',schemaVersion:VERSION,datasetVersion:DATASET,appVersion:APP,revision,updatedAt:now,migration:{sourceKey:LEGACY,sourceDigest:digest},data:clone(data)};return state(JSON.stringify(v))}
 // Schema 2 / legacy24-v1: accept only stable 3.4.x patches up to the current writer. Future or other-minor versions remain fail-closed.
-function compatibleAppVersion(v){const m=typeof v==='string'&&/^3\.4\.(0|[1-9]\d*)$/.exec(v),current=/^3\.4\.(0|[1-9]\d*)$/.exec(APP);return !!(m&&current&&Number.isSafeInteger(Number(m[1]))&&Number(m[1])<=Number(current[1]))}
+function compatibleAppVersion(v){return typeof v==='string'&&['3.4.0','3.4.1','3.5.0'].includes(v)}
 function version(x,fmt){check(x.format===fmt&&x.schemaVersion===VERSION&&x.datasetVersion===DATASET&&compatibleAppVersion(x.appVersion),'미지원 형식/버전')}
 function state(raw){const x=parse(raw);fields(x,['format','schemaVersion','datasetVersion','appVersion','revision','updatedAt','migration','data']);version(x,'VOCAB990_STATE');check(integer(x.revision)&&utc(x.updatedAt),'revision/updatedAt');fields(x.migration,['sourceKey','sourceDigest']);check(x.migration.sourceKey===LEGACY&&(x.migration.sourceDigest===null||typeof x.migration.sourceDigest==='string'&&/^[a-f0-9]{64}$/.test(x.migration.sourceDigest)),'migration digest');validate(x.data);return clone(x)}
 function backup(data,now){validate(data);check(utc(now),'exportedAt');return JSON.stringify({format:'VOCAB990_BACKUP',schemaVersion:VERSION,datasetVersion:DATASET,appVersion:APP,exportedAt:now,data},null,2)}
