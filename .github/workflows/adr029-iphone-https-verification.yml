@@ -14,13 +14,13 @@ jobs:
         run: |
           python3 - <<'PY'
           import urllib.request, urllib.parse, urllib.error, hashlib, json, struct, re, concurrent.futures
-          origin='https://vocab990-apotheosis-iphone-qa.pages.dev'
+          origin='https://vocab990-adr029-iphone-qa.pages.dev'
           prefix='/adr029-private-qa/'
-          release='v3.5.1-rc.1'
+          release='v3.5.1-qa-diag-1'
           pins={
-            'index.html':'32921d955555845e5320c2b4e800ed5fb69b3ee31f7cbff6ec649795153801f2',
-            'data-safety.js':'6693cf59302a0c0819d0218fc3922c51d966202274dbc2541804be4bc48c3867',
-            'sw.js':'26fd5bda0fba47c6a4156309775eaaf51aa43b768c67fe751c7d41c8360fb6b0',
+            'index.html':'c9e08b1aac83ac8ec0817185fe4a0c17f65cdc78fa7aed1b9b97bff3f058561b',
+            'data-safety.js':'44bb93539b86dad3e92bcb6252114c958a3ba08952029195012902f70271518e',
+            'sw.js':'fc900a87198046629e06efa36991729a63c091ed2152eaca1773813d55f8e9ff',
             'manifest.webmanifest':'b498992fbb0c19bc2dc5d459b517ec1b75f26d1a9e92a2a9b6fafb3de49f489b',
             'icon.svg':'5f5d6b4aa59233241189504b575d0c6519e46e952231f7dc18f6e14bece572f8',
             'engram-xv-icon-512.png':'df0f8b837d2eb8f0b88311d6364b853edbce807c0a7934327a9f8a6b56753c4a',
@@ -28,9 +28,9 @@ jobs:
             'engram-xv-apple-touch-icon-180.png':'f5732a53b29595817799d56443c73dc048e5c296159a0bc05b0f6664401999e1',
             'engram-xv-icon-maskable-512.png':'95d8f1a027e86f8a93c98d7607ae922fa693f2dfb961868594c61257be6f0e33',
             'supply.html':'640003863e660dca60bd16b00bf5ad097e41e105379f81ed4e9fab0a58414e06',
-            'supply.js':'b828969335f4a9ab4fd7cfe3b9580449b974cb7f2b38bb968531b71960d3dd45',
+            'supply.js':'1fcade24d87741d8a058554eda173c89ad358851f5de0567784607311dd44227',
             'supply-store.js':'8cad87efae6f84c5080776270dac768fde64c3d0e3b22800c4045901be122cd1',
-            'SHA256.json':'40764dc30cdffc1a012bba3ae14cb17a7a9e8be3d3acaead7d28b40fe01e9ecb'
+            'SHA256.json':'c519a89abf2065907678d5d8706e780a28a2f57914f77a1046110e4ec8061016'
           }
           class ScopedRedirect(urllib.request.HTTPRedirectHandler):
             def redirect_request(self, req, fp, code, msg, headers, newurl):
