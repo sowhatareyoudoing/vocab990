@@ -36,7 +36,8 @@ async function run(clear){
    check((isSecureContext && (location.origin==='https://vocab990-adr029-iphone-qa.pages.dev' || ['127.0.0.1','localhost'].includes(location.hostname))) && ['/adr029-private-qa/supply.html','/adr029-private-qa/supply'].includes(location.pathname),'격리된 보안 QA 경로 필요');
    check(!['vocab990-qa.pages.dev','sowhatareyoudoing.github.io'].includes(location.hostname),'기존 QA/운영 origin 금지');
    const files=clear?null:await unpack(document.querySelector('#archive').files[0]);
-   const selected=clear?[]:pins.filter(pin=>document.querySelector('#mode').value!=='fhd'||pin!==pins[0]);
+   const mode=document.querySelector('#mode').value;
+   const selected=clear?[]:mode==='4k'?[pins[0]]:mode==='fhd'?[pins[1]]:pins;
    await PrivateOpeningStore.replace(selected.map(pin=>[key(pin),files.get(pin[0])]),pins.map(key));
    for(const pin of pins){
      const copy=await PrivateOpeningStore.read(key(pin));

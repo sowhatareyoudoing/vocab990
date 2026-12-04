@@ -4,7 +4,7 @@ const path = require('node:path');
 const http = require('node:http');
 const assert = require('node:assert/strict');
 const {chromium, webkit} = require('playwright');
-const [engine, kit, privateZip] = process.argv.slice(2);
+const [engine, kit, privateZip, mode='both', fault] = process.argv.slice(2);
 const prefix = '/adr029-private-qa/';
 const root = path.join(kit, 'adr029-private-qa');
 const files = JSON.parse(fs.readFileSync(path.join(root, 'SHA256.json')));
@@ -32,13 +32,13 @@ function asset(req, res) {
     const before = await page.evaluate(() => localStorage.getItem(VocabSafety.KEY));
     const auto = await page.evaluate(() => VocabOpening.diagnostics().automatic);
     assert.equal(auto.completed,false);
-    assert.equal(auto.reason,'not-ready');
+    assert.equal(auto.reason,'not-ready');assert.equal(auto.totalFrames,null);assert.equal(auto.droppedFrames,null);
     await page.getByRole('link',{name:'QA 원본 영상 준비'}).click();
     assert.equal(new URL(page.url()).pathname,prefix+'supply.html');
     await page.goto(url+'supply');
     if (privateZip) {
       await page.locator('#archive').setInputFiles(privateZip);
-      await page.locator('#mode').selectOption('fhd');
+      await page.locator('#mode').selectOption(mode);
       await page.locator('#install').click();
       await page.waitForFunction(() => document.querySelector('#status').dataset.result === 'ok');
     }
@@ -47,12 +47,15 @@ function asset(req, res) {
     const automatic = await page.evaluate(() => VocabOpening.diagnostics().automatic);
     await page.evaluate(() => go('settings'));
     await page.waitForFunction(() => ['ready','unavailable'].includes(VocabOpening.report()?.phase));
+    if(privateZip){await page.context().setOffline(true);if(fault==='stall')await page.evaluate(()=>{HTMLMediaElement.prototype.play=()=>Promise.resolve()})}
     await page.getByRole('button',{name:'오프닝 다시 보기'}).click();
     await page.waitForFunction(() => VocabOpening.diagnostics().manual && !introBusy);
     const manual = await page.evaluate(() => VocabOpening.diagnostics().manual);
-    assert.equal(manual.reason,privateZip?'ended':'not-ready');
-    assert.equal(manual.completed,!!privateZip);
-    if(privateZip){assert.equal(manual.video,'FHD');assert.ok(manual.mediaSeconds>=4.89);assert.ok(manual.totalFrames>0);assert.ok(manual.droppedFrames>=0)}
+    if(privateZip)await page.context().setOffline(false);
+    assert.equal(manual.reason,fault==='stall'?'deadline':privateZip?'ended':'not-ready');
+    assert.equal(manual.completed,!!privateZip&&fault!=='stall');
+    if(privateZip){const asset=mode==='4k'?'4K':'FHD';assert.equal(manual.video,asset);const t=manual.preparation.find(t=>t.asset===asset);for(const k of ['readMs','verifyMs','decodeMs'])assert.ok(Number.isFinite(t[k]));assert.equal(manual.launchStage,'ready');assert.equal(manual.nativeEnded,fault!=='stall')}
+    if(privateZip&&fault!=='stall'){assert.ok(manual.mediaSeconds>=4.89);assert.ok(manual.totalFrames>0);assert.ok(manual.droppedFrames>=0)}
     await page.evaluate(() => {intro=-1;go('settings')});
     const panel = page.locator('#app .iosdiag');
     await panel.locator('summary').click();
@@ -60,7 +63,7 @@ function asset(req, res) {
     await panel.locator('[data-iosdiag="copy"]').waitFor();
     const report = JSON.parse(await panel.locator('textarea').inputValue());
     assert.deepEqual(report.opening,{automatic,manual});
-    assert.equal(report.htmlRelease,'v3.5.1-qa-diag-1');
+    assert.equal(report.htmlRelease,'v3.5.1-qa-diag-2');
     await page.evaluate(() => Object.defineProperty(navigator,'clipboard',{value:{writeText:t=>{window.copied=t;return Promise.resolve()}}}));
     await panel.locator('[data-iosdiag="copy"]').click();
     assert.deepEqual(JSON.parse(await page.evaluate(() => window.copied)),report);
