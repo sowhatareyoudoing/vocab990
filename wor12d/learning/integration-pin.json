@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "2cd6adec34af9036f5312ffe7f6365bcfeafebca",
+  "sourcePR": 13,
+  "sourceCI": 47524981877,
+  "blobs": {
+    "README.md": "33f1d3f12ca10cea007b3dd6a3e9cfd3a705d5a0",
+    "engine.mjs": "fe4886adc3f289c0669920e30c0ec5faa9156c05",
+    "engine.test.mjs": "a2d57a3a928e666beea293536cae675814a81f0f",
+    "fsrs6.mjs": "6f96cd6e1f40bbffc24f894127bd9ef24669feb2",
+    "reference/LICENSE.upstream": "ba030f520ac6576497f8d43424108f9f4eaf05d6",
+    "reference/fsrs6-oracle.cjs": "7631d1fdc45cdc76c082158c95ce994e827420dc",
+    "reference/provenance.json": "836a0d672588244c57829856fd075e6a7e6c7264"
+  }
+}
