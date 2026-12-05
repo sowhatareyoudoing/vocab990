@@ -1,0 +1,40 @@
+name: WOR12D QA-01 targeted browser audit
+on:
+  push:
+    branches: [qa/wor12d-qa01-frozen]
+    paths: ['wor12d/arch-01/tests/qa/browser-qa01.mjs', '.github/workflows/wor12d-qa01-browser.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify frozen runtime and source pins
+        run: |
+          git diff --exit-code 96fd66c5a77188ec7f1dd821c60aa0c5d45899f5 HEAD -- src scripts package.json package-lock.json vite.config.mjs core-loop.html ../learning ../world-01 ../core
+          node scripts/verify-core-loop-pin.mjs
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - name: Targeted IndexedDB and mobile-sized UI
+        run: |
+          node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5173 --strictPort > qa-vite.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..60}; do
+            if ! kill -0 "$pid" 2>/dev/null; then cat qa-vite.log; exit 1; fi
+            if curl -fsS http://127.0.0.1:5173/core-loop.html >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:5173/core-loop.html >/dev/null
+          node --test tests/qa/browser-qa01.mjs
