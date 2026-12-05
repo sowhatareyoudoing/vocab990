@@ -16,7 +16,7 @@ function refresh(){
 function hint(){try{if(draft)candidate();$("hint").textContent=draft?"배치 가능":moving?"격자 선택":"건물 선택";}catch(e){$("hint").textContent=e.message;}}
 function pick(id,cell){
   if(busy||failed||!state)return;
-  if(moving&&selected){const b=state.buildings.find(b=>b.id===selected);draft=cell?{...(draft||b),...cell}:null;if(!cell){$("hint").textContent="out-of-bounds";refresh();return;}}
+  if(moving&&selected){const b=state.buildings.find(b=>b.id===selected);const hit=state.buildings.find(b=>b.id===id);const anchor=hit?{x:hit.x,z:hit.z}:cell;draft=anchor?{...(draft||b),...anchor}:null;if(!anchor){$("hint").textContent="out-of-bounds";refresh();return;}}
   else{selected=id;draft=null;}
   hint();refresh();
 }

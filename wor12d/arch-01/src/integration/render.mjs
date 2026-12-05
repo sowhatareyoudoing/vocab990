@@ -43,7 +43,7 @@ export async function mount(host,onPick,onError){
     group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,0,p.z);obj.rotation.y=p.angle;obj.traverse(o=>{if(o.isMesh)o.userData.building=b.id;});group.add(obj);}
     if(outline){scene.remove(outline);outline.geometry.dispose();outline.material.dispose();outline=null;}
     const b=draft||s.buildings.find(x=>x.id===selected);
-    if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);outline=new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(w*CELL,.12,d*CELL)),new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,.1,p.z);scene.add(outline);}
+    if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);const box=new T.BoxGeometry(w*CELL,.12,d*CELL),edges=new T.EdgesGeometry(box);box.dispose();outline=new T.LineSegments(edges,new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,.1,p.z);scene.add(outline);}
     draw();
   }
   let start=null;const active=new Set();

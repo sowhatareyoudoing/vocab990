@@ -31,7 +31,7 @@ export async function openWeb(name=DB_NAME,validateSnapshot=validate) {
         tx.onabort=()=>reject(failure||tx.error||Error("write-aborted"));
         tx.oncomplete=()=>resolve();
         r.onsuccess=()=>{try{
-          const current=r.result===undefined?null:validate(r.result).revision;
+          const current=r.result===undefined?null:validateSnapshot(r.result).revision;
           if(current!==expected) throw Error("revision-conflict");
           store.put(value,"base");
         }catch(e){failure=e;tx.abort();}};

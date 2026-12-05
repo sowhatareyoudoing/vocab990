@@ -16,6 +16,10 @@ for(const [name,engine] of Object.entries({chromium,webkit}))test(name+" GLB int
  await p.getByRole("status").filter({hasText:"저장 완료"}).waitFor();assert.match(await p.locator("#positions").textContent(),/research:3,4,1/);
  await p.locator("#width").fill("7");await p.locator("#resize").click();await p.getByRole("status").filter({hasText:"out-of-bounds"}).waitFor();
  await p.locator("#width").fill("10");await p.locator("#depth").fill("9");await p.locator("#resize").click();await p.getByRole("status").filter({hasText:"저장 완료"}).waitFor();
- await p.reload();await p.getByRole("status").filter({hasText:"GLB 6/6 준비 완료"}).waitFor();assert.equal(await p.locator("#width").inputValue(),"10");assert.match(await p.locator("#positions").textContent(),/research:3,4,1/);assert.deepEqual(errors,[]);
+ const click=async key=>{const d=await info(p),b=await p.locator("canvas").boundingBox(),q=d.points[key];assert.ok(q&&q[0]>=0&&q[0]<b.width&&q[1]>=0&&q[1]<b.height);await p.mouse.click(b.x+q[0],b.y+q[1]);};
+ await p.locator("#move").click();await click("hangar");await p.waitForFunction(()=>document.querySelector("#hint").textContent==="occupied");assert.ok(await p.locator("#save").isDisabled());
+ await click("outside");await p.waitForFunction(()=>document.querySelector("#hint").textContent==="out-of-bounds");assert.ok(await p.locator("#save").isDisabled());
+ await click("8,7");await p.waitForFunction(()=>document.querySelector("#hint").textContent==="배치 가능");await p.locator("#save").click();await p.waitForFunction(()=>document.querySelector("#positions").textContent.includes("research:8,7,1"));
+ await p.reload();await p.getByRole("status").filter({hasText:"GLB 6/6 준비 완료"}).waitFor();assert.equal(await p.locator("#width").inputValue(),"10");assert.match(await p.locator("#positions").textContent(),/research:8,7,1/);assert.deepEqual(errors,[]);
  }finally{await browser.close();}
 });
