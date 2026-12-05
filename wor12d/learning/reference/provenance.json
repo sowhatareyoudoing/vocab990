@@ -1,0 +1,14 @@
+{
+  "repository": "open-spaced-repetition/ts-fsrs",
+  "commit": "40d46835e2b96d1e92c097d5f21342ff56605f26",
+  "packageVersion": "6.0.1",
+  "license": "MIT",
+  "sourceBlobs": {
+    "packages/fsrs/src/models/fsrs-6/algorithm.ts": "75958b6327395b845253f012262f503c79e9774e",
+    "packages/fsrs/src/help.ts": "d11e99aa6b57635d75b2bca269821c538367a4ce",
+    "packages/fsrs/src/models/fsrs-6/constants.ts": "d5e995e81f1eee7217b27820a2ad517995635436",
+    "packages/srs-kit/src/primitives/rating.ts": "3d7f5458d424a233f96f7fdaf8fb0db6ade02440",
+    "LICENSE": "ba030f520ac6576497f8d43424108f9f4eaf05d6"
+  },
+  "transformation": "Type annotations, overload signatures, private modifiers, import/export wiring removed; constructor parameter properties rewritten; constants and rating extracted; default rounding enabled; error class replaced with Error; arithmetic and branch bodies retained. Not official npm build or scheduler."
+}

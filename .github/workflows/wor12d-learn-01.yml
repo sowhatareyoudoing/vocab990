@@ -1,0 +1,34 @@
+name: WOR12D LEARN-01 and LEARN-02
+on:
+  push:
+    branches: [feature/wor12d-learn-01]
+    paths: ['wor12d/learning/**', '.github/workflows/wor12d-learn-01.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 7cb9e9352de32ba88c3711d02f11cfcc8dbe72e2
+          path: .learn-world-pin
+          persist-credentials: false
+      - run: node --test wor12d/learning/world-contract.test.mjs
+      - run: node --test wor12d/learning/engine.test.mjs wor12d/learning/learn02.test.mjs
+      - run: node wor12d/learning/research-run.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: learn02-sensitivity-${{ matrix.os }}
+          path: learn02-sensitivity.json
+          if-no-files-found: error
+          retention-days: 7
