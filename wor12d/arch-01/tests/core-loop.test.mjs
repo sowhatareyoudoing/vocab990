@@ -27,8 +27,8 @@ test("build, move, rotate, upgrade and expansion use authoritative WORLD and sep
  const id=h.s.world.buildings.find(b=>b.typeId==="research"&&b.instanceId!==c.payload.instanceId).instanceId;
  h.commit(h.world({kind:"move",instanceId:id,x:3,z:3}));h.commit(h.world({kind:"rotate",instanceId:id,turn:1}));assert.equal(h.s.world.credits,0);
  assert.throws(()=>h.commit(h.world({kind:"upgrade",instanceId:id})),/insufficient/);
- h.end();h.now=T+3*DAY;h.start();for(let i=0;i<10;i++)h.learn();assert.equal(h.s.world.credits,10);h.commit(h.world({kind:"upgrade",instanceId:id}));assert.equal(h.s.world.buildings.find(b=>b.instanceId===id).level,2);assert.equal(h.s.world.credits,0);
- h.end();h.now+=3*DAY;h.start();for(let i=0;i<7;i++)h.learn();h.commit(h.world({kind:"expand",width:9,depth:7}));assert.equal(h.s.world.width,9);assert.equal(h.s.world.credits,0);validate(h.s);
+ h.end();h.now=Math.max(T+DAY,...Object.values(h.s.states).map(x=>x.due));h.start();for(let i=0;i<10;i++)h.learn();assert.equal(h.s.world.credits,10);h.commit(h.world({kind:"upgrade",instanceId:id}));assert.equal(h.s.world.buildings.find(b=>b.instanceId===id).level,2);assert.equal(h.s.world.credits,0);
+ h.end();h.now=Math.max(h.now+DAY,...Object.values(h.s.states).map(x=>x.due));h.start();for(let i=0;i<7;i++)h.learn();h.commit(h.world({kind:"expand",width:9,depth:7}));assert.equal(h.s.world.width,9);assert.equal(h.s.world.credits,0);validate(h.s);
  assert.deepEqual(parseBackup(backup(h.s)),h.s);
 });
 test("guard: due first, midnight, TTL, rollback and stale CAS; no phantom reward",()=>{
@@ -42,7 +42,7 @@ test("guard: due first, midnight, TTL, rollback and stale CAS; no phantom reward
 test("100 daily /30 session cap enforced using real guard, daily new limit cannot reset",()=>{
  const h=harness();h.start();
  for(let i=0;i<10;i++)h.learn("again");assert.equal(h.s.day.newCards,10);assert.equal(h.next(),null);h.end();h.start();assert.equal(h.next(),null);h.now+=600000;
- for(let i=10;i<100;i++){if(h.s.session.attempts===30){assert.equal(h.next(),null);h.end();h.start();}h.learn("again");if(!h.next()&&i<99&&h.s.session.attempts!==30)h.now+=600000;}
+ for(let i=10;i<100;i++){if(h.s.session.attempts===30){assert.equal(h.next(),null);h.end();h.start();if(!h.next())h.now+=600000;}h.learn("again");if(!h.next()&&i<99&&h.s.session.attempts!==30)h.now+=600000;}
  assert.equal(h.s.day.attempts,100);h.end();h.start();assert.equal(h.next(),null);assert.equal(h.s.world.credits,10);assert.equal(h.s.world.journal.length,100);assert.equal(h.s.world.ledger.length,10);validate(h.s);
 });
 test("backup isolation, revision/content gate, corrupt projection and world mismatch",()=>{
@@ -68,7 +68,7 @@ function longFixture(n){
 }
 test("long-history measurement 1k/5k/10k WORLD entries; replay is not nested",{timeout:60000},()=>{
  for(const n of [1000,5000,10000]){
-  const s=longFixture(n),c={id:"cmd_0000000000ffffff",kind:"start"};validate(s);
+  const s=longFixture(n),id="cmd_0000000000ffffff",b=s.world.buildings.find(b=>b.typeId==="research"),c={id,kind:"world",expectedWorldRevision:s.world.revision,payload:{commandId:id,kind:"move",instanceId:b.instanceId,x:3,z:b.z===3?4:3}};validate(s);
   const v=[],w=[];for(let i=0;i<3;i++){let t=performance.now();validate(s);v.push(performance.now()-t);t=performance.now();const r=stage(s,c,s.revision,s.lastCommandAtMs);assert.equal(r.snapshot.revision,s.revision+1);w.push(performance.now()-t);}
   const med=a=>+a.sort((x,y)=>x-y)[1].toFixed(2);console.log("ARCH03_HISTORY "+JSON.stringify({worldMoves:n,worldEntries:s.world.revision,aggregateCommands:s.revision,validateMedianMs:med(v),stageMedianMs:med(w),jsonBytes:Buffer.byteLength(JSON.stringify(s))}));
  }
