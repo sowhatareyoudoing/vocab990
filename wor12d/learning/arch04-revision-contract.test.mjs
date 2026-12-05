@@ -35,7 +35,7 @@ test('actual SQLite mixed two-card batch agrees with independent joint oracle; i
  const invalid=change(b2,{card:{cardId:id('crd',100),senseId:id('sen',101),contentRevision:1},content:{cue:'new task'}},'MATERIAL','task');
  const bad=signed(before,[compatible,invalid],id('rev',200),id('cmd',201));
  db=openRevisionSqlite(path,{clock:()=>T});await db.restoreEmpty(backup(before));
- await assert.rejects(db.execute(before.revision,bad),/task-change-sense-mismatch/);
+ await assert.rejects(db.execute(before.revision,bad),/task-sense-change/);
  assert.deepEqual(await db.load(),before);assert.equal(await db.readback(bad),null);
  const material=change(b2,{card:{cardId:id('crd',100),senseId:id('sen',100),contentRevision:1},content:{cue:'new meaning',answer:'new answer',acceptedAnswers:['new answer']}},'MATERIAL','meaning');
  const changes=[compatible,material],decision=id('rev',202),cmd=signed(before,changes,decision,id('cmd',203));
