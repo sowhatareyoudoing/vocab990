@@ -1,0 +1,128 @@
+[
+  {
+    "id": "bio",
+    "geometry_count": 6,
+    "triangles": 108,
+    "bounds": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        4.0,
+        4.0
+      ]
+    ],
+    "finite": true
+  },
+  {
+    "id": "command-baseline",
+    "geometry_count": 6,
+    "triangles": 132,
+    "bounds": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        9.25,
+        4.0
+      ]
+    ],
+    "finite": true
+  },
+  {
+    "id": "command",
+    "geometry_count": 6,
+    "triangles": 816,
+    "bounds": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        9.25,
+        4.0
+      ]
+    ],
+    "finite": true
+  },
+  {
+    "id": "data",
+    "geometry_count": 5,
+    "triangles": 108,
+    "bounds": [
+      [
+        -2.0,
+        0.0,
+        -4.0
+      ],
+      [
+        2.0,
+        5.0,
+        4.0
+      ]
+    ],
+    "finite": true
+  },
+  {
+    "id": "hangar",
+    "geometry_count": 6,
+    "triangles": 144,
+    "bounds": [
+      [
+        -6.0,
+        0.0,
+        -4.0
+      ],
+      [
+        6.0,
+        5.0,
+        4.0
+      ]
+    ],
+    "finite": true
+  },
+  {
+    "id": "power",
+    "geometry_count": 6,
+    "triangles": 120,
+    "bounds": [
+      [
+        -4.0,
+        0.0,
+        -4.0
+      ],
+      [
+        4.0,
+        5.5,
+        4.0
+      ]
+    ],
+    "finite": true
+  },
+  {
+    "id": "research",
+    "geometry_count": 6,
+    "triangles": 84,
+    "bounds": [
+      [
+        -4.0,
+        0.0,
+        -2.0
+      ],
+      [
+        4.0,
+        4.5,
+        2.0
+      ]
+    ],
+    "finite": true
+  }
+]

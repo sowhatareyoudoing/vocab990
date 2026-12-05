@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "stats": [
+    {
+      "id": "command",
+      "triangles": 816,
+      "drawCalls": 6,
+      "renderedTriangles": 816
+    },
+    {
+      "id": "power",
+      "triangles": 120,
+      "drawCalls": 6,
+      "renderedTriangles": 120
+    },
+    {
+      "id": "research",
+      "triangles": 84,
+      "drawCalls": 6,
+      "renderedTriangles": 84
+    },
+    {
+      "id": "data",
+      "triangles": 108,
+      "drawCalls": 5,
+      "renderedTriangles": 108
+    },
+    {
+      "id": "bio",
+      "triangles": 108,
+      "drawCalls": 6,
+      "renderedTriangles": 108
+    },
+    {
+      "id": "hangar",
+      "triangles": 144,
+      "drawCalls": 6,
+      "renderedTriangles": 144
+    }
+  ],
+  "scene": {
+    "drawCalls": 36,
+    "triangles": 1392
+  },
+  "renderer": "WebKit WebGL"
+}

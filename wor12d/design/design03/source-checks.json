@@ -1,0 +1,53 @@
+{
+  "checks": 5892,
+  "models": [
+    {
+      "id": "command",
+      "before": 68,
+      "after": 77,
+      "triangles": 924,
+      "rejected": 0
+    },
+    {
+      "id": "power",
+      "before": 10,
+      "after": 16,
+      "triangles": 192,
+      "rejected": 0
+    },
+    {
+      "id": "research",
+      "before": 7,
+      "after": 13,
+      "triangles": 156,
+      "rejected": 0
+    },
+    {
+      "id": "data",
+      "before": 9,
+      "after": 15,
+      "triangles": 180,
+      "rejected": 0
+    },
+    {
+      "id": "bio",
+      "before": 9,
+      "after": 15,
+      "triangles": 180,
+      "rejected": 0
+    },
+    {
+      "id": "hangar",
+      "before": 12,
+      "after": 18,
+      "triangles": 216,
+      "rejected": 0
+    }
+  ],
+  "terrain": {
+    "topCells": 1440,
+    "quads": 2425,
+    "triangles": 4850
+  },
+  "scope": "new source geometry and terrain checks only, not actual Blender or renderer"
+}

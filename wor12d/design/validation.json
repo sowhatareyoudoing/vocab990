@@ -1,0 +1,8 @@
+{
+  "checks": 121,
+  "modelCount": 6,
+  "boxCount": 58,
+  "triangles": 696,
+  "status": "structural checks only; Khronos validator, Blender, browser, iPhone NOT RUN",
+  "occupiedCells": 22
+}

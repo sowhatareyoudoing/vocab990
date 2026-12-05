@@ -1,0 +1,146 @@
+{
+  "checks": 238,
+  "assets": [
+    {
+      "id": "command",
+      "boxes": 68,
+      "triangles": 816,
+      "primitives": 6,
+      "bytes": 48652,
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          9.25,
+          4.0
+        ]
+      ],
+      "sha256": "5c874b6bd508bf4887cabf37acdaa05e1d1b616b9ce199477cf4d603ae243773"
+    },
+    {
+      "id": "power",
+      "boxes": 10,
+      "triangles": 120,
+      "primitives": 6,
+      "bytes": 11000,
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          5.5,
+          4.0
+        ]
+      ],
+      "sha256": "c23e5a76048787bddcef65507856cc3cb245efa2a681c477ce5952fb69cf2ae7"
+    },
+    {
+      "id": "research",
+      "boxes": 7,
+      "triangles": 84,
+      "primitives": 6,
+      "bytes": 9048,
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -2.0
+        ],
+        [
+          4.0,
+          4.5,
+          2.0
+        ]
+      ],
+      "sha256": "c8a9bddc32176aa2ec5aa4be88a257e5a07f13bb05782e88e0dd4ce45933c10a"
+    },
+    {
+      "id": "data",
+      "boxes": 9,
+      "triangles": 108,
+      "primitives": 5,
+      "bytes": 9592,
+      "bounds": [
+        [
+          -2.0,
+          0.0,
+          -4.0
+        ],
+        [
+          2.0,
+          5.0,
+          4.0
+        ]
+      ],
+      "sha256": "c9b2abf162a23d02fc93d6a71542655f60fe1a73eb11906396e342b513022f9e"
+    },
+    {
+      "id": "bio",
+      "boxes": 9,
+      "triangles": 108,
+      "primitives": 6,
+      "bytes": 10344,
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          4.0,
+          4.0
+        ]
+      ],
+      "sha256": "15884a9e8f025a941c491e65c023f96b7da50e59f80d046123293700ba320a31"
+    },
+    {
+      "id": "hangar",
+      "boxes": 12,
+      "triangles": 144,
+      "primitives": 6,
+      "bytes": 12300,
+      "bounds": [
+        [
+          -6.0,
+          0.0,
+          -4.0
+        ],
+        [
+          6.0,
+          5.0,
+          4.0
+        ]
+      ],
+      "sha256": "64305975ca8520fd6efb26e5ec44f04da66c13a0d509d0b8d27cc9e2f949f2a7"
+    },
+    {
+      "id": "command-baseline",
+      "boxes": 11,
+      "triangles": 132,
+      "primitives": 6,
+      "bytes": 11656,
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          9.25,
+          4.0
+        ]
+      ],
+      "sha256": "55d5cb582728627e12b13a8afbea4f141f95cb7af85e909f4d787e70f916d6b6"
+    }
+  ],
+  "notes": "Direct GLB generation, not Blender export. Primitives are single-pass draw call estimates, not renderer measurements."
+}
