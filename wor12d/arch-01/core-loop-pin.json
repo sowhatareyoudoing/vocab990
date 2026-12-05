@@ -1,0 +1,84 @@
+{
+  "learn": "ea705c4587622bc591b5a39dea6d17ccc51fde3e",
+  "world": "7cb9e9352de32ba88c3711d02f11cfcc8dbe72e2",
+  "learnCI": 47527693267,
+  "worldCI": 47527018933,
+  "files": [
+    {
+      "path": "wor12d/learning/LEARN02.md",
+      "sha": "6ad519baf67e6d3ff48607c37f5683f3b2c3b33b"
+    },
+    {
+      "path": "wor12d/learning/README.md",
+      "sha": "33f1d3f12ca10cea007b3dd6a3e9cfd3a705d5a0"
+    },
+    {
+      "path": "wor12d/learning/commit-guard.mjs",
+      "sha": "c43be9035d37531118c97d835f8c8e810c774088"
+    },
+    {
+      "path": "wor12d/learning/engine.mjs",
+      "sha": "fe4886adc3f289c0669920e30c0ec5faa9156c05"
+    },
+    {
+      "path": "wor12d/learning/engine.test.mjs",
+      "sha": "a2d57a3a928e666beea293536cae675814a81f0f"
+    },
+    {
+      "path": "wor12d/learning/fsrs6.mjs",
+      "sha": "6f96cd6e1f40bbffc24f894127bd9ef24669feb2"
+    },
+    {
+      "path": "wor12d/learning/learn02.test.mjs",
+      "sha": "13abb6c111abf637a1073981c443b349fed167db"
+    },
+    {
+      "path": "wor12d/learning/reference/LICENSE.upstream",
+      "sha": "ba030f520ac6576497f8d43424108f9f4eaf05d6"
+    },
+    {
+      "path": "wor12d/learning/reference/fsrs6-oracle.cjs",
+      "sha": "7631d1fdc45cdc76c082158c95ce994e827420dc"
+    },
+    {
+      "path": "wor12d/learning/reference/provenance.json",
+      "sha": "836a0d672588244c57829856fd075e6a7e6c7264"
+    },
+    {
+      "path": "wor12d/learning/research-run.mjs",
+      "sha": "2b9e2161a2cb35bf5cfb50274e9dadcb2b84bc9e"
+    },
+    {
+      "path": "wor12d/learning/revision.mjs",
+      "sha": "8d5424f3399b3aba2f1dbf061f427c82f80a9e4f"
+    },
+    {
+      "path": "wor12d/learning/simulation.mjs",
+      "sha": "f8cc04bdbd54566f45eb6e5dca6b28b762d3d61e"
+    },
+    {
+      "path": "wor12d/learning/world-contract.test.mjs",
+      "sha": "dd3f803b142db4103f57d6fcb6062e53cde89f72"
+    },
+    {
+      "path": "wor12d/world-01/README.md",
+      "sha": "4000abe2364cb86b21973c67ca0ee0b749413a84"
+    },
+    {
+      "path": "wor12d/world-01/engine.mjs",
+      "sha": "f208eaf0d58086ff2ca9fa2dda67a84b1ff49705"
+    },
+    {
+      "path": "wor12d/world-01/engine.test.mjs",
+      "sha": "d22b02c9a594146af05578a0c15495ddc6eb7eb3"
+    },
+    {
+      "path": "wor12d/world-01/learn-contract.test.mjs",
+      "sha": "719f1856b782b82d8195c028f4767b0fcea90fd0"
+    },
+    {
+      "path": "wor12d/world-01/ports.d.ts",
+      "sha": "3c2a06b5e8f6da64a5b4ebdbcf38a7a2c26156bc"
+    }
+  ]
+}
