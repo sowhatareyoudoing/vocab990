@@ -33,3 +33,21 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Node checks
         run: node scripts/verify-revision-pins.mjs && node --test tests/arch04-revision.test.mjs tests/arch04-revision-crash.test.mjs
+  browser-crypto:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Install from existing lock
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Install pinned browser engines
+        run: npx playwright install --with-deps chromium webkit
+      - name: Actual browser WebCrypto parity
+        run: node --test tests/arch04-revision-crypto.browser.mjs
