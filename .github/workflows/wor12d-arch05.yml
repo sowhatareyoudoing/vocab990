@@ -1,0 +1,35 @@
+name: WOR12D ARCH-05 A guarded journal
+on:
+  push:
+    branches: [integration/wor12d-arch05]
+    paths: ['wor12d/**', '.github/workflows/wor12d-arch05.yml']
+permissions:
+  contents: read
+concurrency:
+  group: wor12d-arch05-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  stage-a:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node --test tests/arch05-journal.test.mjs tests/arch05-journal-crash.test.mjs
+      - run: npm test
+      - name: Synthetic release gate
+        run: |
+          if npm run build:release > release-gate.log 2>&1; then cat release-gate.log; exit 1; fi
+          cat release-gate.log
+          grep -q release-packaging-HOLD release-gate.log
