@@ -1,0 +1,23 @@
+name: WOR12D QA-01 independent frozen audit
+on:
+  push:
+    branches: [qa/wor12d-qa01-frozen]
+    paths: ['wor12d/arch-01/tests/qa01-*', '.github/workflows/wor12d-qa01.yml']
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify frozen runtime and source pins
+        shell: bash
+        run: |
+          git diff --exit-code 96fd66c5a77188ec7f1dd821c60aa0c5d45899f5 HEAD -- wor12d/arch-01/src wor12d/arch-01/tests/fixtures wor12d/arch-01/core-loop-pin.json wor12d/arch-01/scripts wor12d/core wor12d/learning wor12d/world-01
+          node wor12d/arch-01/scripts/verify-core-loop-pin.mjs
+      - name: Independent regression tests (failures retained)
+        run: node --test wor12d/arch-01/tests/qa01-independent.test.mjs
