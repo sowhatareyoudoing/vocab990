@@ -2,7 +2,7 @@ import test from "node:test";import assert from "node:assert/strict";import {chr
 const url=process.env.WOR12D_TEST_URL||"http://127.0.0.1:5173";
 for(const [name,engine] of Object.entries({chromium,webkit}))test(name+" slice atomic UI and abort",{timeout:90000},async()=>{
  const browser=await engine.launch(name==="chromium"&&process.env.CI?{args:["--enable-unsafe-swiftshader","--use-gl=angle","--use-angle=swiftshader"]}:{});
- try{const p=await browser.newPage({viewport:{width:1000,height:900}});await p.goto(url+"/slice.html");
+ try{const p=await browser.newPage({viewport:{width:1000,height:900}});await p.goto(url+"/fixture-slice.html");
  await p.getByRole("status").filter({hasText:"저장소 준비"}).waitFor();
  await p.getByRole("button",{name:"학습 시작"}).click();await p.getByRole("button",{name:"정답 보기"}).click();await p.getByRole("button",{name:"Good",exact:true}).click();await p.getByRole("status").filter({hasText:"저장 완료"}).waitFor();assert.equal(await p.getByTestId("credits").textContent(),"Credits 1");
  await p.getByRole("button",{name:"세계",exact:true}).click();await p.getByTestId("model-status").filter({hasText:"GLB 6/6"}).waitFor();await p.getByRole("button",{name:"건설 (시험 1 Credit)"}).click();await p.getByTestId("credits").filter({hasText:"Credits 0"}).waitFor();await p.reload();await p.getByRole("status").filter({hasText:"저장소 준비"}).waitFor();assert.equal(await p.getByTestId("revision").textContent(),"rev 2");await p.getByRole("button",{name:"통계",exact:true}).click();assert.equal(await p.getByTestId("recalls").textContent(),"학습 이벤트 1");
