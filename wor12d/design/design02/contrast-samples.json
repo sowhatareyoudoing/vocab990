@@ -1,0 +1,45 @@
+{
+  "method": "WCAG relative luminance calculation, selected CSS color pairs only; not full accessibility audit",
+  "pairs": [
+    {
+      "foreground": "#F1F5F9",
+      "background": "#080E19",
+      "ratio": 17.63
+    },
+    {
+      "foreground": "#9AAEC2",
+      "background": "#111C2D",
+      "ratio": 7.5
+    },
+    {
+      "foreground": "#72D6E7",
+      "background": "#111C2D",
+      "ratio": 10.17
+    },
+    {
+      "foreground": "#111C2D",
+      "background": "#F5F5F7",
+      "ratio": 15.71
+    },
+    {
+      "foreground": "#46586B",
+      "background": "#FFFFFF",
+      "ratio": 7.32
+    },
+    {
+      "foreground": "#006477",
+      "background": "#F5F5F7",
+      "ratio": 6.24
+    },
+    {
+      "foreground": "#FFFFFF",
+      "background": "#006477",
+      "ratio": 6.8
+    },
+    {
+      "foreground": "#64748B",
+      "background": "#111C2D",
+      "ratio": 3.59
+    }
+  ]
+}
