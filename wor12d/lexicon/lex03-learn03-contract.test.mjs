@@ -1,7 +1,8 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {createHash,generateKeyPairSync,sign} from 'node:crypto';import {resolve} from 'node:path';import {pathToFileURL} from 'node:url';import {classifySynthetic} from './synthetic-revision-evidence.mjs';
 const root=process.env.LEX03_LEARN03_ROOT;assert(root,'pinned LEARN03 source root required');
-const path=resolve(root,'wor12d/learning/revision-manifest.mjs');const bytes=readFileSync(path);
-assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),'51ff670fcfe69ec6611e956ba41a97e0d91f7e87');
+const pins={"wor12d/core/domain.mjs":"d2800ed544b8b2040a0f405242e6dda4b4901c9a","wor12d/learning/engine.mjs":"fe4886adc3f289c0669920e30c0ec5faa9156c05","wor12d/learning/fsrs6.mjs":"6f96cd6e1f40bbffc24f894127bd9ef24669feb2","wor12d/learning/revision-manifest.mjs":"51ff670fcfe69ec6611e956ba41a97e0d91f7e87"};
+for(const [name,h] of Object.entries(pins)){const b=readFileSync(resolve(root,name));assert.equal(createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),h,name)}
+const path=resolve(root,'wor12d/learning/revision-manifest.mjs');
 const m=await import(pathToFileURL(path).href);
 const card={lexemeId:'lex_0000000000000001',senseId:'sen_0000000000000001',cardId:'crd_0000000000000001',promptKind:'recognition',contentRevision:1};
 const content={cue:'SYNTHETIC cue',answer:'SYNTHETIC answer',acceptedAnswers:['SYNTHETIC answer'],displayNote:'합성 표시 😀'};

@@ -31,8 +31,11 @@ jobs:
           git show 6f21288af91b927ac36398232749e92e794c00a1:workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json > "$RUNNER_TEMP/b0.json"
           export LEX02_B0="$RUNNER_TEMP/b0.json"
           git fetch --no-tags origin dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b
-          mkdir -p "$RUNNER_TEMP/lex03-learn03"
-          git archive dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b wor12d/core wor12d/learning | tar -x -C "$RUNNER_TEMP/lex03-learn03"
+          mkdir -p "$RUNNER_TEMP/lex03-learn03/wor12d/core" "$RUNNER_TEMP/lex03-learn03/wor12d/learning"
+          git show dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b:wor12d/core/domain.mjs > "$RUNNER_TEMP/lex03-learn03/wor12d/core/domain.mjs"
+          git show dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b:wor12d/learning/engine.mjs > "$RUNNER_TEMP/lex03-learn03/wor12d/learning/engine.mjs"
+          git show dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b:wor12d/learning/fsrs6.mjs > "$RUNNER_TEMP/lex03-learn03/wor12d/learning/fsrs6.mjs"
+          git show dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b:wor12d/learning/revision-manifest.mjs > "$RUNNER_TEMP/lex03-learn03/wor12d/learning/revision-manifest.mjs"
           export LEX03_LEARN03_ROOT="$RUNNER_TEMP/lex03-learn03"
           node --test wor12d/lexicon/draft-validator.test.mjs wor12d/lexicon/lex02-validator.test.mjs wor12d/lexicon/lex03-artifacts.test.mjs wor12d/lexicon/lex03-relay.test.mjs wor12d/lexicon/lex03-reference.test.mjs wor12d/lexicon/synthetic-revision-evidence.test.mjs wor12d/lexicon/lex03-output-lineage.test.mjs wor12d/lexicon/lex03-learn03-contract.test.mjs
   source:
