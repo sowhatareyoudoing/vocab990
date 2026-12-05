@@ -1,0 +1,50 @@
+name: WOR12D QA-01 guarded storage independent follow-up
+on:
+  push:
+    branches: [qa/wor12d-qa01-storage-guard]
+    paths: ['wor12d/arch-01/tests/qa01-guard-followup*', '.github/workflows/wor12d-qa01-guard-followup.yml']
+permissions:
+  contents: read
+jobs:
+  node:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: |
+          git diff --exit-code 43e25478ef939a748ef7a6f8242af7c6a7929b45 HEAD -- wor12d/arch-01/src wor12d/arch-01/tests/fixtures wor12d/learning wor12d/world-01 wor12d/core
+          node --test wor12d/arch-01/tests/qa01-guard-followup.test.mjs
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: wor12d/arch-01
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: |
+          git diff --exit-code 43e25478ef939a748ef7a6f8242af7c6a7929b45 HEAD -- src tests/fixtures package.json package-lock.json vite.config.mjs ../learning ../world-01 ../core
+          npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: |
+          node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5173 --strictPort > qa-vite.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..60}; do
+            if ! kill -0 "$pid" 2>/dev/null; then cat qa-vite.log; exit 1; fi
+            if curl -fsS http://127.0.0.1:5173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:5173/ >/dev/null
+          node --test tests/qa01-guard-followup.browser.mjs
