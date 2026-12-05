@@ -11,7 +11,7 @@ def main():
         b=p.read_bytes()
         require(len(b)==a['bytes'],str(p)+' size')
         require(hashlib.sha256(b).hexdigest()==a['sha256'],str(p)+' SHA256')
-        require(hashlib.sha1(b'blob '+str(len(b)).encode()+b'\\0'+b).hexdigest()==a['gitBlobSha'],str(p)+' git blob')
+        require(hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()==a['gitBlobSha'],str(p)+' git blob')
         magic,version,length,jlen,jtype=struct.unpack_from('<5I',b)
         require((magic,version,length,jtype)==(0x46546c67,2,len(b),0x4e4f534a),str(p)+' GLB header')
         g=json.loads(b[20:20+jlen]); blen,btype=struct.unpack_from('<2I',b,20+jlen)
