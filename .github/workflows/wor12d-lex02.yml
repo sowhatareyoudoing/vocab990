@@ -30,7 +30,7 @@ jobs:
           git fetch --no-tags origin 6f21288af91b927ac36398232749e92e794c00a1
           git show 6f21288af91b927ac36398232749e92e794c00a1:workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json > "$RUNNER_TEMP/b0.json"
           export LEX02_B0="$RUNNER_TEMP/b0.json"
-          node --test wor12d/lexicon/draft-validator.test.mjs wor12d/lexicon/lex02-validator.test.mjs wor12d/lexicon/lex03-artifacts.test.mjs
+          node --test wor12d/lexicon/draft-validator.test.mjs wor12d/lexicon/lex02-validator.test.mjs wor12d/lexicon/lex03-artifacts.test.mjs wor12d/lexicon/lex03-relay.test.mjs
   source:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
@@ -43,6 +43,7 @@ jobs:
           python -m pip download --no-deps --only-binary=:all: --require-hashes -r "$RUNNER_TEMP/cmu-requirements.txt" -d "$RUNNER_TEMP"
           python -m zipfile -e "$RUNNER_TEMP/cmudict-1.1.3-py3-none-any.whl" "$RUNNER_TEMP/cmu"
           python wor12d/lexicon/phonetics.py wor12d/lexicon/pilot-drafts.json "$RUNNER_TEMP/cmu/cmudict/data/cmudict.dict" "$RUNNER_TEMP/cmu/cmudict/data/LICENSE" wor12d/lexicon/cmu-observations.json
+          python wor12d/lexicon/lex03-phonetics-recheck.py wor12d/lexicon/pilot-revision-v2.json "$RUNNER_TEMP/cmu/cmudict/data/cmudict.dict" "$RUNNER_TEMP/cmu/cmudict/data/LICENSE"
       - name: NGSL aggregate membership only
         if: always()
         run: |

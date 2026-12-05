@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "scope": "LEX03_CORRECTION_RESEARCH_ONLY",
+  "draftVersion": 3,
+  "parentBlob": "737a691d62f7857247cd87c0b4bfbee1d5c05383",
+  "status": "HOLD",
+  "rows": [
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-1",
+      "candidateSenseId": "draft-legacy-1-1",
+      "headword": "confirm",
+      "pos": "verb",
+      "meaningKo": "확인하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/kənˈfɝm/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "confirm + 예약·일정"
+        ],
+        "noteKo": "확인하는 대상을 직접 목적어로 쓴다. 이 슬롯에서는 예약이나 일정의 확인을 다룬다."
+      },
+      "collocations": [
+        {
+          "en": "confirm a reservation",
+          "ko": "예약을 확인하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please confirm the room reservation by Thursday.",
+          "ko": "목요일까지 객실 예약을 확인해 주세요."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000001",
+        "slotId": "v000001:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-2",
+      "candidateSenseId": "draft-legacy-2-1",
+      "headword": "attend",
+      "pos": "verb",
+      "meaningKo": "참석하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/əˈtɛnd/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "attend + 회의·행사"
+        ],
+        "noteKo": "참석하는 회의나 행사를 전치사 없이 직접 목적어로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "attend a meeting",
+          "ko": "회의에 참석하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two technicians will attend the afternoon meeting.",
+          "ko": "기술자 두 명이 오후 회의에 참석할 것이다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000002",
+        "slotId": "v000002:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-3",
+      "candidateSenseId": "draft-legacy-3-1",
+      "headword": "deliver",
+      "pos": "verb",
+      "meaningKo": "배송하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/dɪˈlɪvɚ/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "deliver + 배송 물품",
+          "deliver + 배송 물품 + to + 장소·수령인"
+        ],
+        "noteKo": "배송 물품이 직접 목적어이고, 배송지나 수령인은 to로 연결할 수 있다."
+      },
+      "collocations": [
+        {
+          "en": "deliver a package",
+          "ko": "소포를 배송하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The courier will deliver the package to the front desk.",
+          "ko": "택배 기사가 안내 데스크로 소포를 배송할 것이다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000006",
+        "slotId": "v000006:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-4",
+      "candidateSenseId": "draft-legacy-4-1",
+      "headword": "reservation",
+      "pos": "noun",
+      "meaningKo": "예약",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˌrɛzɚˈveɪʃən/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a reservation",
+          "reservations",
+          "cancel + a/the reservation"
+        ],
+        "noteKo": "예약 한 건은 a reservation, 여러 건은 reservations로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "cancel a reservation",
+          "ko": "예약을 취소하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Guests can cancel a reservation online.",
+          "ko": "손님은 온라인으로 예약을 취소할 수 있다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000027",
+        "slotId": "v000027:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-5",
+      "candidateSenseId": "draft-legacy-5-1",
+      "headword": "customer",
+      "pos": "noun",
+      "meaningKo": "고객",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈkʌstəmɚ/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a customer",
+          "customers",
+          "assist + a/the customer"
+        ],
+        "noteKo": "고객 한 명은 a customer, 여러 명은 customers로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "assist a customer",
+          "ko": "고객을 돕다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A colleague will assist the next customer.",
+          "ko": "동료가 다음 고객을 도와줄 것이다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000028",
+        "slotId": "v000028:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-6",
+      "candidateSenseId": "draft-legacy-6-1",
+      "headword": "meeting",
+      "pos": "noun",
+      "meaningKo": "회의",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈmitɪŋ/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a meeting",
+          "meetings",
+          "hold + a/the meeting"
+        ],
+        "noteKo": "회의 한 건은 a meeting, 여러 건은 meetings로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "hold a meeting",
+          "ko": "회의를 열다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We will hold a meeting after the morning shift.",
+          "ko": "오전 근무가 끝난 뒤 회의를 열 것이다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000031",
+        "slotId": "v000031:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-7",
+      "candidateSenseId": "draft-legacy-7-1",
+      "headword": "submit",
+      "pos": "verb",
+      "meaningKo": "제출하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/səbˈmɪt/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "submit + 제출물",
+          "submit + 제출물 + to + 제출처",
+          "submit + 제출물 + by + 기한"
+        ],
+        "noteKo": "이 슬롯은 제출물을 직접 목적어로 취하는 문형이다. 제출처는 to, 제출 기한은 by로 나타낼 수 있다. submit에는 목적어 없이 쓰이는 용법도 있다."
+      },
+      "collocations": [
+        {
+          "en": "submit an application",
+          "ko": "신청서를 제출하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Applicants must submit an application by Monday.",
+          "ko": "신청자는 월요일까지 신청서를 제출해야 한다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000033",
+        "slotId": "v000033:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-legacy-8",
+      "candidateSenseId": "draft-legacy-8-1",
+      "headword": "deadline",
+      "pos": "noun",
+      "meaningKo": "마감 기한",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈdɛdˌlaɪn/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a deadline",
+          "deadlines",
+          "deadline + for + 제출물·작업",
+          "meet + a/the deadline"
+        ],
+        "noteKo": "마감 기한 한 건은 a deadline으로 쓴다. for 뒤에 기한이 적용되는 제출물이나 작업을 붙일 수 있다."
+      },
+      "collocations": [
+        {
+          "en": "meet a deadline",
+          "ko": "기한을 맞추다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We hired temporary staff to meet the deadline.",
+          "ko": "기한을 맞추기 위해 임시 직원을 고용했다."
+        }
+      ],
+      "origin": "LEGACY_B0",
+      "provenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000044",
+        "slotId": "v000044:s01"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "HISTORICAL_SAME_AI",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-new-1",
+      "candidateSenseId": "draft-new-1-1",
+      "headword": "water",
+      "pos": "noun",
+      "meaningKo": "물",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈwɔtɚ/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": [
+          {
+            "ipa": "/ˈwɑtɚ/",
+            "condition": "cot–caught merger",
+            "status": "REFERENCE_CANDIDATE_HOLD"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable",
+        "patterns": [
+          "water"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "drink water",
+          "ko": "물을 마시다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I drink water before breakfast.",
+          "ko": "나는 아침 식사 전에 물을 마신다."
+        }
+      ],
+      "origin": "AI_AUTHORED",
+      "provenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "risk": "MEDIUM_PENDING",
+      "aiReview": "SAME_AI_REREAD",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-new-2",
+      "candidateSenseId": "draft-new-2-1",
+      "headword": "open",
+      "pos": "verb",
+      "meaningKo": "열다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈoʊpən/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "open + object"
+        ],
+        "noteKo": "문이나 창문 등을 여는 타동 용법을 다룬다. 같은 동사가 자동사로 쓰일 수도 있다."
+      },
+      "collocations": [
+        {
+          "en": "open the window",
+          "ko": "창문을 열다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you open the window a little?",
+          "ko": "창문을 조금 열어 주시겠어요?"
+        }
+      ],
+      "origin": "AI_AUTHORED",
+      "provenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "SAME_AI_REREAD",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-new-3",
+      "candidateSenseId": "draft-new-3-1",
+      "headword": "book",
+      "pos": "noun",
+      "meaningKo": "책",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/bʊk/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a book",
+          "books"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "read a book",
+          "ko": "책을 읽다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She read a book on the train.",
+          "ko": "그녀는 기차에서 책을 읽었다."
+        }
+      ],
+      "origin": "AI_AUTHORED",
+      "provenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "SAME_AI_REREAD",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-new-3",
+      "candidateSenseId": "draft-new-3-2",
+      "headword": "book",
+      "pos": "verb",
+      "meaningKo": "예약하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/bʊk/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "book + object"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "book a room",
+          "ko": "방을 예약하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We booked a room near the station.",
+          "ko": "우리는 역 근처에 방을 예약했다."
+        }
+      ],
+      "origin": "AI_AUTHORED",
+      "provenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "SAME_AI_REREAD",
+      "independentReference": "NOT_RUN"
+    },
+    {
+      "frequency": null,
+      "difficulty": null,
+      "cefr": null,
+      "priority": "pilot-only",
+      "rights": "HOLD",
+      "independentReview": "NOT_RUN",
+      "status": "HOLD",
+      "permanentIds": null,
+      "visual": null,
+      "candidateLexemeId": "draft-new-4",
+      "candidateSenseId": "draft-new-4-1",
+      "headword": "help",
+      "pos": "verb",
+      "meaningKo": "돕다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/hɛlp/",
+        "notation": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "help + person",
+          "help + person + (to) infinitive"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "help a friend",
+          "ko": "친구를 돕다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I helped my friend carry the boxes.",
+          "ko": "나는 친구가 상자를 나르는 것을 도왔다."
+        }
+      ],
+      "origin": "AI_AUTHORED",
+      "provenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "risk": "HIGH_PENDING",
+      "aiReview": "SAME_AI_REREAD",
+      "independentReference": "NOT_RUN"
+    }
+  ],
+  "parentRevisionBlob": "6f72be1b0e6dd31436a5ac8cf926d7213e3635db"
+}

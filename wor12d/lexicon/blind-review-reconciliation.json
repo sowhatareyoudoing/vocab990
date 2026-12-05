@@ -1,0 +1,1123 @@
+{
+  "schemaVersion": 1,
+  "scope": "USER_RELAYED_AI_REVIEW_RESEARCH_ONLY",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7439420230",
+  "input": {
+    "commit": "55928e3d4fc001d4633e9c58def488dbcf2e9df1",
+    "blob": "91abb2fb1cba72b4775897563c62d091e47cd7d5",
+    "reviewerInputIdentity": "UNVERIFIED",
+    "reportedReviewer": "Claude Sonnet 5.5 (AI)",
+    "reviewerIdentity": "USER_REPORTED_NOT_AUTHENTICATED",
+    "sourceAccess": "NONE",
+    "human": "NOT_RUN",
+    "activeTimeMs": null,
+    "reportReceived": "2026-12-05 KST"
+  },
+  "reportedCounts": {
+    "PASS": 115,
+    "REVISE": 2,
+    "HOLD": 0
+  },
+  "coverage": {
+    "explicitPassFields": 99,
+    "explicitReviseFields": 2,
+    "passInferredFromAggregate": 16,
+    "independentSourceFields": 0
+  },
+  "rows": [
+    {
+      "key": "R01",
+      "id": "draft-new-3-1",
+      "headword": "book",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R02",
+      "id": "draft-legacy-2-1",
+      "headword": "attend",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R03",
+      "id": "draft-new-1-1",
+      "headword": "water",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R04",
+      "id": "draft-legacy-7-1",
+      "headword": "submit",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R05",
+      "id": "draft-legacy-4-1",
+      "headword": "reservation",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "REVISE",
+          "reportBasis": "EXPLICIT_FIELD",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R06",
+      "id": "draft-new-4-1",
+      "headword": "help",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R07",
+      "id": "draft-legacy-1-1",
+      "headword": "confirm",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R08",
+      "id": "draft-new-2-1",
+      "headword": "open",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R09",
+      "id": "draft-legacy-6-1",
+      "headword": "meeting",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R10",
+      "id": "draft-new-3-2",
+      "headword": "book",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R11",
+      "id": "draft-legacy-8-1",
+      "headword": "deadline",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R12",
+      "id": "draft-legacy-3-1",
+      "headword": "deliver",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "INFERRED_FROM_AGGREGATE",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "REVISE",
+          "reportBasis": "EXPLICIT_FIELD",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    },
+    {
+      "key": "R13",
+      "id": "draft-legacy-5-1",
+      "headword": "customer",
+      "fields": {
+        "pos": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "meaningKo": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "ipa": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "stress": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "variants": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "HOLD",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "grammar": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "collocations": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "examples": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        },
+        "translation": {
+          "reported": "PASS",
+          "reportBasis": "EXPLICIT_ROW_ALL_FIELDS",
+          "priorEditorial": "PASS",
+          "sourceVerification": "NONE_FROM_REVIEWER",
+          "finalDisposition": "HOLD",
+          "independentHuman": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "status": "HOLD"
+    }
+  ],
+  "changes": [
+    {
+      "reviewKey": "R05",
+      "id": "draft-legacy-4-1",
+      "path": "examples.0.ko",
+      "before": "투숙객은 온라인으로 예약을 취소할 수 있다.",
+      "after": "손님은 온라인으로 예약을 취소할 수 있다.",
+      "decision": "ADOPT_EDITORIAL",
+      "reason": "문맥에 없는 숙박 한정을 줄이는 일반화; 기존 번역은 숙박 맥락에서 성립하므로 확정 오류로 계산하지 않음",
+      "severity": "minor"
+    },
+    {
+      "reviewKey": "R12",
+      "id": "draft-legacy-3-1",
+      "path": "examples.0.ko",
+      "before": "택배 기사가 안내 데스크에 소포를 배달할 것이다.",
+      "after": "택배 기사가 안내 데스크로 소포를 배송할 것이다.",
+      "decision": "ADOPT_EDITORIAL",
+      "reason": "표제 뜻과 번역 표현 일관성 및 목적지 표시 개선; 배달하다 자체도 적절하므로 확정 오류로 계산하지 않음",
+      "severity": "minor"
+    }
+  ],
+  "remaining": [
+    "confirm exact confirmation vs verification",
+    "water dialect/variant coverage",
+    "exact sense/POS and independently sourced language evidence under ENHANCED",
+    "Korean gloss/grammar/collocations/examples/translation independent verification",
+    "per-output rights and reviewer correction rights (AI-generated proposals; external provider terms not verified)"
+  ],
+  "notes": [
+    "Reported R05/R12 suggestions and R03 IPA match the pinned packet; does not prove all pasted input bytes matched.",
+    "Both translation changes are optional editorial improvements, not confirmed linguistic errors; no other edits.",
+    "16 inferred fields distinguished from explicit judgments.",
+    "Original/v2/blind packet/previous ledger immutable. v3 draftVersion not contentRevision. No release eligibility, production IDs, external contact or payment.",
+    "First connector attempt failed before any write because structuredClone unavailable; JSON cloning substituted."
+  ],
+  "structuralRecheck": {
+    "status": "PASS",
+    "elapsedMs": 0,
+    "scope": "connector JS structural replay only, not active review time"
+  }
+}
