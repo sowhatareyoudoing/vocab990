@@ -37,7 +37,7 @@ jobs:
           git show dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b:wor12d/learning/fsrs6.mjs > "$RUNNER_TEMP/lex03-learn03/wor12d/learning/fsrs6.mjs"
           git show dfa4ddcb35b6c96888e4cfd64612eec6874c6d7b:wor12d/learning/revision-manifest.mjs > "$RUNNER_TEMP/lex03-learn03/wor12d/learning/revision-manifest.mjs"
           export LEX03_LEARN03_ROOT="$RUNNER_TEMP/lex03-learn03"
-          node --test wor12d/lexicon/draft-validator.test.mjs wor12d/lexicon/lex02-validator.test.mjs wor12d/lexicon/lex03-artifacts.test.mjs wor12d/lexicon/lex03-relay.test.mjs wor12d/lexicon/lex03-reference.test.mjs wor12d/lexicon/synthetic-revision-evidence.test.mjs wor12d/lexicon/lex03-output-lineage.test.mjs wor12d/lexicon/lex03-learn03-contract.test.mjs wor12d/lexicon/lex03-rights-first.test.mjs
+          node --test wor12d/lexicon/draft-validator.test.mjs wor12d/lexicon/lex02-validator.test.mjs wor12d/lexicon/lex03-artifacts.test.mjs wor12d/lexicon/lex03-relay.test.mjs wor12d/lexicon/lex03-reference.test.mjs wor12d/lexicon/synthetic-revision-evidence.test.mjs wor12d/lexicon/lex03-output-lineage.test.mjs wor12d/lexicon/lex03-learn03-contract.test.mjs wor12d/lexicon/lex03-rights-first.test.mjs wor12d/lexicon/lex03-final-quote.test.mjs
   source:
     runs-on: ubuntu-24.04
     timeout-minutes: 8
