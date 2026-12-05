@@ -1,0 +1,7 @@
+node_modules/
+blender-output/
+*-khronos.json
+*-three.json
+*-three.png
+__pycache__/
+*.blend1

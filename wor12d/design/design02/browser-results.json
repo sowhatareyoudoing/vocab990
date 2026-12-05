@@ -1,0 +1,42 @@
+[
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "checks": 17,
+    "errors": []
+  },
+  {
+    "viewport": [
+      375,
+      667
+    ],
+    "checks": 17,
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "checks": 17,
+    "errors": []
+  },
+  {
+    "viewport": [
+      430,
+      932
+    ],
+    "checks": 17,
+    "errors": []
+  },
+  {
+    "viewport": [
+      844,
+      390
+    ],
+    "checks": 17,
+    "errors": []
+  }
+]
