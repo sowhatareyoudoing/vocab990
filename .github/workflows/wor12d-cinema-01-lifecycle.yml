@@ -1,0 +1,26 @@
+name: WOR12D CINEMA-01 lifecycle candidate
+on:
+  push:
+    branches: [feature/wor12d-cinema-01-lifecycle]
+permissions:
+  contents: read
+jobs:
+  lifecycle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: node --check wor12d/cinema-01/lifecycle-preview.mjs
+      - run: node --test wor12d/cinema-01/lifecycle-test.mjs
+      - run: cp blender-v021/package-lock.json package-lock.json
+        working-directory: wor12d/design/design02
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/design/design02
+      - run: npx --no-install playwright install --with-deps chromium
+        working-directory: wor12d/design/design02
+      - run: node wor12d/cinema-01/lifecycle-browser-test.mjs
