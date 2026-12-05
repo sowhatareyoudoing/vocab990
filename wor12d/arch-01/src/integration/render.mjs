@@ -16,13 +16,13 @@ export async function mount(host,onPick,onError){
   host.append(canvas);canvas.style.touchAction="none";
   const controls=new OrbitControls(camera,canvas);controls.enableRotate=true;controls.minZoom=.35;controls.maxZoom=3;controls.maxPolarAngle=Math.PI/2-.15;
   scene.add(new T.HemisphereLight(0xc9e5ff,0x54445b,2.4));const sun=new T.DirectionalLight(0xffe4c1,3);sun.position.set(25,55,35);scene.add(sun);
-  const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",dead=false;
+  const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",dead=false,profiling=false,stopProfile=null;
   const ray=new T.Raycaster(),plane=new T.Plane(new T.Vector3(0,1,0),0),qa=new URLSearchParams(location.search).get("qa")==="1";
   function draw(){
     if(dead||!state)return;renderer.render(scene,camera);
-    if(qa){
+    if(qa&&!profiling){
       const point=(x,y,z)=>{const p=new T.Vector3(x,y,z).project(camera);return [(p.x+1)*canvas.clientWidth/2,(1-p.y)*canvas.clientHeight/2];};
-      const points={outside:point(-2,0,state.depth*2)};
+      const points={outside:point(state.width*CELL+2,0,state.depth*2)};
       for(let x=0;x<state.width;x++)for(let z=0;z<state.depth;z++)points[x+","+z]=point((x+.5)*CELL,0,(z+.5)*CELL);
       for(const b of state.buildings){const p=pivot(b),model=models.get(b.model),box=new T.Box3().setFromObject(model);points[b.id]=point(p.x,Math.max(.25,box.max.y*.45),p.z);}
       canvas.dataset.qa=JSON.stringify({points,camera:"orthographic",loaded:[...models.keys()],calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
@@ -51,12 +51,36 @@ export async function mount(host,onPick,onError){
   canvas.addEventListener("pointermove",e=>{if(start&&Math.hypot(e.clientX-start[1],e.clientY-start[2])>6)start=null;});
   canvas.addEventListener("pointercancel",e=>{active.delete(e.pointerId);start=null;});
   canvas.addEventListener("pointerup",e=>{
-    active.delete(e.pointerId);const a=start;start=null;if(dead||!state||!a||a[0]!==e.pointerId||Math.hypot(e.clientX-a[1],e.clientY-a[2])>6)return;
+    active.delete(e.pointerId);const a=start;start=null;if(dead||profiling||!state||!a||a[0]!==e.pointerId||Math.hypot(e.clientX-a[1],e.clientY-a[2])>6)return;
     const b=canvas.getBoundingClientRect();ray.setFromCamera(new T.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),camera);
     const hit=ray.intersectObjects(group.children,true).find(h=>h.object.userData.building),p=ray.ray.intersectPlane(plane,new T.Vector3());
     onPick(hit?.object.userData.building||null,p?worldCell(p.x,p.z,state.width,state.depth):null);
   });
-  canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();dead=true;onError("WebGL context lost; reload required");});
+  canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();dead=true;stopProfile?.("context-lost");onError("WebGL context lost; reload required");});
   controls.addEventListener("change",draw);const observer=new ResizeObserver(fit);observer.observe(host);
-  return {update};
+  function profile(duration=60000){
+    if(dead||profiling||!state||document.hidden)return Promise.reject(Error("profile-unavailable"));
+    profiling=true;controls.enabled=false;
+    const start=performance.now(),origin=camera.position.clone(),target=controls.target.clone(),offset=origin.clone().sub(target),axis=new T.Vector3(0,1,0),frames=[],cpu=[];
+    let last=null,raf=0,finished=false;
+    return new Promise((resolve,reject)=>{
+      function finish(error){
+        if(finished)return;finished=true;cancelAnimationFrame(raf);document.removeEventListener("visibilitychange",visibility);
+        profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);if(!dead){controls.update();draw();}
+        if(error){reject(Error(error));return;}
+        const p=(xs,q)=>{const a=[...xs].sort((a,b)=>a-b);return a.length?+a[Math.ceil(a.length*q)-1].toFixed(2):null;};
+        resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,dpr:renderer.getPixelRatio(),buffer:[canvas.width,canvas.height],models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
+      }
+      function visibility(){if(document.hidden)finish("page-hidden");}
+      stopProfile=finish;document.addEventListener("visibilitychange",visibility);
+      function tick(t){
+        if(finished)return;if(last!==null)frames.push(t-last);last=t;
+        camera.position.copy(offset).applyAxisAngle(axis,(t-start)/5000).add(target);camera.lookAt(target);
+        const before=performance.now();draw();cpu.push(performance.now()-before);
+        if(t-start>=duration)finish();else raf=requestAnimationFrame(tick);
+      }
+      raf=requestAnimationFrame(tick);
+    });
+  }
+  return {update,profile};
 }

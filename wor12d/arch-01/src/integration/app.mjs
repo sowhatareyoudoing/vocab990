@@ -9,6 +9,7 @@ function candidate(){if(!draft)return null;return place(state,draft.id,draft.x,d
 function refresh(){
   const valid=(()=>{try{return !!candidate();}catch{return false;}})();
   for(const id of ["move","rotate","save","cancel","resize"])$(id).disabled=failed||busy||!state||(id!=="resize"&&!selected)||(id==="save"&&!valid)||(id==="cancel"&&!draft&&!moving);
+  $("profile").disabled=failed||busy||!view;
   $("info").textContent="선택: "+(selected||"—")+" / "+(draft?draft.x+","+draft.z+" / "+draft.turn*90+"°":"—")+" / rev: "+(state?.revision??"—");
   $("positions").textContent=state?.buildings.map(b=>b.id+":"+b.x+","+b.z+","+b.turn).join(" | ")||"";
   if(state)view?.update(state,selected,draft,valid);
@@ -31,6 +32,7 @@ $("rotate").onclick=()=>{const b=draft||state.buildings.find(b=>b.id===selected)
 $("cancel").onclick=()=>{draft=null;moving=false;hint();refresh();};
 $("save").onclick=()=>{try{const next=candidate();if(next&&!busy&&!failed)commit(next);}catch(e){status(e.message);}};
 $("resize").onclick=()=>{try{const next=resize(state,Number($("width").value),Number($("depth").value));if(!busy&&!failed)commit(next);}catch(e){status(e.message);}};
+$("profile").onclick=async()=>{if(busy||failed||!view)return;busy=true;refresh();$("result").textContent="측정 중";try{$("result").textContent=JSON.stringify(await view.profile(),null,2);}catch(e){$("result").textContent=e.message;}finally{busy=false;refresh();}};
 try{
   db=await openWeb("wor12d-arch-design-synthetic-v1",validate);
   state=await db.load();if(state===null){state=initial();await db.commit(null,state);}
