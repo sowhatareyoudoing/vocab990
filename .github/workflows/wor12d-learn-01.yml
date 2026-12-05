@@ -19,3 +19,10 @@ jobs:
         with:
           node-version: '22.16.0'
       - run: node --test wor12d/learning/engine.test.mjs wor12d/learning/learn02.test.mjs
+      - run: node wor12d/learning/research-run.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: learn02-sensitivity-${{ matrix.os }}
+          path: learn02-sensitivity.json
+          if-no-files-found: error
+          retention-days: 7

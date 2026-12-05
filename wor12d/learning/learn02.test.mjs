@@ -52,11 +52,12 @@ test('correction counts as attempt; early review and explicit feedback payload r
 });
 test('revision rebind preserves memory; historical retry; stale revision rejected',()=>{
  const c=context(ev(1,1)),p=stageBudgetedRecall(c),n=commit(c,p);
- const before=card(1),after=card(1,2),decision={id:'synthetic-r1',kind:'compatible',before,after};
+ const before=card(1),after=card(1,2),decision={id:'synthetic-r1',kind:'compatible',before,after,beforeDigest:'a'.repeat(64),afterDigest:'b'.repeat(64)};
  const args={catalog,states:n.states,usedCardIds:new Set(cards.map(x=>x.cardId)),usedSenseIds:new Set(cards.map(x=>x.senseId)),decision,approval:{...decision,mode:'synthetic-test',lexicalEvidence:'test-only-04',integrationEvidence:'test-only-01'},nowMs:t+1};
  const r=stageContentRevision(args);
  assert.deepEqual(r.state,{...p.state,contentRevision:2});assert.deepEqual(r.archive.state,p.state);assert.equal(r.rewardEvent,null);
  assert.throws(()=>stageContentRevision({...args,approval:null}),/not-approved/);
+ assert.throws(()=>stageContentRevision({...args,approval:{...args.approval,afterDigest:'c'.repeat(64)}}),/digest-unapproved/);
  assert.throws(()=>stageContentRevision({...args,decision:{...decision,kind:'hold'}}),/hold/);
  const updated=buildCatalog([after,...cards.slice(1)]),states=new Map([[after.cardId,r.state]]);
  assert.throws(()=>stageBudgetedRecall({...n,catalog:updated,states,event:ev(2,1,p.state.due,1),nowMs:p.state.due}),/stale/);
@@ -67,7 +68,7 @@ test('revision rebind preserves memory; historical retry; stale revision rejecte
 test('material change requires new ID; archive; no inherited memory',()=>{
  const p=stageBudgetedRecall(context(ev(1,1))),before=card(1);
  const usedCardIds=new Set(cards.map(x=>x.cardId)),usedSenseIds=new Set(cards.map(x=>x.senseId));
- const run=(kind,after)=>{const decision={id:'synthetic-replace',kind,before,after};return stageContentRevision({catalog,states:new Map([[before.cardId,p.state]]),usedCardIds,usedSenseIds,decision,approval:{...decision,mode:'synthetic-test',lexicalEvidence:'test-only',integrationEvidence:'test-only'},nowMs:t+1})};
+ const run=(kind,after)=>{const decision={id:'synthetic-replace',kind,before,after,beforeDigest:'a'.repeat(64),afterDigest:'b'.repeat(64)};return stageContentRevision({catalog,states:new Map([[before.cardId,p.state]]),usedCardIds,usedSenseIds,decision,approval:{...decision,mode:'synthetic-test',lexicalEvidence:'test-only',integrationEvidence:'test-only'},nowMs:t+1})};
  const after=card(121),x=run('meaning-changed',after);assert.equal(x.state,null);assert.deepEqual(x.archive.state,p.state);assert.equal(x.rewardEvent,null);
  assert.throws(()=>run('meaning-changed',{...after,senseId:before.senseId}),/sense-reuse/);
  assert.throws(()=>run('meaning-changed',{...after,cardId:before.cardId}),/card-reuse/);
@@ -83,4 +84,30 @@ test('54 deterministic synthetic workload scenarios; invariants',()=>{
  const m=matrix();assert.equal(m.length,54);
  for(const x of m){assert.equal(x.attempts,x.reviewAttempts+x.newCards);assert.ok(x.peakAttempts<=100&&x.newCards<=x.newLimit*x.activeDays&&x.newCards<=x.cardCount);assert.ok(x.meanEstimatedRetention>=0&&x.meanEstimatedRetention<=1&&x.latentProxyRecall>=0&&x.latentProxyRecall<=1);assert.equal(x.activeDays,x.days-x.pauseDays);console.log('LEARN02_SIM '+JSON.stringify(x));}
  assert.deepEqual(m[0],simulate({days:30,retention:.85,newLimit:5,pauseDays:0}));
+});
+
+test('actual 100 accumulated attempts, 30 per session, historical replay and duplicate no-op',()=>{
+ let c=context(ev(1,1,t,1,'again')),n=0;const history=[];
+ const record=(event)=>{const input={...c,event,nowMs:event.occurredAtMs};const p=stageBudgetedRecall(input);history.push({input,p});c=commit(input,p);n++;};
+ for(let i=1;i<=10;i++)record(ev(n+1,i,t,1,'again'));
+ for(let round=1;round<=9;round++){
+   const at=t+round*600000;
+   if(c.session.attempts===30){
+     assert.throws(()=>stageBudgetedRecall({...c,event:ev(n+1,1,at,1,'again'),nowMs:at}),/session-attempt-limit/);
+     c={...c,session:{id:id('ses',round+1),startedAtMs:at,attempts:0,closed:false}};
+   }
+   for(let i=1;i<=10;i++)record(ev(n+1,i,at,1,'again'));
+ }
+ assert.equal(n,100);assert.equal(c.day.attempts,100);assert.equal(c.day.newCards,10);assert.equal(c.session.attempts,10);
+ const at=t+10*600000;
+ assert.throws(()=>stageBudgetedRecall({...c,event:ev(101,1,at,1,'again'),nowMs:at}),/daily-attempt-limit/);
+ const old=history[0].p.event;
+ const dup=stageBudgetedRecall({...c,event:old,existingEvent:old,nowMs:at});
+ assert.equal(dup.status,'duplicate');assert.equal(dup.rewardEvent,null);assert.equal(c.day.attempts,100);
+ for(const {input,p} of history)assert.deepEqual(stageBudgetedRecall(input),p);
+});
+test('sensitivity proxy is explicitly versioned and reproducible',()=>{
+ const o={days:30,retention:.9,newLimit:10,pauseDays:7,seed:99,proxy:'feedback-support'};
+ const a=simulate(o);assert.deepEqual(a,simulate(o));assert.equal(a.version,'learn02-workload-v2-feedback-support');
+ assert.ok(a.peakAttempts<=100&&a.newCards<=230);assert.notDeepEqual(a,simulate({...o,proxy:'stress'}));
 });

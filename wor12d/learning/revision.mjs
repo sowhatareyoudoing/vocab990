@@ -11,6 +11,8 @@ export function stageContentRevision({catalog,states,usedCardIds,usedSenseIds,de
   if(decision.kind==='hold')throw Error('revision-hold');
   ok(['compatible','task-changed','meaning-changed'].includes(decision.kind),'revision-kind');
   ok(approval&&approval.id===decision.id&&approval.kind===decision.kind&&approval.mode==='synthetic-test'&&typeof approval.lexicalEvidence==='string'&&approval.lexicalEvidence.trim().length>0&&typeof approval.integrationEvidence==='string'&&approval.integrationEvidence.trim().length>0,'revision-not-approved');
+  for(const k of ['beforeDigest','afterDigest'])ok(typeof decision[k]==='string'&&/^[0-9a-f]{64}$/.test(decision[k])&&approval[k]===decision[k],'revision-digest-unapproved');
+  ok(decision.beforeDigest!==decision.afterDigest,'revision-no-content-change');
   const old=buildCatalog([decision.before]).get(decision.before.cardId);
   const next=buildCatalog([decision.after]).get(decision.after.cardId);
   ok(same(old,approval.before)&&same(next,approval.after)&&same(old,catalog.get(old.cardId)),'revision-stale-or-unapproved');
@@ -30,6 +32,6 @@ export function stageContentRevision({catalog,states,usedCardIds,usedSenseIds,de
   }
   buildCatalog([...catalog.values()].filter(c=>c.cardId!==old.cardId).concat(next));
   const archive=Object.freeze({card:old,state:previous===null?null:Object.freeze({...previous})});
-  const record=Object.freeze({version:REVISION_VERSION,decisionId:decision.id,kind:decision.kind,before:old,after:next,occurredAtMs:nowMs,lexicalEvidence:approval.lexicalEvidence,integrationEvidence:approval.integrationEvidence});
+  const record=Object.freeze({version:REVISION_VERSION,decisionId:decision.id,kind:decision.kind,before:old,after:next,occurredAtMs:nowMs,beforeDigest:decision.beforeDigest,afterDigest:decision.afterDigest,lexicalEvidence:approval.lexicalEvidence,integrationEvidence:approval.integrationEvidence});
   return Object.freeze({status:'staged',archive,removeCardId:old.cardId,card:next,state,record,rewardEvent:null});
 }

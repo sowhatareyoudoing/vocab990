@@ -10,3 +10,7 @@ revision.mjs stageContentRevision receives verified active catalog/states and al
 ## Verification
 node --test wor12d/learning/engine.test.mjs wor12d/learning/learn02.test.mjs
 CI Windows/Ubuntu, LEARN02_SIM JSON logs. Actual IDB/CAS/backup/browser/iPhone integration NOT RUN in this branch; 01 owns. No merge/release/payment or actual HOLD content.
+
+## LEARN-02 sensitivity and boundary extension
+Keep stress proxy v1 fixed; alternate v2 feedback-support proxy (initial .70 success, initial half-life 2–6 days, corrective floor 1 day, stronger success growth) is intentionally illustrative, not fitted. Compare both with seeds 42/99/2026: 324 rows, 108 min/median/max groups. Run node wor12d/learning/research-run.mjs; JSON and SHA256 preserved in CI artifact. Do not use stress results as expected human performance or select policy from one proxy. Compare medians and ranges, report saturation and limitations.
+Revision decision additionally binds before/after SHA256 digest strings to trusted approval; these are synthetic test placeholders in tests. 04/01 must hash canonical actual content and verify archived bytes against the approved digest; this module only matches supplied digests, not content bytes. Actual revision activation remains HOLD. 100 accumulated attempt and 30 session boundary test executes pure guard with explicit session transitions; not actual database transaction proof.
