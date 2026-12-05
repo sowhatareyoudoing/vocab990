@@ -39,7 +39,7 @@ jobs:
       - name: CMU exact source reproduction
         run: |
           set -euo pipefail
-          printf '%s\n' 'cmudict==1.1.3 --hash=sha256:f6c1cb9a2ffecef387bf1a1b93be6c61c91bc6f41714f183c3eb4d5b3e1ff5f6' > "$RUNNER_TEMP/cmu-requirements.txt"
+          printf '%s\n' 'cmudict==1.1.3 --hash=sha256:e4d421341bf9fa774bcded8e7d6c5d73a1bf8f88edbe129207713850abac4995' > "$RUNNER_TEMP/cmu-requirements.txt"
           python -m pip download --no-deps --only-binary=:all: --require-hashes -r "$RUNNER_TEMP/cmu-requirements.txt" -d "$RUNNER_TEMP"
           python -m zipfile -e "$RUNNER_TEMP/cmudict-1.1.3-py3-none-any.whl" "$RUNNER_TEMP/cmu"
           python wor12d/lexicon/phonetics.py wor12d/lexicon/pilot-drafts.json "$RUNNER_TEMP/cmu/cmudict/data/cmudict.dict" "$RUNNER_TEMP/cmu/cmudict/data/LICENSE" wor12d/lexicon/cmu-observations.json
