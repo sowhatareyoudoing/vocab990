@@ -3,10 +3,12 @@
 <main id="stage"><div id="veil"></div><div id="title"><h1>WOR12D</h1><p>Every word builds a world.</p><small>made by gongbuowl</small></div><div id="controls"><button id="play" disabled>미리보기</button><button id="skip">건너뛰기</button><span id="status" role="status">개발용 · 준비 중 / 영상 없이 계속 가능</span></div></main>
 <script type="importmap">{"imports":{"three":"../design/design02/node_modules/three/build/three.module.js","three/addons/":"../design/design02/node_modules/three/examples/jsm/"}}</script>
 <script>
-const statusEl=document.getElementById('status'),playEl=document.getElementById('play');let cancelled=false;
-const bootTimer=setTimeout(()=>{cancelled=true;statusEl.textContent='준비 시간 초과 · 정적 화면';},5000);
-window.previewBoot={get cancelled(){return cancelled},ready(){clearTimeout(bootTimer);if(!cancelled)statusEl.textContent='개발용 · 재생 가능'},fail(){clearTimeout(bootTimer);statusEl.textContent='정적 화면 · 미리보기 사용 불가'}};
-document.getElementById('skip').addEventListener('click',()=>{cancelled=true;clearTimeout(bootTimer);if(!playEl.disabled)playEl.disabled=true;statusEl.textContent='건너뜀 · 정적 화면'});
+const statusEl=document.getElementById('status'),playEl=document.getElementById('play');let cancelled=false;const controller=new AbortController(),motion=matchMedia('(prefers-reduced-motion: reduce)');
+function cancel(message){cancelled=true;controller.abort();clearTimeout(bootTimer);playEl.disabled=true;statusEl.textContent=message;}
+const bootTimer=setTimeout(()=>cancel('준비 시간 초과 · 정적 화면'),5000);
+window.previewBoot={get cancelled(){return cancelled},signal:controller.signal,ready(){clearTimeout(bootTimer);if(!cancelled)statusEl.textContent='개발용 · 재생 가능'},fail(){if(!cancelled)cancel('정적 화면 · 미리보기 사용 불가')}};
+document.getElementById('skip').addEventListener('click',()=>cancel('건너뜀 · 정적 화면'));
 window.addEventListener('error',()=>window.previewBoot.fail());
-import('./preview.mjs').catch(()=>window.previewBoot.fail());
+if(motion.matches)cancel('Reduced Motion · 정적 화면');else import('./preview.mjs').catch(()=>window.previewBoot.fail());
+motion.addEventListener('change',e=>{if(e.matches&&!cancelled&&playEl.disabled&&statusEl.textContent.includes('준비 중'))cancel('Reduced Motion · 정적 화면');});
 </script></html>

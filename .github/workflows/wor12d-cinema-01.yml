@@ -22,3 +22,10 @@ jobs:
       - run: npx --no-install playwright install --with-deps chromium
         working-directory: wor12d/design/design02
       - run: node wor12d/cinema-01/browser-test.mjs
+      - run: node wor12d/cinema-01/evidence-test.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cinema-01-shot-evidence
+          path: ${{ runner.temp }}/cinema-evidence
+          if-no-files-found: warn
