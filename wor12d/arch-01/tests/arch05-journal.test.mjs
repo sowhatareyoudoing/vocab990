@@ -1,4 +1,5 @@
 import test from "node:test";import assert from "node:assert/strict";import {mkdtempSync,rmSync,existsSync} from "node:fs";import {tmpdir} from "node:os";import {join} from "node:path";import {DatabaseSync} from "node:sqlite";
+import {fork} from "node:child_process";import {fileURLToPath} from "node:url";
 import {openJournal} from "../src/arch05-journal/sqlite.mjs";
 import {openCoreSqlite} from "../src/core-loop/sqlite-node.mjs";
 import {harness,T} from "./fixtures/core-harness.mjs";
@@ -41,4 +42,27 @@ test("marker/head/rows/paid/checkpoint atomic initialization, restore and comman
  const b=open(p),end=h.make("end");const race=await Promise.allSettled([a.execute(rev,c),b.execute(rev,end)]);assert.equal(race[0].status,"fulfilled");assert.equal(race[1].status,"rejected");h.commit(c);assert.deepEqual(await b.load(),h.s);assert.equal((await b.execute(rev,c)).status,"duplicate");
  const raw=await a.exportBackup(),anchor=await a.receipt(),q=join(dir,"target.db"),f=open(q,{mode:"create",afterWrite(){throw Error("injected");}});await assert.rejects(f.restoreEmpty(raw,{anchor}),/injected/);assert.equal(await f.load(),null);const t=open(q);assert.deepEqual(await t.restoreEmpty(raw,{anchor}),h.s);
  }finally{for(const d of opened)d.close();rmSync(dir,{recursive:true,force:true});}
+});
+
+test("two independent SQLite processes contend at the same expected revision",{timeout:40000},async()=>{
+ const dir=mkdtempSync(join(tmpdir(),"arch05-race-")),p=join(dir,"race.db"),children=[];let db;
+ const child=command=>{
+  const proc=fork(fileURLToPath(new URL("./fixtures/arch05-race-worker.mjs",import.meta.url)),[p],{stdio:["ignore","ignore","pipe","ipc"],windowsHide:true});children.push(proc);
+  let readyResolve,readyReject,doneResolve,doneReject,exitResolve,stderr="";
+  const ready=new Promise((a,b)=>{readyResolve=a;readyReject=b;});
+  const done=new Promise((a,b)=>{doneResolve=a;doneReject=b;});done.catch(()=>{});
+  const exited=new Promise(a=>exitResolve=a);
+  proc.stderr.on("data",d=>stderr+=d);
+  proc.on("message",m=>{if(m.kind==="ready")readyResolve();else if(m.kind==="result")doneResolve(m);});
+  proc.on("error",e=>{readyReject(e);doneReject(e);});
+  proc.on("exit",(code,signal)=>{const e=Error(JSON.stringify({code,signal,stderr}));readyReject(e);doneReject(e);exitResolve();});
+  return {ready,done,exited,go:rev=>proc.send({rev,command,now:T})};
+ };
+ try{
+ db=openJournal(p,{mode:"create",clock:()=>T});await db.init();const h=harness();h.start();h.prep();for(const x of h.s.commands)await db.execute((await db.receipt()).ordinal,x.command);
+ const rev=h.s.revision,recall=h.recall(),end=h.make("end"),a=child(recall),b=child(end);
+ await Promise.all([a.ready,b.ready]);a.go(rev);b.go(rev);const results=await Promise.all([a.done,b.done]);await Promise.all([a.exited,b.exited]);
+ assert.equal(results.filter(x=>x.status==="staged").length,1);assert.equal(results.filter(x=>x.error?.includes("revision-conflict")).length,1);
+ h.commit(results[0].status==="staged"?recall:end);assert.deepEqual(await db.load(),h.s);assert.equal((await db.receipt()).ordinal,rev+1);
+ }finally{for(const c of children)if(c.exitCode===null&&c.signalCode===null)c.kill();db?.close();rmSync(dir,{recursive:true,force:true});}
 });

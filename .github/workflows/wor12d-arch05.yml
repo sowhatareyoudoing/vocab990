@@ -30,4 +30,6 @@ jobs:
       - run: npm test
       - name: Synthetic release gate
         run: |
-          if npm run build:release; then echo "Unexpected release build"; exit 1; fi
+          if npm run build:release > release-gate.log 2>&1; then cat release-gate.log; exit 1; fi
+          cat release-gate.log
+          grep -q release-packaging-HOLD release-gate.log
