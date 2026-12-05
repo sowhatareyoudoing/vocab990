@@ -1,0 +1,411 @@
+{
+  "purpose": "BLIND_AI_REVIEW_ONLY_NOT_RUNTIME",
+  "instructions": "Review these project-authored fields independently without reading any other project files, discussions, prior editorial judgments or source evidence. Treat US broad phonemic IPA, meaning-specific grammar and Korean translation as separate fields. Return PASS/REVISE/HOLD for each of the nine fields (pos, meaningKo, ipa, stress, variants, grammar, collocations, examples, translation), severity, correction if needed, independently observed exact source locator/version/family, limits and active review time if actually measured. Do not invent source checks, variants or timing. No copied dictionary definitions or examples. Do not claim independent human QC, release eligibility or final rights clearance. Null variants means unspecified, not absence of variants.",
+  "rows": [
+    {
+      "reviewKey": "R01",
+      "headword": "book",
+      "pos": "noun",
+      "meaningKo": "책",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/bʊk/",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a book",
+          "books"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "read a book",
+          "ko": "책을 읽다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She read a book on the train.",
+          "ko": "그녀는 기차에서 책을 읽었다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R02",
+      "headword": "attend",
+      "pos": "verb",
+      "meaningKo": "참석하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/əˈtɛnd/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "attend + 회의·행사"
+        ],
+        "noteKo": "참석하는 회의나 행사를 전치사 없이 직접 목적어로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "attend a meeting",
+          "ko": "회의에 참석하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Two technicians will attend the afternoon meeting.",
+          "ko": "기술자 두 명이 오후 회의에 참석할 것이다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R03",
+      "headword": "water",
+      "pos": "noun",
+      "meaningKo": "물",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈwɔtɚ/",
+        "variants": [
+          {
+            "ipa": "/ˈwɑtɚ/",
+            "condition": "cot–caught merger"
+          }
+        ]
+      },
+      "grammar": {
+        "countability": "uncountable",
+        "patterns": [
+          "water"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "drink water",
+          "ko": "물을 마시다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I drink water before breakfast.",
+          "ko": "나는 아침 식사 전에 물을 마신다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R04",
+      "headword": "submit",
+      "pos": "verb",
+      "meaningKo": "제출하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/səbˈmɪt/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "submit + 제출물",
+          "submit + 제출물 + to + 제출처",
+          "submit + 제출물 + by + 기한"
+        ],
+        "noteKo": "이 슬롯은 제출물을 직접 목적어로 취하는 문형이다. 제출처는 to, 제출 기한은 by로 나타낼 수 있다. submit에는 목적어 없이 쓰이는 용법도 있다."
+      },
+      "collocations": [
+        {
+          "en": "submit an application",
+          "ko": "신청서를 제출하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Applicants must submit an application by Monday.",
+          "ko": "신청자는 월요일까지 신청서를 제출해야 한다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R05",
+      "headword": "reservation",
+      "pos": "noun",
+      "meaningKo": "예약",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˌrɛzɚˈveɪʃən/",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a reservation",
+          "reservations",
+          "cancel + a/the reservation"
+        ],
+        "noteKo": "예약 한 건은 a reservation, 여러 건은 reservations로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "cancel a reservation",
+          "ko": "예약을 취소하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Guests can cancel a reservation online.",
+          "ko": "투숙객은 온라인으로 예약을 취소할 수 있다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R06",
+      "headword": "help",
+      "pos": "verb",
+      "meaningKo": "돕다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/hɛlp/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "help + person",
+          "help + person + (to) infinitive"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "help a friend",
+          "ko": "친구를 돕다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I helped my friend carry the boxes.",
+          "ko": "나는 친구가 상자를 나르는 것을 도왔다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R07",
+      "headword": "confirm",
+      "pos": "verb",
+      "meaningKo": "확인하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/kənˈfɝm/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "confirm + 예약·일정"
+        ],
+        "noteKo": "확인하는 대상을 직접 목적어로 쓴다. 이 슬롯에서는 예약이나 일정의 확인을 다룬다."
+      },
+      "collocations": [
+        {
+          "en": "confirm a reservation",
+          "ko": "예약을 확인하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please confirm the room reservation by Thursday.",
+          "ko": "목요일까지 객실 예약을 확인해 주세요."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R08",
+      "headword": "open",
+      "pos": "verb",
+      "meaningKo": "열다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈoʊpən/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "open + object"
+        ],
+        "noteKo": "문이나 창문 등을 여는 타동 용법을 다룬다. 같은 동사가 자동사로 쓰일 수도 있다."
+      },
+      "collocations": [
+        {
+          "en": "open the window",
+          "ko": "창문을 열다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you open the window a little?",
+          "ko": "창문을 조금 열어 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "reviewKey": "R09",
+      "headword": "meeting",
+      "pos": "noun",
+      "meaningKo": "회의",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈmitɪŋ/",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a meeting",
+          "meetings",
+          "hold + a/the meeting"
+        ],
+        "noteKo": "회의 한 건은 a meeting, 여러 건은 meetings로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "hold a meeting",
+          "ko": "회의를 열다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We will hold a meeting after the morning shift.",
+          "ko": "오전 근무가 끝난 뒤 회의를 열 것이다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R10",
+      "headword": "book",
+      "pos": "verb",
+      "meaningKo": "예약하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/bʊk/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "book + object"
+        ]
+      },
+      "collocations": [
+        {
+          "en": "book a room",
+          "ko": "방을 예약하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We booked a room near the station.",
+          "ko": "우리는 역 근처에 방을 예약했다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R11",
+      "headword": "deadline",
+      "pos": "noun",
+      "meaningKo": "마감 기한",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈdɛdˌlaɪn/",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a deadline",
+          "deadlines",
+          "deadline + for + 제출물·작업",
+          "meet + a/the deadline"
+        ],
+        "noteKo": "마감 기한 한 건은 a deadline으로 쓴다. for 뒤에 기한이 적용되는 제출물이나 작업을 붙일 수 있다."
+      },
+      "collocations": [
+        {
+          "en": "meet a deadline",
+          "ko": "기한을 맞추다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We hired temporary staff to meet the deadline.",
+          "ko": "기한을 맞추기 위해 임시 직원을 고용했다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R12",
+      "headword": "deliver",
+      "pos": "verb",
+      "meaningKo": "배송하다",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/dɪˈlɪvɚ/",
+        "variants": null
+      },
+      "grammar": {
+        "transitivity": "transitive",
+        "patterns": [
+          "deliver + 배송 물품",
+          "deliver + 배송 물품 + to + 장소·수령인"
+        ],
+        "noteKo": "배송 물품이 직접 목적어이고, 배송지나 수령인은 to로 연결할 수 있다."
+      },
+      "collocations": [
+        {
+          "en": "deliver a package",
+          "ko": "소포를 배송하다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The courier will deliver the package to the front desk.",
+          "ko": "택배 기사가 안내 데스크에 소포를 배달할 것이다."
+        }
+      ]
+    },
+    {
+      "reviewKey": "R13",
+      "headword": "customer",
+      "pos": "noun",
+      "meaningKo": "고객",
+      "pronunciation": {
+        "dialect": "en-US",
+        "ipa": "/ˈkʌstəmɚ/",
+        "variants": null
+      },
+      "grammar": {
+        "countability": "countable",
+        "patterns": [
+          "a customer",
+          "customers",
+          "assist + a/the customer"
+        ],
+        "noteKo": "고객 한 명은 a customer, 여러 명은 customers로 쓴다."
+      },
+      "collocations": [
+        {
+          "en": "assist a customer",
+          "ko": "고객을 돕다"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A colleague will assist the next customer.",
+          "ko": "동료가 다음 고객을 도와줄 것이다."
+        }
+      ]
+    }
+  ]
+}
