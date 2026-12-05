@@ -1,0 +1,198 @@
+{
+  "counts": {
+    "headwords": 6,
+    "slots": 8,
+    "slotArmRecords": 16,
+    "fields": 128,
+    "holds": 128,
+    "priorityHolds": 16,
+    "revisionGroups": 7,
+    "proposalFields": 12,
+    "applied": 0,
+    "exactSenseAnchors": 0,
+    "admittedEvidenceAtoms": 0,
+    "candidateMetadataSlots": 8,
+    "independentEvidence": 0,
+    "registryHold": 163,
+    "formalQC": 0,
+    "humanReview": 0,
+    "actualComparableFullSampleSlots": 0,
+    "examplePairs": 20,
+    "collocationPairs": 32
+  },
+  "tests": [
+    {
+      "name": "missing rights",
+      "expectedError": "RIGHTS",
+      "observedError": "RIGHTS",
+      "pass": true
+    },
+    {
+      "name": "unknown rights",
+      "expectedError": "RIGHTS",
+      "observedError": "RIGHTS",
+      "pass": true
+    },
+    {
+      "name": "stale prior hash",
+      "expectedError": "STALE_HASH",
+      "observedError": "STALE_HASH",
+      "pass": true
+    },
+    {
+      "name": "fake independence",
+      "expectedError": "FAKE_EVIDENCE",
+      "observedError": "FAKE_EVIDENCE",
+      "pass": true
+    },
+    {
+      "name": "invalid ID",
+      "expectedError": "CLAIM_ID",
+      "observedError": "CLAIM_ID",
+      "pass": true
+    },
+    {
+      "name": "false release promotion",
+      "expectedError": "FALSE_PROMOTION",
+      "observedError": "FALSE_PROMOTION",
+      "pass": true
+    },
+    {
+      "name": "high-risk routing loss",
+      "expectedError": "ROUTING",
+      "observedError": "ROUTING",
+      "pass": true
+    },
+    {
+      "name": "fabricated anchor",
+      "expectedError": "ANCHOR_OR_EVIDENCE",
+      "observedError": "ANCHOR_OR_EVIDENCE",
+      "pass": true
+    },
+    {
+      "name": "fabricated admitted atom",
+      "expectedError": "FAKE_EVIDENCE",
+      "observedError": "FAKE_EVIDENCE",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "inputBytes": {
+      "draft": 34211,
+      "review": 93967,
+      "c4": 47529,
+      "p2": 77726,
+      "revision": 26367,
+      "field": 130711,
+      "registry": 454211
+    },
+    "sharedPreflightWallMs": 62,
+    "baseline": {
+      "setupWallMs": 1,
+      "recurringAuditWallMs": 6,
+      "setupLogicalStages": 1,
+      "recurringLogicalStages": 1,
+      "automatedFieldProjections": 128,
+      "completedNewManualJudgments": 0,
+      "completedManualDataActionsWithinAudit": 0,
+      "toolCallsWithinAudit": 0,
+      "unresolved": 128,
+      "outputUtf8Bytes": 171284
+    },
+    "pcle": {
+      "setupWallMs": 3,
+      "recurringAuditWallMs": 4,
+      "setupLogicalStages": 2,
+      "recurringLogicalStages": 1,
+      "automatedFieldProjections": 128,
+      "completedNewManualJudgments": 0,
+      "completedManualDataActionsWithinAudit": 0,
+      "toolCallsWithinAudit": 0,
+      "unresolved": 128,
+      "outputUtf8Bytes": 171284,
+      "sidecarUtf8Bytes": 97458
+    },
+    "deterministicRebuildWallMs": 3,
+    "negativeTestsWallMs": 6,
+    "totalInFunctionWallMs": 111,
+    "monotonicAutomationMs": null,
+    "observedActiveAiSeconds": null,
+    "fullAuthoringOrEditorialReviewTime": null,
+    "setupAuthoringTime": null,
+    "reason": "Date.now coarse wall only; no native monotonic clock in connector; shared parse and fixed ordered execution/carryover. Programmatic audit, not full production workflow.",
+    "userManualReviewActions": 0,
+    "userInterventionsAfterApproval": 0
+  },
+  "matchedAuditByteEquality": true,
+  "canonicalSidecarRebuildByteEquality": true,
+  "rebuildAuditByteEquality": true,
+  "verdict": "INCOMPLETE",
+  "verdictReason": "Both current P2+field-review and PCLE complete identical automated frozen-record audits with zero new manual decisions/actions and identical HOLD work. PCLE adds setup and sidecar; no matched manual burden reduction demonstrated, single coarse/order-confounded timings insufficient. Safety/equivalence/reproduction of bounded metadata experiment do not demonstrate actual production utility.",
+  "schemaVersion": 2,
+  "task": "ADR032_R1_PCLE_FEASIBILITY",
+  "approval": "3a38dae3ddac17113404655ffbf1b4de94af7704",
+  "base": "246da104b4fc3318842fa690e69fded40a8153e2",
+  "originalBase": "e9b01c16f2e70203928e85e4b7ae28022ef185b2",
+  "contractCommit": "558be6499441d94b475ca3482947307dc781923a",
+  "contractBlob": "ec3fbd1e7b1e2fda9fc40c8633cc2fea3cf6f4f0",
+  "inputIdentities": {
+    "draft": "RETURNED_BLOB_MATCH",
+    "review": "RETURNED_BLOB_MATCH",
+    "c4": "RETURNED_BLOB_MATCH",
+    "p2": "RETURNED_BLOB_MATCH",
+    "revision": "RETURNED_BLOB_MATCH",
+    "field": "RETURNED_BLOB_MATCH",
+    "registry": "EXACT_BLOB_ADDRESS"
+  },
+  "preflight": "PASS",
+  "safety": "PASS_BOUNDED_METADATA",
+  "equivalence": "PASS",
+  "reproducibility": "PASS_CANONICAL_BYTES_ONLY",
+  "efficiency": "NOT_DEMONSTRATED",
+  "languageQuality": "NOT_RUN",
+  "fullP2AdapterRerun": "NOT_RUN",
+  "independentRawDigest": "NOT_RUN",
+  "baselineExecutions": 1,
+  "pcleExecutions": 1,
+  "rebuilds": 1,
+  "retries": 0,
+  "costs": {
+    "priorFailure": {
+      "measuredInputFetchWallMs": 1703,
+      "overallWallMs": null,
+      "activeSeconds": null
+    },
+    "retryAuthorizationRead": {
+      "githubReads": 4,
+      "wallMs": 685
+    },
+    "correction": {
+      "githubReads": 8,
+      "githubWrites": 1,
+      "beforeRegistrationWallMs": 1452,
+      "includingRegistrationWallMs": 4352
+    },
+    "contractReadback": {
+      "githubReads": 3,
+      "wallMs": 686
+    },
+    "trial": {
+      "githubReads": 8,
+      "contractReadWallMs": 714,
+      "inputReadWallMs": 1218,
+      "inputUtf8Bytes": 864722
+    },
+    "cumulativeFullCost": null,
+    "paidAdditionalSpend": 0,
+    "userReviewActions": 0,
+    "notes": "Measured subphases only; authoring, connector overhead outside recorded intervals, earlier unmeasured preparation, publication and total active time not reconstructed.",
+    "preResultPublication": {
+      "githubWrites": 2,
+      "wallMs": 5166
+    }
+  },
+  "artifactCommits": {
+    "script": "6f3617d087aec2f1418056380664a1e65802c6c9",
+    "sidecar": "c21318e24b3fe6b4a1e193826ee8790bb0ce67e9"
+  }
+}
