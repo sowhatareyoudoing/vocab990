@@ -1,0 +1,1855 @@
+{
+  "schemaVersion": 1,
+  "approvalCommit": "b68f22ca29b229ce49ce2d13df8ce717baa31831",
+  "baseCommit": "242306f8df6e57b9d82d6ebed722e878b4e785fa",
+  "branch": "feature/lexical-production-adr033-b0",
+  "asOf": "2026-12-05",
+  "status": "HOLD",
+  "type": "ADR033_B0_FIELD_QC",
+  "pins": {
+    "catalog": {
+      "path": "workstreams/04-vocab/catalog500.json",
+      "blob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e"
+    },
+    "audit": {
+      "path": "workstreams/04-vocab/release-adr027/first100-field-audit-v0511.json",
+      "blob": "2ac3de7ddfe6e1a31c3a043b30cf547a548244ee"
+    },
+    "disposition": {
+      "path": "workstreams/04-vocab/release-adr027/catalog500-disposition-v0521.json",
+      "blob": "06d905b2a1d6a859c71fe984507095cdd54d8c38"
+    },
+    "inventory": {
+      "path": "workstreams/04-vocab/lexical-engine/production-policy/first100-core-gap-inventory-v1.json",
+      "blob": "7e510e9f92a197f6e38f6b1da3f6b3520145f284"
+    }
+  },
+  "scope": "APPROVED_EIGHT_EXISTING_SLOTS_DRAFT_ONLY",
+  "reviewMode": "SAME_AI_SEPARATE_SEQUENTIAL_EDITORIAL_PASS",
+  "checks": {
+    "editorial": {
+      "status": "REVIEWED",
+      "slots": 8,
+      "scope": "품사·의미 범위·문형·연어·예문·영한 대응 및 근거·권리 구분"
+    },
+    "independentHuman": "NOT RUN",
+    "adr027ReleaseCertification": "NOT RUN",
+    "independentCalibration30_35": "NOT RUN"
+  },
+  "rows": [
+    {
+      "wordId": "v000001",
+      "slotId": "v000001:s01",
+      "headword": "confirm",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "객실 예약을 직접 목적어로 삼는다. Please의 요청과 by Thursday의 기한을 번역에 유지했다. 기존 부분 대기열의 해결 여부는 미확인이다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "confirm",
+          "draft": "confirm",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000001",
+          "draft": "v000001",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000001:s01",
+          "draft": "v000001:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "T",
+          "draft": "T",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "verb",
+          "draft": "verb",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "확인하다",
+          "draft": "확인하다",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/kənˈfɜːrm/",
+          "draft": "/kənˈfɜːrm/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/kənˈfɜːrm/"
+          },
+          "draft": {
+            "primarySyllable": 2,
+            "secondarySyllable": null,
+            "secondaryStatus": "NOT_MARKED_IN_DRAFT"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#confirm",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "transitivity": "transitive",
+            "patterns": [
+              "confirm + 예약·일정"
+            ],
+            "noteKo": "확인하는 대상을 직접 목적어로 쓴다. 이 슬롯에서는 예약이나 일정의 확인을 다룬다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "예약·일정 확인에 한정했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "confirm a reservation",
+              "ko": "예약을 확인하다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "confirm a reservation",
+              "ko": "예약을 확인하다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "Please confirm the room reservation by Thursday."
+          ],
+          "draft": [
+            "Please confirm the room reservation by Thursday."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "목요일까지 객실 예약을 확인해 주세요."
+          ],
+          "draft": [
+            "목요일까지 객실 예약을 확인해 주세요."
+          ],
+          "status": "REUSED",
+          "rationale": "문장의 주체·대상·시간·양태를 대조해 기존 번역을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v051",
+                "blob": "39cee900db0ef1abe55fe334178cbd9ebe706a5f",
+                "senses": [
+                  "v000001:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": null,
+                "reviewer": null
+              },
+              "partial": {
+                "id": "v000001:s01",
+                "word": "confirm",
+                "linked": true,
+                "status": "linked; resolution not certified"
+              },
+              "historicalWordNetAssessment": "partial; narrower or broader context requires direct dictionary",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000001:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "REUSED_CATALOG"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000001:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000002",
+      "slotId": "v000002:s01",
+      "headword": "attend",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "the afternoon meeting이 직접 목적어다. 기술자 두 명, 오후 회의, 미래 시점을 번역에 유지했다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "attend",
+          "draft": "attend",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000002",
+          "draft": "v000002",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000002:s01",
+          "draft": "v000002:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "T",
+          "draft": "T",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "verb",
+          "draft": "verb",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "참석하다",
+          "draft": "참석하다",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/əˈtend/",
+          "draft": "/əˈtend/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/əˈtend/"
+          },
+          "draft": {
+            "primarySyllable": 2,
+            "secondarySyllable": null,
+            "secondaryStatus": "NOT_MARKED_IN_DRAFT"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#attend",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "transitivity": "transitive",
+            "patterns": [
+              "attend + 회의·행사"
+            ],
+            "noteKo": "참석하는 회의나 행사를 전치사 없이 직접 목적어로 쓴다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "행사 참석 의미의 직접 목적어를 명시했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "attend a meeting",
+              "ko": "회의에 참석하다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "Two technicians will attend the afternoon meeting."
+          ],
+          "draft": [
+            "Two technicians will attend the afternoon meeting."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "기술자 두 명이 오후 회의에 참석할 것이다."
+          ],
+          "draft": [
+            "기술자 두 명이 오후 회의에 참석할 것이다."
+          ],
+          "status": "REUSED",
+          "rationale": "문장의 주체·대상·시간·양태를 대조해 기존 번역을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v053",
+                "blob": "c8199c3d151bf585b34a7ebd3b5bf314629dd5f9",
+                "senses": [
+                  "v000002:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": null,
+                "reviewer": null
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000002:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "REUSED_CATALOG"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000002:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000006",
+      "slotId": "v000006:s01",
+      "headword": "deliver",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "the package와 to reception의 역할이 분명하다. 수령 장소를 ‘안내 데스크에’로, 배송 행위를 ‘배달하다’로 자연스럽게 옮겼다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "deliver",
+          "draft": "deliver",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000006",
+          "draft": "v000006",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000006:s01",
+          "draft": "v000006:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "U",
+          "draft": "U",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "verb",
+          "draft": "verb",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "배송하다",
+          "draft": "배송하다",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/dɪˈlɪvər/",
+          "draft": "/dɪˈlɪvər/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/dɪˈlɪvər/"
+          },
+          "draft": {
+            "primarySyllable": 2,
+            "secondarySyllable": null,
+            "secondaryStatus": "NOT_MARKED_IN_DRAFT"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#deliver",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "transitivity": "transitive",
+            "patterns": [
+              "deliver + 배송 물품",
+              "deliver + 배송 물품 + to + 장소·수령인"
+            ],
+            "noteKo": "배송 물품이 직접 목적어이고, 배송지나 수령인은 to로 연결할 수 있다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "물품과 배송지를 구분했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "deliver a package",
+              "ko": "소포를 배송하다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "deliver a package",
+              "ko": "소포를 배송하다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "The courier will deliver the package to reception."
+          ],
+          "draft": [
+            "The courier will deliver the package to reception."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "배송 기사가 소포를 안내 데스크로 배송할 것이다."
+          ],
+          "draft": [
+            "택배 기사가 안내 데스크에 소포를 배달할 것이다."
+          ],
+          "status": "ORIGINAL_AI_EDIT",
+          "rationale": "the package와 to reception의 역할이 분명하다. 수령 장소를 ‘안내 데스크에’로, 배송 행위를 ‘배달하다’로 자연스럽게 옮겼다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v054",
+                "blob": "8117d35611553c8792e085f08806c6d0fbcae4e6",
+                "senses": [
+                  "v000006:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": null,
+                "reviewer": null
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000006:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "CODEX_ORIGINAL_EDIT"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000006:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000027",
+      "slotId": "v000027:s01",
+      "headword": "reservation",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "a reservation이 한 건을 가리킨다. 투숙객, 온라인 취소, 가능을 번역에 유지했다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "reservation",
+          "draft": "reservation",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000027",
+          "draft": "v000027",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000027:s01",
+          "draft": "v000027:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "U",
+          "draft": "U",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "noun",
+          "draft": "noun",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "예약",
+          "draft": "예약",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/ˌrezərˈveɪʃən/",
+          "draft": "/ˌrezərˈveɪʃən/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/ˌrezərˈveɪʃən/"
+          },
+          "draft": {
+            "primarySyllable": 3,
+            "secondarySyllable": 1,
+            "secondaryStatus": "DRAFT_MARKED"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#reservation",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "countability": "countable",
+            "patterns": [
+              "a reservation",
+              "reservations",
+              "cancel + a/the reservation"
+            ],
+            "noteKo": "예약 한 건은 a reservation, 여러 건은 reservations로 쓴다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "숙박 예약 문맥에서 가산성을 명시했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "cancel a reservation",
+              "ko": "예약을 취소하다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "cancel a reservation",
+              "ko": "예약을 취소하다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "Guests can cancel a reservation online."
+          ],
+          "draft": [
+            "Guests can cancel a reservation online."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "투숙객은 온라인으로 예약을 취소할 수 있다."
+          ],
+          "draft": [
+            "투숙객은 온라인으로 예약을 취소할 수 있다."
+          ],
+          "status": "REUSED",
+          "rationale": "문장의 주체·대상·시간·양태를 대조해 기존 번역을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v057",
+                "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+                "senses": [
+                  "v000027:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": null,
+                "reviewer": null
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000027:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "REUSED_CATALOG"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000027:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000028",
+      "slotId": "v000028:s01",
+      "headword": "customer",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "다음 고객에게 서비스를 제공하는 문맥이다. 기존 ‘응대하다’ 편집·재검수 제안을 연어와 예문에 함께 적용했다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "customer",
+          "draft": "customer",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000028",
+          "draft": "v000028",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000028:s01",
+          "draft": "v000028:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "T",
+          "draft": "T",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "noun",
+          "draft": "noun",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "고객",
+          "draft": "고객",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/ˈkʌstəmər/",
+          "draft": "/ˈkʌstəmər/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/ˈkʌstəmər/"
+          },
+          "draft": {
+            "primarySyllable": 1,
+            "secondarySyllable": null,
+            "secondaryStatus": "NOT_MARKED_IN_DRAFT"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#customer",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "countability": "countable",
+            "patterns": [
+              "a customer",
+              "customers",
+              "assist + a/the customer"
+            ],
+            "noteKo": "고객 한 명은 a customer, 여러 명은 customers로 쓴다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "서비스 맥락에서 단수와 복수를 명시했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "assist a customer",
+              "ko": "고객을 돕다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "assist a customer",
+              "ko": "고객을 응대하다"
+            }
+          ],
+          "status": "PRIOR_PROPOSAL_REUSED",
+          "rationale": "기존 문장을 유지하고 과거에 제안한 한국어 풀이를 반영했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "A colleague will assist the next customer."
+          ],
+          "draft": [
+            "A colleague will assist the next customer."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "동료가 다음 고객을 도울 것이다."
+          ],
+          "draft": [
+            "동료가 다음 고객을 응대할 것이다."
+          ],
+          "status": "PRIOR_PROPOSAL_REUSED",
+          "rationale": "다음 고객에게 서비스를 제공하는 문맥이다. 기존 ‘응대하다’ 편집·재검수 제안을 연어와 예문에 함께 적용했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v057",
+                "blob": "0a32be7ceacbe5bae47ef0def7642ce62aec2fcb",
+                "senses": [
+                  "v000028:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": {
+                  "collocationKo": "고객을 응대하다",
+                  "exampleKo": "동료가 다음 고객을 응대할 것이다."
+                },
+                "reviewer": {
+                  "collocationKo": "고객을 응대하다",
+                  "exampleKo": "동료가 다음 고객을 응대할 것이다."
+                }
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000028:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "REUSED_PRIOR_ADR027_PROPOSAL"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000028:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000031",
+      "slotId": "v000031:s01",
+      "headword": "meeting",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "hold a meeting은 ‘회의를 열다’에 대응한다. 영어 문맥에서 분명한 주어는 한국어에서 생략하고, 오전 근무 뒤라는 순서를 기존 번역 제안대로 유지했다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "meeting",
+          "draft": "meeting",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000031",
+          "draft": "v000031",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000031:s01",
+          "draft": "v000031:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "T",
+          "draft": "T",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "noun",
+          "draft": "noun",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "회의",
+          "draft": "회의",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/ˈmiːtɪŋ/",
+          "draft": "/ˈmiːtɪŋ/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/ˈmiːtɪŋ/"
+          },
+          "draft": {
+            "primarySyllable": 1,
+            "secondarySyllable": null,
+            "secondaryStatus": "NOT_MARKED_IN_DRAFT"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#meeting",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "countability": "countable",
+            "patterns": [
+              "a meeting",
+              "meetings",
+              "hold + a/the meeting"
+            ],
+            "noteKo": "회의 한 건은 a meeting, 여러 건은 meetings로 쓴다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "회의 한 건의 가산성을 명시했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "hold a meeting",
+              "ko": "회의를 열다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "hold a meeting",
+              "ko": "회의를 열다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "We will hold a meeting after the morning shift."
+          ],
+          "draft": [
+            "We will hold a meeting after the morning shift."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "오전 근무조의 근무가 끝난 뒤 회의를 열 것이다."
+          ],
+          "draft": [
+            "오전 근무가 끝난 뒤 회의를 열 것이다."
+          ],
+          "status": "PRIOR_PROPOSAL_REUSED",
+          "rationale": "hold a meeting은 ‘회의를 열다’에 대응한다. 영어 문맥에서 분명한 주어는 한국어에서 생략하고, 오전 근무 뒤라는 순서를 기존 번역 제안대로 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v058",
+                "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+                "senses": [
+                  "v000031:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": {
+                  "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+                },
+                "reviewer": {
+                  "exampleKo": "오전 근무가 끝난 뒤 회의를 열 것이다."
+                }
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": [
+                {
+                  "proposalGroup": 1,
+                  "arm": "OLD",
+                  "status": "HOLD"
+                },
+                {
+                  "proposalGroup": 4,
+                  "arm": "NEW",
+                  "status": "HOLD"
+                }
+              ]
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000031:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "REUSED_PRIOR_ADR027_PROPOSAL"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000031:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000033",
+      "slotId": "v000033:s01",
+      "headword": "submit",
+      "priorGrade": "U",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "must의 의무와 by Monday의 마감이 번역에 남아 있다. application의 구체적인 종류는 예문이 정하지 않으므로 ‘신청자’를 택했다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "submit",
+          "draft": "submit",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000033",
+          "draft": "v000033",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000033:s01",
+          "draft": "v000033:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "U",
+          "draft": "U",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "verb",
+          "draft": "verb",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "제출하다",
+          "draft": "제출하다",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/səbˈmɪt/",
+          "draft": "/səbˈmɪt/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/səbˈmɪt/"
+          },
+          "draft": {
+            "primarySyllable": 2,
+            "secondarySyllable": null,
+            "secondaryStatus": "NOT_MARKED_IN_DRAFT"
+          },
+          "status": "EXPLICIT_FROM_EXISTING_IPA",
+          "rationale": "기존 IPA 강세 표기를 음절 위치로 명시했다.",
+          "verification": {
+            "locator": "cmudict.dict#submit",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "MATCH",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "이 표제어의 고정본 항목 수만 확인했다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "transitivity": "transitive",
+            "patterns": [
+              "submit + 제출물",
+              "submit + 제출물 + to + 제출처",
+              "submit + 제출물 + by + 기한"
+            ],
+            "noteKo": "제출물을 직접 목적어로 쓴다. 제출처는 to, 제출 기한은 by로 나타낼 수 있다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "제출물·제출처·마감의 역할을 분리했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "submit an application",
+              "ko": "신청서를 제출하다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "submit an application",
+              "ko": "신청서를 제출하다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "Applicants must submit an application by Monday."
+          ],
+          "draft": [
+            "Applicants must submit an application by Monday."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "지원자는 월요일까지 신청서를 제출해야 한다."
+          ],
+          "draft": [
+            "신청자는 월요일까지 신청서를 제출해야 한다."
+          ],
+          "status": "ORIGINAL_AI_EDIT",
+          "rationale": "must의 의무와 by Monday의 마감이 번역에 남아 있다. application의 구체적인 종류는 예문이 정하지 않으므로 ‘신청자’를 택했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v058",
+                "blob": "2fc38bb79fbb6135db5a9b1e257aaf087830428d",
+                "senses": [
+                  "v000033:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v058",
+              "priorProposals": {
+                "editor": null,
+                "reviewer": null
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": false,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000033:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "CODEX_ORIGINAL_EDIT"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v058"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000033:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    },
+    {
+      "wordId": "v000044",
+      "slotId": "v000044:s01",
+      "headword": "deadline",
+      "priorGrade": "T",
+      "status": "HOLD",
+      "editorial": {
+        "outcome": "REVIEWED_DRAFT",
+        "noteKo": "meet the deadline은 기한을 맞춘다는 뜻이다. 임시 직원 고용과 목적 관계를 유지했다. 주강세는 일치했으며 부강세 차이는 보류했다."
+      },
+      "independentHuman": "NOT RUN",
+      "aiQCPassProposed": false,
+      "releaseReady": false,
+      "permanentIdAllocated": false,
+      "fields": {
+        "headword": {
+          "previous": "deadline",
+          "draft": "deadline",
+          "status": "REUSED",
+          "rationale": "기존 표제어와 슬롯의 연결을 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "wordId": {
+          "previous": "v000044",
+          "draft": "v000044",
+          "status": "REUSED",
+          "rationale": "기존 표제어 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "slotId": {
+          "previous": "v000044:s01",
+          "draft": "v000044:s01",
+          "status": "REUSED",
+          "rationale": "기존 의미 슬롯 ID를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "priorGrade": {
+          "previous": "T",
+          "draft": "T",
+          "status": "REUSED",
+          "rationale": "기존 T/U를 유지했다.",
+          "verification": "BASELINE_ID_MATCH"
+        },
+        "pos": {
+          "previous": "noun",
+          "draft": "noun",
+          "status": "REUSED",
+          "rationale": "기존 슬롯 품사를 유지했다.",
+          "verification": "LOCAL_WORDNET_HEADWORD_POS_OBSERVED"
+        },
+        "meaningKo": {
+          "previous": "마감 기한",
+          "draft": "마감 기한",
+          "status": "REUSED",
+          "rationale": "기존 핵심 뜻과 적용 범위를 유지했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "ipaUS": {
+          "previous": "/ˈdedlaɪn/",
+          "draft": "/ˈdedlaɪn/",
+          "status": "REUSED",
+          "rationale": "카탈로그의 미국식 대표 표기와 표기 관례를 유지했다. 음소 단위 대조는 미실행이다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "stress": {
+          "previous": {
+            "separateField": null,
+            "embeddedIn": "/ˈdedlaɪn/"
+          },
+          "draft": {
+            "primarySyllable": 1,
+            "secondarySyllable": null,
+            "secondaryStatus": "UNRESOLVED_PINNED_SOURCE_DIFFERS"
+          },
+          "status": "PARTIAL_HOLD",
+          "rationale": "기존 IPA의 주강세만 명시했다. 부강세 표기가 고정본과 일치하지 않아 확정하지 않았다.",
+          "verification": {
+            "locator": "cmudict.dict#deadline",
+            "headwordEntriesObserved": 1,
+            "primaryStressComparison": "MATCH",
+            "secondaryStressComparison": "DIFFERS",
+            "segmentalIPAComparison": "NOT RUN",
+            "meaningEssentialVariantVerification": "NOT RUN",
+            "variantStatus": "UNKNOWN"
+          }
+        },
+        "variants": {
+          "previous": {
+            "values": [],
+            "review": "CMU entry observed; full IPA conversion/variants independently pending"
+          },
+          "draft": {
+            "status": "UNKNOWN",
+            "values": null,
+            "noteKo": "부강세 표기가 고정본 관찰과 달라 판정을 보류한다. 의미 구분에 필요한 변이와 전체 변이 범위는 미확인이다."
+          },
+          "status": "UNKNOWN",
+          "rationale": "고정본 표제어 행 수를 기록했고 의미에 필수인 변이 여부는 미확인으로 남겼다.",
+          "verification": "NOT RUN"
+        },
+        "grammar": {
+          "previous": null,
+          "draft": {
+            "countability": "countable",
+            "patterns": [
+              "a deadline",
+              "deadlines",
+              "deadline + for + 제출물·작업",
+              "meet + a/the deadline"
+            ],
+            "noteKo": "마감 기한 한 건은 a deadline으로 쓴다. for 뒤에 기한이 적용되는 제출물이나 작업을 붙일 수 있다."
+          },
+          "status": "ORIGINAL_AI_PROPOSAL",
+          "rationale": "가산성과 기한이 적용되는 작업의 문형을 명시했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "collocations": {
+          "previous": [
+            {
+              "en": "meet a deadline",
+              "ko": "기한을 맞추다"
+            }
+          ],
+          "draft": [
+            {
+              "en": "meet a deadline",
+              "ko": "기한을 맞추다"
+            }
+          ],
+          "status": "REUSED",
+          "rationale": "기존 연어와 한국어 풀이를 유지했다.",
+          "verification": "EXTERNAL_VERIFICATION_NOT_RUN"
+        },
+        "examples": {
+          "previous": [
+            "We hired temporary staff to meet the deadline."
+          ],
+          "draft": [
+            "We hired temporary staff to meet the deadline."
+          ],
+          "status": "REUSED_PROJECT_AUTHORED",
+          "rationale": "프로젝트가 자체 작성한 기존 영문을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "translations": {
+          "previous": [
+            "기한을 맞추기 위해 임시 직원을 고용했다."
+          ],
+          "draft": [
+            "기한을 맞추기 위해 임시 직원을 고용했다."
+          ],
+          "status": "REUSED",
+          "rationale": "문장의 주체·대상·시간·양태를 대조해 기존 번역을 유지했다.",
+          "verification": "PROJECT_AUTHORED_EDITORIAL_READ_ONLY"
+        },
+        "evidence": {
+          "previous": {
+            "catalog": "pins.catalog",
+            "history": {
+              "priorLink": {
+                "version": "v059",
+                "blob": "b9986a11262bc7ae9e9a7a514406c94f5abf62ac",
+                "senses": [
+                  "v000044:s01"
+                ]
+              },
+              "priorReviewer": "ADR027-review-v059",
+              "priorProposals": {
+                "editor": null,
+                "reviewer": null
+              },
+              "partial": null,
+              "historicalWordNetAssessment": "supports selected lexical sense; not workplace or IPA certification",
+              "targetedAudit": true,
+              "pilotFieldReviewGroups": []
+            }
+          },
+          "draft": {
+            "existing": "pins.catalog 및 history",
+            "localSourceStatus": "first-batch-source-status-v1.json#v000044:s01",
+            "authoring": {
+              "grammar": "CODEX_ORIGINAL_AI_KNOWLEDGE",
+              "englishExamples": "REUSED_PROJECT_AUTHORED",
+              "koEdits": "REUSED_CATALOG"
+            }
+          },
+          "status": "PROVENANCE_UPDATED",
+          "rationale": "기존 근거 이력을 연결하고 B0의 로컬 관찰과 신규 AI 작성 범위를 표시했다.",
+          "verification": "ADR027_RELEASE_VALIDATION_NOT_RUN"
+        },
+        "rights": {
+          "previous": {
+            "sense": "original-written-for-project",
+            "entry": {
+              "examples": "original-written-for-project",
+              "translations": "original-written-for-project",
+              "dictionary": "reference only; no copied definitions or example sentences"
+            }
+          },
+          "draft": {
+            "examples": "original-written-for-project",
+            "translations": "original-written-for-project",
+            "sourceUse": "RESTRICTED_INTERNAL_METADATA_ONLY",
+            "release": "HOLD"
+          },
+          "status": "INTERNAL_ONLY",
+          "rationale": "프로젝트 자체 작성 이력과 제한적 원천 검수 권한을 기록했다. 출시 권리 검토는 미완료다.",
+          "verification": "HOLD"
+        },
+        "review": {
+          "previous": {
+            "status": "HOLD",
+            "priorReviewer": "ADR027-review-v059"
+          },
+          "draft": {
+            "editorial": "first-batch-qc-v1.json#v000044:s01",
+            "independentHuman": "NOT RUN",
+            "releaseReady": false
+          },
+          "status": "HOLD",
+          "rationale": "작성 뒤 동일 AI가 별도 편집 검토를 수행했다. 독립 인간 검수는 미실행이다.",
+          "verification": "NOT RUN"
+        }
+      }
+    }
+  ]
+}

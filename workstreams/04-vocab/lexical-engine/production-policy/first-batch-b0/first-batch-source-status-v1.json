@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "approvalCommit": "b68f22ca29b229ce49ce2d13df8ce717baa31831",
+  "baseCommit": "242306f8df6e57b9d82d6ebed722e878b4e785fa",
+  "branch": "feature/lexical-production-adr033-b0",
+  "asOf": "2026-12-05",
+  "status": "HOLD",
+  "type": "ADR033_B0_SOURCE_STATUS",
+  "permission": {
+    "scope": "8개 승인 슬롯의 제한적 로컬 내부 검수",
+    "sourceBodyExport": "PROHIBITED",
+    "releaseRights": "HOLD",
+    "c2Registry": "163 HOLD 유지",
+    "releaseGate": "ADR-027",
+    "externalAIInput": false
+  },
+  "sources": {
+    "wordnet": {
+      "version": "Princeton WordNet 3.0",
+      "distribution": "nltk/nltk_data@550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/wordnet.zip",
+      "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "licenseSha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+      "licenseUrl": "https://wordnet.princeton.edu/license-and-commercial-use",
+      "license": "Princeton WordNet License",
+      "notice": "저작권·조건·면책 유지, Princeton 명칭 홍보 사용 제한",
+      "acquisition": "1회, 승인된 NLTK 고정 리비전",
+      "integrityAndNotice": "PASS",
+      "lineage": "Princeton WordNet"
+    },
+    "cmudict": {
+      "version": "cmudict 1.1.3",
+      "distribution": "PyPI cmudict-1.1.3-py3-none-any.whl",
+      "upstream": "cmusphinx/cmudict@74790861f652b15e4ac49015a90074ad62a27690",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "licenseSha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+      "licenseBlob": "81a0ae8ec00962d2ccce9f93c1dcb17d3cb57abb",
+      "licenseUrl": "https://github.com/cmusphinx/cmudict/blob/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+      "license": "BSD형 2조건",
+      "notice": "소스 재배포 시 저작권·조건·면책 유지, 바이너리 배포 시 동봉 자료에 동일 고지",
+      "acquisition": "1회, PyPI 고정 버전. wheel SHA-256을 배포 메타데이터와 대조함",
+      "integrityAndNotice": "PASS",
+      "lineage": "Carnegie Mellon University CMUdict"
+    }
+  },
+  "method": {
+    "wordnet": "승인 POS의 표제어 색인 및 해당 의미 행만 로컬 탐색. 작성자 지정 패턴으로 후보 위치만 표시. 빈 목록은 정확 의미 부재를 뜻하지 않으며, 일치는 의미 일치 확정이 아님.",
+    "cmudict": "정확 표제어 행만 로컬 대조. 음절별 강세 표식을 기존 IPA의 강세 표기와 비교. 원본 행, 음소, IPA 변환 결과는 출력하지 않음. 고정본과 일치해도 독립 발음 확인을 대체할 수 없음.",
+    "notices": "원본 아카이브와 포함 고지는 Git 작업 트리 밖 로컬 임시 폴더에 유지. 소스 본문 대신 판본·해시·위치와 제한 대조 결과만 기록."
+  },
+  "rows": [
+    {
+      "slotId": "v000001:s01",
+      "headword": "confirm",
+      "wordnet": {
+        "index": "index.verb",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#confirm",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000002:s01",
+      "headword": "attend",
+      "wordnet": {
+        "index": "index.verb",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [
+          "02612762"
+        ],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#attend",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000006:s01",
+      "headword": "deliver",
+      "wordnet": {
+        "index": "index.verb",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [
+          "01438304"
+        ],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#deliver",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000027:s01",
+      "headword": "reservation",
+      "wordnet": {
+        "index": "index.noun",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [
+          "01218327",
+          "05795460"
+        ],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#reservation",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000028:s01",
+      "headword": "customer",
+      "wordnet": {
+        "index": "index.noun",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#customer",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000031:s01",
+      "headword": "meeting",
+      "wordnet": {
+        "index": "index.noun",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [
+          "08307589",
+          "08310389",
+          "01230965"
+        ],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#meeting",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000033:s01",
+      "headword": "submit",
+      "wordnet": {
+        "index": "index.verb",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [
+          "00878636"
+        ],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#submit",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "MATCH",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    },
+    {
+      "slotId": "v000044:s01",
+      "headword": "deadline",
+      "wordnet": {
+        "index": "index.noun",
+        "headwordAndPos": "OBSERVED",
+        "heuristicCandidateOffsets": [
+          "15180082"
+        ],
+        "exactSenseValidation": "NOT RUN"
+      },
+      "cmudict": {
+        "locator": "cmudict.dict#deadline",
+        "headwordEntriesObserved": 1,
+        "primaryStressComparison": "MATCH",
+        "secondaryStressComparison": "DIFFERS",
+        "segmentalIPAComparison": "NOT RUN",
+        "meaningEssentialVariantVerification": "NOT RUN",
+        "variantStatus": "UNKNOWN"
+      },
+      "grammarAndCollocationExternalVerification": "NOT RUN",
+      "releaseEvidence": "HOLD"
+    }
+  ]
+}
