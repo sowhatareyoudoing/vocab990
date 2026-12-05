@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "batchBlob": "737a691d62f7857247cd87c0b4bfbee1d5c05383",
+  "source": {
+    "version": "cmudict 1.1.3",
+    "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "licenseSha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+  },
+  "localExecution": {
+    "os": "Linux",
+    "input": "13-row IPA/ID/headword projection transcribed from pinned GitHub pilot; full frozen bytes verification pending CI",
+    "elapsedMs": 127.97
+  },
+  "rows": [
+    {
+      "id": "draft-legacy-1-1",
+      "status": "HOLD",
+      "editorialNote": "예약·일정 확인으로 의미 범위 제한 필요",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:24331",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:24331",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:24331",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-2-1",
+      "status": "HOLD",
+      "editorialNote": "참석 의미와 타동성 일치 후보",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:6659",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:6659",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:6659",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "status": "HOLD",
+      "editorialNote": "배송 의미 및 to 문형; reception 번역 문맥 점검",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:30155",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:30155",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:30155",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-4-1",
+      "status": "HOLD",
+      "editorialNote": "예약의 가산 의미; 투숙객 문맥",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:101359",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:101359",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:101359",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "status": "HOLD",
+      "editorialNote": "고객 의미; assist의 번역은 문맥 의존",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:27820",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:27820",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:27820",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-6-1",
+      "status": "HOLD",
+      "editorialNote": "회의 의미; hold a meeting",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:77476",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:77476",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:77476",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-7-1",
+      "status": "HOLD",
+      "editorialNote": "제출 의미 및 to/by 문형",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:117348",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:117348",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:117348",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-8-1",
+      "status": "HOLD",
+      "editorialNote": "마감 기한; 부강세 불일치",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:29050",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MISMATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:29050",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:29050",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-new-1-1",
+      "status": "HOLD",
+      "editorialNote": "물의 물질명사 의미; 방언 변이 미확인",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:129840",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:129840",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:129840",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-new-2-1",
+      "status": "HOLD",
+      "editorialNote": "창문을 여는 타동사 의미; 다른 품사/의미와 분리",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:87178",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:87178",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:87178",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-new-3-1",
+      "status": "HOLD",
+      "editorialNote": "읽는 물리적 책 의미",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:13550",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:13550",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:13550",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-new-3-2",
+      "status": "HOLD",
+      "editorialNote": "예약하는 동사 의미; 명사와 분리",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:13550",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:13550",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:13550",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    },
+    {
+      "id": "draft-new-4-1",
+      "status": "HOLD",
+      "editorialNote": "help + 목적어 + 원형/to부정사 후보",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "ipa": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:54346",
+          "independent": "NOT_RUN"
+        },
+        "stress": {
+          "status": "MECHANICAL_MATCH",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:54346",
+          "independent": "NOT_RUN"
+        },
+        "variants": {
+          "status": "HOLD",
+          "source": "cmudict-1.1.3",
+          "locator": "cmudict.dict:54346",
+          "independent": "NOT_RUN"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "examples": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        },
+        "translation": {
+          "status": "HOLD",
+          "source": null,
+          "locator": null,
+          "independent": "NOT_RUN"
+        }
+      }
+    }
+  ]
+}

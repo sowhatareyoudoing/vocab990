@@ -1,0 +1,48 @@
+{
+  "tests": [
+    {
+      "name": "fixed revision and audited change replay",
+      "pass": true
+    },
+    {
+      "name": "release bypass",
+      "pass": true,
+      "error": "rebuild"
+    },
+    {
+      "name": "permanent id",
+      "pass": true,
+      "error": "rebuild"
+    },
+    {
+      "name": "alter content outside changes",
+      "pass": true,
+      "error": "rebuild"
+    },
+    {
+      "name": "omit row",
+      "pass": true,
+      "error": "scope"
+    },
+    {
+      "name": "false independent QC",
+      "pass": true,
+      "error": "gate"
+    },
+    {
+      "name": "false field release",
+      "pass": true,
+      "error": "gate"
+    }
+  ],
+  "elapsedMs": 4,
+  "counts": {
+    "PASS": 83,
+    "REVISE": 21,
+    "HOLD": 13
+  },
+  "fields": 117,
+  "changes": 28,
+  "changedRows": 13,
+  "releaseEligible": 0
+}

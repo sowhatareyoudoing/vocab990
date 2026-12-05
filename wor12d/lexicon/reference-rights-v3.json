@@ -1,0 +1,2579 @@
+{
+  "schemaVersion": 1,
+  "scope": "LEX03_REFERENCE_RIGHTS_RESEARCH_ONLY",
+  "baseline": {
+    "commit": "c007d0ec5ec188d45eae39f494cce7e3b01a736e",
+    "blob": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c"
+  },
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7439567310",
+  "accessDate": "2026-12-05 KST",
+  "method": "one bounded direct reference pass, no new AI reviewer",
+  "rightsPolicy": {
+    "wiktionary": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights (original text CC BY-SA4/GFDL; third-party quotations excluded; factual observation only)",
+    "excluded": [
+      {
+        "family": "Cambridge",
+        "reason": "12 direct entry opens failed, search snippets excluded"
+      },
+      {
+        "family": "Merriam-Webster",
+        "reason": "direct pages opened during discovery, terms https://www.merriam-webster.com/i/terms-of-use restrict AI/computer analysis and noncommercial use; excluded from all eligible evidence; no corpus extraction or source expressions stored"
+      },
+      {
+        "family": "American Heritage",
+        "reason": "entry pages located but terms URL inaccessible; excluded pending rights"
+      }
+    ],
+    "independence": "Wiktionary is distinct publisher from OEWN/CMU but entry-level lineage not established; same page/old revision not additional family. Institutional usage references separate from dictionaries; no source family double counting. Exact oldids observed on live pages; historical bytes not downloaded/hash-pinned. confirm entry/version direct retrieval failed."
+  },
+  "rows": [
+    {
+      "id": "draft-legacy-1-1",
+      "word": "confirm",
+      "origin": "LEGACY_B0",
+      "observation": "확인/확정의 구분은 아직 사전의 정확 의미 근거 미충족. NPS 예약 문맥은 확정 절차의 실제 용례만 뒷받침.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://www.nps.gov/ulsg/learn/education/virtual-program-reservation-request-form.htm",
+              "locator": "Virtual Program Reservation Request, line 25; form 10-1750 Rev 04/2021, expired 11/30/2025",
+              "family": "NPS institutional usage",
+              "scope": "collocation and booking confirmation context, not current booking advice; facts only",
+              "rights": "NPS disclaimer retrieved; individual content use not certified; no copied text"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-2-1",
+      "word": "attend",
+      "origin": "LEGACY_B0",
+      "observation": "행사 참석의 타동 용법 확인; 회의 연어는 별도 지방정부 페이지 제목에서도 관찰(이용 권리 미확인).",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=attend&oldid=95937584",
+              "version": "95937584",
+              "locator": "English Verb 4, lines 226–230",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=attend&oldid=95937584",
+              "version": "95937584",
+              "locator": "English Verb 4, lines 226–230",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=attend&oldid=95937584",
+              "version": "95937584",
+              "locator": "English Verb 4, lines 226–230",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "word": "deliver",
+      "origin": "LEGACY_B0",
+      "observation": "운송 의미 및 목적어 연어 관찰; 목적지 to 문형 전체의 독립 확인 부족.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deliver&oldid=95937992",
+              "version": "95937992",
+              "locator": "English Verb 4, lines 220–225",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deliver&oldid=95937992",
+              "version": "95937992",
+              "locator": "English Verb 4, lines 220–225",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deliver&oldid=95937992",
+              "version": "95937992",
+              "locator": "English Verb 4, lines 220–225",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deliver&oldid=95937992",
+              "version": "95937992",
+              "locator": "English Verb 4, lines 220–225",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "USER_RELAYED_EXTERNAL_AI_PROPOSAL",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-4-1",
+      "word": "reservation",
+      "origin": "LEGACY_B0",
+      "observation": "숙박·교통 예약 의미와 단수 용례; 취소 연어 NPS에서 확인.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=reservation&oldid=92544425",
+              "version": "92544425",
+              "locator": "English Noun 8, lines 181–185",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=reservation&oldid=92544425",
+              "version": "92544425",
+              "locator": "English Noun 8, lines 181–185",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=reservation&oldid=92544425",
+              "version": "92544425",
+              "locator": "English Noun 8, lines 181–185",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=reservation&oldid=92544425",
+              "version": "92544425",
+              "locator": "English Noun 8, lines 181–185",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            },
+            {
+              "url": "https://www.nps.gov/voya/planyourvisit/guided-tours.htm",
+              "locator": "Cancellation policy line 71",
+              "family": "NPS institutional usage (same NPS family)",
+              "scope": "cancel reservation usage",
+              "rights": "reference only; no source text copied"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "USER_RELAYED_EXTERNAL_AI_PROPOSAL",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "word": "customer",
+      "origin": "LEGACY_B0",
+      "observation": "구매자·서비스 이용자 의미와 복수형 확인; assist 연어 자체 별도 확인 부족.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=customer&oldid=93687717",
+              "version": "93687717",
+              "locator": "English Noun 2, lines 168–171",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=customer&oldid=93687717",
+              "version": "93687717",
+              "locator": "English Noun 2, lines 168–171",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=customer&oldid=93687717",
+              "version": "93687717",
+              "locator": "English Noun 2, lines 168–171",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-6-1",
+      "word": "meeting",
+      "origin": "LEGACY_B0",
+      "observation": "회의 의미와 가산 용법 구분, hold 연어 독립 용례 미확보.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=meeting&oldid=96102164",
+              "version": "96102164",
+              "locator": "English Etymology 1 Noun 2, lines 219–232",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=meeting&oldid=96102164",
+              "version": "96102164",
+              "locator": "English Etymology 1 Noun 2, lines 219–232",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=meeting&oldid=96102164",
+              "version": "96102164",
+              "locator": "English Etymology 1 Noun 2, lines 219–232",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-7-1",
+      "word": "submit",
+      "origin": "LEGACY_B0",
+      "observation": "제출 의미에서 목적어 유무 가능; 전체 to/by 문형 독립 검증 미완.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=submit&oldid=94573377",
+              "version": "94573377",
+              "locator": "English Verb 3, lines 171–175",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=submit&oldid=94573377",
+              "version": "94573377",
+              "locator": "English Verb 3, lines 171–175",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=submit&oldid=94573377",
+              "version": "94573377",
+              "locator": "English Verb 3, lines 171–175",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=submit&oldid=94573377",
+              "version": "94573377",
+              "locator": "English Verb 3, lines 171–175",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            },
+            {
+              "url": "https://www.grants.gov/applicants/applicant-faqs",
+              "locator": "Who can submit a workspace application? lines 69–70",
+              "family": "Grants.gov institutional usage",
+              "scope": "submit application usage",
+              "rights": "individual content rights not confirmed; reference candidate only"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-8-1",
+      "word": "deadline",
+      "origin": "LEGACY_B0",
+      "observation": "기한의 가산 명사 및 부강세 표기 일치; 외부 인용문을 독립 권리 증거로 사용하지 않음.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deadline&oldid=95533349",
+              "version": "95533349",
+              "locator": "English Pronunciation 173; Noun 1, 180–182",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deadline&oldid=95533349",
+              "version": "95533349",
+              "locator": "English Pronunciation 173; Noun 1, 180–182",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=deadline&oldid=95533349",
+              "version": "95533349",
+              "locator": "English Pronunciation 173; Noun 1, 180–182",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "LEGACY_B0",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-1-1",
+      "word": "water",
+      "origin": "AI_AUTHORED",
+      "observation": "/ɔ/ 및 /ɑ/ 방언 변이가 직접 관찰됨; CMUdict /ɑ/ 미일치, 완전 방언 커버리지 및 계보 미확인. 변이 수록 보류 후보.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=water&oldid=95988908",
+              "version": "95988908",
+              "locator": "English Pronunciation 322–327; Etymology 1 Noun, 415–423",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=water&oldid=95988908",
+              "version": "95988908",
+              "locator": "English Pronunciation 322–327; Etymology 1 Noun, 415–423",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=water&oldid=95988908",
+              "version": "95988908",
+              "locator": "English Pronunciation 322–327; Etymology 1 Noun, 415–423",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            },
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "line 129840, CI47530085912",
+              "use": "proposed variant nonmatch; not disproof"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=water&oldid=95988908",
+              "version": "95988908",
+              "locator": "English Pronunciation 322–327; Etymology 1 Noun, 415–423",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html",
+              "locator": "Do not use water or ice from your fridge, lines 44–46",
+              "family": "CDC institutional usage",
+              "scope": "drink/use water, not health claim",
+              "rights": "agency materials policy located; item rights not certified; reference only"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-2-1",
+      "word": "open",
+      "origin": "AI_AUTHORED",
+      "observation": "물리적 개방의 타동/자동 구분 확인; window와 회상 범위 별도 확인.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=open&oldid=95937463",
+              "version": "95937463",
+              "locator": "English Verb 1.1, lines 1203–1214",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=open&oldid=95937463",
+              "version": "95937463",
+              "locator": "English Verb 1.1, lines 1203–1214",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=open&oldid=95937463",
+              "version": "95937463",
+              "locator": "English Verb 1.1, lines 1203–1214",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-3-1",
+      "word": "book",
+      "origin": "AI_AUTHORED",
+      "observation": "읽는 책 명사 및 복수형 관찰; 다른 명사 의미와 구분.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 1 Noun 2, lines 305–307",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 1 Noun 2, lines 305–307",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 1 Noun 2, lines 305–307",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 1 Noun 2, lines 305–307",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            },
+            {
+              "url": "https://www.loc.gov/nls/how-to-enroll/sign-up-for-bard-and-bard-mobile/my-talking-books-user-guide/",
+              "locator": "user guide line 200",
+              "family": "LOC/NLS institutional usage",
+              "scope": "read a book usage",
+              "rights": "item rights not certified; reference candidate only"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-3-2",
+      "word": "book",
+      "origin": "AI_AUTHORED",
+      "observation": "예약 동사의 타동 용법 및 숙박 목적어 관찰.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 2 Verb 2, lines 1088–1099",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 2 Verb 2, lines 1088–1099",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 2 Verb 2, lines 1088–1099",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=book&oldid=95872167",
+              "version": "95872167",
+              "locator": "English Etymology 2 Verb 2, lines 1088–1099",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-4-1",
+      "word": "help",
+      "origin": "AI_AUTHORED",
+      "observation": "도움 의미 및 목적어+원형부정사 관찰; to 선택형 및 전체 문형 독립 확인 미완.",
+      "fields": {
+        "pos": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=help&oldid=95986421",
+              "version": "95986421",
+              "locator": "English Etymology 2 Verb 1, lines 633–640",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "meaningKo": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=help&oldid=95986421",
+              "version": "95986421",
+              "locator": "English Etymology 2 Verb 1, lines 633–640",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "English sense support only; Korean wording not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        },
+        "ipa": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "stress": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "CI 47530085912 v2 base IPA 13/13, v3 pronunciation unchanged; prior exact hash verified",
+              "use": "mechanical only; POS-specific and convention certification not complete"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "mechanical match not full independent certification"
+        },
+        "variants": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "variant coverage and necessity unresolved; null does not mean no variants"
+        },
+        "grammar": {
+          "status": "HOLD",
+          "observation": "PARTIAL_REFERENCE_SUPPORT",
+          "refs": [
+            {
+              "url": "https://en.wiktionary.org/w/index.php?title=help&oldid=95986421",
+              "version": "95986421",
+              "locator": "English Etymology 2 Verb 1, lines 633–640",
+              "family": "Wiktionary",
+              "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+              "use": "facts only; no quoted source expressions"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "collocations": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "ENHANCED floor not fully met; scope and lineage limitations"
+        },
+        "examples": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "authored sentence not independently reviewed with qualifying usage/context evidence"
+        },
+        "translation": {
+          "status": "HOLD",
+          "observation": "NO_NEW_QUALIFYING_REFERENCE",
+          "refs": [],
+          "independentHuman": "NOT_RUN",
+          "reason": "independent Korean wording/context assessment unmet"
+        }
+      },
+      "outputRights": {
+        "pos": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "meaningKo": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "ipa": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "stress": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "variants": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "grammar": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "collocations": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "examples": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        },
+        "translation": {
+          "origin": "AI_AUTHORED",
+          "fieldHistory": "original/v2/v3 immutable lineage retained; see audit and reconciliation",
+          "commercial": "HOLD",
+          "attribution": "NOT_FINALIZED",
+          "derivativeDatabase": "NOT_CLEARED",
+          "appStore": "HOLD"
+        }
+      },
+      "status": "HOLD"
+    }
+  ],
+  "summary": {
+    "fields": 117,
+    "finalPASS": 0,
+    "finalREVISE": 0,
+    "finalHOLD": 117,
+    "releaseEligible": 0,
+    "activeTime": "NOT_MEASURED",
+    "actualIncrementalSpend": 0
+  },
+  "variantProposal": "Omit optional /ɑ/ candidate from a future first-release variant list only if label says one verified pronunciation, not all US pronunciations, and independent reviewer confirms omission does not mislead. Keep v3 research unchanged; no permission to activate.",
+  "references": {
+    "NPS-confirm": {
+      "url": "https://www.nps.gov/ulsg/learn/education/virtual-program-reservation-request-form.htm",
+      "locator": "Virtual Program Reservation Request, line 25; form 10-1750 Rev 04/2021, expired 11/30/2025",
+      "family": "NPS institutional usage",
+      "scope": "collocation and booking confirmation context, not current booking advice; facts only",
+      "rights": "NPS disclaimer retrieved; individual content use not certified; no copied text"
+    },
+    "NPS-cancel": {
+      "url": "https://www.nps.gov/voya/planyourvisit/guided-tours.htm",
+      "locator": "Cancellation policy line 71",
+      "family": "NPS institutional usage (same NPS family)",
+      "scope": "cancel reservation usage",
+      "rights": "reference only; no source text copied"
+    },
+    "GRANTS": {
+      "url": "https://www.grants.gov/applicants/applicant-faqs",
+      "locator": "Who can submit a workspace application? lines 69–70",
+      "family": "Grants.gov institutional usage",
+      "scope": "submit application usage",
+      "rights": "individual content rights not confirmed; reference candidate only"
+    },
+    "CDC": {
+      "url": "https://www.cdc.gov/water-emergency/about/drinking-water-advisories-an-overview.html",
+      "locator": "Do not use water or ice from your fridge, lines 44–46",
+      "family": "CDC institutional usage",
+      "scope": "drink/use water, not health claim",
+      "rights": "agency materials policy located; item rights not certified; reference only"
+    },
+    "LOC": {
+      "url": "https://www.loc.gov/nls/how-to-enroll/sign-up-for-bard-and-bard-mobile/my-talking-books-user-guide/",
+      "locator": "user guide line 200",
+      "family": "LOC/NLS institutional usage",
+      "scope": "read a book usage",
+      "rights": "item rights not certified; reference candidate only"
+    }
+  }
+}

@@ -1,0 +1,836 @@
+{
+  "schemaVersion": 1,
+  "scope": "INTERNAL_QUOTE_PACKET_NOT_SENT",
+  "baselineBlob": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7439880321",
+  "recipientStatus": "NOT_IDENTIFIED_OR_CONTACTED",
+  "actualQuote": null,
+  "actualSpendKRW": 0,
+  "priorPilotScenarioUSD": {
+    "low": 100,
+    "high": 300,
+    "scope": "historical planning scenario only, not a new estimate or actual quote"
+  },
+  "qualification": {
+    "bilingual": "Native/near-native Korean, documented professional English–Korean lexicography or educational translation, strong English usage, ability to cite independent sources and assess sense-specific examples; verify credentials and conflicts before work",
+    "phonetics": "Training or documented professional experience in American English phonetics/phonology, dialect variation and broad IPA; verify qualifications and independence before work"
+  },
+  "tasks": [
+    {
+      "id": "BILINGUAL",
+      "scope": "13 existing meaning slots; if alternative selected, review its replacement instead of old wording for that slot. Not 15 slots. First confirm exact booking/verification meaning; book/open/help sense distinction; independently assess residual Korean gloss, grammar, collocations, examples, translations and POS where evidence insufficient. Compare two replacement candidates only if explicitly requested as optional add-on.",
+      "fields": [
+        "pos",
+        "meaningKo",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation"
+      ],
+      "fieldOpportunities": 78,
+      "prioritySlots": [
+        "draft-legacy-1-1",
+        "draft-new-2-1",
+        "draft-new-3-1",
+        "draft-new-3-2",
+        "draft-new-4-1",
+        "draft-legacy-5-1",
+        "draft-legacy-3-1"
+      ],
+      "reuse": "existing candidate source locators and AI report only as non-certifying evidence; independent sources required; do not repeat prior AI QC",
+      "deliverable": "per-field PASS/REVISE/HOLD, exact source/version/family/locator, error severity, original correction and reason, actual active time; flag unresolved"
+    },
+    {
+      "id": "PHONETICS",
+      "scope": "Reuse 13/13 base CMUdict IPA/stress joint match, do not bill for a repeat mechanical audit. Review notation convention and POS relevance, water /ɑ/ versus /ɔ/ and optional omission with one-pronunciation label, necessity of remaining variants, uncertainty. Prioritize water; other 12 null variants are unspecified not absence.",
+      "fields": [
+        "ipa",
+        "stress",
+        "variants"
+      ],
+      "fieldOpportunities": 39,
+      "prioritySlots": [
+        "draft-new-1-1"
+      ],
+      "reuse": "CMU 1.1.3 exact hash and CI evidence; no repeated base mechanical comparison requested",
+      "deliverable": "specific dialect/sense coverage, exact independent source/version/family, acceptability of omission, targeted correction, remaining HOLD and time"
+    }
+  ],
+  "acceptance": [
+    "Keep ADR027 ENHANCED; source family independence and exact sense evidence; no copied third-party definitions/examples",
+    "Human review identity and qualifications verified separately; no same-AI substitution",
+    "Return itemized price for priority scope and optional residual/one recheck, actual currency, fees/tax, delivery terms; no work without approval",
+    "Written license/assignment covering original corrections commercial app distribution, modification and redistribution; third-party sources separately licensed; disclose AI use",
+    "No actual contact, transfer, contract or payment until user approval"
+  ],
+  "fieldPlan": [
+    {
+      "slot": "draft-legacy-1-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-2-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-3-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-4-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-5-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-6-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-7-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-legacy-8-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-new-1-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "PRIORITY_PHONETICS",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-new-2-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-new-3-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-new-3-2",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    },
+    {
+      "slot": "draft-new-4-1",
+      "fields": {
+        "pos": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "meaningKo": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "ipa": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "stress": {
+          "priority": "REUSE_MECHANICAL_EVIDENCE_AND_TARGET_SPECIALIST_ONLY_AS_NEEDED",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "variants": {
+          "priority": "SCREEN_VARIANT_NECESSITY",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "grammar": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "PARTIAL_REFERENCE_SUPPORT",
+          "final": "HOLD"
+        },
+        "collocations": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "examples": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        },
+        "translation": {
+          "priority": "BILINGUAL_RESIDUAL_SCREEN",
+          "priorStatus": "HOLD",
+          "priorSupport": "NO_NEW_QUALIFYING_REFERENCE",
+          "final": "HOLD"
+        }
+      }
+    }
+  ],
+  "costBoundary": "78+39 are field opportunities for scope partition, not paid tasks or workload estimate. Actual paid subset selected after specialist quotes/approval; 3000-headword economics not inferred from 2 replacements."
+}

@@ -1,0 +1,1521 @@
+{
+  "schemaVersion": 1,
+  "scope": "OUTPUT_LINEAGE_RESEARCH_ONLY",
+  "pins": {
+    "pilot-drafts.json": "737a691d62f7857247cd87c0b4bfbee1d5c05383",
+    "pilot-revision-v2.json": "6f72be1b0e6dd31436a5ac8cf926d7213e3635db",
+    "pilot-revision-v3.json": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c",
+    "field-audit-v2.json": "172d566694b9e539621701fa37082c960478fd56",
+    "blind-review-reconciliation.json": "97a512cff177306f73e907f993e8df4c005d6fd3"
+  },
+  "rows": [
+    {
+      "id": "draft-legacy-1-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000001",
+        "slotId": "v000001:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-2-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000002",
+        "slotId": "v000002:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000006",
+        "slotId": "v000006:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "examples"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": true,
+          "latestOrigin": "RELAYED_AI_REVISION",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [
+            "examples.0.ko"
+          ],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "external AI report; applicable terms and originality unverified"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-4-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000027",
+        "slotId": "v000027:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": true,
+          "latestOrigin": "RELAYED_AI_REVISION",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [
+            "examples.0.ko"
+          ],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "external AI report; applicable terms and originality unverified"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000028",
+        "slotId": "v000028:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "collocations"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "examples"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-6-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000031",
+        "slotId": "v000031:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-7-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000033",
+        "slotId": "v000033:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "grammar.noteKo"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        }
+      }
+    },
+    {
+      "id": "draft-legacy-8-1",
+      "baseOrigin": "LEGACY_B0",
+      "baseProvenance": {
+        "ref": "6f21288af91b927ac36398232749e92e794c00a1",
+        "path": "workstreams/04-vocab/lexical-engine/production-policy/first-batch-b0/first-batch-drafts-v1.json",
+        "blob": "34fc3f5aa1483d3ba92eac8c403257d7b08c33c1",
+        "wordId": "v000044",
+        "slotId": "v000044:s01"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "meaningKo": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "ipa": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "variants": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "grammar": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "collocations": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "examples": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        },
+        "translation": {
+          "baseOrigin": "LEGACY_B0",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "LEGACY_B0_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "B0 lineage pinned; output-specific rights unconfirmed"
+        }
+      }
+    },
+    {
+      "id": "draft-new-1-1",
+      "baseOrigin": "AI_AUTHORED",
+      "baseProvenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "meaningKo": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "ipa": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.ipa",
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "variants": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.variants"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "grammar": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "collocations": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "examples": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "translation": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        }
+      }
+    },
+    {
+      "id": "draft-new-2-1",
+      "baseOrigin": "AI_AUTHORED",
+      "baseProvenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "meaningKo": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "ipa": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "variants": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "grammar": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "grammar"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "collocations": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "examples": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "translation": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        }
+      }
+    },
+    {
+      "id": "draft-new-3-1",
+      "baseOrigin": "AI_AUTHORED",
+      "baseProvenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "meaningKo": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "ipa": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "variants": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "grammar": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "collocations": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "examples": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "translation": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        }
+      }
+    },
+    {
+      "id": "draft-new-3-2",
+      "baseOrigin": "AI_AUTHORED",
+      "baseProvenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "meaningKo": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "ipa": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "variants": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "grammar": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "collocations": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "examples": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "translation": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        }
+      }
+    },
+    {
+      "id": "draft-new-4-1",
+      "baseOrigin": "AI_AUTHORED",
+      "baseProvenance": {
+        "author": "AI",
+        "externalTextImported": false,
+        "selection": "editorial contrast/utility hypothesis; not verified frequency"
+      },
+      "fields": {
+        "pos": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "meaningKo": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "ipa": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "pronunciation.notation"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "stress": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "variants": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "grammar": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": true,
+          "changedV3": false,
+          "latestOrigin": "SAME_AI_REVISION",
+          "v2AuditPaths": [
+            "grammar"
+          ],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "same-AI revision; provider assignment not third-party rights clearance; inherited provenance retained"
+        },
+        "collocations": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "examples": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        },
+        "translation": {
+          "baseOrigin": "AI_AUTHORED",
+          "changedV2": false,
+          "changedV3": false,
+          "latestOrigin": "AI_AUTHORED_UNCHANGED",
+          "v2AuditPaths": [],
+          "v3AuditPaths": [],
+          "commercial": "HOLD",
+          "referenceDerivative": "NOT_CLEARED",
+          "rightsNote": "AI authorship claim; originality/terms applicability unverified"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "LEGACY_B0_UNCHANGED": 57,
+    "AI_AUTHORED_UNCHANGED": 37,
+    "SAME_AI_REVISION": 21,
+    "RELAYED_AI_REVISION": 2
+  },
+  "method": "exact JSON field comparison; IPA includes notation/dialect; stress compares explicit mark sequence only (not phonetic certification); examples/translation separated; no content values repeated",
+  "externalSources": "references not copied in this pass; actual derivative/database rights require output review; no clearance"
+}
