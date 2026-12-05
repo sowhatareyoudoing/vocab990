@@ -1,4 +1,4 @@
-name: WOR12D LEARN-03 synthetic revision
+name: WOR12D LEARN-03 joint contract
 on:
   push:
     branches: [feature/wor12d-learn-03]
@@ -18,4 +18,14 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22.16.0'
-      - run: node --test wor12d/learning/revision-manifest.test.mjs wor12d/learning/engine.test.mjs
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 33dfe7b8aa342158bf979f27b4440be89356923d
+          path: .learn04-pin
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 7cb9e9352de32ba88c3711d02f11cfcc8dbe72e2
+          path: .learn-world-pin
+          persist-credentials: false
+      - run: node --test wor12d/learning/revision-joint.test.mjs wor12d/learning/economy-guard.test.mjs
