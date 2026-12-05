@@ -1,0 +1,14 @@
+{
+  "designCommit": "7e0a097e4835e6ab8326f3f97a8350e98a1513d8",
+  "sourcePath": "wor12d/design",
+  "blobs": {
+    "bio.gltf": "eba41322ee1f00dbc3455c196cdd602ce834c97b",
+    "command.gltf": "03542be7bbe456c52c3141e0f391b58ae567e036",
+    "data.gltf": "ab2e7dac30f3b7808d9209f84c12f25a97b10703",
+    "hangar.gltf": "416772df58e03263c8bf183eb2e97d8eb73e589b",
+    "power.gltf": "a283d11903cddaac6c28707ead9584012d559eda",
+    "research.gltf": "ddde21d2a52b2f1be22df8b49d16c45bc1e9fd3d",
+    "modules.json": "ee2d1313dd3ced085925db3827f368ee05287691"
+  },
+  "status": "procedural blockout; not Blender export or production approval"
+}
