@@ -87,3 +87,33 @@ test('second invalid patch leaves whole candidate untouched; simulated rollback/
  assert.equal(stage(m,durable,{expectedRevision:0}).status,'duplicate');
  assert.equal(durable.history.length,1);assert.equal(durable.states[0].reps,1);
 });
+
+test('two compatible revisions replay; exact historical decision retry after newer revision, changed acceptance blocks',()=>{
+ const m1=manifest([change('COMPATIBLE',b1,compatible)]),p=stage(m1);
+ const third=encodeContent({...c1,contentRevision:3},content('synthetic cue','synthetic answer','second display correction'));
+ const m2=manifest([change('COMPATIBLE',compatible,third)],p.next,2);
+ const q=stage(m2,p.next,{nowMs:t+2});
+ assert.equal(q.next.revision,2);assert.deepEqual(q.next.states[0],{...s1,contentRevision:3});
+ assert.deepEqual(q.next.history[0].archive[0].state,s1);
+ assert.deepEqual(q.next.history[1].archive[0].state,{...s1,contentRevision:2});
+ assert.deepEqual(validateProjection(q.next,genesis,trust),q.next);
+ assert.equal(stage(m1,q.next,{expectedRevision:0,nowMs:t-1}).status,'duplicate');
+ const altered=encodeContent({...c1,contentRevision:2},content('synthetic cue','different answer'));
+ assert.throws(()=>stage(manifest([change('COMPATIBLE',b1,altered)])),/compatible-acceptance-change/);
+ const wrongHash=manifest([change('COMPATIBLE',b1,compatible)]);wrongHash.changes[0].beforeDigest='0'.repeat(64);
+ assert.throws(()=>stage(wrongHash),/digest-mismatch/);
+ assert.throws(()=>stage(m2,p.next,{nowMs:t-1}),/revision-clock/);
+});
+test('Unicode content bytes, exact archived UTF8, hidden state fields and mixed approvals rejected',()=>{
+ const unicode=encodeContent({...c1,contentRevision:2},content('synthetic cue','synthetic answer','한글 ∑ 🚀'));
+ const bytes=Buffer.from(unicode,'utf8');
+ assert.ok(bytes.includes(Buffer.from('한글 ∑ 🚀','utf8')));
+ assert.equal(bytes.toString('utf8'),unicode);
+ console.log('LEARN03_UNICODE '+JSON.stringify({utf8Hex:bytes.toString('hex'),sha256:sha256(unicode)}));
+ const m=manifest([change('COMPATIBLE',b1,unicode)]),p=stage(m);
+ assert.equal(p.next.cards.find(x=>decodeContent(x).card.cardId===c1.cardId),unicode);
+ assert.equal(p.next.history[0].archive[0].bytes,b1);
+ assert.throws(()=>initialProjection({cards:[b1,b2],states:[{...s1,extra:true}],nowMs:t}),/state-shape/);
+ const a=auth(m),different=auth(manifest([change('COMPATIBLE',b1,compatible)]));
+ assert.throws(()=>stage(m,genesis,{approvals:[a[0],different[1],a[2],a[3]]}),/signature/);
+});

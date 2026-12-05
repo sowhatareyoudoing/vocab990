@@ -43,7 +43,7 @@ export function decodeContent(bytes){
  ok(exact(o,['version','mode','card','content'])&&o.version===CONTENT&&o.mode==='synthetic-test','content-version-or-hold');
  buildCatalog([o.card]);
  const c=o.content;
- ok(exact(c,['cue','answer','acceptedAnswers','displayNote'])&&nonempty(c.cue)&&nonempty(c.answer)&&str(c.displayNote)&&Array.isArray(c.acceptedAnswers)&&c.acceptedAnswers.length>0&&c.acceptedAnswers.every(nonempty)&&new Set(c.acceptedAnswers).size===c.acceptedAnswers.length,'content-shape');
+ ok(exact(c,['cue','answer','acceptedAnswers','displayNote'])&&nonempty(c.cue)&&nonempty(c.answer)&&str(c.displayNote)&&Array.isArray(c.acceptedAnswers)&&c.acceptedAnswers.length>0&&c.acceptedAnswers.every(nonempty)&&new Set(c.acceptedAnswers).size===c.acceptedAnswers.length&&c.acceptedAnswers.includes(c.answer),'content-shape');
  return freeze(o);
 }
 function checkedCards(bytes){
@@ -55,6 +55,7 @@ function checkedCards(bytes){
 function checkedStates(states,catalog,now){
  ok(Array.isArray(states),'states-shape');const result=new Map();
  for(const s of states){
+  ok(exact(s,['D','S','last','due','cardId','contentRevision','model','policy','reps','agains','lastEventId','lastGrade']),'state-shape');
   estimatedRetention(s,now);
   ok(s!==null&&catalog.get(s.cardId)?.contentRevision===s.contentRevision&&!result.has(s.cardId),'state-catalog-mismatch');
   result.set(s.cardId,s);
@@ -115,6 +116,8 @@ function apply(s,m,approvals,trust,now){
   let state=null;
   if(ch.classification==='COMPATIBLE'){
    ok(ch.materialKind===null&&['lexemeId','senseId','cardId','promptKind'].every(k=>old[k]===next[k])&&next.contentRevision===old.contentRevision+1,'compatible-identity');
+   // v1 conservative subset: answer acceptance changes stay blocked even with synthetic signatures.
+   ok(equal(b.content.acceptedAnswers,a.content.acceptedAnswers),'compatible-acceptance-change');
    // Semantic equivalence still requires independent lexical/recall review.
    if(previous)state=copy({...previous,contentRevision:next.contentRevision});
   }else{
