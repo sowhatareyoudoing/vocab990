@@ -1,0 +1,23 @@
+name: WOR12D DESIGN-03 source checks
+on:
+  push:
+    branches: [feature/wor12d-design-01]
+    paths: ['wor12d/design/design03/**', '.github/workflows/wor12d-design03.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: node wor12d/design/design03/generate.mjs
+      - run: git diff --exit-code -- wor12d/design/design03/modules.json wor12d/design/design03/source-checks.json
+      - run: python3 -m py_compile wor12d/design/design03/build_scene.py
+      - name: Verify old design evidence remains intact
+        run: |
+          git fetch --depth=1 origin 719b82887f1c2a581faa058a009ed9262373d149
+          git diff --exit-code 719b82887f1c2a581faa058a009ed9262373d149 HEAD -- wor12d/design/design02 wor12d/design/blockout
