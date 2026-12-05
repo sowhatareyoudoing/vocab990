@@ -1,0 +1,133 @@
+{
+  "sourceCommit": "880ed4fffa9584ad9c5433f01c2cab13921a46e2",
+  "sourceReportBlob": "2ead3ae183db267e6b4e3c1b48b3f5ca3df0440f",
+  "status": "HOLD: test-only procedural GLB, not Blender export; rights review pending",
+  "assets": [
+    {
+      "id": "command",
+      "boxes": 68,
+      "triangles": 816,
+      "primitives": 6,
+      "bytes": 48652,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "sha256": "5c874b6bd508bf4887cabf37acdaa05e1d1b616b9ce199477cf4d603ae243773",
+      "gitBlob": "abf46be32694189a1e950c2cfd36cc1b98037d4a"
+    },
+    {
+      "id": "power",
+      "boxes": 10,
+      "triangles": 120,
+      "primitives": 6,
+      "bytes": 11000,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "sha256": "c23e5a76048787bddcef65507856cc3cb245efa2a681c477ce5952fb69cf2ae7",
+      "gitBlob": "9f0ce7247f07fed21af5b150b7124980e7e022a1"
+    },
+    {
+      "id": "research",
+      "boxes": 7,
+      "triangles": 84,
+      "primitives": 6,
+      "bytes": 9048,
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "sha256": "c8a9bddc32176aa2ec5aa4be88a257e5a07f13bb05782e88e0dd4ce45933c10a",
+      "gitBlob": "13aac979315f7fd09daaff5a6329ea5243735b85"
+    },
+    {
+      "id": "data",
+      "boxes": 9,
+      "triangles": 108,
+      "primitives": 5,
+      "bytes": 9592,
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "sha256": "c9b2abf162a23d02fc93d6a71542655f60fe1a73eb11906396e342b513022f9e",
+      "gitBlob": "a42178837cc3d67454c7b2188ad57c7af398c90e"
+    },
+    {
+      "id": "bio",
+      "boxes": 9,
+      "triangles": 108,
+      "primitives": 6,
+      "bytes": 10344,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "sha256": "15884a9e8f025a941c491e65c023f96b7da50e59f80d046123293700ba320a31",
+      "gitBlob": "a85d167c7c590d2a00c898d4d40061954c6ff3f4"
+    },
+    {
+      "id": "hangar",
+      "boxes": 12,
+      "triangles": 144,
+      "primitives": 6,
+      "bytes": 12300,
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "sha256": "64305975ca8520fd6efb26e5ec44f04da66c13a0d509d0b8d27cc9e2f949f2a7",
+      "gitBlob": "0482a1d63bb68df741a2473d7954b7b9e2fe4f44"
+    }
+  ]
+}
