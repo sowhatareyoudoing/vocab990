@@ -28,6 +28,7 @@ export function buildEvidence(s,m,reasons){
 }
 export const evidenceLabel=bytes=>"arch04-evidence-sha256:"+sha256(bytes);
 export function applyRevision(s,c,now){
+ ok(!s.revisions.some(x=>x.decisionId===c.manifest?.decisionId),"duplicate-revision-history");
  ok(typeof c.evidenceBytes==="string"&&Buffer.byteLength(c.evidenceBytes,"utf8")<=2000000,"evidence-size");
  const e=JSON.parse(c.evidenceBytes);ok(Array.isArray(e.evidence)&&canonical(e)===c.evidenceBytes,"evidence-canonical");
  ok(buildEvidence(s,c.manifest,e.evidence.map(x=>x.reason))===c.evidenceBytes,"evidence-binding");

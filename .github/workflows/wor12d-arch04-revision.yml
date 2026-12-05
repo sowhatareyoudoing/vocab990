@@ -32,4 +32,4 @@ jobs:
         id: install
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Node checks
-        run: node scripts/verify-revision-pins.mjs && node --test tests/arch04-revision.test.mjs
+        run: node scripts/verify-revision-pins.mjs && node --test tests/arch04-revision.test.mjs tests/arch04-revision-crash.test.mjs
