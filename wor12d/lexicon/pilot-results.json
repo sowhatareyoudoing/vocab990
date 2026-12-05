@@ -1,0 +1,97 @@
+{
+  "runtime": "connector JavaScript",
+  "tests": [
+    {
+      "name": "valid-hold",
+      "pass": true,
+      "actual": "accepted"
+    },
+    {
+      "name": "duplicate sense",
+      "pass": true,
+      "actual": "duplicate-sense"
+    },
+    {
+      "name": "fake release",
+      "pass": true,
+      "actual": "hold-bypass"
+    },
+    {
+      "name": "rights promotion",
+      "pass": true,
+      "actual": "hold-bypass"
+    },
+    {
+      "name": "false independent review",
+      "pass": true,
+      "actual": "hold-bypass"
+    },
+    {
+      "name": "permanent ID allocation",
+      "pass": true,
+      "actual": "hold-bypass"
+    },
+    {
+      "name": "invented CEFR",
+      "pass": true,
+      "actual": "unsupported-metric"
+    },
+    {
+      "name": "invented rank",
+      "pass": true,
+      "actual": "unsupported-metric"
+    },
+    {
+      "name": "missing translation",
+      "pass": true,
+      "actual": "bilingual-pair"
+    },
+    {
+      "name": "missing grammar",
+      "pass": true,
+      "actual": "grammar"
+    },
+    {
+      "name": "missing source pin",
+      "pass": true,
+      "actual": "legacy-provenance"
+    },
+    {
+      "name": "unknown pronunciation variants asserted",
+      "pass": true,
+      "actual": "pronunciation"
+    },
+    {
+      "name": "same lemma split",
+      "pass": true,
+      "actual": "lexeme-conflict"
+    },
+    {
+      "name": "duplicate example",
+      "pass": true,
+      "actual": "duplicate-example"
+    },
+    {
+      "name": "fake reference",
+      "pass": true,
+      "actual": "hold-bypass"
+    },
+    {
+      "name": "release projection refuses",
+      "pass": true,
+      "actual": "LEX01: release disabled; independent QC and rights approval required"
+    }
+  ],
+  "counts": {
+    "lexemes": 12,
+    "senses": 13,
+    "releaseReady": 0
+  },
+  "timingMs": {
+    "read": 475,
+    "mappingSetup": 0,
+    "selfTest": 3
+  },
+  "node": "NOT_RUN",
+  "independentQC": "NOT_RUN"
+}
