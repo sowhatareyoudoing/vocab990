@@ -2,11 +2,11 @@ import {validate} from "./world.mjs";
 // Snapshot port: load() -> validated snapshot or null; commit(expectedRevision,next) -> durable API completion or reject.
 // Only a successful absent read returns null. CAS prevents stale writes across tabs.
 export const DB_NAME="wor12d-arch01-synthetic-v1";
-export function verifyCommit(expected,next) {
-  validate(next);
+export function verifyCommit(expected,next,validateSnapshot=validate) {
+  validateSnapshot(next);
   if(expected===null ? next.revision!==0 : !Number.isSafeInteger(expected)||expected<0||next.revision!==expected+1) throw Error("revision-invalid");
 }
-export async function openWeb(name=DB_NAME) {
+export async function openWeb(name=DB_NAME,validateSnapshot=validate) {
   const db=await new Promise((resolve,reject)=>{
     const r=indexedDB.open(name,1);
     let blocked=false;
@@ -21,10 +21,10 @@ export async function openWeb(name=DB_NAME) {
     load:()=>new Promise((resolve,reject)=>{
       const tx=db.transaction("state","readonly"),r=tx.objectStore("state").get("base");
       tx.onabort=()=>reject(tx.error||Error("read-aborted"));
-      tx.oncomplete=()=>{try{resolve(r.result===undefined?null:validate(r.result));}catch(e){reject(e);}};
+      tx.oncomplete=()=>{try{resolve(r.result===undefined?null:validateSnapshot(r.result));}catch(e){reject(e);}};
     }),
     commit:async(expected,next)=>{
-      const value=structuredClone(next);verifyCommit(expected,value);
+      const value=structuredClone(next);verifyCommit(expected,value,validateSnapshot);
       return new Promise((resolve,reject)=>{
         const tx=db.transaction("state","readwrite",{durability:"strict"}),store=tx.objectStore("state"),r=store.get("base");
         let failure;
