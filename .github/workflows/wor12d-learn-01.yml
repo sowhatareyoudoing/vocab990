@@ -1,4 +1,4 @@
-name: WOR12D LEARN-01
+name: WOR12D LEARN-01 and LEARN-02
 on:
   push:
     branches: [feature/wor12d-learn-01]
@@ -18,4 +18,4 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22.16.0'
-      - run: node --test wor12d/learning/engine.test.mjs
+      - run: node --test wor12d/learning/engine.test.mjs wor12d/learning/learn02.test.mjs
