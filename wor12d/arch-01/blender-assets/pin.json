@@ -1,0 +1,157 @@
+{
+  "sourceCommit": "719b82887f1c2a581faa058a009ed9262373d149",
+  "sourceManifestBlob": "9c3a587d195d0e9adc30a20603d631e710d9f79b",
+  "assetVersion": "0.2.1-blender.1",
+  "assets": [
+    {
+      "id": "command",
+      "bytes": 61828,
+      "sha256": "d794d953e173affaa2367fa5a06cd02cd30003d19c48388519b785a654302029",
+      "gitBlob": "f88c78a337084c05dd01cdd626abef6bf1c64b1b",
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "triangles": 816,
+      "primitives": 6,
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending"
+    },
+    {
+      "id": "power",
+      "bytes": 13416,
+      "sha256": "69993a8e5e10322bbbf891ec08f56109534596d9eab6aeae22e8163281828adb",
+      "gitBlob": "acf5bc9ca95037fb6b615ea119366e97293a4e23",
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "triangles": 120,
+      "primitives": 6,
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending"
+    },
+    {
+      "id": "research",
+      "bytes": 10912,
+      "sha256": "63b30621303125374e1893bf3e1e62901bc1c1b64857e75c8d4a7f77d8ccfba8",
+      "gitBlob": "89bba3bb8f7c50ab7cafc7daa445ac4de6663956",
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "triangles": 84,
+      "primitives": 6,
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending"
+    },
+    {
+      "id": "data",
+      "bytes": 11668,
+      "sha256": "163802e45f33745e5aee55424a5708748693df89f12af62ba2757dce77d73ebe",
+      "gitBlob": "6c63670856d63270c25c69605a1e9cf1b9839b54",
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "triangles": 108,
+      "primitives": 5,
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending"
+    },
+    {
+      "id": "bio",
+      "bytes": 12760,
+      "sha256": "4d715f3b17dc44220700ded5e95e02bd514991ae29d1f2fb731596e824418642",
+      "gitBlob": "0301292e211d75315d495a63c62ca6d21fa5e342",
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "triangles": 108,
+      "primitives": 6,
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending"
+    },
+    {
+      "id": "hangar",
+      "bytes": 15184,
+      "sha256": "01d23e8d0baf9c1ebedd476fe8d19780a02fee6e990d485baa18b92d21f17bcd",
+      "gitBlob": "b0f4e79df039865625d628babc3f996f1ae589dd",
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "triangles": 144,
+      "primitives": 6,
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending"
+    }
+  ]
+}

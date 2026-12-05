@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "0.2.1-blender.1",
+  "sourceCommit": "89d8d0ba2e650ef5bf87787d0aa10ef3aa288861",
+  "integrationBaseline": "integration/wor12d-vertical-slice",
+  "blender": {
+    "version": "5.3.0",
+    "buildHash": "02f0899d78e3",
+    "python": "3.13.13",
+    "environment": "Windows Store, user-run"
+  },
+  "sourceArchive": {
+    "bytes": 4129882,
+    "sha256": "7b96a1c968df5f933eb6773dddc13b82a6691f113224833efa8938a8dfec6d2a",
+    "localBackup": "WOR12D-Blender-Evidence.zip and clone blender-output; private; independent copy not confirmed"
+  },
+  "coordinates": {
+    "cellMeters": 4,
+    "voxelMeters": 0.25,
+    "handedness": "right",
+    "up": "+Y",
+    "front": "+Z (design convention; actual front not independently proven)",
+    "pivot": "ground-center",
+    "anchor": "min occupied X/Z",
+    "rotation": "positive +Y quarter-turn; odd turns swap width/depth"
+  },
+  "assets": [
+    {
+      "id": "command",
+      "version": "0.2.1-blender.1",
+      "bytes": 61828,
+      "sha256": "d794d953e173affaa2367fa5a06cd02cd30003d19c48388519b785a654302029",
+      "gitBlobSha": "f88c78a337084c05dd01cdd626abef6bf1c64b1b",
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          9.25,
+          4.0
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "triangles": 816,
+      "primitives": 6,
+      "unusedUV": 6,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "titanium",
+        "navy",
+        "white",
+        "amber",
+        "cyan"
+      ],
+      "masterSha256": "2d822b4a53f08aae066c8c83452c86fecd075456fff1832e0d1ebf49f5010662",
+      "masterBytes": 117638,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/command.glb",
+      "role": "development-candidate",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.5427967287221236,
+            0.24752557665211228,
+            0.059939237830608505
+          ],
+          "name": "amber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.9046611785888672,
+              0.4125426113605499,
+              0.09989872574806213,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    },
+    {
+      "id": "command-baseline",
+      "version": "0.2.1-blender.1",
+      "bytes": 14384,
+      "sha256": "28ce13efd010509a6d0361050289fb98f07f3c9189a1e30debd111adbf36ad35",
+      "gitBlobSha": "b1a5805ca1ebb47eae1876eb9c17b11e0e9ef391",
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          9.25,
+          4.0
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "triangles": 132,
+      "primitives": 6,
+      "unusedUV": 6,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "titanium",
+        "navy",
+        "white",
+        "amber",
+        "cyan"
+      ],
+      "masterSha256": "f4c5cdc9ae79d3c7edefe67e4e53f4c97cc66a4b005c0ae313972528c674d633",
+      "masterBytes": 97454,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/command-baseline.glb",
+      "role": "comparison-only",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.5427967287221236,
+            0.24752557665211228,
+            0.059939237830608505
+          ],
+          "name": "amber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.9046611785888672,
+              0.4125426113605499,
+              0.09989872574806213,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "version": "0.2.1-blender.1",
+      "bytes": 13416,
+      "sha256": "69993a8e5e10322bbbf891ec08f56109534596d9eab6aeae22e8163281828adb",
+      "gitBlobSha": "acf5bc9ca95037fb6b615ea119366e97293a4e23",
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          5.5,
+          4.0
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "triangles": 120,
+      "primitives": 6,
+      "unusedUV": 6,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "navy",
+        "amber",
+        "titanium",
+        "white",
+        "cyan"
+      ],
+      "masterSha256": "98a7ba27b5d053ce464a2482e13c9f14e70fdee2cdcfbfee2d7169e2e636049d",
+      "masterBytes": 97033,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/power.glb",
+      "role": "development-candidate",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.5427967287221236,
+            0.24752557665211228,
+            0.059939237830608505
+          ],
+          "name": "amber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.9046611785888672,
+              0.4125426113605499,
+              0.09989872574806213,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "version": "0.2.1-blender.1",
+      "bytes": 10912,
+      "sha256": "63b30621303125374e1893bf3e1e62901bc1c1b64857e75c8d4a7f77d8ccfba8",
+      "gitBlobSha": "89bba3bb8f7c50ab7cafc7daa445ac4de6663956",
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -2.0
+        ],
+        [
+          4.0,
+          4.5,
+          2.0
+        ]
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "triangles": 84,
+      "primitives": 6,
+      "unusedUV": 6,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "white",
+        "titanium",
+        "navy",
+        "cyan",
+        "amber"
+      ],
+      "masterSha256": "0a7111411844780ba2a678fbb8332dea24759b7ff23ab5a686030aa142890cc4",
+      "masterBytes": 95973,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/research.glb",
+      "role": "development-candidate",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.5427967287221236,
+            0.24752557665211228,
+            0.059939237830608505
+          ],
+          "name": "amber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.9046611785888672,
+              0.4125426113605499,
+              0.09989872574806213,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "version": "0.2.1-blender.1",
+      "bytes": 11668,
+      "sha256": "163802e45f33745e5aee55424a5708748693df89f12af62ba2757dce77d73ebe",
+      "gitBlobSha": "6c63670856d63270c25c69605a1e9cf1b9839b54",
+      "bounds": [
+        [
+          -2.0,
+          0.0,
+          -4.0
+        ],
+        [
+          2.0,
+          5.0,
+          4.0
+        ]
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "triangles": 108,
+      "primitives": 5,
+      "unusedUV": 5,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "navy",
+        "titanium",
+        "cyan",
+        "white"
+      ],
+      "masterSha256": "de6b546950c13807c90b02450e586d79e469a3d2723c43d4748ceaef4a606e8b",
+      "masterBytes": 95640,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/data.glb",
+      "role": "development-candidate",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "version": "0.2.1-blender.1",
+      "bytes": 12760,
+      "sha256": "4d715f3b17dc44220700ded5e95e02bd514991ae29d1f2fb731596e824418642",
+      "gitBlobSha": "0301292e211d75315d495a63c62ca6d21fa5e342",
+      "bounds": [
+        [
+          -4.0,
+          0.0,
+          -4.0
+        ],
+        [
+          4.0,
+          4.0,
+          4.0
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "triangles": 108,
+      "primitives": 6,
+      "unusedUV": 6,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "titanium",
+        "navy",
+        "cyan",
+        "white",
+        "amber"
+      ],
+      "masterSha256": "e4e1b4e21049a3c0e1c3e60be24cd129541e1886a330d9384abe644e836d75dc",
+      "masterBytes": 96696,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/bio.glb",
+      "role": "development-candidate",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.5427967287221236,
+            0.24752557665211228,
+            0.059939237830608505
+          ],
+          "name": "amber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.9046611785888672,
+              0.4125426113605499,
+              0.09989872574806213,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    },
+    {
+      "id": "hangar",
+      "version": "0.2.1-blender.1",
+      "bytes": 15184,
+      "sha256": "01d23e8d0baf9c1ebedd476fe8d19780a02fee6e990d485baa18b92d21f17bcd",
+      "gitBlobSha": "b0f4e79df039865625d628babc3f996f1ae589dd",
+      "bounds": [
+        [
+          -6.0,
+          0.0,
+          -4.0
+        ],
+        [
+          6.0,
+          5.0,
+          4.0
+        ]
+      ],
+      "footprint": [
+        3,
+        2
+      ],
+      "triangles": 144,
+      "primitives": 6,
+      "unusedUV": 6,
+      "degenerateTriangles": 0,
+      "materials": [
+        "line",
+        "titanium",
+        "white",
+        "navy",
+        "cyan",
+        "amber"
+      ],
+      "masterSha256": "f97655c6317bff891d78d1dbd717192a2e0c3c7dd079d13308fb1f5283aae0da",
+      "masterBytes": 97800,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "path": "wor12d/design/design02/blender-v021/glb/hangar.glb",
+      "role": "development-candidate",
+      "pivotMeters": [
+        0,
+        0,
+        0
+      ],
+      "rights": "HOLD: internal development/test candidate; commercial release rights review pending",
+      "materialProperties": [
+        {
+          "doubleSided": true,
+          "name": "line",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.022173885256052017,
+              0.040915198624134064,
+              0.07421357184648514,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "titanium",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.12743768095970154,
+              0.17464740574359894,
+              0.2581828534603119,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "white",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.8796223998069763,
+              0.9130986332893372,
+              0.9473065137863159,
+              1
+            ],
+            "metallicFactor": 0.44999998807907104,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "name": "navy",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.005605391692370176,
+              0.011612244881689548,
+              0.026241222396492958,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.10096164150880327,
+            0.4034659069166935,
+            0.4794616532111817
+          ],
+          "name": "cyan",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.16826939582824707,
+              0.672443151473999,
+              0.7991027235984802,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        },
+        {
+          "doubleSided": true,
+          "emissiveFactor": [
+            0.5427967287221236,
+            0.24752557665211228,
+            0.059939237830608505
+          ],
+          "name": "amber",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.9046611785888672,
+              0.4125426113605499,
+              0.09989872574806213,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.6499999761581421
+          }
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "independentBinaryChecks": 90,
+    "archiveCRC": "PASS",
+    "khronosUserRun": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 41,
+      "numHints": 0,
+      "scope": "7 exports; raw report inspected; no independent rerun"
+    },
+    "threeUserRun": {
+      "ok": true,
+      "stats": [
+        {
+          "id": "command",
+          "triangles": 816,
+          "drawCalls": 6,
+          "renderedTriangles": 816
+        },
+        {
+          "id": "power",
+          "triangles": 120,
+          "drawCalls": 6,
+          "renderedTriangles": 120
+        },
+        {
+          "id": "research",
+          "triangles": 84,
+          "drawCalls": 6,
+          "renderedTriangles": 84
+        },
+        {
+          "id": "data",
+          "triangles": 108,
+          "drawCalls": 5,
+          "renderedTriangles": 108
+        },
+        {
+          "id": "bio",
+          "triangles": 108,
+          "drawCalls": 6,
+          "renderedTriangles": 108
+        },
+        {
+          "id": "hangar",
+          "triangles": 144,
+          "drawCalls": 6,
+          "renderedTriangles": 144
+        }
+      ],
+      "scene": {
+        "drawCalls": 36,
+        "triangles": 1392
+      },
+      "renderer": "WebKit WebGL"
+    },
+    "dependencies": {
+      "three": "0.170.0",
+      "gltf-validator": "2.0.0-dev.3.10",
+      "playwright": "1.51.1"
+    },
+    "images": {
+      "blender-output/command_after.png": {
+        "dimensions": [
+          1200,
+          900
+        ],
+        "sha256": "75ce8e55ce92e3620f51ba35eecdd2d89bef2dc1f85d04d4635d2dcbbfcb7521",
+        "bytes": 1157525
+      },
+      "blender-output/command_before.png": {
+        "dimensions": [
+          1200,
+          900
+        ],
+        "sha256": "142c5a51a46baa83934c2e03c433f8b600ebe2d1167eb5bc4c62f2b7583c4db4",
+        "bytes": 1058940
+      },
+      "blender-output/outpost.png": {
+        "dimensions": [
+          1200,
+          900
+        ],
+        "sha256": "46c4c5d9554aa81dee4605421d7c09793827a25c4c8e1c02fd0831865b9ee8a3",
+        "bytes": 1157423
+      },
+      "blender-output-three.png": {
+        "dimensions": [
+          1200,
+          900
+        ],
+        "sha256": "6cd0cf872aeb9ba8baebd30f02be71281d6db13e756666263c9d3302cd75e250",
+        "bytes": 40160
+      }
+    },
+    "originalReports": {
+      "blender-output-khronos.json": "8db3cea5b8c2258a2016f9000ca0f01a13473182209ce81eb5e7dd42f96007ca",
+      "blender-output-three.json": "07544de6aaaad6821715736adddaa5385a3fdb71bea705d9a80a92966402771a",
+      "package-lock.json": "c6ecbf84185a4fa8e9cca899fb11459cdae5248a29857b39adeea707f805448c"
+    },
+    "limits": [
+      "No independent Blender reopen",
+      "No independent Khronos/Three.js rerun",
+      "No iPhone/thermal/native test for this version",
+      "No final visual quality or release rights approval",
+      "No exact byte reproducibility claim for Blender exports",
+      "Old 708 triangle device measurement does not apply"
+    ]
+  },
+  "status": "PARTIAL / HOLD",
+  "provenance": "original procedural AI-assisted cuboid geometry, no external texture/reference pixels in inspected GLBs; design preference existing simple shape candidate; rights HOLD"
+}
