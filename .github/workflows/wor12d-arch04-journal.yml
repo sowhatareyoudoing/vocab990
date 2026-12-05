@@ -32,4 +32,4 @@ jobs:
         id: install
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Node checks
-        run: node --test tests/arch04-journal.test.mjs
+        run: node --test --test-concurrency=1 tests/arch04-journal.test.mjs tests/arch04-journal-crash.test.mjs

@@ -3,7 +3,7 @@ import {DatabaseSync} from "node:sqlite";
 import {createHash} from "node:crypto";
 import {isDeepStrictEqual as eq} from "node:util";
 import {initial,validate,stage,readback} from "../core-loop/transaction.mjs";
-const VERSION="arch04-journal-v1",sha=s=>createHash("sha256").update(s,"utf8").digest("hex"),json=JSON.stringify;
+const VERSION="arch04-journal-v2",sha=s=>createHash("sha256").update(s,"utf8").digest("hex"),json=JSON.stringify;
 const genesis=sha(json({version:VERSION,pin:initial().pin}));
 const ok=(p,m)=>{if(!p)throw Error(m);};
 const copy=structuredClone;
@@ -34,6 +34,7 @@ function record(a,b,boundary){
  const d=delta(a,b),idx=index(b),payload=json(d),digest=sha(json([VERSION,boundary,idx,payload]));
  return {...idx,previous:boundary,payload,digest};
 }
+function paidIndex(s){const paid=new Map(),events=new Map(s.world.journal.filter(x=>x.kind==="reward").map(x=>[x.payload.eventId,x.payload]));for(const row of s.world.ledger)if(row.kind==="reward"){const e=events.get(row.sourceId);ok(e&&row.delta===1,"paid-index-oracle");paid.set(e.cardId,{cardId:e.cardId,eventId:e.eventId,occurredAtMs:e.occurredAtMs});}return [...paid.values()].sort((a,b)=>a.cardId<b.cardId?-1:a.cardId>b.cardId?1:0);}
 function checkpoint(s,boundary){
  const payload=json(s);return {ordinal:s.revision,boundary,payload,digest:sha(json([VERSION,s.revision,boundary,payload]))};
 }
@@ -54,23 +55,25 @@ function verified(bundle,{anchor=null}={}){
  }
  ok(cpSeen&&eq(head,{ordinal:s.revision,boundary}),"head-mismatch");
  if(anchor)ok(eq(head,anchor),"external-anchor-mismatch");
- validate(s);return {snapshot:s,head};
+ validate(s);ok(eq(bundle.paid,paidIndex(s)),"paid-index-mismatch");return {snapshot:s,head};
 }
 export function openJournal(path,{clock=Date.now,afterWrite,checkpointEvery=128,anchor=null}={}){
  ok(Number.isSafeInteger(checkpointEvery)&&checkpointEvery>0,"checkpoint-interval");
- const db=new DatabaseSync(path);let cached=null;
- try{db.exec("PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout=5000; CREATE TABLE IF NOT EXISTS jhead (id INTEGER PRIMARY KEY CHECK(id=1), ordinal INTEGER NOT NULL, boundary TEXT NOT NULL); CREATE TABLE IF NOT EXISTS jrows (ordinal INTEGER PRIMARY KEY, commandId TEXT NOT NULL UNIQUE, eventId TEXT UNIQUE, worldId TEXT UNIQUE, previous TEXT NOT NULL, payload TEXT NOT NULL, digest TEXT NOT NULL); CREATE TABLE IF NOT EXISTS jcheckpoint (id INTEGER PRIMARY KEY CHECK(id=1), ordinal INTEGER NOT NULL, boundary TEXT NOT NULL, payload TEXT NOT NULL, digest TEXT NOT NULL)");}
+ const db=new DatabaseSync(path);let cached=null,cachedVersion=null,observedVersion=null;
+ const dataVersion=()=>db.prepare("PRAGMA data_version").get().data_version;
+ try{ok(!db.prepare("SELECT name FROM sqlite_master WHERE type=\'table\' AND name=\'snapshot\'").get(),"foreign-snapshot-db");db.exec("PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA busy_timeout=5000; CREATE TABLE IF NOT EXISTS jhead (id INTEGER PRIMARY KEY CHECK(id=1), ordinal INTEGER NOT NULL, boundary TEXT NOT NULL); CREATE TABLE IF NOT EXISTS jrows (ordinal INTEGER PRIMARY KEY, commandId TEXT NOT NULL UNIQUE, eventId TEXT UNIQUE, worldId TEXT UNIQUE, previous TEXT NOT NULL, payload TEXT NOT NULL, digest TEXT NOT NULL); CREATE TABLE IF NOT EXISTS jcheckpoint (id INTEGER PRIMARY KEY CHECK(id=1), ordinal INTEGER NOT NULL, boundary TEXT NOT NULL, payload TEXT NOT NULL, digest TEXT NOT NULL); CREATE TABLE IF NOT EXISTS jpaid (cardId TEXT PRIMARY KEY, eventId TEXT NOT NULL UNIQUE, occurredAtMs INTEGER NOT NULL)");}
  catch(e){db.close();throw e;}
  const head=()=>db.prepare("SELECT ordinal,boundary FROM jhead WHERE id=1").get();
- const bundle=()=>{const h=head(),cp=db.prepare("SELECT ordinal,boundary,payload,digest FROM jcheckpoint WHERE id=1").get(),records=db.prepare("SELECT ordinal,commandId,eventId,worldId,previous,payload,digest FROM jrows ORDER BY ordinal").all().map(x=>({...x}));if(!h){ok(!cp&&!records.length,"missing-head");return null;}return {version:VERSION,head:{...h},checkpoint:cp?{...cp}:null,records};};
+ const bundle=()=>{const h=head(),cp=db.prepare("SELECT ordinal,boundary,payload,digest FROM jcheckpoint WHERE id=1").get(),records=db.prepare("SELECT ordinal,commandId,eventId,worldId,previous,payload,digest FROM jrows ORDER BY ordinal").all().map(x=>({...x}));const paid=db.prepare("SELECT cardId,eventId,occurredAtMs FROM jpaid ORDER BY cardId").all().map(x=>({...x}));if(!h){ok(!cp&&!records.length&&!paid.length,"missing-head");return null;}return {version:VERSION,head:{...h},checkpoint:cp?{...cp}:null,records,paid};};
  const full=()=>{const b=bundle();return b?verified(b):null;};
- const current=()=>{const h=head();if(!h){ok(!cached,"missing-head");return full();}if(cached&&eq({...h},cached.head))return cached;return full();};
+ const current=()=>{const h=head();if(!h){ok(!cached,"missing-head");return full();}if(cached&&cachedVersion===observedVersion&&eq({...h},cached.head))return cached;return full();};
  const writeHead=h=>db.prepare("INSERT INTO jhead VALUES(1,?,?) ON CONFLICT(id) DO UPDATE SET ordinal=excluded.ordinal,boundary=excluded.boundary").run(h.ordinal,h.boundary);
  const writeCP=c=>db.prepare("INSERT INTO jcheckpoint VALUES(1,?,?,?,?) ON CONFLICT(id) DO UPDATE SET ordinal=excluded.ordinal,boundary=excluded.boundary,payload=excluded.payload,digest=excluded.digest").run(c.ordinal,c.boundary,c.payload,c.digest);
  const writeRow=r=>db.prepare("INSERT INTO jrows VALUES(?,?,?,?,?,?,?)").run(r.ordinal,r.commandId,r.eventId,r.worldId,r.previous,r.payload,r.digest);
- function tx(fn){db.exec("BEGIN IMMEDIATE");try{const result=fn();db.exec("COMMIT");return result;}catch(e){db.exec("ROLLBACK");cached=null;throw e;}}
- try{cached=tx(()=>full());if(anchor)ok(cached&&eq(cached.head,anchor),"external-anchor-mismatch");}catch(e){db.close();throw e;}
- const update=v=>{cached=v;return copy(v.snapshot);};
+ const writePaid=p=>db.prepare("INSERT INTO jpaid VALUES(?,?,?) ON CONFLICT(cardId) DO UPDATE SET eventId=excluded.eventId,occurredAtMs=excluded.occurredAtMs").run(p.cardId,p.eventId,p.occurredAtMs);
+ function tx(fn){db.exec("BEGIN IMMEDIATE");try{observedVersion=dataVersion();const result=fn();db.exec("COMMIT");return result;}catch(e){db.exec("ROLLBACK");cached=null;throw e;}}
+ try{cached=tx(()=>full());cachedVersion=observedVersion;if(anchor)ok(cached&&eq(cached.head,anchor),"external-anchor-mismatch");}catch(e){db.close();throw e;}
+ const update=v=>{cached=v;cachedVersion=observedVersion;return copy(v.snapshot);};
  return {
   close:()=>db.close(),
   init:async()=>update(tx(()=>{const old=current();if(old)return old;const s=initial(),h={ordinal:0,boundary:genesis};writeHead(h);writeCP(checkpoint(s,genesis));return {snapshot:s,head:h};})),
@@ -80,12 +83,12 @@ export function openJournal(path,{clock=Date.now,afterWrite,checkpointEvery=128,
    const c=copy(command);const result=tx(()=>{
     const v=current();ok(v,"not-initialized");const out=stage(v.snapshot,c,expected,clock());if(out.status!=="staged")return {v,status:out.status};
     const row=record(v.snapshot,out.snapshot,v.head.boundary),h={ordinal:row.ordinal,boundary:row.digest};
-    writeRow(row);if(h.ordinal%checkpointEvery===0)writeCP(checkpoint(out.snapshot,h.boundary));writeHead(h);afterWrite?.();
+    writeRow(row);if(c.kind==="recall"&&out.snapshot.world.ledger.length>v.snapshot.world.ledger.length){const e=out.snapshot.world.journal.at(-1).payload;writePaid({cardId:e.cardId,eventId:e.eventId,occurredAtMs:e.occurredAtMs});}if(h.ordinal%checkpointEvery===0)writeCP(checkpoint(out.snapshot,h.boundary));writeHead(h);afterWrite?.();
     return {v:{snapshot:out.snapshot,head:h},status:out.status};
    });return {status:result.status,snapshot:update(result.v)};
   },
-  readback:async command=>{const v=tx(()=>full());ok(v,"not-initialized");cached=v;return readback(copy(v.snapshot),copy(command),clock());},
+  readback:async command=>{const v=tx(()=>full());ok(v,"not-initialized");cached=v;cachedVersion=observedVersion;return readback(copy(v.snapshot),copy(command),clock());},
   exportBackup:async()=>tx(()=>{const b=bundle();ok(b,"not-initialized");verified(b);return json(b);}),
-  restoreEmpty:async raw=>{ok(typeof raw==="string"&&raw.length<=128000000,"backup-size");const b=JSON.parse(raw),v=verified(b);return update(tx(()=>{ok(!current(),"restore-target-not-empty");for(const row of b.records)writeRow(row);writeCP(b.checkpoint);writeHead(v.head);afterWrite?.();return v;}));}
+  restoreEmpty:async raw=>{ok(typeof raw==="string"&&raw.length<=128000000,"backup-size");const b=JSON.parse(raw),v=verified(b);return update(tx(()=>{ok(!current(),"restore-target-not-empty");for(const row of b.records)writeRow(row);for(const p of b.paid)writePaid(p);writeCP(b.checkpoint);writeHead(v.head);afterWrite?.();return v;}));}
  };
 }

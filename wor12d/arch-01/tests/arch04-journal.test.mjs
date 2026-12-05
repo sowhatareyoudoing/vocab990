@@ -17,16 +17,16 @@ test("append journal, checkpoint, concurrent CAS, rollback, exact backup and ext
  assert.throws(()=>openJournal(p,{anchor:receipt}),/external-anchor-mismatch/);
  const tamper=JSON.parse(backup);tamper.records.pop();await assert.rejects(open(join(dir,"bad.db")).restoreEmpty(JSON.stringify(tamper)),/checkpoint-range|head-mismatch/);
  const raw=new DatabaseSync(p);try{raw.prepare("UPDATE jrows SET payload=? WHERE ordinal=1").run("{}");}finally{raw.close();}
- await assert.rejects(a.load(),/journal-chain/);assert.throws(()=>openJournal(p),/journal-chain/);
+ await assert.rejects(a.execute(h.s.revision,h.make("end")),/journal-chain/);await assert.rejects(a.load(),/journal-chain/);assert.throws(()=>openJournal(p),/journal-chain/);
  }finally{for(const d of opened)d.close();rmSync(dir,{recursive:true,force:true});}
 });
 test("missing head is corruption, not empty",async()=>{
  const dir=mkdtempSync(join(tmpdir(),"arch04-head-")),p=join(dir,"a.db");try{const a=openJournal(p);await a.init();a.close();const raw=new DatabaseSync(p);raw.exec("DELETE FROM jhead");raw.close();assert.throws(()=>openJournal(p),/missing-head/);}finally{rmSync(dir,{recursive:true,force:true});}
 });
-test("actual SQLite end-to-end comparison, same mixed history, no fake currency",{timeout:120000},async()=>{
+test("actual SQLite end-to-end comparison, same mixed history, no fake currency",{timeout:240000},async()=>{
  const dir=mkdtempSync(join(tmpdir(),"arch04-perf-"));try{
  const h=harness();h.start();for(let i=0;i<10;i++)h.learn();h.commit(h.world({kind:"build",instanceId:h.id("bld"),typeId:"research",x:0,z:0,turn:0}));
- for(let i=0;i<256;i++)h.commit(h.world({kind:"move",instanceId:"bld_0000000000000003",x:3,z:i%2?4:3}));
+ for(let i=0;i<1024;i++)h.commit(h.world({kind:"move",instanceId:"bld_0000000000000003",x:3,z:i%2?4:3}));
  const runs=[];
  for(const [name,open] of [["snapshot",openCoreSqlite],["journal",openJournal]]){
  const p=join(dir,name+".db"),d=open(p,{clock:()=>T});await d.init();const times=[];let rev=0;
