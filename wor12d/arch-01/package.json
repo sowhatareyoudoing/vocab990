@@ -11,11 +11,13 @@
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "node ../core/domain.test.mjs && npm run test:unit",
-    "test:browser": "node --test tests/browser.spec.mjs tests/integration.browser.mjs",
-    "test:unit": "node --test tests/world.test.mjs tests/sqlite.test.mjs tests/integration.test.mjs",
+    "test:browser": "node --test tests/browser.spec.mjs tests/integration.browser.mjs tests/slice.browser.mjs",
+    "test:unit": "node --test tests/world.test.mjs tests/sqlite.test.mjs tests/integration.test.mjs tests/slice.test.mjs",
     "assets:integration": "node scripts/pack-integration-assets.mjs",
-    "predev": "npm run assets:integration",
-    "prebuild": "npm run assets:integration"
+    "predev": "npm run assets:integration && npm run assets:design02",
+    "prebuild": "npm run assets:integration && npm run assets:design02",
+    "assets:design02": "node scripts/pack-design02.mjs",
+    "build:release": "vite build --mode release"
   },
   "dependencies": {
     "react": "19.1.1",

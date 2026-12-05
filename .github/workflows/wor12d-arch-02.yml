@@ -1,0 +1,69 @@
+name: WOR12D ARCH-02
+on:
+  push:
+    branches: [integration/wor12d-vertical-slice]
+    paths: ['wor12d/**', '.github/workflows/wor12d-arch-02.yml']
+permissions:
+  contents: read
+concurrency:
+  group: wor12d-arch-02-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Require committed lock
+        run: |
+          test -f package-lock.json
+      - name: Install from lock
+        id: install
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Node checks
+        run: npm test
+      - name: Production build
+        run: npm run build
+      - name: Release build must be blocked
+        run: |
+          if npm run build:release > release-gate.log 2>&1; then cat release-gate.log; exit 1; fi
+          grep -q release-packaging-HOLD release-gate.log
+      - name: Install test browsers
+        run: |
+          if [ "$RUNNER_OS" = Linux ]; then npx --no-install playwright install --with-deps chromium webkit; else npx --no-install playwright install chromium webkit; fi
+      - name: Actual UI and storage tests
+        run: |
+          node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5173 --strictPort > vite-ci.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..60}; do
+            if ! kill -0 "$pid" 2>/dev/null; then cat vite-ci.log; exit 1; fi
+            if curl -fsS http://127.0.0.1:5173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:5173/ >/dev/null
+          npm run test:browser
+      - name: Dependency audit (high or critical blocks)
+        if: always() && steps.install.outcome == 'success'
+        run: npm audit --audit-level=high --json > audit.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wor12d-arch02-${{ matrix.os }}
+          path: |
+            wor12d/arch-01/package-lock.json
+            wor12d/arch-01/audit.json
+            wor12d/arch-01/vite-ci.log
+          if-no-files-found: warn
+          retention-days: 7

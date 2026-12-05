@@ -2,10 +2,10 @@ import * as T from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
 import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 import {CELL,MODELS,pivot,worldCell,footprint} from "./domain.mjs";
-export async function mount(host,onPick,onError){
+export async function mount(host,onPick,onError,assetDir="integration-assets"){
   const loader=new GLTFLoader(),models=new Map();
   const loaded=await Promise.all(Object.keys(MODELS).map(async id=>{
-    const gltf=await loader.loadAsync(import.meta.env.BASE_URL+"integration-assets/"+id+".glb");
+    const gltf=await loader.loadAsync(import.meta.env.BASE_URL+assetDir+"/"+id+".glb");
     const b=new T.Box3().setFromObject(gltf.scene),[w,d]=MODELS[id].size;
     if(b.isEmpty()||Math.abs(b.min.x+w*CELL/2)>1e-4||Math.abs(b.max.x-w*CELL/2)>1e-4||Math.abs(b.min.z+d*CELL/2)>1e-4||Math.abs(b.max.z-d*CELL/2)>1e-4||Math.abs(b.min.y)>1e-4||!Number.isFinite(b.max.y))throw Error("asset bounds/pivot "+id);
     return [id,gltf.scene];

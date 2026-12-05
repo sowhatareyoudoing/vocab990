@@ -1,3 +1,7 @@
 import {defineConfig} from "vite";
 import {fileURLToPath} from "node:url";
-export default defineConfig({build:{rollupOptions:{input:{main:fileURLToPath(new URL("./index.html",import.meta.url)),integration:fileURLToPath(new URL("./integration.html",import.meta.url))}}}});
+import {assertPackage} from "./src/slice/content.mjs";
+export default defineConfig(({mode})=>{
+  assertPackage(mode==="release"?"release":"synthetic-test");
+  return {build:{rollupOptions:{input:Object.fromEntries(["index","integration","slice"].map(x=>[x,fileURLToPath(new URL("./"+x+".html",import.meta.url))]))}}};
+});
