@@ -1,0 +1,21 @@
+name: WOR12D LEARN-01
+on:
+  push:
+    branches: [feature/wor12d-learn-01]
+    paths: ['wor12d/learning/**', '.github/workflows/wor12d-learn-01.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea528caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: node --test wor12d/learning/engine.test.mjs
