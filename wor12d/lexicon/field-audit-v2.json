@@ -1,0 +1,2645 @@
+{
+  "schemaVersion": 1,
+  "scope": "LEX03_RESEARCH_ONLY",
+  "parentBlob": "737a691d62f7857247cd87c0b4bfbee1d5c05383",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7438774597",
+  "reviewer": {
+    "role": "same conversational AI",
+    "blindAI": "NOT_RUN",
+    "human": "NOT_RUN",
+    "reason": "no separate model invocation available; no external outreach authorized"
+  },
+  "sourceLicense": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+  "sourceVersionLimit": "live pages, exact revisions/hash unavailable; no raw source definitions/quotations/entries stored; do not count as independent direct dictionary gate",
+  "cycle": {
+    "editorialPasses": 1,
+    "correctionRecheckPasses": 1,
+    "activeTimeMs": null,
+    "activeTimeStatus": "NOT_MEASURED separately; connector structural recheck only"
+  },
+  "rows": [
+    {
+      "id": "draft-legacy-1-1",
+      "headword": "confirm",
+      "note": "예약의 유효성 확인과 예약 확정 의미가 혼재할 수 있음; 정확한 용례 근거 부족, 표현 유지",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/confirm",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 3–4 (193–209); exact booking sense not established",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/confirm",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 3–4 (193–209); exact booking sense not established",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "exact booking-confirmation sense not established"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-1-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/confirm",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-1-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/confirm",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-1-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/confirm",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/confirm",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 3–4 (193–209); exact booking sense not established",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-2-1",
+      "headword": "attend",
+      "note": "회의 참석 목적어 직접 연결 적절",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/attend",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4 (226–230)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/attend",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4 (226–230)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-2-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-2-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-2-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/attend",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4 (226–230)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "headword": "deliver",
+      "note": "물품 배송 뜻과 to 문형 적절; 미국 영어 예문에서 front desk가 더 명확",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deliver",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4 (220–225)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deliver",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4 (220–225)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-3-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-3-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-3-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deliver",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4 (220–225)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deliver",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 4, line 224",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English collocation observed, translation not independently verified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 문맥 명확화; 원래 문장도 가능한 표현"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-4-1",
+      "headword": "reservation",
+      "note": "숙박·교통 예약 가산 의미 한정",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/reservation",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 8 (181–185)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/reservation",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 8 (181–185)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-4-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/reservation",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-4-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/reservation",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-4-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/reservation",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/reservation",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 8 (181–185)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "headword": "customer",
+      "note": "고객 뜻 적절; assist의 일반 의미는 돕다, 응대하다 문맥 의존",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/customer",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 2 (168–171)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/customer",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 2 (168–171)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-5-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-5-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-5-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/customer",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 2 (168–171)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "assist 의미 범위와 번역 직접 대응"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "assist 의미 직접 대응"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-6-1",
+      "headword": "meeting",
+      "note": "회의 의미 가산; 동명사와 구분",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/meeting",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun 2 (219–232)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/meeting",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun 2 (219–232)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-6-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/meeting",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-6-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/meeting",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-6-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/meeting",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/meeting",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun 2 (219–232)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-7-1",
+      "headword": "submit",
+      "note": "제출 의미 한정; 해당 문형은 목적어를 취하나 submit 전체의 타동성 단정 금지",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/submit",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 3 (171–175)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/submit",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 3 (171–175)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-7-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-7-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-7-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/submit",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 3 (171–175)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "슬롯 문형과 표제어 전체 타동성 구분"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-legacy-8-1",
+      "headword": "deadline",
+      "note": "부강세 표기 누락; 한 가지 규약 내에서 보완",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deadline",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 1 (180–182)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deadline",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 1 (180–182)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "major",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-8-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/deadline",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "표기 통일 및 부강세 복구; CMU 기존 관측과 Wiktionary pronunciation 일치 후보; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "REVISE",
+          "severity": "major",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-8-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/deadline",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "secondary stress restored in IPA; exact convention independently unresolved"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-legacy-8-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/deadline",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/deadline",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Noun 1 (180–182)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "LEGACY_B0",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-1-1",
+      "headword": "water",
+      "note": "물질명사 물; 미국 영어 모음 변이 및 음성적 flap 구분",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/water",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun liquid subsense (412–428)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/water",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun liquid subsense (412–428)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-1-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/water",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "미국 영어 broad IPA 표기 규약 통일; 일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-1-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/water",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "REVISE",
+          "severity": "major",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-1-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/water",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/water",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun liquid subsense (412–428)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "AI_AUTHORED",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-2-1",
+      "headword": "open",
+      "note": "물리적 열기에서 자동사도 가능; 이번 슬롯은 타동 용법만",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/open",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 1.1 (1203–1214)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/open",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 1.1 (1203–1214)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-2-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/open",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-2-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/open",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-2-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            },
+            {
+              "url": "https://en.wiktionary.org/wiki/open",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Pronunciation",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "reference fact; not exact IPA convention certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/open",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Verb 1.1 (1203–1214)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "타동 용법 한정 명시"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "AI_AUTHORED",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-3-1",
+      "headword": "book",
+      "note": "읽는 책 의미, 동사 예약 의미와 분리",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/book",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun 2–3 (305–335)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/book",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun 2–3 (305–335)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-3-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-3-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-3-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/book",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 1 > Noun 2–3 (305–335)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "AI_AUTHORED",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-3-2",
+      "headword": "book",
+      "note": "예약 동사; 명사와 별도 카드",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/book",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 2 > Verb 2 (1088–1099)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/book",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 2 > Verb 2 (1088–1099)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-3-2",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-3-2",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-3-2",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/book",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 2 > Verb 2 (1088–1099)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "AI_AUTHORED",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    },
+    {
+      "id": "draft-new-4-1",
+      "headword": "help",
+      "note": "사람 목적어만 취하는 문형과 원형/to 부정사 문형 모두 제시",
+      "fields": {
+        "pos": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/help",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 2 > Verb 1 (633–640)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "POS observed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "meaningKo": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/help",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 2 > Verb 1 (633–640)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "English sense only; Korean gloss same-AI assessed"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "ipa": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-4-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "일관된 규약 명시"
+        },
+        "stress": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-4-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "variants": {
+          "initial": "HOLD",
+          "severity": "unresolved",
+          "editorialRecheck": "HOLD",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "family": "CMUdict",
+              "version": "1.1.3",
+              "locator": "LEX02 cmu-observations.json row draft-new-4-1",
+              "scope": "prior mechanical comparison, not independent IPA certification"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "full dialect/meaning-essential variant assessment not established"
+        },
+        "grammar": {
+          "initial": "REVISE",
+          "severity": "minor",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [
+            {
+              "url": "https://en.wiktionary.org/wiki/help",
+              "version": "live page observed 2026-12-05; exact revision not pinned",
+              "family": "Wiktionary community; exact entry lineage not established; NOT counted as independent family",
+              "locator": "English > Etymology 2 > Verb 1 (633–640)",
+              "license": "CC BY-SA 4.0/GFDL original text; third-party material excluded; factual comparison only",
+              "coverage": "selected sense/use only; full pattern unverified"
+            }
+          ],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "연어의 직접 목적어 문형 누락 보완"
+        },
+        "collocations": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "examples": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        },
+        "translation": {
+          "initial": "PASS",
+          "severity": "none-found",
+          "editorialRecheck": "PASS",
+          "finalDisposition": "HOLD",
+          "method": "SAME_AI_EDITORIAL_NOT_BLIND",
+          "referenceEvidence": [],
+          "independentHuman": "NOT_RUN",
+          "independentAI": "NOT_RUN",
+          "reason": "no additional editorial issue detected; independent QC floor unmet"
+        }
+      },
+      "rights": {
+        "status": "HOLD",
+        "origin": "AI_AUTHORED",
+        "referenceUse": "factual comparison only",
+        "distribution": "NOT_CLEARED",
+        "independentAuthorship": "NOT_CERTIFIED",
+        "derivativeDatabase": "NOT_CLEARED",
+        "notices": "source references only; release notices not approved",
+        "reviewerRights": "N/A no external reviewer",
+        "appStore": "HOLD"
+      },
+      "status": "HOLD"
+    }
+  ],
+  "changes": [
+    {
+      "id": "draft-legacy-1-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/kənˈfɜːrm/",
+      "after": "/kənˈfɝm/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-1-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-2-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/əˈtend/",
+      "after": "/əˈtɛnd/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-2-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/dɪˈlɪvər/",
+      "after": "/dɪˈlɪvɚ/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-3-1",
+      "path": "examples",
+      "field": "examples",
+      "before": [
+        {
+          "en": "The courier will deliver the package to reception.",
+          "ko": "택배 기사가 안내 데스크에 소포를 배달할 것이다."
+        }
+      ],
+      "after": [
+        {
+          "en": "The courier will deliver the package to the front desk.",
+          "ko": "택배 기사가 안내 데스크에 소포를 배달할 것이다."
+        }
+      ],
+      "reason": "미국 영어 문맥 명확화; 원래 문장도 가능한 표현",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-4-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/ˌrezərˈveɪʃən/",
+      "after": "/ˌrɛzɚˈveɪʃən/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-4-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/ˈkʌstəmər/",
+      "after": "/ˈkʌstəmɚ/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "path": "collocations",
+      "field": "collocations",
+      "before": [
+        {
+          "en": "assist a customer",
+          "ko": "고객을 응대하다"
+        }
+      ],
+      "after": [
+        {
+          "en": "assist a customer",
+          "ko": "고객을 돕다"
+        }
+      ],
+      "reason": "assist 의미 범위와 번역 직접 대응",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-5-1",
+      "path": "examples",
+      "field": "translation",
+      "before": [
+        {
+          "en": "A colleague will assist the next customer.",
+          "ko": "동료가 다음 고객을 응대할 것이다."
+        }
+      ],
+      "after": [
+        {
+          "en": "A colleague will assist the next customer.",
+          "ko": "동료가 다음 고객을 도와줄 것이다."
+        }
+      ],
+      "reason": "assist 의미 직접 대응",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-6-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/ˈmiːtɪŋ/",
+      "after": "/ˈmitɪŋ/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-6-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-7-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-7-1",
+      "path": "grammar.noteKo",
+      "field": "grammar",
+      "before": "제출물을 직접 목적어로 쓴다. 제출처는 to, 제출 기한은 by로 나타낼 수 있다.",
+      "after": "이 슬롯은 제출물을 직접 목적어로 취하는 문형이다. 제출처는 to, 제출 기한은 by로 나타낼 수 있다. submit에는 목적어 없이 쓰이는 용법도 있다.",
+      "reason": "슬롯 문형과 표제어 전체 타동성 구분",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-legacy-8-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/ˈdedlaɪn/",
+      "after": "/ˈdɛdˌlaɪn/",
+      "reason": "표기 통일 및 부강세 복구; CMU 기존 관측과 Wiktionary pronunciation 일치 후보",
+      "severity": "major"
+    },
+    {
+      "id": "draft-legacy-8-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "broad US; e for DRESS, teaching length marks, rhotic r",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-1-1",
+      "path": "pronunciation.ipa",
+      "field": "ipa",
+      "before": "/ˈwɔtər/",
+      "after": "/ˈwɔtɚ/",
+      "reason": "미국 영어 broad IPA 표기 규약 통일",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-1-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "draft broad IPA; not independently certified",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-1-1",
+      "path": "pronunciation.variants",
+      "field": "variants",
+      "before": null,
+      "after": [
+        {
+          "ipa": "/ˈwɑtɚ/",
+          "condition": "cot–caught merger",
+          "status": "REFERENCE_CANDIDATE_HOLD"
+        }
+      ],
+      "reason": "미국 영어 방언별 모음 차이; 완전한 변이 목록 아님",
+      "severity": "major"
+    },
+    {
+      "id": "draft-new-2-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "draft broad IPA; not independently certified",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-2-1",
+      "path": "grammar",
+      "field": "grammar",
+      "before": {
+        "transitivity": "transitive",
+        "patterns": [
+          "open + object"
+        ]
+      },
+      "after": {
+        "transitivity": "transitive",
+        "patterns": [
+          "open + object"
+        ],
+        "noteKo": "문이나 창문 등을 여는 타동 용법을 다룬다. 같은 동사가 자동사로 쓰일 수도 있다."
+      },
+      "reason": "타동 용법 한정 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-3-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "draft broad IPA; not independently certified",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-3-2",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "draft broad IPA; not independently certified",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-4-1",
+      "path": "pronunciation.notation",
+      "field": "ipa",
+      "before": "draft broad IPA; not independently certified",
+      "after": "LEX03 proposed broad en-US phonemic IPA: ɛ, i, ɝ/ɚ; no length marks or syllable dots; r consonant; monosyllable stress unmarked; not certified",
+      "reason": "일관된 규약 명시",
+      "severity": "minor"
+    },
+    {
+      "id": "draft-new-4-1",
+      "path": "grammar",
+      "field": "grammar",
+      "before": {
+        "transitivity": "transitive",
+        "patterns": [
+          "help + person + (to) infinitive"
+        ]
+      },
+      "after": {
+        "transitivity": "transitive",
+        "patterns": [
+          "help + person",
+          "help + person + (to) infinitive"
+        ]
+      },
+      "reason": "연어의 직접 목적어 문형 누락 보완",
+      "severity": "minor"
+    }
+  ]
+}
