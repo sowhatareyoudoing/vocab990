@@ -1,0 +1,31 @@
+name: WOR12D CINEMA-01 development smoke
+on:
+  push:
+    branches: [feature/wor12d-cinema-01]
+permissions:
+  contents: read
+jobs:
+  cinema:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: node --check wor12d/cinema-01/preview.mjs
+      - run: node wor12d/cinema-01/test.mjs
+      - run: cp blender-v021/package-lock.json package-lock.json
+        working-directory: wor12d/design/design02
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/design/design02
+      - run: npx --no-install playwright install --with-deps chromium
+        working-directory: wor12d/design/design02
+      - run: node wor12d/cinema-01/browser-test.mjs
+      - run: node wor12d/cinema-01/evidence-test.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cinema-01-shot-evidence
+          path: ${{ runner.temp }}/cinema-evidence
+          if-no-files-found: warn
