@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "scope": "LEX03_RIGHTS_FIRST_REPLACEMENT_FEASIBILITY_ONLY",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7439880321",
+  "baseline": {
+    "commit": "33dfe7b8aa342158bf979f27b4440be89356923d",
+    "blob": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c",
+    "pins": {
+      "pilot-drafts.json": "737a691d62f7857247cd87c0b4bfbee1d5c05383",
+      "pilot-revision-v2.json": "6f72be1b0e6dd31436a5ac8cf926d7213e3635db",
+      "pilot-revision-v3.json": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c",
+      "reference-rights-v3.json": "387a5682d62feae39bf222d30768611dd75daab6",
+      "output-lineage-v3.json": "3974c7fee61e3f668fc347c746feead3e52eb109",
+      "blind-review-reconciliation.json": "97a512cff177306f73e907f993e8df4c005d6fd3"
+    }
+  },
+  "generation": {
+    "author": "ChatGPT AI in existing 04 context",
+    "date": "2026-12-05 KST",
+    "method": "fresh example, translation, collocation and grammar prose generated from selected factual sense and ordinary language knowledge; no new dictionary text retrieved or supplied in generation step; no intentional reuse of disputed sentence",
+    "inputScope": "headword, POS, narrow concept, countability/transitivity, base IPA and prior mechanical/ref evidence only as authoring brief; previous research wording already visible in same context",
+    "authoringInstruction": "Write a new short everyday context and Korean translation for the same narrow sense. Write new collocation and grammar explanation; retain factual identity/IPA as appropriate. Do not reproduce old or third-party example/definition wording. Record uncertainties; keep HOLD.",
+    "cleanRoom": "NOT_ESTABLISHED_PRIOR_CONTEXT_EXPOSED",
+    "humanAuthorship": "NOT_CERTIFIED",
+    "originality": "NOT_CERTIFIED",
+    "activeTimeMs": null,
+    "activeTimeStatus": "NOT_MEASURED",
+    "incrementalSpendKRW": 0,
+    "terms": {
+      "url": "https://openai.com/ko-KR/policies/terms-of-use/",
+      "published": "2026-01-01",
+      "accessDate": "2026-12-05 KST",
+      "scope": "individual services; ownership of output as between provider and user to extent allowed by law; non-unique outputs and no noninfringement guarantee",
+      "applicability": "conditional; specific account agreement/rights chain not authenticated",
+      "legalClearance": "HOLD"
+    },
+    "externalInput": "No restricted raw source material added in this task; prior source facts only; no external contact or transmission to reviewer"
+  },
+  "rows": [
+    {
+      "candidateKey": "replacement-customer-01",
+      "replacesResearchSlot": "draft-legacy-5-1",
+      "selectionRoute": "B0_UNCLEARED",
+      "priorLatestOrigins": {
+        "pos": "LEGACY_B0_UNCHANGED",
+        "meaningKo": "LEGACY_B0_UNCHANGED",
+        "ipa": "SAME_AI_REVISION",
+        "stress": "LEGACY_B0_UNCHANGED",
+        "variants": "LEGACY_B0_UNCHANGED",
+        "grammar": "LEGACY_B0_UNCHANGED",
+        "collocations": "SAME_AI_REVISION",
+        "examples": "LEGACY_B0_UNCHANGED",
+        "translation": "SAME_AI_REVISION"
+      },
+      "factualInputs": {
+        "facts": [
+          "buyer or service user; countable noun",
+          "base US broad IPA mechanically matched (CMUdict line 27820)"
+        ],
+        "sourceLocators": {
+          "referenceLedgerBlob": "387a5682d62feae39bf222d30768611dd75daab6",
+          "referenceSlot": "draft-legacy-5-1",
+          "wiki": {
+            "url": "https://en.wiktionary.org/w/index.php?title=customer&oldid=93687717",
+            "version": "93687717",
+            "locator": "English Noun 2, lines 168–171",
+            "family": "Wiktionary",
+            "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+            "use": "facts only; no quoted source expressions"
+          },
+          "oewn": {
+            "edition": "2025",
+            "candidateSynset": "oewn-10004189-n",
+            "scope": "prior candidate only; no exact sense certification"
+          },
+          "cmu": {
+            "version": "1.1.3",
+            "run": 47530085912,
+            "scope": "v2/v3 base IPA identical; joint match only, not variant/POS certification"
+          }
+        }
+      },
+      "content": {
+        "headword": "customer",
+        "pos": "noun",
+        "meaningKo": "고객",
+        "pronunciation": {
+          "dialect": "en-US",
+          "ipa": "/ˈkʌstəmɚ/",
+          "variants": null
+        },
+        "grammar": {
+          "countability": "countable",
+          "patterns": [
+            "a customer",
+            "customers"
+          ],
+          "noteKo": "한 사람을 가리킬 때는 단수형, 여러 사람을 가리킬 때는 복수형을 사용한다."
+        },
+        "collocations": [
+          {
+            "en": "serve customers",
+            "ko": "고객에게 서비스를 제공하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The bakery gave each customer a paper bag.",
+            "ko": "그 빵집은 고객 한 명 한 명에게 종이봉투를 하나씩 주었다."
+          }
+        ]
+      },
+      "fieldDispositions": {
+        "pos": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "meaningKo": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "ipa": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "reuse existing mechanical base IPA evidence, specialist acceptance unresolved"
+        },
+        "stress": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "reuse existing mechanical base IPA evidence, specialist acceptance unresolved"
+        },
+        "variants": {
+          "origin": "UNSPECIFIED_OPTIONAL_COVERAGE",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "null is unspecified, not exhaustive"
+        },
+        "grammar": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "collocations": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "examples": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "translation": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        }
+      },
+      "comparison": {
+        "exactPriorProseMatches": 0,
+        "scope": "normalized equality against examples, translations, collocations and grammar notes in original/v2/v3 only; not plagiarism or legal originality test",
+        "factsMayMatch": true,
+        "semanticEquivalence": "HOLD_NOT_CERTIFIED",
+        "recallCompatibility": "UNCERTAIN_HOLD"
+      },
+      "status": "HOLD",
+      "rights": "HOLD",
+      "permanentIds": null,
+      "releaseEligible": false,
+      "activationAllowed": false
+    },
+    {
+      "candidateKey": "replacement-deliver-01",
+      "replacesResearchSlot": "draft-legacy-3-1",
+      "selectionRoute": "RELAYED_AI_TRANSLATION_UNCLEARED",
+      "priorLatestOrigins": {
+        "pos": "LEGACY_B0_UNCHANGED",
+        "meaningKo": "LEGACY_B0_UNCHANGED",
+        "ipa": "SAME_AI_REVISION",
+        "stress": "LEGACY_B0_UNCHANGED",
+        "variants": "LEGACY_B0_UNCHANGED",
+        "grammar": "LEGACY_B0_UNCHANGED",
+        "collocations": "LEGACY_B0_UNCHANGED",
+        "examples": "SAME_AI_REVISION",
+        "translation": "RELAYED_AI_REVISION"
+      },
+      "factualInputs": {
+        "facts": [
+          "transport or hand over goods to a destination; selected transitive use",
+          "base US broad IPA mechanically matched (CMUdict line 30155)"
+        ],
+        "sourceLocators": {
+          "referenceLedgerBlob": "387a5682d62feae39bf222d30768611dd75daab6",
+          "referenceSlot": "draft-legacy-3-1",
+          "wiki": {
+            "url": "https://en.wiktionary.org/w/index.php?title=deliver&oldid=95937992",
+            "version": "95937992",
+            "locator": "English Verb 4, lines 220–225",
+            "family": "Wiktionary",
+            "versionScope": "oldid observed in page footer; no separately fetched historical bytes",
+            "use": "facts only; no quoted source expressions"
+          },
+          "oewn": {
+            "edition": "2025",
+            "candidateSynset": "oewn-01440941-v",
+            "scope": "prior candidate only; no exact sense certification"
+          },
+          "cmu": {
+            "version": "1.1.3",
+            "run": 47530085912,
+            "scope": "v2/v3 base IPA identical; joint match only, not variant/POS certification"
+          }
+        }
+      },
+      "content": {
+        "headword": "deliver",
+        "pos": "verb",
+        "meaningKo": "배송하다",
+        "pronunciation": {
+          "dialect": "en-US",
+          "ipa": "/dɪˈlɪvɚ/",
+          "variants": null
+        },
+        "grammar": {
+          "transitivity": "transitive",
+          "patterns": [
+            "deliver + 물건",
+            "deliver + 물건 + to + 목적지"
+          ],
+          "noteKo": "이 뜻에서는 보내는 물건을 목적어로 쓴다. 받는 곳이나 사람은 to로 표시할 수 있다."
+        },
+        "collocations": [
+          {
+            "en": "deliver furniture",
+            "ko": "가구를 배송하다"
+          }
+        ],
+        "examples": [
+          {
+            "en": "The store delivers furniture on Saturdays.",
+            "ko": "그 가게는 토요일마다 가구를 배송한다."
+          }
+        ]
+      },
+      "fieldDispositions": {
+        "pos": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "meaningKo": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "ipa": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "reuse existing mechanical base IPA evidence, specialist acceptance unresolved"
+        },
+        "stress": {
+          "origin": "RETAINED_FACTUAL_VALUE_NOT_NEW_EXPRESSION",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "reuse existing mechanical base IPA evidence, specialist acceptance unresolved"
+        },
+        "variants": {
+          "origin": "UNSPECIFIED_OPTIONAL_COVERAGE",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "null is unspecified, not exhaustive"
+        },
+        "grammar": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "collocations": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "examples": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        },
+        "translation": {
+          "origin": "NEW_AI_EXPRESSION_FROM_FACTUAL_BRIEF",
+          "linguistic": "HOLD",
+          "commercial": "HOLD",
+          "independentHuman": "NOT_RUN",
+          "independentReference": "PARTIAL_OR_NOT_RUN",
+          "reason": "independent evidence and rights gate not met"
+        }
+      },
+      "comparison": {
+        "exactPriorProseMatches": 0,
+        "scope": "normalized equality against examples, translations, collocations and grammar notes in original/v2/v3 only; not plagiarism or legal originality test",
+        "factsMayMatch": true,
+        "semanticEquivalence": "HOLD_NOT_CERTIFIED",
+        "recallCompatibility": "UNCERTAIN_HOLD"
+      },
+      "status": "HOLD",
+      "rights": "HOLD",
+      "permanentIds": null,
+      "releaseEligible": false,
+      "activationAllowed": false
+    }
+  ],
+  "summary": {
+    "slots": 2,
+    "fieldDispositions": 18,
+    "languageHold": 18,
+    "rightsHold": 18,
+    "releaseEligible": 0,
+    "productionIds": 0
+  }
+}
