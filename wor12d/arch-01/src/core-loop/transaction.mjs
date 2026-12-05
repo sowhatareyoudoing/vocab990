@@ -6,7 +6,7 @@ export const OFFSET=540,ATTEMPT_TTL=300000,MAX_COMMANDS=50000;
 const DAY=86400000,MAX=8640000000000000;
 const ok=(p,m)=>{if(!p)throw Error(m);};
 const time=t=>Number.isSafeInteger(t)&&t>=0&&t<=MAX;
-const id=(v,p)=>typeof v==="string"&&new RegExp("^"+p+"_[0-9a-f]{16}$").test(v);
+const id=(v,p)=>typeof v==="string"&&v.length===p.length+17&&new RegExp("^"+p+"_[0-9a-f]{16}$").test(v);
 const exact=(v,keys)=>v!==null&&typeof v==="object"&&!Array.isArray(v)&&[Object.prototype,null].includes(Object.getPrototypeOf(v))&&Reflect.ownKeys(v).length===keys.length&&keys.every(k=>Object.hasOwn(v,k)&&Object.getOwnPropertyDescriptor(v,k).enumerable&&Object.hasOwn(Object.getOwnPropertyDescriptor(v,k),"value"));
 function eq(a,b){if(Object.is(a,b))return true;if(!a||!b||typeof a!=="object"||typeof b!=="object"||Array.isArray(a)!==Array.isArray(b))return false;if(Array.isArray(b))return a.length===b.length&&Reflect.ownKeys(a).length===a.length+1&&b.every((v,i)=>Object.hasOwn(a,i)&&eq(a[i],v));return exact(a,Object.keys(b))&&Object.keys(b).every(k=>eq(a[k],b[k]));}
 const clone=structuredClone;
