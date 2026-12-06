@@ -1,0 +1,28 @@
+{
+  "command": {
+    "sha256": "fbd507125e1d4d510faadf818d2b9dcb46a84a17160e60ba2be3cea3fb056501",
+    "bytes": 94076,
+    "checkedTriangles": 1632,
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  },
+  "terrain": {
+    "sha256": "306869dcd1e20ffa72c8e890afb0fcbc8754c4609fc43a9514d08bcdf027cf12",
+    "bytes": 211236,
+    "checkedTriangles": 3862,
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    }
+  }
+}

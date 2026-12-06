@@ -1,0 +1,30 @@
+name: WOR12D DESIGN-04 Hero.2
+on:
+  push:
+    branches: [feature/wor12d-design-04-hero2]
+permissions:
+  contents: read
+jobs:
+  hero2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: wor12d/design/design04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx --no-install playwright install --with-deps chromium
+      - name: Verify scope, regenerate Hero.1 and Hero.2, reload and render
+        run: bash hero2/verify.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: design04-hero2-evidence
+          path: wor12d/design/design04/out/hero2/
+          retention-days: 30
