@@ -1,6 +1,6 @@
 import {readFileSync,writeFileSync,mkdirSync,copyFileSync,readdirSync} from "node:fs";
 import {createHash} from "node:crypto";
-import {resolve} from "node:path";
+import {resolve,dirname} from "node:path";
 import {fileURLToPath} from "node:url";
 import {build} from "../arch-01/node_modules/esbuild/lib/main.js";
 const here=fileURLToPath(new URL(".",import.meta.url)),repo=resolve(here,"../..");
@@ -27,13 +27,13 @@ const adapter={name:"native-format502",setup(b){
   s=replace(s,'const v=current();ok(v,"not-initialized");const out=stage','const v=current();ok(v,"not-initialized");ok(v.head.boundary===expectedHead(),"native-head-conflict");const out=stage');
   // Original methods contain no await: run synchronously inside native-owned DB queue.
   const count=(s.match(/async(?=\s*\()/g)||[]).length;if(count!==7)throw Error("async-adapter-count "+count);
-  s=s.replace(/async(?=\s*\()/g,"");s=replace(s,"readback:async command=>","readback:command=>");return {contents:s,loader:"js"};
+  s=s.replace(/async(?=\s*\()/g,"");s=replace(s,"readback:async command=>","readback:command=>");return {contents:s,loader:"js",resolveDir:dirname(path)};
  });
  b.onLoad({filter:/arch05-revision[\\/]contract\.mjs$/},({path})=>{
   let s=readFileSync(path,"utf8");
   s=replace(s,'const trust=Object.freeze(Object.fromEntries(ROLES.map(r=>[r,createPublicKey({key:Buffer.from(PUBLIC_DER[r],"hex"),format:"der",type:"spki"}).export({format:"pem",type:"spki"})])));','const trust=null; // signed revision operations explicitly unavailable in this slice');
   s=replace(s,'export function applyRevision(s,c,now,priorJournalBoundary){','export function applyRevision(s,c,now,priorJournalBoundary){\n throw Error("revision-command-HOLD");');
-  return {contents:s,loader:"js"};
+  return {contents:s,loader:"js",resolveDir:dirname(path)};
  });
 }};
 await build({entryPoints:[resolve(here,"engine/entry.mjs")],outfile:resolve(here,"public/native-engine.js"),bundle:true,format:"iife",platform:"neutral",target:"es2022",plugins:[adapter],logLevel:"info"});
