@@ -2,7 +2,7 @@ import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLo
 const check=(ok,m)=>{if(!ok)throw Error(m)};const loader=new GLTFLoader();
 const types=['command','power','data','bio','research','hangar'];
 const old={},current={};
-for(const id of types){old[id]=(await loader.loadAsync('../../design02/blender-v021/glb/'+id+'.glb')).scene;current[id]=['command','power'].includes(id)?(await loader.loadAsync('assets/'+id+'.glb')).scene:old[id];}
+for(const id of types){old[id]=(await loader.loadAsync(['command','power'].includes(id)?'out/baseline/'+id+'.glb':'../../design02/blender-v021/glb/'+id+'.glb')).scene;current[id]=['command','power'].includes(id)?(await loader.loadAsync('assets/'+id+'.glb')).scene:old[id];}
 let tests=0;const assert=(ok,m)=>{check(ok,m);tests++};
 const stats={};
 for(const id of ['command','power']){
@@ -25,13 +25,13 @@ const board=new T.Mesh(new T.BoxGeometry(32,.5,28),new T.MeshStandardMaterial({c
 for(const o of new Set([...Object.values(old),...Object.values(current)]))o.traverse(n=>{if(n.isMesh)n.castShadow=n.receiveShadow=true});
 const placements={command:[3,1],power:[0,1],data:[6,1],bio:[0,4],research:[3,4],hangar:[5,4]};
 const footprints={command:[2,2],power:[2,2],data:[1,2],bio:[2,2],research:[2,1],hangar:[3,2]};
-const directions={front:[.76,.51,1.3],rear:[-.68,.45,-1.3],low:[.45,.105,1.3],mobile:[.60,.48,1.3],overview:[.5,.9,1.35]};
+const directions={front:[.76,.51,1.3],rear:[-.68,.45,-1.3],low:[.45,.105,1.3],mobile:[.60,.48,1.3],overview:[.5,.9,1.35],overviewClose:[.04,.78,1.4]};
 const report={scope:'direct GLB desktop Chromium; not physical device, not Blender',stats,frames:[]};
 let active=[];
 const white=new T.MeshBasicMaterial({color:0xffffff,toneMapped:false}),black=new T.MeshBasicMaterial({color:0,toneMapped:false});
 function pixels(w,h){const p=new Uint8Array(w*h*4),gl=renderer.getContext();gl.readPixels(0,0,w,h,gl.RGBA,gl.UNSIGNED_BYTE,p);return p}
-function fit(box,w,h,dir){const center=box.getCenter(new T.Vector3()),camera=new T.OrthographicCamera(-1,1,1,-1,.1,300);camera.position.copy(center).add(new T.Vector3(...dir).normalize().multiplyScalar(80));camera.lookAt(center);camera.updateMatrixWorld(true);let span=0;const corners=[];for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){const p=new T.Vector3(x,y,z);corners.push(p);const v=p.clone().applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(v.y),Math.abs(v.x)/(w/h))}
- span*=1.12;Object.assign(camera,{left:-span*w/h,right:span*w/h,top:span,bottom:-span});camera.updateProjectionMatrix();
+function fit(box,w,h,dir,padding=1.12){const center=box.getCenter(new T.Vector3()),camera=new T.OrthographicCamera(-1,1,1,-1,.1,300);camera.position.copy(center).add(new T.Vector3(...dir).normalize().multiplyScalar(80));camera.lookAt(center);camera.updateMatrixWorld(true);let span=0;const corners=[];for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){const p=new T.Vector3(x,y,z);corners.push(p);const v=p.clone().applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(v.y),Math.abs(v.x)/(w/h))}
+ span*=padding;Object.assign(camera,{left:-span*w/h,right:span*w/h,top:span,bottom:-span});camera.updateProjectionMatrix();
  assert(corners.every(v=>{const p=v.clone().project(camera);return Math.abs(p.x)<1&&Math.abs(p.y)<1&&Math.abs(p.z)<1}),'framing');return camera}
 function mask(o,cam,w,h,hidden=false){const saved=[],bg=scene.background,sh=renderer.shadowMap.enabled;scene.background=new T.Color(0);renderer.shadowMap.enabled=false;scene.traverse(n=>{if(n.isMesh){saved.push([n,n.material]);n.material=black}});o.traverse(n=>{if(n.isMesh)n.material=white});o.visible=!hidden;renderer.render(scene,cam);const rgba=pixels(w,h);let n=0,l=w,t=h,r=-1,b=-1;for(let i=0;i<w*h;i++)if(rgba[4*i]>127){const x=i%w,y=h-1-Math.floor(i/w);n++;l=Math.min(x,l);r=Math.max(x,r);t=Math.min(y,t);b=Math.max(y,b)}
  for(const [obj,m] of saved)obj.material=m;o.visible=true;scene.background=bg;renderer.shadowMap.enabled=sh;return {pixels:n,fraction:n/(w*h),bounds:[l,t,r,b],rgba}}
@@ -39,9 +39,9 @@ window.renderP0=(version,id,view,w,h,gray=false)=>{
  for(const o of active)scene.remove(o);active=[];scene.remove(board);floor.visible=true;const group=version==='old'?old:current;const world=id==='context';
  if(world){scene.add(board);for(const type of types){const o=group[type],f=footprints[type],pos=placements[type];o.position.set(4*(pos[0]+f[0]/2),0,4*(pos[1]+f[1]/2));scene.add(o);active.push(o)}}else{const o=group[id];o.position.set(0,0,0);scene.add(o);active.push(o)}
  const box=world?new T.Box3(new T.Vector3(0,-.5,0),new T.Vector3(32,9.25,28)):new T.Box3(new T.Vector3(-4,0,-4),new T.Vector3(4,id==='command'?9.25:5.5,4));
- const cam=fit(box,w,h,directions[view]);renderer.setSize(w,h,false);renderer.domElement.style.filter='none';renderer.shadowMap.enabled=w>430;
+ const cam=fit(box,w,h,directions[view],view==='overviewClose'?1.055:1.12);renderer.setSize(w,h,false);renderer.domElement.style.filter='none';renderer.shadowMap.enabled=w>430;
  renderer.render(scene,cam);const draws=renderer.info.render.calls,triangles=renderer.info.render.triangles,beauty=pixels(w,h),masks={};
- for(const type of world?['command','power']:[id]){
+ for(const type of world?types:[id]){
   const o=group[type];o.visible=false;renderer.render(scene,cam);const without=pixels(w,h);o.visible=true;
   const m=mask(o,cam,w,h),negative=mask(o,cam,w,h,true);let changed=0;
   for(let i=0;i<w*h;i++)if(m.rgba[i*4]>127&&[0,1,2].reduce((s,j)=>s+Math.abs(beauty[i*4+j]-without[i*4+j]),0)>15)changed++;
