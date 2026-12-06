@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "units_m": 100,
+  "axes": {
+    "x": "east",
+    "y": "north",
+    "z": "axial up"
+  },
+  "origin": "C2 axial hub",
+  "rings": [
+    {
+      "id": "R0",
+      "radius": 100,
+      "width": 36,
+      "z": 0,
+      "function": "civic and energy distribution"
+    },
+    {
+      "id": "R1",
+      "radius": 210,
+      "width": 18,
+      "z": 0,
+      "function": "transit and maintenance"
+    },
+    {
+      "id": "R2",
+      "radius": 345,
+      "width": 54,
+      "z": 0,
+      "function": "sealed ecology and habitation"
+    },
+    {
+      "id": "R3",
+      "radius": 430,
+      "width": 64,
+      "z": 0,
+      "function": "industrial docks and collectors"
+    }
+  ],
+  "spine": {
+    "z": [
+      -220,
+      220
+    ],
+    "max_width": 42
+  },
+  "spokes_deg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "satellites": [
+    {
+      "id": "S1",
+      "center": [
+        -160,
+        -70,
+        0
+      ],
+      "radius": 25,
+      "function": "communications"
+    },
+    {
+      "id": "S2",
+      "center": [
+        160,
+        -70,
+        0
+      ],
+      "radius": 25,
+      "function": "research"
+    }
+  ],
+  "zone": {
+    "id": "D-S",
+    "origin": [
+      0,
+      -430,
+      0
+    ],
+    "local_axes": "same as world; world=local+[0,-430,0]",
+    "bounds": {
+      "x": [
+        -84,
+        84
+      ],
+      "y": [
+        -36,
+        115
+      ],
+      "z": [
+        -38,
+        32
+      ]
+    },
+    "dock_bay_centers_x": [
+      -60,
+      -30,
+      0,
+      30,
+      60
+    ],
+    "bay_clear_width": 23,
+    "bay_clear_height": 12,
+    "bay_clear_depth": 24,
+    "dock_floor_z": -12,
+    "dock_open_direction": "-Y",
+    "deck_levels": [
+      -26,
+      -12,
+      4,
+      12
+    ],
+    "habitat_annex": {
+      "x": [
+        -80,
+        80
+      ],
+      "y": [
+        3,
+        31
+      ],
+      "z": [
+        12,
+        30
+      ]
+    },
+    "spoke_south": {
+      "x": [
+        -8,
+        8
+      ],
+      "y": [
+        31,
+        85
+      ],
+      "z": [
+        -5,
+        5
+      ]
+    }
+  },
+  "ships": {
+    "capital_m": 2000,
+    "explorer_m": 30,
+    "explorer_id": "EX-01",
+    "explorer_features": "compact pale ceramic stepped rectangular hull, graphite underbody, twin cyan aft engines, amber nose stripe"
+  },
+  "connections": [
+    [
+      "HUB",
+      "R0"
+    ],
+    [
+      "R0",
+      "R1"
+    ],
+    [
+      "R1",
+      "R2"
+    ],
+    [
+      "R2",
+      "R3"
+    ],
+    [
+      "R1",
+      "S1"
+    ],
+    [
+      "R1",
+      "S2"
+    ],
+    [
+      "R3",
+      "D-S"
+    ],
+    [
+      "D-S",
+      "R2"
+    ]
+  ]
+}
