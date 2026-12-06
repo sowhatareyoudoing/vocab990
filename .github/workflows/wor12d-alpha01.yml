@@ -2,7 +2,7 @@ name: WOR12D ALPHA01A locked iOS package
 on:
   push:
     branches: [integration/wor12d-alpha-01]
-    paths: ['wor12d/alpha-01/package-lock.json']
+    paths: ['wor12d/alpha-01/**', '.github/workflows/wor12d-alpha01.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,6 +27,9 @@ jobs:
           xcrun --sdk iphonesimulator --show-sdk-version
           xcrun --sdk iphoneos --show-sdk-version
           shasum -a 256 package-lock.json ../arch-01/package-lock.json
+          printf '%s  %s\n' 0e8cd30b078d0914750023a48740178b286ba2f04b05829f4bf58c8774664422 package-lock.json | shasum -a 256 -c -
+          xcodebuild -version | grep -Fx 'Xcode 26.6'
+          test "$(xcrun --sdk iphonesimulator --show-sdk-version)" = 26.5
       - name: Select and boot real iOS simulator
         run: |
           udid=$(python3 tests/smoke.py select)

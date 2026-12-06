@@ -29,6 +29,10 @@ enum AlphaStore {
         sqlite3_busy_timeout(db, 3000)
         return db
     }
+    static func identify(_ db: OpaquePointer) throws {
+        try require(try PlatformProbe.scalar(db,"PRAGMA user_version")=="1","alpha-schema")
+        try require(try PlatformProbe.scalar(db,"SELECT partition FROM meta WHERE id=1")==partition,"alpha-partition")
+    }
     static func configure(_ db: OpaquePointer) throws {
         try PlatformProbe.exec(db, "PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; PRAGMA foreign_keys=ON;")
         try require(try PlatformProbe.scalar(db,"PRAGMA journal_mode") == "wal","alpha-wal")
@@ -90,6 +94,7 @@ enum AlphaStore {
         if try !exists(){ return ["status":"fresh","partition":partition,"utc":"untrusted-no-utc-evidence"] }
         let db=try open(try location().appendingPathComponent("practice.sqlite"))
         defer {sqlite3_close(db)}
+        try identify(db)
         try configure(db)
         return try transaction(db,false){try verified(db)}
     }
@@ -97,6 +102,7 @@ enum AlphaStore {
         try require(UUID(uuidString:id) != nil && id==id.lowercased() && (0...9999).contains(expected) && (0...1).contains(answer),"alpha-intent")
         let db=try open(try location().appendingPathComponent("practice.sqlite"))
         defer {sqlite3_close(db)}
+        try identify(db)
         try configure(db)
         return try transaction(db,true){
             let old=try verified(db)
