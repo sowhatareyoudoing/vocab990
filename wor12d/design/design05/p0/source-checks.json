@@ -1,0 +1,47 @@
+{
+  "scope": "direct GLB source and binary audit executed in Chat JS; not Blender or browser",
+  "models": {
+    "command": {
+      "triangles": 1632,
+      "primitives": 7,
+      "bytes": 93572,
+      "rectangles": 816,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "boxes": 149,
+      "checkedUnitFaces": 5778,
+      "gitBlobSha": "90252809437ae76b8bb1b800540da18948a5c099"
+    },
+    "power": {
+      "triangles": 674,
+      "primitives": 5,
+      "bytes": 40372,
+      "rectangles": 337,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "boxes": 48,
+      "checkedUnitFaces": 5132,
+      "gitBlobSha": "ed60b68858fdf2c3192f1ea5e150213c15f2b777"
+    }
+  }
+}
