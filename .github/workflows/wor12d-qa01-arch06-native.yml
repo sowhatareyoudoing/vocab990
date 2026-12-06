@@ -1,0 +1,74 @@
+name: WOR12D QA-01 ARCH06 actual iOS simulator bridge
+on:
+  push:
+    branches: [qa/wor12d-arch06-native]
+    paths: ['wor12d/arch-06/qa/**', '.github/workflows/wor12d-qa01-arch06-native.yml']
+permissions:
+  contents: read
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-06
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Exact frozen ARCH06 and QA-only changes
+        run: |
+          git merge-base --is-ancestor 6dbcd80be5837e8a5424fc4f07653124f3e7f010 HEAD
+          git -C ../.. diff --exit-code 6dbcd80be5837e8a5424fc4f07653124f3e7f010 HEAD -- . ':!.github/workflows/wor12d-qa01-arch06-native.yml' ':!wor12d/arch-06/qa/**'
+      - name: Select available iOS simulator
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available
+          udid=$(python3 qa/simulator.py select)
+          echo "QA_SIM_UDID=$udid" >> "$GITHUB_ENV"
+          echo "ARCH06_SIM_SELECTED $udid"
+      - name: Boot actual simulator
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, json
+          udid=os.environ["QA_SIM_UDID"]
+          devices=json.loads(subprocess.check_output(["xcrun","simctl","list","devices","-j"],text=True))["devices"]
+          device=next(d for ds in devices.values() for d in ds if d["udid"]==udid)
+          if device["state"]!="Booted":
+              subprocess.run(["xcrun","simctl","boot",udid],check=True,timeout=120)
+          subprocess.run(["xcrun","simctl","bootstatus",udid,"-b"],check=True,timeout=240)
+          print("ARCH06_SIM_BOOTED",udid,flush=True)
+          PY
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: npm install --ignore-scripts --no-audit --no-fund && npm run build
+      - name: Generate native app and append isolated test harness
+        run: |
+          npx cap add ios --packagemanager SPM
+          node inject-native.mjs
+          npx cap sync ios
+          printf '\n' >> ios/App/App/AppDelegate.swift
+          cat qa/SimulatorProbe.swift >> ios/App/App/AppDelegate.swift
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("ios/App/App/Base.lproj/Main.storyboard")
+          s=p.read_text()
+          old='customClass="ProofViewController"'
+          assert s.count(old)==1
+          p.write_text(s.replace(old,'customClass="QAProofViewController"'))
+          PY
+      - name: Build QA simulator app
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=$QA_SIM_UDID" -derivedDataPath "$RUNNER_TEMP/qa-arch06" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/qa-arch06-build.log" 2>&1 || { tail -100 "$RUNNER_TEMP/qa-arch06-build.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/qa-arch06-build.log"
+      - name: Install and execute actual native bridge twice across relaunch
+        run: |
+          python3 qa/simulator.py "$QA_SIM_UDID" "$RUNNER_TEMP/qa-arch06/Build/Products/Debug-iphonesimulator/App.app"
+      - name: Stop disposable simulator
+        if: always() && env.QA_SIM_UDID != ''
+        run: xcrun simctl shutdown "$QA_SIM_UDID" || true
