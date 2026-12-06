@@ -7,7 +7,7 @@ for(const [name,engine] of Object.entries({chromium,webkit}))test(name+" bundled
  browser=await engine.launch(name==="chromium"?{args:["--enable-unsafe-swiftshader","--use-gl=angle","--use-angle=swiftshader"]}:{});
  const page=await browser.newPage({viewport:{width:390,height:844}});const external=[];
  await page.route("**/*",route=>{if(new URL(route.request().url()).hostname!=="127.0.0.1"){external.push(route.request().url());return route.abort();}return route.continue();});
- await page.goto("http://127.0.0.1:5196/?qa=1");await page.getByRole("status").filter({hasText:"GLB 6/6"}).waitFor();
+ await page.goto("http://127.0.0.1:5196/?qa=1");await page.locator("#render-status[data-state=ready]").waitFor();
  await page.locator("#run").click();await page.getByRole("status").filter({hasText:'"buildings":7'}).waitFor();
  assert.deepEqual(JSON.parse(await page.getByRole("status").textContent()),{events:10,credits:0,buildings:7,mode:"memory-only"});
  const q=JSON.parse(await page.locator("canvas").getAttribute("data-qa"));assert.equal(q.triangles,1476);assert.equal(q.calls,43);
