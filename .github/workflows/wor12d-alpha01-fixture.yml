@@ -1,0 +1,43 @@
+name: WOR12D ALPHA-01 fixture
+on:
+  push:
+    branches: [feature/wor12d-alpha-lex-fixture]
+    paths: ['wor12d/lexicon/alpha01/**', '.github/workflows/wor12d-alpha01-fixture.yml']
+permissions:
+  contents: read
+jobs:
+  fixture:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify exact synthetic package against actual pinned engine
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3
+          export ALPHA01_PIN_ROOT="$RUNNER_TEMP/alpha01-fixture-source"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/learning"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/learning/revision-manifest.mjs > "$ALPHA01_PIN_ROOT/wor12d/learning/revision-manifest.mjs"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/learning"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/learning/engine.mjs > "$ALPHA01_PIN_ROOT/wor12d/learning/engine.mjs"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/learning"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/learning/fsrs6.mjs > "$ALPHA01_PIN_ROOT/wor12d/learning/fsrs6.mjs"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/lexicon"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/lexicon/synthetic-revision-evidence.mjs > "$ALPHA01_PIN_ROOT/wor12d/lexicon/synthetic-revision-evidence.mjs"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/arch-01/src/core-loop"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/arch-01/src/core-loop/content.mjs > "$ALPHA01_PIN_ROOT/wor12d/arch-01/src/core-loop/content.mjs"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/arch-01/src/arch05-revision"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/arch-01/src/arch05-revision/contract.mjs > "$ALPHA01_PIN_ROOT/wor12d/arch-01/src/arch05-revision/contract.mjs"
+          mkdir -p "$ALPHA01_PIN_ROOT/wor12d/core"
+          git show 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3:wor12d/core/domain.mjs > "$ALPHA01_PIN_ROOT/wor12d/core/domain.mjs"
+          node --test wor12d/lexicon/alpha01/fixture.test.mjs
