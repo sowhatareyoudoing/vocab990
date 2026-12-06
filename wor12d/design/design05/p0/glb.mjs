@@ -10,7 +10,9 @@ export function makeGLB(id,surface,materials){
   accessors.push({bufferView,componentType:component,count:values.length/(type==='VEC3'?3:1),type,...(min?{min,max}:{})});
   return index;
  };
- const linear=c=>c<=.04045?c/12.92:((c+.055)/1.055)**2.4;
+ // Quantize only serialized PBR factors, not mesh coordinates; cross-engine deterministic decimal precision.
+ const quantize=x=>Math.round(x*1e6)/1e6;
+ const linear=c=>quantize(c<=.04045?c/12.92:((c+.055)/1.055)**2.4);
  for(const [name,[hex,metallicFactor,roughnessFactor,emission]] of Object.entries(materials)){
   const quads=surface.quads.filter(q=>q.mat===name);if(!quads.length)continue;
   const pos=[],norm=[],ind=[];
@@ -21,7 +23,7 @@ export function makeGLB(id,surface,materials){
   }
   const lo=[0,1,2].map(k=>Math.min(...pos.filter((_,i)=>i%3===k))),hi=[0,1,2].map(k=>Math.max(...pos.filter((_,i)=>i%3===k)));
   const base=[1,3,5].map(i=>linear(parseInt(hex.slice(i,i+2),16)/255)),mi=mats.length;
-  mats.push({name,pbrMetallicRoughness:{baseColorFactor:[...base,1],metallicFactor,roughnessFactor},emissiveFactor:base.map(c=>c*emission)});
+  mats.push({name,pbrMetallicRoughness:{baseColorFactor:[...base,1],metallicFactor,roughnessFactor},emissiveFactor:base.map(c=>quantize(c*emission))});
   primitives.push({attributes:{POSITION:add(pos,5126,'VEC3',34962,lo,hi),NORMAL:add(norm,5126,'VEC3',34962)},indices:add(ind,5123,'SCALAR',34963),material:mi,mode:4});
  }
  align();const doc={asset:{version:'2.0',generator:'WOR12D DESIGN05 P0 v1'},scene:0,scenes:[{nodes:[0]}],nodes:[{name:id,mesh:0,extras:{appearanceId:'std-'+id+'-l1',type:id,level:1,footprint:[2,2],gridMetres:4,front:'+Z',pivot:'ground-center',candidateOnly:true}}],meshes:[{name:id,primitives}],materials:mats,accessors,bufferViews:views,buffers:[{byteLength:bin.length}]};
