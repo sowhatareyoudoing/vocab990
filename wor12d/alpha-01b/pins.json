@@ -1,0 +1,56 @@
+{
+  "base": "1146633a8a5ec3ae4167b17ebbeea9cc909d4638",
+  "learnHandoff": "https://github.com/sowhatareyoudoing/vocab990/pull/46#issuecomment-7456967198",
+  "support": [
+    {
+      "path": "wor12d/lexicon/alpha01/fixture.json",
+      "commit": "45fe1cae62419c1e0aa2e35eaf6d08dcd26fde95",
+      "gitBlob": "bd6e8b67c9549289e2ae09dd311a4ee8127b0490"
+    },
+    {
+      "path": "wor12d/lexicon/alpha01/provenance.json",
+      "commit": "45fe1cae62419c1e0aa2e35eaf6d08dcd26fde95",
+      "gitBlob": "394ade2f91791190ad6f3d2ceb34325a48177254"
+    },
+    {
+      "path": "wor12d/alpha-world/adapter.mjs",
+      "commit": "1d0093b371e9feae496532913573f75be2c785d5",
+      "gitBlob": "b4d69510052f9d4d5063614ec541ccdcc381c15d"
+    },
+    {
+      "path": "wor12d/alpha-world/assets.json",
+      "commit": "1d0093b371e9feae496532913573f75be2c785d5",
+      "gitBlob": "0bdf62f6cd02003e275d69473fdb631f335fd3d7"
+    },
+    {
+      "path": "wor12d/world-04/catalog.mjs",
+      "commit": "1d0093b371e9feae496532913573f75be2c785d5",
+      "gitBlob": "64a52e004a83e80a45c1307f80aa0cb32c0379b2"
+    },
+    {
+      "path": "wor12d/world-03/model.mjs",
+      "commit": "1d0093b371e9feae496532913573f75be2c785d5",
+      "gitBlob": "86e94e52c66c1826420427dd9514b3374cd8ac4e"
+    }
+  ],
+  "sourceBlobs": {
+    "wor12d/arch-01/src/arch05-revision/contract.mjs": "2cf771c680228bda689255d76e42d6bd13f731e9",
+    "wor12d/arch-01/src/arch05-revision/sqlite.mjs": "59f8e169f4b8e45b8e4688776856a58fdf12f401",
+    "wor12d/arch-01/src/arch05-revision/transaction.mjs": "413dfcefa162b0fea2a8fd22feb6ee90e3a6628e",
+    "wor12d/arch-01/src/clock-status.mjs": "b5e20e2060aa423ebe60066edf49ca3fd20d14f6",
+    "wor12d/arch-01/src/core-loop/content.mjs": "d2fe53232a4425ebf6a3e764e52f1e756125a43b",
+    "wor12d/core/domain.mjs": "d2800ed544b8b2040a0f405242e6dda4b4901c9a",
+    "wor12d/learning/commit-guard.mjs": "c43be9035d37531118c97d835f8c8e810c774088",
+    "wor12d/learning/engine.mjs": "fe4886adc3f289c0669920e30c0ec5faa9156c05",
+    "wor12d/learning/fsrs6.mjs": "6f96cd6e1f40bbffc24f894127bd9ef24669feb2",
+    "wor12d/learning/revision-manifest.mjs": "51ff670fcfe69ec6611e956ba41a97e0d91f7e87",
+    "wor12d/lexicon/synthetic-revision-evidence.mjs": "8ebe23193d365ecbde7d60d486ed2529b620fae4",
+    "wor12d/world-01/engine.mjs": "f208eaf0d58086ff2ca9fa2dda67a84b1ff49705",
+    "wor12d/lexicon/alpha01/fixture.json": "bd6e8b67c9549289e2ae09dd311a4ee8127b0490",
+    "wor12d/lexicon/alpha01/provenance.json": "394ade2f91791190ad6f3d2ceb34325a48177254",
+    "wor12d/alpha-world/adapter.mjs": "b4d69510052f9d4d5063614ec541ccdcc381c15d",
+    "wor12d/alpha-world/assets.json": "0bdf62f6cd02003e275d69473fdb631f335fd3d7",
+    "wor12d/world-04/catalog.mjs": "64a52e004a83e80a45c1307f80aa0cb32c0379b2",
+    "wor12d/world-03/model.mjs": "86e94e52c66c1826420427dd9514b3374cd8ac4e"
+  }
+}
