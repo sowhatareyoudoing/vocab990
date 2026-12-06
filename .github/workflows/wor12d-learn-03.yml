@@ -1,4 +1,4 @@
-name: WOR12D LEARN-03 ARCH05 golden vectors
+name: WOR12D LEARN-03 ARCH05 B independent learning
 on:
   push:
     branches: [feature/wor12d-learn-03]
@@ -20,7 +20,7 @@ jobs:
           node-version: '22.16.0'
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 33dfe7b8aa342158bf979f27b4440be89356923d
-          path: .learn04-pin
+          ref: 0f179062f0aa0ae0b89f79929f75d5330b264571
+          path: .learn-arch05-pin
           persist-credentials: false
-      - run: node --test wor12d/learning/arch05-revision-vectors.test.mjs
+      - run: node --test wor12d/learning/arch05-b-learning.test.mjs
