@@ -1,0 +1,60 @@
+name: WOR12D QA ALPHA01A independent package and persistence
+on:
+  push:
+    branches: [qa/wor12d-alpha01a]
+    paths: ['wor12d/alpha-01/qa01a/**', '.github/workflows/wor12d-qa-alpha01a.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/alpha-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen candidate and toolchain
+        run: |
+          git merge-base --is-ancestor 1146633a8a5ec3ae4167b17ebbeea9cc909d4638 HEAD
+          git -C ../.. diff --exit-code 1146633a8a5ec3ae4167b17ebbeea9cc909d4638 HEAD -- . ':!.github/workflows/wor12d-qa-alpha01a.yml' ':!wor12d/alpha-01/qa01a/**'
+          xcodebuild -version | grep -Fx 'Xcode 26.6'
+          test "$(xcrun --sdk iphonesimulator --show-sdk-version)" = 26.5
+          printf '%s  %s\n' 0e8cd30b078d0914750023a48740178b286ba2f04b05829f4bf58c8774664422 package-lock.json | shasum -a 256 -c -
+      - name: Verify actual original retained candidate bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/sowhatareyoudoing/vocab990/actions/artifacts/15987305283/zip > "$RUNNER_TEMP/alpha-original.zip"
+          python3 qa01a/run.py package "$RUNNER_TEMP/alpha-original.zip" "$RUNNER_TEMP/alpha-original"
+      - name: Boot actual iOS Simulator
+        run: |
+          udid=$(python3 tests/smoke.py select)
+          echo "QA_SIM_UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid" || xcrun simctl bootstatus "$udid" -b
+          xcrun simctl bootstatus "$udid" -b
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: npm ci --ignore-scripts --no-audit --no-fund && npm run build
+      - name: Generate same app with independent observation only
+        run: |
+          npm run native:generate
+          python3 qa01a/instrument.py
+          git diff --exit-code -- package-lock.json ../arch-01/package-lock.json
+      - name: Build independent instrumented simulator candidate
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=$QA_SIM_UDID" -derivedDataPath "$RUNNER_TEMP/alpha-qa" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/alpha-qa.log" 2>&1 || { tail -100 "$RUNNER_TEMP/alpha-qa.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/alpha-qa.log"
+      - name: Original artifact launch and independent native persistence test
+        run: python3 qa01a/run.py "$QA_SIM_UDID" "$RUNNER_TEMP/alpha-original/sim/App.app" "$RUNNER_TEMP/alpha-qa/Build/Products/Debug-iphonesimulator/App.app"
+      - name: Stop simulator
+        if: always() && env.QA_SIM_UDID != ''
+        run: xcrun simctl shutdown "$QA_SIM_UDID" || true
