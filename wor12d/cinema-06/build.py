@@ -63,7 +63,9 @@ def mesh(g,name,v,f,m,bevel=0):
     ob=bpy.data.objects.new(name,me);collection(g).objects.link(ob);ob.data.materials.append(M[m])
     if bevel:
         mod=ob.modifiers.new('Micro edge break','BEVEL');mod.width=bevel;mod.segments=1
-        mod=ob.modifiers.new('Face weighted normals','WEIGHTED_NORMAL')
+        # Keep the authored planar voxel faces flat shaded. The micro bevel
+        # supplies the edge highlight without custom weighted normals, which
+        # require Auto Smooth in Blender 4.0 and are unnecessary here.
     return ob
 def box(g,name,x,y,z,w,d,h,m,bevel=0):
     assert min(w,d,h)>0
@@ -243,7 +245,7 @@ def ship(g,pos,L,explorer=False):
                 b('occupied deck window',-5+2*j,a*4.03,.5,.8,.1,.35,'amber')
     if explorer:b('amber nose stripe',7,0,1.32,1.0,3.0,.2,'safety')
 ship('ship:CAP_DOCK',(-30,-24,-8.9),20)
-ship('ship:CAP_TRANSIT',point(55,.15,-.23),20)
+ship('ship:CAP_TRANSIT',point(55,0,-.19),20)
 ship('ship:EX-01',point(7,-.12,-.35),.3,True)
 def sun(n,e,c,d):
     a=bpy.data.lights.new(n,'SUN');a.energy=e;a.color=c;a.angle=math.radians(1.3)
@@ -265,6 +267,9 @@ for g,q in ship_bounds.items():
     assert abs(q[1][0]-q[0][0]-L)<1e-5,(g,q)
 for g in ['ship:CAP_TRANSIT','ship:EX-01']:
     p=projection(g);assert p['depth'][0]>0 and 0<p['x'][0]<p['x'][1]<1 and 0<p['y'][0]<p['y'][1]<1,(g,p)
+assert not any(m.type=='WEIGHTED_NORMAL' for o in bpy.data.objects for m in o.modifiers)
+assert any(m.type=='BEVEL' for o in bpy.data.objects for m in o.modifiers)
+print('PASS planar normals policy, micro bevel retained, strict ship bounds',json.dumps({g:projection(g) for g in ['ship:CAP_TRANSIT','ship:EX-01']}),flush=True)
 # Object counts are diagnostic, not an art target.
 meta={'blender':bpy.app.version_string,'resolution':[540,960],'samples':64,'denoise':True,'unit_m':100,'zone_origin_world':spec['zone']['origin'],'authored_profiles':profiles,'objects':len(bpy.data.objects),'meshes':len(bpy.data.meshes),'faces':sum(len(m.polygons) for m in bpy.data.meshes),'collections':{g:len(c.objects) for g,c in COL.items()},'ship_bounds':ship_bounds,'ship_projection':{g:projection(g) for g in ship_bounds},'camera':{'position':list(cam.location),'target':list(target),'lens':cd.lens},'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'master_sha256':hashlib.sha256(Path(__file__).with_name('master.json').read_bytes()).hexdigest()}
 s.render.filepath='//hero.png'
