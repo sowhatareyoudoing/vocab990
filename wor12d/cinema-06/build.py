@@ -12,7 +12,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 s=bpy.context.scene
 s.unit_settings.system='METRIC';s.unit_settings.scale_length=100
 s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=64
-s.cycles.use_denoising=True;s.cycles.max_bounces=6;s.cycles.diffuse_bounces=3;s.cycles.glossy_bounces=3
+s.cycles.use_denoising=False;s.cycles.max_bounces=6;s.cycles.diffuse_bounces=3;s.cycles.glossy_bounces=3
 s.render.resolution_x=540;s.render.resolution_y=960;s.render.resolution_percentage=100
 s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB'
 s.view_settings.view_transform='AgX';s.view_settings.exposure=.20
@@ -271,7 +271,7 @@ assert not any(m.type=='WEIGHTED_NORMAL' for o in bpy.data.objects for m in o.mo
 assert any(m.type=='BEVEL' for o in bpy.data.objects for m in o.modifiers)
 print('PASS planar normals policy, micro bevel retained, strict ship bounds',json.dumps({g:projection(g) for g in ['ship:CAP_TRANSIT','ship:EX-01']}),flush=True)
 # Object counts are diagnostic, not an art target.
-meta={'blender':bpy.app.version_string,'resolution':[540,960],'samples':64,'denoise':True,'unit_m':100,'zone_origin_world':spec['zone']['origin'],'authored_profiles':profiles,'objects':len(bpy.data.objects),'meshes':len(bpy.data.meshes),'faces':sum(len(m.polygons) for m in bpy.data.meshes),'collections':{g:len(c.objects) for g,c in COL.items()},'ship_bounds':ship_bounds,'ship_projection':{g:projection(g) for g in ship_bounds},'camera':{'position':list(cam.location),'target':list(target),'lens':cd.lens},'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'master_sha256':hashlib.sha256(Path(__file__).with_name('master.json').read_bytes()).hexdigest()}
+meta={'blender':bpy.app.version_string,'resolution':[540,960],'samples':64,'denoise':bool(s.cycles.use_denoising),'unit_m':100,'zone_origin_world':spec['zone']['origin'],'authored_profiles':profiles,'objects':len(bpy.data.objects),'meshes':len(bpy.data.meshes),'faces':sum(len(m.polygons) for m in bpy.data.meshes),'collections':{g:len(c.objects) for g,c in COL.items()},'ship_bounds':ship_bounds,'ship_projection':{g:projection(g) for g in ship_bounds},'camera':{'position':list(cam.location),'target':list(target),'lens':cd.lens},'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'master_sha256':hashlib.sha256(Path(__file__).with_name('master.json').read_bytes()).hexdigest()}
 s.render.filepath='//hero.png'
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'DS-port.blend'),compress=True)
 t=time.monotonic();bpy.ops.render.render(write_still=True);meta['render_seconds']=time.monotonic()-t
