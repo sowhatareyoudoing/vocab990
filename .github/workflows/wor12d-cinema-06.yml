@@ -1,0 +1,30 @@
+name: WOR12D CINEMA-06 bounded D-S port proof
+on:
+  push:
+    branches: [feature/wor12d-cinema-06]
+    paths:
+      - 'wor12d/cinema-06/build.py'
+      - 'wor12d/cinema-06/verify.py'
+      - '.github/workflows/wor12d-cinema-06.yml'
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+      - run: python3 -m py_compile wor12d/cinema-06/*.py && python3 wor12d/cinema-06/validate_master.py
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends blender
+      - run: blender --version
+      - run: blender -b -noaudio -t 4 --python-exit-code 1 -P wor12d/cinema-06/build.py -- "${RUNNER_TEMP}/cinema06"
+      - run: blender -b "${RUNNER_TEMP}/cinema06/DS-port.blend" -noaudio --python-exit-code 1 -P wor12d/cinema-06/verify.py -- "${RUNNER_TEMP}/cinema06"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cinema06-DS-port-proof
+          path: ${{ runner.temp }}/cinema06/
+          if-no-files-found: warn
+          retention-days: 90
