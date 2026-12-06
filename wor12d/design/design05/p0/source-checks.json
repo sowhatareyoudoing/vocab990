@@ -1,11 +1,11 @@
 {
-  "scope": "direct GLB source and binary audit executed in Chat JS; not Blender or browser",
-  "firstCiFailure": "47629670502: command GLB cross-engine floating-point PBR JSON serialization mismatch; quantized PBR to six decimal places, strict byte equality retained",
+  "scope": "P0.1 direct GLB geometry and binary checks executed in Chat JS; visual CI pending",
+  "baseline": "0f842bee8e897f67f6c6454deeabda8167389f8b",
   "models": {
     "command": {
       "triangles": 1632,
       "primitives": 7,
-      "bytes": 93276,
+      "bytes": 93280,
       "rectangles": 816,
       "bounds": [
         [
@@ -19,15 +19,15 @@
           4
         ]
       ],
-      "boxes": 149,
       "checkedUnitFaces": 5778,
-      "gitBlobSha": "0b02ee818d2b08ed068c32bc2e293d2d9b29be48"
+      "boxes": 149,
+      "gitBlobSha": "cfbfa5b26785bd50e15714505132e7db9953a650"
     },
     "power": {
-      "triangles": 674,
+      "triangles": 752,
       "primitives": 5,
-      "bytes": 40176,
-      "rectangles": 337,
+      "bytes": 44388,
+      "rectangles": 376,
       "bounds": [
         [
           -4,
@@ -40,9 +40,11 @@
           4
         ]
       ],
-      "boxes": 48,
       "checkedUnitFaces": 5132,
-      "gitBlobSha": "72c0ec503e16867ed7863d09da1e9a9d0bf7e577"
+      "boxes": 63,
+      "gitBlobSha": "a3d199e9d60ecfd3a9f305fed34ca114f2446dcd"
     }
-  }
+  },
+  "commandCoordinateParity": true,
+  "commandRecoloredBoxes": 2
 }

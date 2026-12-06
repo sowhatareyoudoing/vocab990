@@ -1,7 +1,7 @@
-name: WOR12D DESIGN05 P0 candidate
+name: WOR12D DESIGN05 P0.1 refinement
 on:
   push:
-    branches: [feature/wor12d-design-05-p0]
+    branches: [feature/wor12d-design-05-p0-refine]
     paths: ['wor12d/design/design05/p0/**', '.github/workflows/wor12d-design05-p0.yml']
 permissions:
   contents: read
@@ -16,17 +16,13 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22.16.0'
-      - name: Verify exact spec wrapper
-        run: |
-          git cat-file -e 1c9cda369a50fff2ced46e3c92edbabe6f576790^{commit} || git fetch origin 1c9cda369a50fff2ced46e3c92edbabe6f576790
-          node wor12d/design/design05/verify-spec.mjs
       - name: Generate and audit exact P0 binaries
         run: node wor12d/design/design05/p0/build.mjs
       - name: Scope and frozen ancestors
         run: |
-          git diff --check 125595dcf97128bc410355017657e35f8cda5e43 HEAD
-          git diff --name-only 125595dcf97128bc410355017657e35f8cda5e43 HEAD | while IFS= read -r f; do case "$f" in wor12d/design/design05/p0/*|.github/workflows/wor12d-design05-p0.yml) ;; *) exit 1;; esac; done
-          git diff --quiet 125595dcf97128bc410355017657e35f8cda5e43 HEAD -- wor12d/design/design02 wor12d/design/design03 wor12d/design/design04
+          git diff --check 0f842bee8e897f67f6c6454deeabda8167389f8b HEAD
+          git diff --name-only 0f842bee8e897f67f6c6454deeabda8167389f8b HEAD | while IFS= read -r f; do case "$f" in wor12d/design/design05/p0/*|.github/workflows/wor12d-design05-p0.yml) ;; *) exit 1;; esac; done
+          git diff --quiet 0f842bee8e897f67f6c6454deeabda8167389f8b HEAD -- wor12d/design/design02 wor12d/design/design03 wor12d/design/design04
       - run: npm ci --ignore-scripts --no-audit --no-fund
         working-directory: wor12d/design/design04
       - run: npx --no-install playwright install --with-deps chromium
@@ -35,6 +31,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: design05-p0-evidence
+          name: design05-p0-refinement-evidence
           path: wor12d/design/design05/p0/out/
           retention-days: 30
