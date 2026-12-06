@@ -1,0 +1,31 @@
+name: WOR12D LEARN-03 ARCH05 B correction delta
+on:
+  push:
+    branches: [feature/wor12d-learn-03]
+    paths: ['wor12d/learning/**', '.github/workflows/wor12d-learn-03.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 0f179062f0aa0ae0b89f79929f75d5330b264571
+          path: .learn-b-old
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 8c490d196a19e09242893cd6c606aa9b5ea27b8b
+          path: .learn-b-fixed
+          persist-credentials: false
+      - run: node --test wor12d/learning/arch05-b-correction.test.mjs
