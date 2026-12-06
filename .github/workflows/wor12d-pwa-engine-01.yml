@@ -1,0 +1,26 @@
+name: WOR12D PWA engine isolated synthetic memory
+on:
+  push:
+    branches: [feature/wor12d-pwa-engine-01]
+    paths: ['wor12d/pwa-engine-01/**', '.github/workflows/wor12d-pwa-engine-01.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify preserved sources and dependency pins
+        run: |
+          git diff --exit-code 8315cb4d39dd350a9fbc2808f2c7a25b6a89a642 -- . ':!wor12d/pwa-engine-01/**' ':!.github/workflows/wor12d-pwa-engine-01.yml'
+          node wor12d/pwa-engine-01/verify-pins.mjs
+      - name: Scoped browser-compatible engine contract
+        run: node --test wor12d/pwa-engine-01/adapter.test.mjs
