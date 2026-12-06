@@ -1,0 +1,48 @@
+{
+  "scope": "direct GLB source and binary audit executed in Chat JS; not Blender or browser",
+  "firstCiFailure": "47629670502: command GLB cross-engine floating-point PBR JSON serialization mismatch; quantized PBR to six decimal places, strict byte equality retained",
+  "models": {
+    "command": {
+      "triangles": 1632,
+      "primitives": 7,
+      "bytes": 93276,
+      "rectangles": 816,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "boxes": 149,
+      "checkedUnitFaces": 5778,
+      "gitBlobSha": "0b02ee818d2b08ed068c32bc2e293d2d9b29be48"
+    },
+    "power": {
+      "triangles": 674,
+      "primitives": 5,
+      "bytes": 40176,
+      "rectangles": 337,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "boxes": 48,
+      "checkedUnitFaces": 5132,
+      "gitBlobSha": "72c0ec503e16867ed7863d09da1e9a9d0bf7e577"
+    }
+  }
+}
