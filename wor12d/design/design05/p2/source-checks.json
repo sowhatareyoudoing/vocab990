@@ -1,0 +1,99 @@
+{
+  "scope": "Chat JS source/exterior and binary audits",
+  "base": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+  "initialFailure": "fabrication: 2 disconnected indicator voxels; moved indicator z24 to z23 quarter-metre units",
+  "models": {
+    "std-command-l2": {
+      "triangles": 1744,
+      "primitives": 7,
+      "bytes": 99356,
+      "rectangles": 872,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 5998,
+      "occupiedVoxels": 14011,
+      "connected": true,
+      "boxes": 177,
+      "delta": {
+        "added": 1474,
+        "removed": 20,
+        "old": 12557
+      },
+      "gitBlobSha": "5ca945795b1f7acaf69e6388ec82e9a42f6490e5"
+    },
+    "std-power-l2": {
+      "triangles": 634,
+      "primitives": 5,
+      "bytes": 38032,
+      "rectangles": 317,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6.5,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 5352,
+      "occupiedVoxels": 14778,
+      "connected": true,
+      "boxes": 55,
+      "delta": {
+        "added": 4180,
+        "removed": 744,
+        "old": 11342
+      },
+      "gitBlobSha": "461d3327b259b05152b1939923cf2378938d1cfb"
+    },
+    "std-fabrication-l1": {
+      "triangles": 794,
+      "primitives": 7,
+      "bytes": 48040,
+      "rectangles": 397,
+      "bounds": [
+        [
+          -6,
+          0,
+          -6
+        ],
+        [
+          6,
+          8,
+          6
+        ]
+      ],
+      "footprint": [
+        3,
+        3
+      ],
+      "checkedUnitFaces": 10368,
+      "occupiedVoxels": 34726,
+      "connected": true,
+      "boxes": 62,
+      "delta": null,
+      "gitBlobSha": "b270783bc010abac685a98fa047e7a52ec08ecf3"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+name: WOR12D DESIGN05 P2 main-path candidates
+on:
+  push:
+    branches: [feature/wor12d-design-05-p2]
+    paths: ['wor12d/design/design05/p2/**', '.github/workflows/wor12d-design05-p2.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Generate and audit exact P2 binaries
+        run: node wor12d/design/design05/p2/build.mjs
+      - name: Scope and frozen ancestors
+        run: |
+          git diff --check 90a8e9b0d923c04134821496b1ea9e928d448b11 HEAD
+          git diff --name-only 90a8e9b0d923c04134821496b1ea9e928d448b11 HEAD | while IFS= read -r f; do case "$f" in wor12d/design/design05/p2/*|.github/workflows/wor12d-design05-p2.yml) ;; *) exit 1;; esac; done
+          git diff --quiet 90a8e9b0d923c04134821496b1ea9e928d448b11 HEAD -- wor12d/design/design02 wor12d/design/design03 wor12d/design/design04 wor12d/design/design05/p0 wor12d/design/design05/p1
+      - name: Verify WORLD04 main-path placement only
+        run: |
+          git cat-file -e 1c9cda369a50fff2ced46e3c92edbabe6f576790^{commit} || git fetch origin 1c9cda369a50fff2ced46e3c92edbabe6f576790
+          node wor12d/design/design05/p2/layout.mjs
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/design/design04
+      - run: npx --no-install playwright install --with-deps chromium
+        working-directory: wor12d/design/design04
+      - run: node wor12d/design/design05/p2/run-preview.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: design05-p2-evidence
+          path: wor12d/design/design05/p2/out/
+          retention-days: 30
