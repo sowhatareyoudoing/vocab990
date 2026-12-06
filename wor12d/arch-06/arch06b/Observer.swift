@@ -29,12 +29,13 @@ final class ARCH06BObserver {
     }
     // Called from the generated AppDelegate only in the simulator test build.
     // Never instantiate a replacement root or directly call the plugin.
-    func start(_ root: UIViewController?) {
+    func start(_ root: UIViewController?, source: String) {
+        guard !running, !done else { return }
         let actual = root.map { NSStringFromClass(type(of: $0)) } ?? "nil"
         let expected = NSStringFromClass(ProofViewController.self)
         let qualified = NSClassFromString("App.ProofViewController")
         let bare = NSClassFromString("ProofViewController")
-        identity = ["actual": actual, "expected": expected,
+        identity = ["actual": actual, "expected": expected, "lifecycle": source,
                     "qualifiedMatches": qualified == ProofViewController.self,
                     "bareMatches": bare == ProofViewController.self,
                     "compiledMain": Bundle.main.url(forResource: "Main", withExtension: "storyboardc") != nil]
@@ -91,7 +92,7 @@ final class ARCH06BObserver {
           const ui = document.querySelector('#result')?.textContent || '';
           const state = {
             page: location.href, ready: document.readyState,
-            documentStart: document.readyState !== "loading",
+            documentReady: document.readyState !== "loading",
             errors: window.__arch06QAErrors || [],
             scripts: Array.from(document.scripts, s => s.src).filter(Boolean),
             ui, handler: typeof button?.onclick === 'function',

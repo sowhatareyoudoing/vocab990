@@ -65,6 +65,7 @@ jobs:
           app="$RUNNER_TEMP/qa-arch06/Build/Products/Debug-iphonesimulator/App.app"
           test -f "$app/public/index.html"
           /usr/libexec/PlistBuddy -c 'Print :UIMainStoryboardFile' "$app/Info.plist"
+          /usr/libexec/PlistBuddy -c 'Print :UIApplicationSceneManifest' "$app/Info.plist"
           test -d "$app/Base.lproj/Main.storyboardc"
           find "$app/Base.lproj/Main.storyboardc" -type f -print
           for f in "$app/Base.lproj/Main.storyboardc/"*.nib; do

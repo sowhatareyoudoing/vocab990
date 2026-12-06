@@ -86,6 +86,7 @@ def check(result):
     identity = result["identity"]
     require(identity["actual"] == identity["expected"] == "App.ProofViewController", "wrong runtime root")
     require(identity["qualifiedMatches"] is True and identity["compiledMain"] is True, "class/bundle wiring")
+    require(identity["lifecycle"] in ("scene-delegate", "app-delegate"), "unknown lifecycle")
     require(result.get("platform") == "ios" and result.get("native") is True, "not a native iOS result")
     require(result.get("page", "").startswith("capacitor://localhost"), "unexpected app page")
     require(result.get("ui", "").startswith("GLB 6/6"), "bundled UI failed to initialize")

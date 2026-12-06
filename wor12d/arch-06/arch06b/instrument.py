@@ -12,8 +12,16 @@ assert vc[0].attrib.get("customModule")=="App" and vc[0].attrib.get("customModul
 print("ARCH06B_GENERATED_MAIN",initial,vc[0].attrib)
 p=root/"AppDelegate.swift"
 s=p.read_text()
-# UIKit loads the main storyboard before didFinishLaunching in the legacy
-# AppDelegate lifecycle; observe the real window root, never replace it.
-s,n=re.subn(r'(func application\([^\n]*didFinishLaunchingWithOptions[^\n]*-> Bool\s*\{)',r'\1\n        NSLog("ARCH06B_APP_DID_FINISH_LAUNCHING")\n        DispatchQueue.main.async { ARCH06BObserver.shared.start(self.window?.rootViewController) }',s)
+# Observe either active lifecycle. AppDelegate.window is nil in scene-based apps;
+# do not conclude failure before SceneDelegate has installed its window.
+s,n=re.subn(r'(func application\([^\n]*didFinishLaunchingWithOptions[^\n]*-> Bool\s*\{)',r'\1\n        NSLog("ARCH06B_APP_DID_FINISH_LAUNCHING")\n        DispatchQueue.main.async { if let root = self.window?.rootViewController { ARCH06BObserver.shared.start(root, source: "app-delegate") } }',s)
 assert n==1,"AppDelegate template changed"
 p.write_text(s+"\n"+Path("arch06b/Observer.swift").read_text())
+
+p=root/"SceneDelegate.swift"
+s=p.read_text()
+old="window?.makeKeyAndVisible()"
+assert s.count(old)==1 and "window?.rootViewController = proof" in s
+s=s.replace(old,old+'\n        NSLog("ARCH06B_SCENE_DID_CONNECT")\n        DispatchQueue.main.async { ARCH06BObserver.shared.start(self.window?.rootViewController, source: "scene-delegate") }')
+p.write_text(s)
+print("ARCH06B_GENERATED_SCENE uses compiled storyboard, original proxy retained")
