@@ -1,0 +1,199 @@
+{
+  "scope": "Chat JS source/exterior and binary audits",
+  "base": "80e54837f7e1692b2007c571f7f35152445d1d38",
+  "initialFailure": "hangar3 first draft exceeded combined budget gate; removed additional glass material, retained all geometric coordinates and existing six-material vocabulary",
+  "models": {
+    "std-command-l3": {
+      "triangles": 1726,
+      "primitives": 7,
+      "bytes": 98388,
+      "rectangles": 863,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 6862,
+      "boxes": 182,
+      "occupiedVoxels": 16501,
+      "connected": true,
+      "delta": {
+        "added": 2598,
+        "removed": 108,
+        "old": 14011
+      },
+      "gitBlobSha": "189ba91d6d59b5bef0015230fe4389ba96a12e59"
+    },
+    "std-power-l3": {
+      "triangles": 838,
+      "primitives": 5,
+      "bytes": 49052,
+      "rectangles": 419,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          7.5,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 5894,
+      "boxes": 81,
+      "occupiedVoxels": 15451,
+      "connected": true,
+      "delta": {
+        "added": 673,
+        "removed": 0,
+        "old": 14778
+      },
+      "gitBlobSha": "97edbefc8478e61ece59e1f3e600e58c3e024066"
+    },
+    "std-data-l3": {
+      "triangles": 838,
+      "primitives": 6,
+      "bytes": 49704,
+      "rectangles": 419,
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          7.5,
+          4
+        ]
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "checkedUnitFaces": 4456,
+      "boxes": 73,
+      "occupiedVoxels": 8298,
+      "connected": true,
+      "delta": {
+        "added": 1388,
+        "removed": 0,
+        "old": 6910
+      },
+      "gitBlobSha": "c0564288cf85d794e82d0fcd61749c3359e41c09"
+    },
+    "std-bio-l3": {
+      "triangles": 462,
+      "primitives": 6,
+      "bytes": 29392,
+      "rectangles": 231,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 4016,
+      "boxes": 55,
+      "occupiedVoxels": 10576,
+      "connected": true,
+      "delta": {
+        "added": 1154,
+        "removed": 476,
+        "old": 9898
+      },
+      "gitBlobSha": "38ba2b80aa5eb20b93c60b54fcdbaa521a853464"
+    },
+    "std-research-l3": {
+      "triangles": 530,
+      "primitives": 6,
+      "bytes": 33080,
+      "rectangles": 265,
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          6.5,
+          2
+        ]
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "checkedUnitFaces": 3216,
+      "boxes": 52,
+      "occupiedVoxels": 5550,
+      "connected": true,
+      "delta": {
+        "added": 799,
+        "removed": 23,
+        "old": 4774
+      },
+      "gitBlobSha": "be73e24acc090819a5a087c12316213906b18206"
+    },
+    "std-hangar-l3": {
+      "triangles": 1050,
+      "primitives": 6,
+      "bytes": 61192,
+      "rectangles": 525,
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          7,
+          4
+        ]
+      ],
+      "footprint": [
+        3,
+        2
+      ],
+      "checkedUnitFaces": 8242,
+      "boxes": 90,
+      "occupiedVoxels": 24161,
+      "connected": true,
+      "delta": {
+        "added": 4518,
+        "removed": 0,
+        "old": 19643
+      },
+      "gitBlobSha": "a629616c104853a73908b457471382817cb99eed"
+    }
+  }
+}
