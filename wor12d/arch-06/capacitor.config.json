@@ -1,0 +1,8 @@
+{
+  "appId": "com.gongbuowl.wor12d.arch06proof",
+  "appName": "WOR12D ARCH06 Proof",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

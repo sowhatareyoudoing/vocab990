@@ -1,0 +1,66 @@
+name: WOR12D ARCH06 platform feasibility
+on:
+  push:
+    branches: [integration/wor12d-arch06]
+    paths: ['wor12d/arch-06/**', '.github/workflows/wor12d-arch06.yml']
+permissions:
+  contents: read
+concurrency:
+  group: wor12d-arch06-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  web:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: npm install --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-06
+      - run: npm run build && node vectors.mjs native-vectors.json
+        working-directory: wor12d/arch-06
+      - if: runner.os == 'Linux'
+        run: npx playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - if: runner.os == 'Linux'
+        run: npm run test:browser
+        working-directory: wor12d/arch-06
+  apple:
+    runs-on: macos-26
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-06
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: xcodebuild -version && swiftc --version && xcrun --sdk iphonesimulator --show-sdk-version
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: node vectors.mjs native-vectors.json && swiftc native/PlatformProbe.swift native/Runner.swift -lsqlite3 -o "$RUNNER_TEMP/arch06-probe" && "$RUNNER_TEMP/arch06-probe" native-vectors.json
+      - run: npm run build
+      - run: npx cap add ios --packagemanager SPM && node inject-native.mjs && npx cap sync ios
+      - run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/wor12d-build" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/wor12d-xcode.log" 2>&1 || { tail -100 "$RUNNER_TEMP/wor12d-xcode.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/wor12d-xcode.log"
+          test -f "$RUNNER_TEMP/wor12d-build/Build/Products/Debug-iphonesimulator/App.app/public/index.html"
+          echo ARCH06_UNSIGNED_SIMULATOR_BUILD_PASS

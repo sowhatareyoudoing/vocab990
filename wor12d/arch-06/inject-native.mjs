@@ -1,0 +1,10 @@
+import {readFileSync,appendFileSync,writeFileSync} from "node:fs";
+const app=new URL("ios/App/App/",import.meta.url);
+const delegate=new URL("AppDelegate.swift",app);
+appendFileSync(delegate,"\n"+readFileSync(new URL("native/PlatformProbe.swift",import.meta.url),"utf8")+"\n"+readFileSync(new URL("native/Bridge.swift",import.meta.url),"utf8"));
+const storyboard=new URL("Base.lproj/Main.storyboard",app);
+let s=readFileSync(storyboard,"utf8");
+const old=/customClass="CAPBridgeViewController"\s+customModule="Capacitor"/g;
+if([...s.matchAll(old)].length!==1)throw Error("storyboard-template");
+s=s.replace(old,'customClass="ProofViewController" customModule="App" customModuleProvider="target"');
+writeFileSync(storyboard,s);
