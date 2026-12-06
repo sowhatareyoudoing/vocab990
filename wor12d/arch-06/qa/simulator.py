@@ -24,20 +24,62 @@ if sys.argv[1] == "select":
 
 udid, app_path = sys.argv[1:3]
 run("xcrun", "simctl", "install", udid, app_path)
-container = pathlib.Path(run("xcrun", "simctl", "get_app_container", udid, APP, "data"))
-evidence = container / "Documents" / "qa-arch06-result.json"
+print("ARCH06_QA_INSTALL_OK", flush=True)
+
+def paths():
+    container = pathlib.Path(run("xcrun", "simctl", "get_app_container", udid, APP, "data"))
+    return container / "Documents" / "qa-arch06-result.json", container / "Documents" / "qa-arch06-stage.json"
+
+def diagnostics(pid, stage):
+    print("ARCH06_QA_DIAGNOSTICS", "pid", pid, "stage", str(stage), flush=True)
+    if stage.is_file():
+        print("ARCH06_QA_LAST_STAGE", stage.read_text(), flush=True)
+    try:
+        logs = run("xcrun", "simctl", "spawn", udid, "log", "show", "--last", "5m", "--style", "compact",
+                   "--predicate", f'processIdentifier == {pid} AND (eventMessage CONTAINS "ARCH06_QA" OR eventMessage CONTAINS "Capacitor" OR eventMessage CONTAINS "WebView" OR eventMessage CONTAINS "WebContent" OR eventMessage CONTAINS "JavaScript" OR eventMessage CONTAINS "PlatformProof" OR messageType == 16 OR messageType == 17)', timeout=30)
+        print("ARCH06_QA_APP_LOG", "\n".join(logs.splitlines()[-180:]), flush=True)
+    except Exception as e:
+        print("ARCH06_QA_LOG_UNAVAILABLE", str(e), flush=True)
+    try:
+        ls = run("xcrun", "simctl", "spawn", udid, "launchctl", "list", timeout=20)
+        print("ARCH06_QA_PROCESS", [x for x in ls.splitlines() if APP in x], flush=True)
+    except Exception as e:
+        print("ARCH06_QA_PROCESS_STATUS_UNAVAILABLE", str(e), flush=True)
 
 def launch():
+    evidence, stage = paths()
     evidence.unlink(missing_ok=True)
-    print("ARCH06_SIM_LAUNCH", run("xcrun", "simctl", "launch", udid, APP), flush=True)
+    stage.unlink(missing_ok=True)
+    response = run("xcrun", "simctl", "launch", udid, APP)
+    print("ARCH06_SIM_LAUNCH", response, flush=True)
+    pid = int(response.rsplit(":", 1)[1].strip())
+    actual_evidence, actual_stage = paths()
+    print("ARCH06_QA_CONTAINER", str(actual_evidence.parent), "same", actual_evidence == evidence, flush=True)
+    require(actual_evidence == evidence, "app data container changed after launch")
     deadline = time.monotonic() + 110
-    while time.monotonic() < deadline:
-        if evidence.is_file():
-            result = json.loads(evidence.read_text())
-            print("ARCH06_SIM_EVIDENCE", json.dumps(result, sort_keys=True), flush=True)
-            return result
-        time.sleep(1)
-    raise RuntimeError("No evidence from actual WKWebView within 110 seconds")
+    seen = 0
+    result = None
+    try:
+        while time.monotonic() < deadline:
+            if stage.is_file():
+                report = json.loads(stage.read_text())
+                require(report["pid"] == pid, "stale stage evidence")
+                rows = report["stages"]
+                for row in rows[seen:]:
+                    print("ARCH06_QA_STAGE_FILE", json.dumps(row, sort_keys=True), flush=True)
+                seen = len(rows)
+                if evidence.is_file() and any(row["stage"] == "result-write-readback-ok" for row in rows):
+                    result = json.loads(evidence.read_text())
+                    print("ARCH06_SIM_EVIDENCE", json.dumps(result, sort_keys=True), flush=True)
+                    require(result["pid"] == pid, "evidence PID differs from launched app")
+                    check(result)
+                    return result
+                if any(row["stage"] == "result-write-failed" for row in rows):
+                    raise RuntimeError("Native evidence file write failed")
+            time.sleep(1)
+        raise RuntimeError("No completed WKWebView evidence within original 110 seconds")
+    finally:
+        diagnostics(pid, stage)
 
 def check(result):
     require(result.get("ok") is True, result)
@@ -56,10 +98,8 @@ def check(result):
     require(isinstance(result.get("pid"), int) and result["pid"] > 0, "missing native process id")
 
 first = launch()
-check(first)
 run("xcrun", "simctl", "terminate", udid, APP)
 second = launch()
-check(second)
 require(first["first"]["time"]["domain"] != second["first"]["time"]["domain"], "process domain not renewed")
 require(first["pid"] != second["pid"], "process not restarted")
 print("ARCH06_SIM_BRIDGE_PASS 4/4 actual UI plugin calls; 2/2 launches; native process domain renewed", flush=True)

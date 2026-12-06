@@ -61,6 +61,22 @@ jobs:
           old='customClass="ProofViewController"'
           assert s.count(old)==1
           p.write_text(s.replace(old,'customClass="QAProofViewController"'))
+          # Generated QA copy only: log actual plugin entry/resolve/reject without
+          # changing the original computation or response.
+          p=Path("ios/App/App/AppDelegate.swift")
+          s=p.read_text()
+          replacements = [
+              ('@objc func probe(_ call: CAPPluginCall) {', '@objc func probe(_ call: CAPPluginCall) {\n        NSLog("ARCH06_QA_NATIVE_ENTER")'),
+              ('call.resolve(["storage":storage,"time":PlatformProbe.timeSample()])', 'call.resolve(["storage":storage,"time":PlatformProbe.timeSample()])\n            NSLog("ARCH06_QA_NATIVE_RESOLVE")'),
+              ('} catch { call.reject("synthetic-probe-failed") }', '} catch { NSLog("ARCH06_QA_NATIVE_REJECT %@", String(describing: error)); call.reject("synthetic-probe-failed") }')
+          ]
+          for old,new in replacements:
+              assert s.count(old)==1, old
+              s=s.replace(old,new)
+          import re
+          s,n=re.subn(r'(func application\([^\n]*didFinishLaunchingWithOptions[^\n]*-> Bool\s*\{)', r'\1\n        NSLog("ARCH06_QA_APP_DID_FINISH_LAUNCHING")', s)
+          assert n==1, "AppDelegate lifecycle template changed"
+          p.write_text(s)
           PY
       - name: Build QA simulator app
         run: |
