@@ -1,0 +1,292 @@
+[
+  {
+    "id": "std-command-l1",
+    "type": "command",
+    "level": 1,
+    "direction": "Central tower and command plinth",
+    "status": "existing-development-candidate-HOLD",
+    "source": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "path": "wor12d/design/design02/blender-v021/glb/command.glb",
+      "gitBlobSha": "f88c78a337084c05dd01cdd626abef6bf1c64b1b",
+      "sha256": "d794d953e173affaa2367fa5a06cd02cd30003d19c48388519b785a654302029",
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "triangles": 816,
+      "primitives": 6
+    }
+  },
+  {
+    "id": "std-command-l2",
+    "type": "command",
+    "level": 2,
+    "direction": "Layered command annex, articulated antenna",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-command-l3",
+    "type": "command",
+    "level": 3,
+    "direction": "Expanded observation crown and comms lattice",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-power-l1",
+    "type": "power",
+    "level": 1,
+    "direction": "Compact power modules",
+    "status": "existing-development-candidate-HOLD",
+    "source": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "path": "wor12d/design/design02/blender-v021/glb/power.glb",
+      "gitBlobSha": "acf5bc9ca95037fb6b615ea119366e97293a4e23",
+      "sha256": "69993a8e5e10322bbbf891ec08f56109534596d9eab6aeae22e8163281828adb",
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "triangles": 120,
+      "primitives": 6
+    }
+  },
+  {
+    "id": "std-power-l2",
+    "type": "power",
+    "level": 2,
+    "direction": "Twin reactor banks with cooling ribs",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-power-l3",
+    "type": "power",
+    "level": 3,
+    "direction": "Integrated energy manifold and shielded converters",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-data-l1",
+    "type": "data",
+    "level": 1,
+    "direction": "Server block",
+    "status": "existing-development-candidate-HOLD",
+    "source": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "path": "wor12d/design/design02/blender-v021/glb/data.glb",
+      "gitBlobSha": "6c63670856d63270c25c69605a1e9cf1b9839b54",
+      "sha256": "163802e45f33745e5aee55424a5708748693df89f12af62ba2757dce77d73ebe",
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "triangles": 108,
+      "primitives": 5
+    }
+  },
+  {
+    "id": "std-data-l2",
+    "type": "data",
+    "level": 2,
+    "direction": "Stacked data modules with cooling ducts",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-data-l3",
+    "type": "data",
+    "level": 3,
+    "direction": "Dense compute stacks and protected service bridge",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-bio-l1",
+    "type": "bio",
+    "level": 1,
+    "direction": "Stepped cultivation dome",
+    "status": "existing-development-candidate-HOLD",
+    "source": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "path": "wor12d/design/design02/blender-v021/glb/bio.glb",
+      "gitBlobSha": "0301292e211d75315d495a63c62ca6d21fa5e342",
+      "sha256": "4d715f3b17dc44220700ded5e95e02bd514991ae29d1f2fb731596e824418642",
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "triangles": 108,
+      "primitives": 6
+    }
+  },
+  {
+    "id": "std-bio-l2",
+    "type": "bio",
+    "level": 2,
+    "direction": "Paired growth chambers",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-bio-l3",
+    "type": "bio",
+    "level": 3,
+    "direction": "Integrated biolab dome and controlled environment galleries",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-research-l1",
+    "type": "research",
+    "level": 1,
+    "direction": "Compact research wing",
+    "status": "existing-development-candidate-HOLD",
+    "source": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "path": "wor12d/design/design02/blender-v021/glb/research.glb",
+      "gitBlobSha": "89bba3bb8f7c50ab7cafc7daa445ac4de6663956",
+      "sha256": "63b30621303125374e1893bf3e1e62901bc1c1b64857e75c8d4a7f77d8ccfba8",
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "triangles": 84,
+      "primitives": 6
+    }
+  },
+  {
+    "id": "std-research-l2",
+    "type": "research",
+    "level": 2,
+    "direction": "Instrumented lab wing and sensor mast",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-research-l3",
+    "type": "research",
+    "level": 3,
+    "direction": "Modular research complex with observation instruments",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-hangar-l1",
+    "type": "hangar",
+    "level": 1,
+    "direction": "Single enclosed bay",
+    "status": "existing-development-candidate-HOLD",
+    "source": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "path": "wor12d/design/design02/blender-v021/glb/hangar.glb",
+      "gitBlobSha": "b0f4e79df039865625d628babc3f996f1ae589dd",
+      "sha256": "01d23e8d0baf9c1ebedd476fe8d19780a02fee6e990d485baa18b92d21f17bcd",
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "triangles": 144,
+      "primitives": 6
+    }
+  },
+  {
+    "id": "std-hangar-l2",
+    "type": "hangar",
+    "level": 2,
+    "direction": "Reinforced segmented bay and service gantry",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-hangar-l3",
+    "type": "hangar",
+    "level": 3,
+    "direction": "Integrated service decks and larger door articulation",
+    "status": "unbuilt-HOLD",
+    "source": null
+  },
+  {
+    "id": "std-fabrication-l1",
+    "type": "fabrication",
+    "level": 1,
+    "direction": "Enclosed modular fabrication hall with visible assembly gantry",
+    "status": "unbuilt-HOLD",
+    "source": null
+  }
+]
