@@ -1,0 +1,8 @@
+{
+  "appId": "com.gongbuowl.wor12d.alpha01c",
+  "appName": "WOR12D Alpha",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
