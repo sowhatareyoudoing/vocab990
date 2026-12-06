@@ -1,0 +1,88 @@
+name: WOR12D ALPHA01A locked iOS package
+on:
+  push:
+    branches: [integration/wor12d-alpha-01]
+    paths: ['wor12d/alpha-01/package-lock.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: macos-26
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/alpha-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Record exact toolchain
+        run: |
+          node --version; npm --version; xcodebuild -version; swiftc --version
+          xcrun --sdk iphonesimulator --show-sdk-version
+          xcrun --sdk iphoneos --show-sdk-version
+          shasum -a 256 package-lock.json ../arch-01/package-lock.json
+      - name: Select and boot real iOS simulator
+        run: |
+          udid=$(python3 tests/smoke.py select)
+          echo "QA_SIM_UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid" || xcrun simctl bootstatus "$udid" -b
+          xcrun simctl bootstatus "$udid" -b
+          echo ALPHA_SIM_BOOTED "$udid"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Locked app web bundle
+        run: npm ci --ignore-scripts --no-audit --no-fund && npm run build
+      - name: Generate iOS from pinned Capacitor and existing scene wiring
+        run: |
+          npm run native:generate
+          python3 tests/instrument.py
+          git diff --exit-code -- package-lock.json ../arch-01/package-lock.json
+      - name: Build actual unsigned simulator app
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=$QA_SIM_UDID" -derivedDataPath "$RUNNER_TEMP/alpha-sim" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/alpha-sim.log" 2>&1 || { tail -100 "$RUNNER_TEMP/alpha-sim.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/alpha-sim.log"
+          app="$RUNNER_TEMP/alpha-sim/Build/Products/Debug-iphonesimulator/App.app"
+          test -f "$app/public/index.html"
+          test -d "$app/Base.lproj/Main.storyboardc"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.gongbuowl.wor12d.alpha01
+          mkdir -p "$RUNNER_TEMP/alpha-artifacts"
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$RUNNER_TEMP/alpha-artifacts/WOR12D-Alpha-Simulator.app.zip"
+          shasum -a 256 "$RUNNER_TEMP/alpha-artifacts/WOR12D-Alpha-Simulator.app.zip"
+      - name: Actual WKWebView persistence and process relaunch smoke
+        run: python3 tests/smoke.py "$QA_SIM_UDID" "$RUNNER_TEMP/alpha-sim/Build/Products/Debug-iphonesimulator/App.app"
+      - name: Unsigned device build feasibility (not installable IPA)
+        if: always() && env.QA_SIM_UDID != ''
+        run: |
+          test -d ios/App/App.xcodeproj
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/alpha-device" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/alpha-device.log" 2>&1 || { tail -100 "$RUNNER_TEMP/alpha-device.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/alpha-device.log"
+          app="$RUNNER_TEMP/alpha-device/Build/Products/Release-iphoneos/App.app"
+          test -f "$app/public/index.html"
+          mkdir -p "$RUNNER_TEMP/alpha-artifacts"
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$RUNNER_TEMP/alpha-artifacts/WOR12D-Alpha-Device-UNSIGNED.app.zip"
+          shasum -a 256 "$RUNNER_TEMP/alpha-artifacts/WOR12D-Alpha-Device-UNSIGNED.app.zip"
+          echo ALPHA_UNSIGNED_DEVICE_BUILD_PASS
+      - name: Retain candidate packages and checksums
+        if: always()
+        run: |
+          if [ -d "$RUNNER_TEMP/alpha-artifacts" ]; then
+            cd "$RUNNER_TEMP/alpha-artifacts"
+            shasum -a 256 *.zip > SHA256SUMS.txt
+            printf '%s\n' "$GITHUB_SHA" > COMMIT.txt
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wor12d-alpha01a-unsigned-candidates
+          path: ${{ runner.temp }}/alpha-artifacts/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Stop simulator
+        if: always() && env.QA_SIM_UDID != ''
+        run: xcrun simctl shutdown "$QA_SIM_UDID" || true

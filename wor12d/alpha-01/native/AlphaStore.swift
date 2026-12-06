@@ -74,6 +74,7 @@ enum AlphaStore {
         return ["status":"ready","partition":partition,"revision":rev,"correct":correct,"word":card.0,"choices":card.1,"time":"synthetic-ordinal-only","utc":"untrusted-no-utc-evidence"]
     }
     static func create() throws->[String:Any] {
+        try require(try !exists(),"alpha-already-exists")
         let dir=try location()
         // Exclusive explicit creation. A partial creation is HOLD, never removed/reset.
         try FileManager.default.createDirectory(at:dir,withIntermediateDirectories:false,attributes:[.protectionKey:FileProtectionType.completeUntilFirstUserAuthentication])
