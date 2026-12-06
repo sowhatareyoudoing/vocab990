@@ -1,0 +1,99 @@
+name: WOR12D DEVICE_TRIAL isolated D1 trial
+on:
+  push:
+    branches: [feature/wor12d-device-test-01]
+    paths: ['wor12d/device-test-01/**', '.github/workflows/wor12d-device-test-01.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: macos-26
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/device-test-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify frozen C and prior sources
+        run: git diff --exit-code 8315cb4d39dd350a9fbc2808f2c7a25b6a89a642 -- . ':!wor12d/device-test-01/**' ':!.github/workflows/wor12d-device-test-01.yml'
+        working-directory: .
+      - name: Record exact toolchain
+        run: |
+          node --version; npm --version; xcodebuild -version; swiftc --version
+          xcrun --sdk iphonesimulator --show-sdk-version
+          xcrun --sdk iphoneos --show-sdk-version
+          shasum -a 256 package-lock.json ../arch-01/package-lock.json
+          printf '%s  %s\n' 0e8cd30b078d0914750023a48740178b286ba2f04b05829f4bf58c8774664422 package-lock.json | shasum -a 256 -c -
+          xcodebuild -version | grep -Fx 'Xcode 26.6'
+          test "$(xcrun --sdk iphonesimulator --show-sdk-version)" = 26.5
+      - name: Select and boot real iOS simulator
+        run: |
+          udid=$(python3 tests/smoke.py select)
+          echo "QA_SIM_UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid" || xcrun simctl bootstatus "$udid" -b
+          xcrun simctl bootstatus "$udid" -b
+          echo ALPHA_SIM_BOOTED "$udid"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Locked app web bundle
+        run: npm ci --ignore-scripts --no-audit --no-fund && npm run build
+      - name: Generate iOS from pinned Capacitor and existing scene wiring
+        run: |
+          npm run native:generate
+          python3 tests/inspect.py source
+          git diff --exit-code -- package-lock.json ../arch-01/package-lock.json
+          test -f ios/App/App/public/native-engine.js
+      - name: Build unsigned device Release candidate (isolated virtual scenario only)
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/device-trial-device" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO SWIFT_ACTIVE_COMPILATION_CONDITIONS='$(inherited) DEVICE_TRIAL' build > "$RUNNER_TEMP/device-trial-device.log" 2>&1 || { tail -100 "$RUNNER_TEMP/device-trial-device.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/device-trial-device.log"
+          app="$RUNNER_TEMP/device-trial-device/Build/Products/Release-iphoneos/App.app"
+          python3 tests/inspect.py "$app"
+          mkdir -p "$RUNNER_TEMP/device-trial-artifacts"
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$RUNNER_TEMP/device-trial-artifacts/WOR12D-DeviceTest-Device-UNSIGNED.app.zip"
+          echo DEVICE_TRIAL_UNSIGNED_DEVICE_BUILD_PASS
+      - name: Add simulator-only observer
+        run: python3 tests/instrument.py
+      - name: Build actual unsigned simulator app
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=$QA_SIM_UDID" -derivedDataPath "$RUNNER_TEMP/device-trial-sim" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO SWIFT_ACTIVE_COMPILATION_CONDITIONS='$(inherited) DEVICE_TRIAL' build > "$RUNNER_TEMP/device-trial-sim.log" 2>&1 || { tail -100 "$RUNNER_TEMP/device-trial-sim.log"; exit 1; }
+          tail -12 "$RUNNER_TEMP/device-trial-sim.log"
+          app="$RUNNER_TEMP/device-trial-sim/Build/Products/Debug-iphonesimulator/App.app"
+          python3 tests/inspect.py "$app"
+          test -f "$app/public/index.html"
+          test "$(find "$app/public/models" -name "*.glb" -type f | wc -l | tr -d " ")" = 19
+          printf '%s  %s\n' 37b0c77ab467bd25be280d9fd14e2aa48152d97cace1eaaed6d2196da7b65d49 "$app/public/native-engine.js" | shasum -a 256 -c -
+          test -d "$app/Base.lproj/Main.storyboardc"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.gongbuowl.wor12d.devicetest01
+          mkdir -p "$RUNNER_TEMP/device-trial-artifacts"
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$RUNNER_TEMP/device-trial-artifacts/WOR12D-DeviceTest-Simulator.app.zip"
+          shasum -a 256 "$RUNNER_TEMP/device-trial-artifacts/WOR12D-DeviceTest-Simulator.app.zip"
+      - name: Actual four-tab native learning/build/relaunch
+        run: python3 tests/smoke.py "$QA_SIM_UDID" "$RUNNER_TEMP/device-trial-sim/Build/Products/Debug-iphonesimulator/App.app" "$RUNNER_TEMP/device-trial-evidence"
+      - name: Original format502 oracle on actual native backup and copied database
+        run: node tests/oracle.mjs "$RUNNER_TEMP/device-trial-evidence"
+      - name: Retain candidate packages and checksums
+        if: always()
+        run: |
+          if [ -d "$RUNNER_TEMP/device-trial-artifacts" ]; then
+            cd "$RUNNER_TEMP/device-trial-artifacts"
+            shasum -a 256 *.zip > SHA256SUMS.txt
+            printf '%s\n' "$GITHUB_SHA" > COMMIT.txt
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wor12d-device-test-01-simulator-candidate
+          path: ${{ runner.temp }}/device-trial-artifacts/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Stop simulator
+        if: always() && env.QA_SIM_UDID != ''
+        run: xcrun simctl shutdown "$QA_SIM_UDID" || true
