@@ -102,7 +102,13 @@ function apply(n,c,now,priorJournalBoundary,replay=null){
 export function replayAcceptedTransition(s,row,priorJournalBoundary){
  ok(exact(row,["command","acceptedAtMs"]),"journal-shape");
  ok(typeof priorJournalBoundary==="string"&&/^[0-9a-f]{64}$/.test(priorJournalBoundary),"journal-boundary-history");
- return apply(clone(s),row.command,row.acceptedAtMs,priorJournalBoundary);
+ // Replay only: previous entries and nested values are read-only inputs.
+ // Copy every container that apply() or the persisted-delta replay mutates;
+ // never share mutable top-level containers across the two projections.
+ const n={...s,commands:s.commands.slice(),events:s.events.slice(),audits:s.audits.slice(),
+  exposed:s.exposed.slice(),revisions:s.revisions.slice(),states:{...s.states},
+  world:{...s.world,journal:s.world.journal.slice(),ledger:s.world.ledger.slice()}};
+ return apply(n,row.command,row.acceptedAtMs,priorJournalBoundary);
 }
 export function validate(s,boundaries){
  ok(s&&s.schema===6&&eq(s.pin,pin)&&Number.isSafeInteger(s.revision)&&Array.isArray(s.commands)&&s.commands.length===s.revision&&s.revision<=MAX_COMMANDS,"snapshot-invalid-or-pin");

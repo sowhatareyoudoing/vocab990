@@ -22,17 +22,17 @@ function shape(c){
  if(c.kind==="world")ok(c.payload?.commandId===c.id&&Number.isSafeInteger(c.expectedWorldRevision)&&c.expectedWorldRevision>=0,"world-command-identity");
 }
 function clock(s,now){ok(time(now)&&(s.lastCommandAtMs===null||now>=s.lastCommandAtMs),"clock-rollback");}
-function context(s,now){return {catalog,states:new Map(Object.entries(s.states)),lastCommittedAtMs:s.lastCommittedAtMs,lastAcceptedAtMs:s.lastAcceptedAtMs,nowMs:now,offsetMinutes:OFFSET,day:s.day||{index:dayIndex(now,OFFSET),attempts:0,newCards:0},session:s.session};}
-export function plan(s,now){
+function context(s,now,active=catalog){return {catalog:active,states:new Map(Object.entries(s.states)),lastCommittedAtMs:s.lastCommittedAtMs,lastAcceptedAtMs:s.lastAcceptedAtMs,nowMs:now,offsetMinutes:OFFSET,day:s.day||{index:dayIndex(now,OFFSET),attempts:0,newCards:0},session:s.session};}
+export function plan(s,now,active=catalog){
  clock(s,now);const today=dayIndex(now,OFFSET),day=s.day?.index===today?s.day:{index:today,attempts:0,newCards:0};
  if(!s.session)return {day,remainingSession:0,next:null,reviewCardIds:[],newCardIds:[]};
- const p=planGuarded(context(s,now));return {...p,day,remainingSession:30-s.session.attempts,next:p.reviewCardIds[0]??p.newCardIds[0]??null};
+ const p=planGuarded(context(s,now,active));return {...p,day,remainingSession:30-s.session.attempts,next:p.reviewCardIds[0]??p.newCardIds[0]??null};
 }
-export function pendingIssue(s,now){
+export function pendingIssue(s,now,active=catalog){
  if(!s.pending)return null;
  clock(s,now);if(dayIndex(s.pending.preparedAtMs,OFFSET)!==dayIndex(now,OFFSET))return "attempt-day-changed";
  if(now-s.pending.preparedAtMs>=ATTEMPT_TTL)return "attempt-expired";
- if(plan(s,now).next!==s.pending.cardId)return "attempt-priority-changed";
+ if(plan(s,now,active).next!==s.pending.cardId)return "attempt-priority-changed";
  return null;
 }
 // Historical retry is resolved BEFORE active session, time/order, budget and CAS checks.
