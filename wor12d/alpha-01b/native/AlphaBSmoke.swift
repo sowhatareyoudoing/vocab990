@@ -44,9 +44,14 @@ final class AlphaBSmoke {
               async function wait(fn,label){for(let i=0;i<100;i++){if(fn())return;await delay(100);}throw Error(label);}
               function read(){return JSON.parse(r.textContent);}
               function require(ok,label){if(!ok)throw Error(label);}
+              // JSON object member order is not semantic across Swift/Capacitor serialization.
+              // Arrays, keys, primitive types and values must still be exactly equal.
+              function same(a,b){if(Object.is(a,b))return true;if(a===null||b===null||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false;const ak=Object.keys(a),bk=Object.keys(b);return ak.length===bk.length&&ak.every(k=>Object.prototype.hasOwnProperty.call(b,k)&&same(a[k],b[k]));}
+              function projection(v){const {duplicate,receipt,...rest}=v;return rest;}
+              function unchanged(a,b,label){require(same(projection(a),projection(b)),label+' projection '+JSON.stringify({before:projection(a),after:projection(b)}));}
               async function click(id,test,label){const b=document.querySelector(id);await wait(()=>!b.disabled,label+' disabled');b.click();await wait(()=>{try{return test(read());}catch{return false;}},label);return read();}
               async function advance(id){const prev=read().revision;return click(id,v=>v.revision===prev+1&&v.duplicate===false,id);}
-              async function lookup(v){const x=await click('#retry-command',q=>q.duplicate===true,'lookup');require(x.revision===v.revision&&JSON.stringify(x.head)===JSON.stringify(v.head)&&JSON.stringify(x.receipt)===JSON.stringify(v.receipt),'lookup mismatch');return x;}
+              async function lookup(v){const x=await click('#retry-command',q=>q.duplicate===true,'lookup');require(x.revision===v.revision&&same(x.head,v.head)&&same(x.receipt,v.receipt),'lookup mismatch '+JSON.stringify({before:v.receipt,after:x.receipt}));unchanged(v,x,'lookup');return x;}
               try{
                 const initial=read(), evidence={initial};
                 if('\(mode)'==='write'){
@@ -70,7 +75,7 @@ final class AlphaBSmoke {
                 }else{
                   require(initial.status==='ready'&&initial.revision===32&&initial.events===10&&initial.world.credits===0&&initial.world.buildings.length===7,'reopen-state');
                   const x=await click('#retry-command',v=>v.duplicate===true,'historical lookup after reopen');
-                  require(x.revision===initial.revision&&JSON.stringify(x.head)===JSON.stringify(initial.head),'reopen lookup changed state');
+                  require(x.revision===initial.revision&&same(x.head,initial.head),'reopen lookup changed head');unchanged(initial,x,'reopen lookup');
                   evidence.reopenedReceipt=x.receipt;
                 }
                 document.querySelector('#backup').click();
