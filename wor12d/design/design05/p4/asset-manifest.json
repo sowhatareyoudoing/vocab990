@@ -1,0 +1,901 @@
+{
+  "schemaVersion": 1,
+  "assetSetVersion": "DESIGN05-P4-candidate.1",
+  "status": "candidate-HOLD",
+  "coordinateContract": {
+    "units": "metres",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "ground-center",
+    "gridMetres": 4,
+    "sourceVoxelMetres": 0.25,
+    "positiveQuarterTurn": "right-handed +Y",
+    "oddTurn": "swap width/depth",
+    "placement": "WORLD04 authoritative pivot; no scaling",
+    "collision": "logical footprint, not rendered mesh",
+    "lod": "L0 gameplay only"
+  },
+  "world04Commit": "1c9cda369a50fff2ced46e3c92edbabe6f576790",
+  "productionSpec": {
+    "path": "wor12d/design/design05/production-spec.json",
+    "gitBlobSha": "ce62f7ab76ff90acad494f2746e8349ee4badffc"
+  },
+  "sourceFiles": {
+    "wor12d/design/design04/solid.mjs": "0392a2b5c7a183e6e65246480c4f6fd4ba6ac4d0",
+    "wor12d/design/design04/hero2/model.mjs": "2e9eb607046a543dcbe8948f81a9a28e8fdb304a",
+    "wor12d/design/design05/production-spec.json": "ce62f7ab76ff90acad494f2746e8349ee4badffc",
+    "wor12d/design/design05/p0/models.mjs": "08097060987cb3f29c372f4525e27ffff0b2ae23",
+    "wor12d/design/design05/p0/glb.mjs": "aa1513a06bd5f391111c9c3b0ab768078505e8ed",
+    "wor12d/design/design05/p0/build.mjs": "f866f143a284982cf325cbba2a2862a19b9aed35",
+    "wor12d/design/design05/p1/models.mjs": "872a3a1b2235f5b0704d04723247dcf1102cd49e",
+    "wor12d/design/design05/p1/glb.mjs": "ba89dff0f79054150cf1986d88d76559936d2769",
+    "wor12d/design/design05/p1/build.mjs": "b058d472bf01311965911691947765c114b8efae",
+    "wor12d/design/design05/p2/models.mjs": "92f999a076835044c89b566597a72c4f7d9ed36a",
+    "wor12d/design/design05/p2/glb.mjs": "17bf1586b3cc10ac84f3d70d98c7a4454674d1c1",
+    "wor12d/design/design05/p2/build.mjs": "169575e5ca49abda1e87ce864ddf263b741ccff9",
+    "wor12d/design/design05/p3/models.mjs": "e203a107589123aadca32ef71a4b040194572d4c",
+    "wor12d/design/design05/p3/glb.mjs": "7bec6e6700924b562d71df07e00d4655f08dec13",
+    "wor12d/design/design05/p3/build.mjs": "05c91e5acf1f15e7fe814a9c82a3bae49537912b",
+    "wor12d/design/design05/p4/models.mjs": "61af1454af8dddae000c394066e757e1e1418672",
+    "wor12d/design/design05/p4/glb.mjs": "15a571caab10bec2378c39462112c509143c2739",
+    "wor12d/design/design05/p4/build.mjs": "16b8fdbdc6b20f953f7cf822ff89adefa1f15460",
+    "wor12d/design/design05/p3/structural.mjs": "7d5ef2588859a66a2d544d786d5048a9dfc2aed1"
+  },
+  "assets": [
+    {
+      "id": "std-command-l1",
+      "type": "command",
+      "level": 1,
+      "phase": 0,
+      "version": "P0.1",
+      "assetPath": "wor12d/design/design05/p0/assets/command.glb",
+      "sourcePath": "wor12d/design/design05/p0/models.mjs",
+      "sourceGitBlobSha": "08097060987cb3f29c372f4525e27ffff0b2ae23",
+      "exporterPath": "wor12d/design/design05/p0/glb.mjs",
+      "exporterGitBlobSha": "aa1513a06bd5f391111c9c3b0ab768078505e8ed",
+      "sourceCommit": "3788df531efa806432c1a2562a85abaa9c59d5b3",
+      "gitBlobSha": "cfbfa5b26785bd50e15714505132e7db9953a650",
+      "bytes": 93280,
+      "triangles": 1632,
+      "materialPrimitives": 7,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1800,
+        "materialPrimitives": 7,
+        "glbKiB": 128
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47631036873,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-command-l2",
+      "type": "command",
+      "level": 2,
+      "phase": 2,
+      "version": "P2",
+      "assetPath": "wor12d/design/design05/p2/assets/std-command-l2.glb",
+      "sourcePath": "wor12d/design/design05/p2/models.mjs",
+      "sourceGitBlobSha": "92f999a076835044c89b566597a72c4f7d9ed36a",
+      "exporterPath": "wor12d/design/design05/p2/glb.mjs",
+      "exporterGitBlobSha": "17bf1586b3cc10ac84f3d70d98c7a4454674d1c1",
+      "sourceCommit": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+      "gitBlobSha": "5ca945795b1f7acaf69e6388ec82e9a42f6490e5",
+      "bytes": 99356,
+      "triangles": 1744,
+      "materialPrimitives": 7,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 2200,
+        "materialPrimitives": 7,
+        "glbKiB": 160
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47633737291,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-command-l3",
+      "type": "command",
+      "level": 3,
+      "phase": 4,
+      "version": "P4",
+      "assetPath": "wor12d/design/design05/p4/assets/std-command-l3.glb",
+      "sourcePath": "wor12d/design/design05/p4/models.mjs",
+      "sourceGitBlobSha": "61af1454af8dddae000c394066e757e1e1418672",
+      "exporterPath": "wor12d/design/design05/p4/glb.mjs",
+      "exporterGitBlobSha": "15a571caab10bec2378c39462112c509143c2739",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "gitBlobSha": "189ba91d6d59b5bef0015230fe4389ba96a12e59",
+      "bytes": 98388,
+      "triangles": 1726,
+      "materialPrimitives": 7,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 2600,
+        "materialPrimitives": 7,
+        "glbKiB": 192
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": null,
+      "status": "P4-validation-pending",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-power-l1",
+      "type": "power",
+      "level": 1,
+      "phase": 0,
+      "version": "P0.1",
+      "assetPath": "wor12d/design/design05/p0/assets/power.glb",
+      "sourcePath": "wor12d/design/design05/p0/models.mjs",
+      "sourceGitBlobSha": "08097060987cb3f29c372f4525e27ffff0b2ae23",
+      "exporterPath": "wor12d/design/design05/p0/glb.mjs",
+      "exporterGitBlobSha": "aa1513a06bd5f391111c9c3b0ab768078505e8ed",
+      "sourceCommit": "3788df531efa806432c1a2562a85abaa9c59d5b3",
+      "gitBlobSha": "a3d199e9d60ecfd3a9f305fed34ca114f2446dcd",
+      "bytes": 44388,
+      "triangles": 752,
+      "materialPrimitives": 5,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1000,
+        "materialPrimitives": 6,
+        "glbKiB": 96
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47631036873,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-power-l2",
+      "type": "power",
+      "level": 2,
+      "phase": 2,
+      "version": "P2",
+      "assetPath": "wor12d/design/design05/p2/assets/std-power-l2.glb",
+      "sourcePath": "wor12d/design/design05/p2/models.mjs",
+      "sourceGitBlobSha": "92f999a076835044c89b566597a72c4f7d9ed36a",
+      "exporterPath": "wor12d/design/design05/p2/glb.mjs",
+      "exporterGitBlobSha": "17bf1586b3cc10ac84f3d70d98c7a4454674d1c1",
+      "sourceCommit": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+      "gitBlobSha": "461d3327b259b05152b1939923cf2378938d1cfb",
+      "bytes": 38032,
+      "triangles": 634,
+      "materialPrimitives": 5,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6.5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 128
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47633737291,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-power-l3",
+      "type": "power",
+      "level": 3,
+      "phase": 4,
+      "version": "P4",
+      "assetPath": "wor12d/design/design05/p4/assets/std-power-l3.glb",
+      "sourcePath": "wor12d/design/design05/p4/models.mjs",
+      "sourceGitBlobSha": "61af1454af8dddae000c394066e757e1e1418672",
+      "exporterPath": "wor12d/design/design05/p4/glb.mjs",
+      "exporterGitBlobSha": "15a571caab10bec2378c39462112c509143c2739",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "gitBlobSha": "97edbefc8478e61ece59e1f3e600e58c3e024066",
+      "bytes": 49052,
+      "triangles": 838,
+      "materialPrimitives": 5,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          7.5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1800,
+        "materialPrimitives": 6,
+        "glbKiB": 160
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": null,
+      "status": "P4-validation-pending",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-data-l1",
+      "type": "data",
+      "level": 1,
+      "phase": 1,
+      "version": "P1",
+      "assetPath": "wor12d/design/design05/p1/assets/data.glb",
+      "sourcePath": "wor12d/design/design05/p1/models.mjs",
+      "sourceGitBlobSha": "872a3a1b2235f5b0704d04723247dcf1102cd49e",
+      "exporterPath": "wor12d/design/design05/p1/glb.mjs",
+      "exporterGitBlobSha": "ba89dff0f79054150cf1986d88d76559936d2769",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "gitBlobSha": "1bbc7b4a6319bedf05b9b1faa9788e2bc296679c",
+      "bytes": 24864,
+      "triangles": 378,
+      "materialPrimitives": 6,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 800,
+        "materialPrimitives": 6,
+        "glbKiB": 80
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47632454450,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-data-l2",
+      "type": "data",
+      "level": 2,
+      "phase": 3,
+      "version": "P3",
+      "assetPath": "wor12d/design/design05/p3/assets/std-data-l2.glb",
+      "sourcePath": "wor12d/design/design05/p3/models.mjs",
+      "sourceGitBlobSha": "e203a107589123aadca32ef71a4b040194572d4c",
+      "exporterPath": "wor12d/design/design05/p3/glb.mjs",
+      "exporterGitBlobSha": "7bec6e6700924b562d71df07e00d4655f08dec13",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "gitBlobSha": "8b0563890dbf4f2fdbac554328dcee02185f5be0",
+      "bytes": 37592,
+      "triangles": 626,
+      "materialPrimitives": 5,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1100,
+        "materialPrimitives": 6,
+        "glbKiB": 112
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47635037657,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-data-l3",
+      "type": "data",
+      "level": 3,
+      "phase": 4,
+      "version": "P4",
+      "assetPath": "wor12d/design/design05/p4/assets/std-data-l3.glb",
+      "sourcePath": "wor12d/design/design05/p4/models.mjs",
+      "sourceGitBlobSha": "61af1454af8dddae000c394066e757e1e1418672",
+      "exporterPath": "wor12d/design/design05/p4/glb.mjs",
+      "exporterGitBlobSha": "15a571caab10bec2378c39462112c509143c2739",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "gitBlobSha": "c0564288cf85d794e82d0fcd61749c3359e41c09",
+      "bytes": 49704,
+      "triangles": 838,
+      "materialPrimitives": 6,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          7.5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 144
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": null,
+      "status": "P4-validation-pending",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-bio-l1",
+      "type": "bio",
+      "level": 1,
+      "phase": 1,
+      "version": "P1",
+      "assetPath": "wor12d/design/design05/p1/assets/bio.glb",
+      "sourcePath": "wor12d/design/design05/p1/models.mjs",
+      "sourceGitBlobSha": "872a3a1b2235f5b0704d04723247dcf1102cd49e",
+      "exporterPath": "wor12d/design/design05/p1/glb.mjs",
+      "exporterGitBlobSha": "ba89dff0f79054150cf1986d88d76559936d2769",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "gitBlobSha": "0d8e1c5292bddea533ac4a00f5d9298f2bcc57a5",
+      "bytes": 27104,
+      "triangles": 420,
+      "materialPrimitives": 6,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1000,
+        "materialPrimitives": 6,
+        "glbKiB": 96
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47632454450,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-bio-l2",
+      "type": "bio",
+      "level": 2,
+      "phase": 3,
+      "version": "P3",
+      "assetPath": "wor12d/design/design05/p3/assets/std-bio-l2.glb",
+      "sourcePath": "wor12d/design/design05/p3/models.mjs",
+      "sourceGitBlobSha": "e203a107589123aadca32ef71a4b040194572d4c",
+      "exporterPath": "wor12d/design/design05/p3/glb.mjs",
+      "exporterGitBlobSha": "7bec6e6700924b562d71df07e00d4655f08dec13",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "gitBlobSha": "db21b71352e0bc1c90ff576eb67eca3c0f88bc96",
+      "bytes": 25720,
+      "triangles": 394,
+      "materialPrimitives": 6,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 128
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47635037657,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-bio-l3",
+      "type": "bio",
+      "level": 3,
+      "phase": 4,
+      "version": "P4",
+      "assetPath": "wor12d/design/design05/p4/assets/std-bio-l3.glb",
+      "sourcePath": "wor12d/design/design05/p4/models.mjs",
+      "sourceGitBlobSha": "61af1454af8dddae000c394066e757e1e1418672",
+      "exporterPath": "wor12d/design/design05/p4/glb.mjs",
+      "exporterGitBlobSha": "15a571caab10bec2378c39462112c509143c2739",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "gitBlobSha": "38ba2b80aa5eb20b93c60b54fcdbaa521a853464",
+      "bytes": 29392,
+      "triangles": 462,
+      "materialPrimitives": 6,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1800,
+        "materialPrimitives": 6,
+        "glbKiB": 160
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": null,
+      "status": "P4-validation-pending",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-research-l1",
+      "type": "research",
+      "level": 1,
+      "phase": 1,
+      "version": "P1",
+      "assetPath": "wor12d/design/design05/p1/assets/research.glb",
+      "sourcePath": "wor12d/design/design05/p1/models.mjs",
+      "sourceGitBlobSha": "872a3a1b2235f5b0704d04723247dcf1102cd49e",
+      "exporterPath": "wor12d/design/design05/p1/glb.mjs",
+      "exporterGitBlobSha": "ba89dff0f79054150cf1986d88d76559936d2769",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "gitBlobSha": "97fea343634e8e3c35838259eb3086dd0b0234e3",
+      "bytes": 22908,
+      "triangles": 342,
+      "materialPrimitives": 6,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "budget": {
+        "triangles": 800,
+        "materialPrimitives": 6,
+        "glbKiB": 80
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47632454450,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-research-l2",
+      "type": "research",
+      "level": 2,
+      "phase": 3,
+      "version": "P3",
+      "assetPath": "wor12d/design/design05/p3/assets/std-research-l2.glb",
+      "sourcePath": "wor12d/design/design05/p3/models.mjs",
+      "sourceGitBlobSha": "e203a107589123aadca32ef71a4b040194572d4c",
+      "exporterPath": "wor12d/design/design05/p3/glb.mjs",
+      "exporterGitBlobSha": "7bec6e6700924b562d71df07e00d4655f08dec13",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "gitBlobSha": "342f1c6b5dafec59a407b60fe10ff55bef42d58e",
+      "bytes": 30172,
+      "triangles": 476,
+      "materialPrimitives": 6,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          5.5,
+          2
+        ]
+      ],
+      "budget": {
+        "triangles": 1100,
+        "materialPrimitives": 6,
+        "glbKiB": 112
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47635037657,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-research-l3",
+      "type": "research",
+      "level": 3,
+      "phase": 4,
+      "version": "P4",
+      "assetPath": "wor12d/design/design05/p4/assets/std-research-l3.glb",
+      "sourcePath": "wor12d/design/design05/p4/models.mjs",
+      "sourceGitBlobSha": "61af1454af8dddae000c394066e757e1e1418672",
+      "exporterPath": "wor12d/design/design05/p4/glb.mjs",
+      "exporterGitBlobSha": "15a571caab10bec2378c39462112c509143c2739",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "gitBlobSha": "be73e24acc090819a5a087c12316213906b18206",
+      "bytes": 33080,
+      "triangles": 530,
+      "materialPrimitives": 6,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          6.5,
+          2
+        ]
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 144
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": null,
+      "status": "P4-validation-pending",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-hangar-l1",
+      "type": "hangar",
+      "level": 1,
+      "phase": 1,
+      "version": "P1",
+      "assetPath": "wor12d/design/design05/p1/assets/hangar.glb",
+      "sourcePath": "wor12d/design/design05/p1/models.mjs",
+      "sourceGitBlobSha": "872a3a1b2235f5b0704d04723247dcf1102cd49e",
+      "exporterPath": "wor12d/design/design05/p1/glb.mjs",
+      "exporterGitBlobSha": "ba89dff0f79054150cf1986d88d76559936d2769",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "gitBlobSha": "bdc164e9da41261b42f1befec491c8d086f891a5",
+      "bytes": 32440,
+      "triangles": 518,
+      "materialPrimitives": 6,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1200,
+        "materialPrimitives": 6,
+        "glbKiB": 112
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47632454450,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-hangar-l2",
+      "type": "hangar",
+      "level": 2,
+      "phase": 3,
+      "version": "P3",
+      "assetPath": "wor12d/design/design05/p3/assets/std-hangar-l2.glb",
+      "sourcePath": "wor12d/design/design05/p3/models.mjs",
+      "sourceGitBlobSha": "e203a107589123aadca32ef71a4b040194572d4c",
+      "exporterPath": "wor12d/design/design05/p3/glb.mjs",
+      "exporterGitBlobSha": "7bec6e6700924b562d71df07e00d4655f08dec13",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "gitBlobSha": "fb1c46dd045436de9e727df45a5f70ac7906b1df",
+      "bytes": 47684,
+      "triangles": 800,
+      "materialPrimitives": 6,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          6,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 1600,
+        "materialPrimitives": 6,
+        "glbKiB": 144
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47635037657,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-hangar-l3",
+      "type": "hangar",
+      "level": 3,
+      "phase": 4,
+      "version": "P4",
+      "assetPath": "wor12d/design/design05/p4/assets/std-hangar-l3.glb",
+      "sourcePath": "wor12d/design/design05/p4/models.mjs",
+      "sourceGitBlobSha": "61af1454af8dddae000c394066e757e1e1418672",
+      "exporterPath": "wor12d/design/design05/p4/glb.mjs",
+      "exporterGitBlobSha": "15a571caab10bec2378c39462112c509143c2739",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "gitBlobSha": "a629616c104853a73908b457471382817cb99eed",
+      "bytes": 61192,
+      "triangles": 1050,
+      "materialPrimitives": 6,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          7,
+          4
+        ]
+      ],
+      "budget": {
+        "triangles": 2000,
+        "materialPrimitives": 6,
+        "glbKiB": 176
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": null,
+      "status": "P4-validation-pending",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    },
+    {
+      "id": "std-fabrication-l1",
+      "type": "fabrication",
+      "level": 1,
+      "phase": 2,
+      "version": "P2",
+      "assetPath": "wor12d/design/design05/p2/assets/std-fabrication-l1.glb",
+      "sourcePath": "wor12d/design/design05/p2/models.mjs",
+      "sourceGitBlobSha": "92f999a076835044c89b566597a72c4f7d9ed36a",
+      "exporterPath": "wor12d/design/design05/p2/glb.mjs",
+      "exporterGitBlobSha": "17bf1586b3cc10ac84f3d70d98c7a4454674d1c1",
+      "sourceCommit": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+      "gitBlobSha": "b270783bc010abac685a98fa047e7a52ec08ecf3",
+      "bytes": 48040,
+      "triangles": 794,
+      "materialPrimitives": 7,
+      "footprint": [
+        3,
+        3
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -6
+        ],
+        [
+          6,
+          8,
+          6
+        ]
+      ],
+      "budget": {
+        "triangles": 2200,
+        "materialPrimitives": 7,
+        "glbKiB": 192
+      },
+      "provenance": "original AI-assisted parametric voxel geometry; inherited shared modules; no external asset",
+      "technicalEvidenceRun": 47633737291,
+      "status": "prior-scoped-technical-PASS",
+      "art": "provisional-HOLD",
+      "rights": "HOLD",
+      "device": "NOT_RUN",
+      "runtime": "NOT_INTEGRATED"
+    }
+  ]
+}
