@@ -10,8 +10,8 @@ test("actual guarded recall and WORLD: grade-neutral, rolling window, zero recei
  const first=h.s.states[a.event.cardId];assert.equal(first.due,T+600000);assert.equal(h.s.audits[0].guardVersion,"recall-guard-v1");
  h.now=first.due;h.prep();const b=h.recall("good");h.commit(b);
  assert.equal(h.s.world.credits,1);assert.equal(h.s.world.journal.length,2);assert.equal(h.s.world.ledger.length,1);assert.equal(h.s.day.attempts,2);assert.equal(h.s.day.newCards,1);
- const unchanged=backup(h.s);assert.equal(h.commit(a,0).status,"duplicate");assert.equal(h.commit({...a,id:h.id("cmd")},0).status,"duplicate");assert.equal(backup(h.s),unchanged);
- assert.throws(()=>h.commit({...a,id:h.id("cmd"),event:{...a.event,grade:"good"}},0),/conflict/);
+ const unchanged=backup(h.s);assert.equal(h.commit(a,0).status,"duplicate");assert.throws(()=>h.commit({...a,id:h.id("cmd")},0),/recall-command-alias/);assert.equal(backup(h.s),unchanged);
+ assert.throws(()=>h.commit({...a,id:h.id("cmd"),event:{...a.event,grade:"good"}},0),/recall-command-alias/);assert.throws(()=>h.commit({...a,event:{...a.event,grade:"good"}},0),/command-id-conflict/);assert.equal(backup(h.s),unchanged);
  const active=new Map(catalog);active.set(a.event.cardId,{...catalog.get(a.event.cardId),contentRevision:2});assert.equal(historicalRetry(h.s,a,h.now,active),true);
  h.now=h.s.states[a.event.cardId].due;assert.equal(h.next(),a.event.cardId);h.prep();h.commit(h.recall("again"));assert.equal(h.s.world.credits,2);assert.equal(h.s.world.journal.length,3);assert.equal(h.s.world.ledger.length,2);validate(h.s);
 });
