@@ -1,0 +1,63 @@
+name: WOR12D integrated PWA preview candidate
+on:
+  push:
+    branches: [integration/wor12d-pwa-preview-01]
+    paths: ['wor12d/pwa-preview-integrated-01/**', '.github/workflows/wor12d-pwa-integrated.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify preserved parent and exact source pins
+        run: |
+          git diff --exit-code 6bf45aae5c88be54ee2ddf206e08224af2b8b0ac -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          node wor12d/pwa-engine-01/verify-pins.mjs
+          node wor12d/pwa-preview-integrated-01/verify-pins.mjs
+          node wor12d/pwa-preview-integrated-01/verify-assets.mjs
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Build exact online-only PWA
+        working-directory: wor12d/pwa-preview-integrated-01
+        run: |
+          node make-pwa-icons.mjs
+          node ../arch-01/node_modules/vite/bin/vite.js build
+          node verify-pwa-package.mjs
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Actual integrated subpath tests
+        working-directory: wor12d/pwa-preview-integrated-01
+        run: node --test integrated.browser.test.mjs
+      - name: Freeze verified package and checksum
+        if: success()
+        working-directory: wor12d/pwa-preview-integrated-01
+        run: |
+          mkdir -p "$RUNNER_TEMP/pwa-candidate"
+          cp -R dist "$RUNNER_TEMP/pwa-candidate/"
+          printf '%s\n' "$GITHUB_SHA" > "$RUNNER_TEMP/pwa-candidate/COMMIT.txt"
+          cd "$RUNNER_TEMP/pwa-candidate"
+          find dist -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: success()
+        with:
+          name: wor12d-pwa-integrated-verified
+          path: ${{ runner.temp }}/pwa-candidate/
+          if-no-files-found: error
+          retention-days: 90
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wor12d-pwa-integrated-evidence
+          path: wor12d/pwa-preview-integrated-01/evidence/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,526 @@
+{
+  "designCommit": "ae622d1a2a152f5693fdba51caf4129e7dde5b0c",
+  "manifestBlob": "a5c470ab132460012f64279ddfb1679d307d4f37",
+  "worldCommit": "1c9cda369a50fff2ced46e3c92edbabe6f576790",
+  "archCommit": "4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3",
+  "worldSources": {
+    "vendor/world-04/catalog.mjs": "64a52e004a83e80a45c1307f80aa0cb32c0379b2",
+    "vendor/world-03/model.mjs": "86e94e52c66c1826420427dd9514b3374cd8ac4e"
+  },
+  "rendererSourceBlob": "99b754b38e1bf37b855f22c27c843fc07a0c5680",
+  "assets": [
+    {
+      "id": "std-command-l1",
+      "type": "command",
+      "level": 1,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "bytes": 93280,
+      "gitBlobSha": "cfbfa5b26785bd50e15714505132e7db9953a650",
+      "sourceCommit": "3788df531efa806432c1a2562a85abaa9c59d5b3",
+      "assetPath": "wor12d/design/design05/p0/assets/command.glb",
+      "triangles": 1632,
+      "materialPrimitives": 7
+    },
+    {
+      "id": "std-command-l2",
+      "type": "command",
+      "level": 2,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "bytes": 99356,
+      "gitBlobSha": "5ca945795b1f7acaf69e6388ec82e9a42f6490e5",
+      "sourceCommit": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+      "assetPath": "wor12d/design/design05/p2/assets/std-command-l2.glb",
+      "triangles": 1744,
+      "materialPrimitives": 7
+    },
+    {
+      "id": "std-command-l3",
+      "type": "command",
+      "level": 3,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "bytes": 98388,
+      "gitBlobSha": "189ba91d6d59b5bef0015230fe4389ba96a12e59",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "assetPath": "wor12d/design/design05/p4/assets/std-command-l3.glb",
+      "triangles": 1726,
+      "materialPrimitives": 7
+    },
+    {
+      "id": "std-power-l1",
+      "type": "power",
+      "level": 1,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "bytes": 44388,
+      "gitBlobSha": "a3d199e9d60ecfd3a9f305fed34ca114f2446dcd",
+      "sourceCommit": "3788df531efa806432c1a2562a85abaa9c59d5b3",
+      "assetPath": "wor12d/design/design05/p0/assets/power.glb",
+      "triangles": 752,
+      "materialPrimitives": 5
+    },
+    {
+      "id": "std-power-l2",
+      "type": "power",
+      "level": 2,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6.5,
+          4
+        ]
+      ],
+      "bytes": 38032,
+      "gitBlobSha": "461d3327b259b05152b1939923cf2378938d1cfb",
+      "sourceCommit": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+      "assetPath": "wor12d/design/design05/p2/assets/std-power-l2.glb",
+      "triangles": 634,
+      "materialPrimitives": 5
+    },
+    {
+      "id": "std-power-l3",
+      "type": "power",
+      "level": 3,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          7.5,
+          4
+        ]
+      ],
+      "bytes": 49052,
+      "gitBlobSha": "97edbefc8478e61ece59e1f3e600e58c3e024066",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "assetPath": "wor12d/design/design05/p4/assets/std-power-l3.glb",
+      "triangles": 838,
+      "materialPrimitives": 5
+    },
+    {
+      "id": "std-data-l1",
+      "type": "data",
+      "level": 1,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "bytes": 24864,
+      "gitBlobSha": "1bbc7b4a6319bedf05b9b1faa9788e2bc296679c",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "assetPath": "wor12d/design/design05/p1/assets/data.glb",
+      "triangles": 378,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-data-l2",
+      "type": "data",
+      "level": 2,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "bytes": 37592,
+      "gitBlobSha": "8b0563890dbf4f2fdbac554328dcee02185f5be0",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "assetPath": "wor12d/design/design05/p3/assets/std-data-l2.glb",
+      "triangles": 626,
+      "materialPrimitives": 5
+    },
+    {
+      "id": "std-data-l3",
+      "type": "data",
+      "level": 3,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          7.5,
+          4
+        ]
+      ],
+      "bytes": 49704,
+      "gitBlobSha": "c0564288cf85d794e82d0fcd61749c3359e41c09",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "assetPath": "wor12d/design/design05/p4/assets/std-data-l3.glb",
+      "triangles": 838,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-bio-l1",
+      "type": "bio",
+      "level": 1,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "bytes": 27104,
+      "gitBlobSha": "0d8e1c5292bddea533ac4a00f5d9298f2bcc57a5",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "assetPath": "wor12d/design/design05/p1/assets/bio.glb",
+      "triangles": 420,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-bio-l2",
+      "type": "bio",
+      "level": 2,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5,
+          4
+        ]
+      ],
+      "bytes": 25720,
+      "gitBlobSha": "db21b71352e0bc1c90ff576eb67eca3c0f88bc96",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "assetPath": "wor12d/design/design05/p3/assets/std-bio-l2.glb",
+      "triangles": 394,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-bio-l3",
+      "type": "bio",
+      "level": 3,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6,
+          4
+        ]
+      ],
+      "bytes": 29392,
+      "gitBlobSha": "38ba2b80aa5eb20b93c60b54fcdbaa521a853464",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "assetPath": "wor12d/design/design05/p4/assets/std-bio-l3.glb",
+      "triangles": 462,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-research-l1",
+      "type": "research",
+      "level": 1,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "bytes": 22908,
+      "gitBlobSha": "97fea343634e8e3c35838259eb3086dd0b0234e3",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "assetPath": "wor12d/design/design05/p1/assets/research.glb",
+      "triangles": 342,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-research-l2",
+      "type": "research",
+      "level": 2,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          5.5,
+          2
+        ]
+      ],
+      "bytes": 30172,
+      "gitBlobSha": "342f1c6b5dafec59a407b60fe10ff55bef42d58e",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "assetPath": "wor12d/design/design05/p3/assets/std-research-l2.glb",
+      "triangles": 476,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-research-l3",
+      "type": "research",
+      "level": 3,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          6.5,
+          2
+        ]
+      ],
+      "bytes": 33080,
+      "gitBlobSha": "be73e24acc090819a5a087c12316213906b18206",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "assetPath": "wor12d/design/design05/p4/assets/std-research-l3.glb",
+      "triangles": 530,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-hangar-l1",
+      "type": "hangar",
+      "level": 1,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "bytes": 32440,
+      "gitBlobSha": "bdc164e9da41261b42f1befec491c8d086f891a5",
+      "sourceCommit": "90a8e9b0d923c04134821496b1ea9e928d448b11",
+      "assetPath": "wor12d/design/design05/p1/assets/hangar.glb",
+      "triangles": 518,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-hangar-l2",
+      "type": "hangar",
+      "level": 2,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          6,
+          4
+        ]
+      ],
+      "bytes": 47684,
+      "gitBlobSha": "fb1c46dd045436de9e727df45a5f70ac7906b1df",
+      "sourceCommit": "80e54837f7e1692b2007c571f7f35152445d1d38",
+      "assetPath": "wor12d/design/design05/p3/assets/std-hangar-l2.glb",
+      "triangles": 800,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-hangar-l3",
+      "type": "hangar",
+      "level": 3,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          7,
+          4
+        ]
+      ],
+      "bytes": 61192,
+      "gitBlobSha": "a629616c104853a73908b457471382817cb99eed",
+      "sourceCommit": "569b3a8c20ec2cb1b207d083f26912fbb86fdf2d",
+      "assetPath": "wor12d/design/design05/p4/assets/std-hangar-l3.glb",
+      "triangles": 1050,
+      "materialPrimitives": 6
+    },
+    {
+      "id": "std-fabrication-l1",
+      "type": "fabrication",
+      "level": 1,
+      "footprint": [
+        3,
+        3
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -6
+        ],
+        [
+          6,
+          8,
+          6
+        ]
+      ],
+      "bytes": 48040,
+      "gitBlobSha": "b270783bc010abac685a98fa047e7a52ec08ecf3",
+      "sourceCommit": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+      "assetPath": "wor12d/design/design05/p2/assets/std-fabrication-l1.glb",
+      "triangles": 794,
+      "materialPrimitives": 7
+    }
+  ]
+}
