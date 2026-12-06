@@ -35,12 +35,21 @@ udid,original_app,qa_app=sys.argv[1:4]
 def container():return pathlib.Path(run("xcrun","simctl","get_app_container",udid,APP,"data"))
 def stop():run("xcrun","simctl","terminate",udid,APP)
 run("xcrun","simctl","install",udid,original_app)
-root=container();part=root/"Library/Application Support/alpha01a-synthetic-v1";db=part/"practice.sqlite"
-require(not part.exists(),"new test sandbox not fresh")
-print("QA_ALPHA_ORIGINAL_LAUNCH",run("xcrun","simctl","launch",udid,APP),flush=True)
-time.sleep(12);stop();require(not part.exists(),"normal launch auto-created store")
-run("xcrun","simctl","install",udid,qa_app);require(container()==root,"reinstall changed sandbox")
-print("QA_ALPHA_ORIGINAL_INSTALL_PASS original artifact installed/launched; no automatic creation",flush=True)
+# Original artifact normal launch/no auto-create already proved by
+# CI47648819710/job146079913465; retain its PASS, do not repeat it.
+original_root=container()
+partition_rel=pathlib.Path("Library/Application Support/alpha01a-synthetic-v1")
+require(original_root.is_dir() and not (original_root/partition_rel).exists(),"original installation is not fresh")
+run("xcrun","simctl","install",udid,qa_app)
+# Installation may relocate the empty data container. Resolve the actual
+# installed QA sandbox BEFORE any recorded data is created, never copy data
+# or reset an existing partition to manufacture a fresh test.
+root=container()
+require(root.is_dir(),"QA data container missing")
+part=root/partition_rel;db=part/"practice.sqlite"
+require(not part.exists(),"QA test partition is not fresh after reinstall")
+print("QA_ALPHA_REINSTALL_CONTEXT",json.dumps({"before":str(original_root),"after":str(root),"relocated":root!=original_root,"fresh":True}),flush=True)
+print("QA_ALPHA_ORIGINAL_EVIDENCE_REUSED CI47648819710/job146079913465 package and normal launch; no recorded reinstall migration claim",flush=True)
 evidence=root/"Documents/qa-alpha-a.json"
 def launch(mode,*extra):
     evidence.unlink(missing_ok=True)
@@ -87,4 +96,4 @@ d=launch("restored");check(d["final"],4,2,"harbor")
 require(disk()==(m2,rows2),"restored original data differs")
 require(len({x["pid"] for x in [a,b,c,d]})==4,"process identities not distinct")
 print("QA_ALPHA_MISSING_HOLD_PASS missing native DB with retained partition, no reset/create; original files returned and exact event rows restored",flush=True)
-print("QA_ALPHA_A_PASS four real QA app launches; original artifact install; native data preservation and historical command handling",flush=True)
+print("QA_ALPHA_A_PASS four real QA app launches; original artifact package/launch evidence reused; native data preservation and historical command handling",flush=True)

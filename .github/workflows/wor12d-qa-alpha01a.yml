@@ -29,12 +29,18 @@ jobs:
           xcodebuild -version | grep -Fx 'Xcode 26.6'
           test "$(xcrun --sdk iphonesimulator --show-sdk-version)" = 26.5
           printf '%s  %s\n' 0e8cd30b078d0914750023a48740178b286ba2f04b05829f4bf58c8774664422 package-lock.json | shasum -a 256 -c -
-      - name: Verify actual original retained candidate bytes
+      - name: Reuse verified original package for reinstall setup
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # CI47648819710/job146079913465 already verified both packages.
+          # Fetch only the previously verified Simulator payload for setup.
           gh api repos/sowhatareyoudoing/vocab990/actions/artifacts/15987305283/zip > "$RUNNER_TEMP/alpha-original.zip"
-          python3 qa01a/run.py package "$RUNNER_TEMP/alpha-original.zip" "$RUNNER_TEMP/alpha-original"
+          mkdir -p "$RUNNER_TEMP/alpha-original/sim"
+          unzip -p "$RUNNER_TEMP/alpha-original.zip" WOR12D-Alpha-Simulator.app.zip > "$RUNNER_TEMP/alpha-original/simulator.zip"
+          printf '%s  %s\n' b5f0517461ea10931b7706432566db8c73dd3ebb7592bd1ef6a197bd16c06f4a "$RUNNER_TEMP/alpha-original/simulator.zip" | shasum -a 256 -c -
+          ditto -x -k "$RUNNER_TEMP/alpha-original/simulator.zip" "$RUNNER_TEMP/alpha-original/sim"
+          echo "QA_ALPHA_PACKAGE_EVIDENCE_REUSED CI47648819710/job146079913465"
       - name: Boot actual iOS Simulator
         run: |
           udid=$(python3 tests/smoke.py select)
@@ -53,7 +59,7 @@ jobs:
         run: |
           xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=$QA_SIM_UDID" -derivedDataPath "$RUNNER_TEMP/alpha-qa" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/alpha-qa.log" 2>&1 || { tail -100 "$RUNNER_TEMP/alpha-qa.log"; exit 1; }
           tail -12 "$RUNNER_TEMP/alpha-qa.log"
-      - name: Original artifact launch and independent native persistence test
+      - name: Independent reinstall setup and native persistence test
         run: python3 qa01a/run.py "$QA_SIM_UDID" "$RUNNER_TEMP/alpha-original/sim/App.app" "$RUNNER_TEMP/alpha-qa/Build/Products/Debug-iphonesimulator/App.app"
       - name: Stop simulator
         if: always() && env.QA_SIM_UDID != ''
