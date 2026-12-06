@@ -18,7 +18,9 @@ function cells(b){const [w,d]=footprint(b.type,b.turn);fail(integer(b.x)&&intege
 const padCells=new Set(Array.from({length:9},(_,i)=>tile(PAD.x+i%3,PAD.z+Math.floor(i/3))));
 export function placement(b,{width,depth,buildings=[],reservations=[],colony=false,terrain=TERRAIN}){
  fail((width===8&&depth===7)||(width===12&&depth===12),'board');
- const occupied=new Set();for(const v of [...buildings,...reservations])if(v.id!==b.id)for(const [x,z] of cells(v))occupied.add(tile(x,z));
+ const occupied=new Set();for(const v of buildings)if(v.id!==b.id)for(const [x,z] of cells(v))occupied.add(tile(x,z));
+ // A pending reservation is never self-excluded; it also locks its target ID.
+ for(const v of reservations){fail(v.id!==b.id,'target-reserved');for(const [x,z] of cells(v))occupied.add(tile(x,z));}
  const heights=[];for(const [x,z] of cells(b)){fail(x<width&&z<depth,'bounds');const h=terrain[z]?.[x];fail(Number.isSafeInteger(h),'terrain-blocked');fail(!occupied.has(tile(x,z)),'occupied');fail(colony||b.type==='fabrication'||!padCells.has(tile(x,z)),'reserved-pad');heights.push(h);}
  const min=Math.min(...heights),max=Math.max(...heights);fail(max-min<=MAX_RISE,'foundation-rise');
  const [w,d]=footprint(b.type,b.turn);return {height:max*STEP,pivot:[CELL*(b.x+w/2),max*STEP,CELL*(b.z+d/2)],cells:heights.length};
