@@ -1,0 +1,45 @@
+name: WOR12D PWA-FIRST-01 online preview
+on:
+  push:
+    branches: [feature/wor12d-pwa-preview-01]
+    paths: ['wor12d/alpha-ui/**', '.github/workflows/wor12d-pwa-preview.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Scope and asset pins
+        run: |
+          git diff --check 30081137a61ad54a1b15d8f7bb518b696fac1781 HEAD
+          git diff --name-only 30081137a61ad54a1b15d8f7bb518b696fac1781 HEAD | while IFS= read -r f; do case "$f" in wor12d/alpha-ui/*|.github/workflows/wor12d-pwa-preview.yml) ;; *) exit 1;; esac; done
+          node wor12d/alpha-ui/verify-assets.mjs
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: node make-pwa-icons.mjs
+        working-directory: wor12d/alpha-ui
+      - run: node ../arch-01/node_modules/vite/bin/vite.js build
+        working-directory: wor12d/alpha-ui
+      - run: node verify-pwa-package.mjs
+        working-directory: wor12d/alpha-ui
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - run: node --test pwa-browser.test.mjs
+        working-directory: wor12d/alpha-ui
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: wor12d-pwa-preview-evidence
+          path: |
+            wor12d/alpha-ui/evidence/
+            wor12d/alpha-ui/dist/
+          if-no-files-found: error
+          retention-days: 30
