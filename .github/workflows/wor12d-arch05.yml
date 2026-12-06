@@ -36,6 +36,13 @@ jobs:
           persist-credentials: false
       - run: node --test tests/arch05-revision-transition.test.mjs
       - run: node --test tests/arch05-c.test.mjs
+      - name: Checkout accepted C for mixed-history comparison
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '09eb7057a9ee99b19295c1fab8aaa2ee2ec31b76'
+          path: .arch05-c-baseline
+          persist-credentials: false
+      - run: node --test tests/arch05-d-io.test.mjs
       - run: npm test
       - name: Synthetic release gate
         run: |
@@ -62,3 +69,4 @@ jobs:
           trap 'kill "$server" || true' EXIT
           for i in {1..60}; do if curl -fsS http://127.0.0.1:5173/core-loop.html >/dev/null; then break; fi; sleep 1; done
           node --test tests/arch05-c.browser.mjs tests/core-loop.browser.mjs
+      - run: node --test tests/arch05-d.browser.mjs
