@@ -45,7 +45,8 @@ jobs:
         run: |
           npm run native:generate
           python3 tests/instrument.py
-          git diff --exit-code -- package-lock.json ../arch-01/package-lock.json\n          test -f ios/App/App/public/native-engine.js
+          git diff --exit-code -- package-lock.json ../arch-01/package-lock.json
+          test -f ios/App/App/public/native-engine.js
       - name: Build actual unsigned simulator app
         run: |
           xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=$QA_SIM_UDID" -derivedDataPath "$RUNNER_TEMP/alpha-b-sim" IPHONEOS_DEPLOYMENT_TARGET=16.0 CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/alpha-b-sim.log" 2>&1 || { tail -100 "$RUNNER_TEMP/alpha-b-sim.log"; exit 1; }
@@ -56,7 +57,7 @@ jobs:
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" = com.gongbuowl.wor12d.alpha01b
           mkdir -p "$RUNNER_TEMP/alpha-b-artifacts"
           ditto -c -k --sequesterRsrc --keepParent "$app" "$RUNNER_TEMP/alpha-b-artifacts/WOR12D-AlphaB-Simulator.app.zip"
-          shasum -a 256 "$RUNNER_TEMP/alpha-b-artifacts/WOR12D-Alpha-Simulator.app.zip"
+          shasum -a 256 "$RUNNER_TEMP/alpha-b-artifacts/WOR12D-AlphaB-Simulator.app.zip"
       - name: Actual native learning/build/relaunch
         run: python3 tests/smoke.py "$QA_SIM_UDID" "$RUNNER_TEMP/alpha-b-sim/Build/Products/Debug-iphonesimulator/App.app" "$RUNNER_TEMP/alpha-b-evidence"
       - name: Original format502 oracle on actual native backup and copied database
