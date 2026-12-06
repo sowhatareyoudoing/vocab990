@@ -1,0 +1,9 @@
+{
+  "profile": "device-trial-synthetic-v1",
+  "bundle": "com.gongbuowl.wor12d.devicetest01",
+  "clock": "virtual-ordinal-v1",
+  "engine": "37b0c77ab467bd25be280d9fd14e2aa48152d97cace1eaaed6d2196da7b65d49",
+  "fixture": "72b853a45ebd1e4ea40293e2edb89d2da2c1886f7ad496db773a7d7ed3c9dabd",
+  "maxCommands": 64,
+  "production": false
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "com.gongbuowl.wor12d.devicetest01",
+  "appName": "WOR12D Device Test",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
