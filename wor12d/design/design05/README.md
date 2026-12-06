@@ -1,0 +1,55 @@
+# DESIGN-05 / Standard production specification — candidate HOLD
+승인 [00 #7454416638](https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7454416638). WORLD04 exact 1c9cda369a50fff2ced46e3c92edbabe6f576790 / DESIGN02 exact 719b82887f1c2a581faa058a009ed9262373d149 / Hero2 exact ab899cd418efdab8b303cea25e1cd9f465c19884. 19 appearance IDs, 6 existing development refs + 13 unbuilt. This is a production spec only; no model, render, runtime or economy change. All states NOT_AUTHORIZED for production; no final art/rights approval. Hero.2 is reference only, never replacement for existing command L1 pin.
+ 
+## 1. Art & placement
+Cinematic 3D Voxel Art: functional architectural hierarchy and readable silhouette first. Keep navy pressure hull, steel/titanium support, warm ceramic, recessed opaque cyan glass, restrained cyan/amber status lights (Hero2 PBR values copied to JSON as starting points). Use visible pressure hull, stair/door, structural load path, equipment and maintenance access, not random boxes. Shared kit parameterized on 0.25m grid; custom signature per type. No uniform model scale or recolor-only level. Same type/level footprint, centered base at local y=0, +Y up/+Z front, positive Y quarter turns, min XZ integer anchor. Preserve existing level1 exact bounds; L2/L3 height envelopes are proposals, no gameplay height rule. Never overshoot footprint even antenna or rails. For odd turns swap width/depth, center at (4*(x+wRot/2), foundationTop, 4*(z+dRot/2)); foundationTop=max surveyed occupied cell elevation; max-min<=1m, horizontal top with individual stepped filler beneath, foundation cosmetic separate from asset/occupancy. WORLD04 masks/pad/locks remain authoritative; no decoration changes buildability. Actual terrain/foundation integration pending; no assumption all arrangements fit.
+ 
+## 2. State sheet
+- **std-command-l1** (2×2 cells, H≤9.25m, ≤1800 triangles / 7 primitives / 128KiB): 중앙 탑과 기단; Hero.2의 깊은 양개문·분절 외장·후면 정비부를 품질 참조로 삼음. Level cue: 단일 관제 크라운, 한 개 통신 배열. Reuse: 기존 DESIGN02 command 유지; Hero.2와 구분된 L1 승인 필요. Existing exact dev reference; no replacement; phase 0.
+- **std-command-l2** (2×2 cells, H≤9.25m, ≤2200 triangles / 7 primitives / 160KiB): 기단 안쪽 좌우 관제 별관·분절된 통신 팔; 중앙 탑 유지. Level cue: 좌우 별관과 관절형 안테나. Reuse: L1 기단/코어/문 유지, 상부 덱 일부 교체. Unbuilt; phase 2.
+- **std-command-l3** (2×2 cells, H≤9.25m, ≤2600 triangles / 7 primitives / 192KiB): 상부 전망 크라운을 넓히고 다축 통신 격자 및 보호 프레임; 같은 높이 범위. Level cue: 넓은 계단형 전망층과 다축 배열. Reuse: L2 별관·하부 유지, 상부 크라운/통신 모듈 교체. Unbuilt; phase 4.
+- **std-power-l1** (2×2 cells, H≤5.5m, ≤1000 triangles / 6 primitives / 96KiB): 한 개의 조밀한 발전 모듈, 외장 케이지와 앰버 상태 표시. Level cue: 단일 보호 코어. Reuse: 기존 발전소 후보의 큰 중앙 덩어리 유지. Existing exact dev reference; no replacement; phase 0.
+- **std-power-l2** (2×2 cells, H≤6.5m, ≤1400 triangles / 6 primitives / 128KiB): 두 반응기 뱅크를 나란히 배치, 사이 열교환 통로와 냉각핀. Level cue: 분리된 두 코어와 중앙 냉각부. Reuse: L1 코어 모듈 복제/재배치, 기단과 색 체계 유지. Unbuilt; phase 2.
+- **std-power-l3** (2×2 cells, H≤7.5m, ≤1800 triangles / 6 primitives / 160KiB): 두 뱅크를 중앙 상부 매니폴드로 연결하고 변환기 보호 케이지 추가. Level cue: 상부 브리지형 에너지 매니폴드와 외곽 변환기. Reuse: L2 뱅크 유지, 연결 덕트와 보호 외장 교체. Unbuilt; phase 4.
+- **std-data-l1** (1×2 cells, H≤5m, ≤800 triangles / 6 primitives / 80KiB): 좁은 직립 서버 블록, 세로 슬롯과 정비 패널. Level cue: 단일 랙 블록. Reuse: 기존 지붕과 좁은 길이 방향 유지. Existing exact dev reference; no replacement; phase 1.
+- **std-data-l2** (1×2 cells, H≤6m, ≤1100 triangles / 6 primitives / 112KiB): 두 층의 랙 스택, 중간 분절 및 외부 냉각 덕트. Level cue: 수직 분절된 두 데이터 층. Reuse: L1 랙 반복, 층간 구조 추가. Unbuilt; phase 3.
+- **std-data-l3** (1×2 cells, H≤7.5m, ≤1400 triangles / 6 primitives / 144KiB): 조밀한 컴퓨트 스택과 보호된 상부 서비스 브리지. Level cue: 상부 연결된 스택과 정비 통로. Reuse: L2 랙/덕트 재사용, 상부 보호 프레임 교체. Unbuilt; phase 4.
+- **std-bio-l1** (2×2 cells, H≤4m, ≤1000 triangles / 6 primitives / 96KiB): 단일 계단형 재배실, 작은 에어록; 반투명 효과 없이 돔 형태로 표현. Level cue: 한 개의 계단형 크라운. Reuse: 기존 밝은 돔 실루엣 유지. Existing exact dev reference; no replacement; phase 1.
+- **std-bio-l2** (2×2 cells, H≤5m, ≤1400 triangles / 6 primitives / 128KiB): 분리된 두 생장실과 중앙 환경 제어 통로. Level cue: 두 개의 계단형 크라운. Reuse: L1 돔 파생 모듈 재배치, 중앙 통로 추가. Unbuilt; phase 3.
+- **std-bio-l3** (2×2 cells, H≤6m, ≤1800 triangles / 6 primitives / 160KiB): 중앙 통합 바이오랩 돔과 낮은 환경 제어 갤러리. Level cue: 중앙 크라운과 낮은 측면 갤러리. Reuse: L2 재배실 부품 재사용, 통합 중앙 돔 신규. Unbuilt; phase 4.
+- **std-research-l1** (2×1 cells, H≤4.5m, ≤800 triangles / 6 primitives / 80KiB): 낮은 실험동, 단일 관측 유닛과 정비 출입구. Level cue: 낮은 실험동과 단일 센서. Reuse: 기존 2×1 수평 구조 유지. Existing exact dev reference; no replacement; phase 1.
+- **std-research-l2** (2×1 cells, H≤5.5m, ≤1100 triangles / 6 primitives / 112KiB): 센서 마스트와 분리된 기기 구역을 가진 실험동. Level cue: 상부 마스트와 측면 장비 구역. Reuse: L1 실험동·문 유지, 장비 유닛 추가. Unbuilt; phase 3.
+- **std-research-l3** (2×1 cells, H≤6.5m, ≤1400 triangles / 6 primitives / 144KiB): 모듈화된 연구동과 복수 관측 장비, 분절된 관측 지붕. Level cue: 두 관측 장비와 연결된 연구 모듈. Reuse: L2 마스트/기기 프레임 재사용, 지붕 교체. Unbuilt; phase 4.
+- **std-hangar-l1** (3×2 cells, H≤5m, ≤1200 triangles / 6 primitives / 112KiB): 단일 넓은 밀폐 베이, 분명한 격납문 프레임. Level cue: 넓은 단일 문과 낮은 지붕. Reuse: 기존 3×2 지붕과 문 정체성 유지. Existing exact dev reference; no replacement; phase 1.
+- **std-hangar-l2** (3×2 cells, H≤6m, ≤1600 triangles / 6 primitives / 144KiB): 분절된 보강 베이와 측면 서비스 갠트리. Level cue: 문 프레임 분절과 외부 갠트리. Reuse: L1 베이/기단 유지, 갠트리와 보강부 추가. Unbuilt; phase 3.
+- **std-hangar-l3** (3×2 cells, H≤7m, ≤2000 triangles / 6 primitives / 176KiB): 통합 상부 서비스 덱, 더 복잡한 문 접합 및 측면 정비 시설. Level cue: 넓은 문 위 상부 서비스 덱. Reuse: L2 갠트리/베이 모듈 재사용, 상부 덱 교체. Unbuilt; phase 4.
+- **std-fabrication-l1** (3×3 cells, H≤8m, ≤2200 triangles / 7 primitives / 192KiB): 12×12m 밀폐형 조립 홀, 분절 지붕·갠트리 레일·재료 반입문·정비 구역; 생산 애니메이션 약속 없음. Level cue: 격납고와 다른 중앙 조립 갠트리/다중 작업 구역. Reuse: 공용 구조 및 hangar 갠트리 어휘 재사용, 고유 공장 본체 신규. Unbuilt; phase 2.
+
+## 3. Reuse and production gate
+- base: 수평 기단·외곽 턱, 타입별 폭/깊이 파라미터; foundation 별도
+- hull: 압력 외피 직교 볼륨, 노출면 union
+- rib: 기단과 상부 덱을 연결하는 하중 지지대
+- ceramic: 분절 열 차폐 패널, 구조 프레임 안쪽
+- airlock: 매립 출입구·턱·계단; 실제 캐비티, 외부 평면 중첩 금지
+- glazing: 불투명 매립 창과 멀리언; 알파·반사 텍스처 불필요
+- radiator: 핀·케이싱·정비 공간; 실루엣에 보이는 간격
+- mast: 안테나·계측기 마스트, 타입에 따라 다른 실루엣
+- duct: 열·전력 연결 덕트와 서비스 스파인
+- marker: 짧은 시안/앰버 표시등, 색만으로 기능이나 레벨 표현 금지
+- reactor: 발전소 전용 보호 코어 뱅크
+- rack: 데이터 전용 세로 랙·냉각 슬롯
+- growth: 생태 전용 계단형 재배실
+- instrument: 연구 전용 관측기·센서 하우징
+- bay: 격납고/제작용 넓은 베이 쉘; 각 타입 고유 문
+- gantry: 서비스/조립용 레일·프레임, 동작 없음
+- assembly: 제작 전용 조립 홀·갠트리 연결 구역
+Shared parametric source modules, stable names and material ownership; generation via exterior-only orthogonal solid union (last writer explicitly owns material), reject hidden/internal/duplicate exposed faces, degenerates, bad normals and lost exterior units; audit T-junctions and visual seams separately, no manifold claim. Bake only visible grouped material primitives to GLB; game L0 no embedded cameras/lights, no textures/alpha by default, no per-piece draw call. Keep editable source and .blend master (when actually executed), separate GLB derivative, manifest type/level/version/footprint/bounds/pivot/front/triangles/primitives/byte/SHA256/Git blob/tool versions/materials/source/rights/verification, exact pin and no silent replacement. Optional LOD1 only after profiling: target ≤60% L0 triangles, preserve silhouette, footprint, pivots, function and level cues; no LOD count added to 19; no automatic switching until distance hysteresis and picking verified. Cinematic source derivative may use finer details, area lights, material shaders and shadows; not game asset budget nor new progression state. Preview thumbnails use same orientation, matching neutral light, no labels baked into GLB.
+ 
+Production order after separate approval: P0 command L1 reference refinement and power L1 contrasting family benchmark (do not fabricate now); P1 remaining four starter L1; P2 command2/power2/fab1 main path, expand is ancillary terrain not appearance; P3 four optional L2; P4 six L3. Each wave gated by preceding approved visual/technical evidence; no blanket authorization. Fab only L1, no future tech types. Module reuse is parameterized construction, not mandatory identical external shapes. Ancillary terrain base/expansion, foundation, ghost/selection and progress overlays are distinct from 19. Construction visuals represent authoritative state only; no animation-based completion, no new timer or credit logic.
+ 
+## 4. Candidate budget & first benchmark
+Hero2 command measured direct GLB 1632 triangles / 7 material primitives / 95284 bytes; original DESIGN02 command 816/6/61828. Hero2 game geometry and Cycles evidence reference, not actual iPhone throughput; black seams causality unresolved, portrait overview 3.09% subject. Provisional per-state caps in JSON, may revise only with measured rationale. Max 12 instances /49 cells: buildings 21600 triangles / 74 main-pass draws; scene ancillary terrain 12000, foundation 4000, interaction 2000; aggregate 39600 triangles / 102 main-pass draws. Sum 19 L0 GLB caps 2544KiB, not RAM. Max instance GLB sum with ancillary 3104KiB conservative, not unique disk. Shadows, postprocessing, UI, GPU memory separately measure. Budget not a quality score, no optimization by indiscriminate decimation or unsupported performance claim.
+First future benchmark acceptance: frozen exact source + model hash, positive/negative geometry tests, actual Khronos errors/warnings zero (infos/hints review), round-trip orientation/material/transform, 4-turn/ray/footprint and foundation/top contract; direct vs Blender distinguish. Actual subject masks + hidden negative controls; ≥20% selected frame, ≥8px edge margin, >60% changed subject pixels; same camera and lights front/rear/low plus 320/390/430 mobile widths, full 390×844 overview no cropped board and readable selected focus, no fixed min per tiny overview building. Grayscale identification of type and level by 02/00 without labels; art gate qualitative and independent. Device test 6/7/12 instance scenes after production approval, mixed levels and max witness, real iPhone with recorded OS/backend/DPR, pan/zoom/pick/move/rotate and upgrade presentation, terrain/foundations/overlays and shadow on/off. 60fps preferred p95≤16.7ms; candidate minimum p95≤33.3ms, 5min warm-up+10min measured, 30min sustained max scene before release; record p50/p95/p99 frame intervals, load latency, per-pass draws, memory/thermal if available, no crash/context loss/interaction errors; device floor and memory/thermal thresholds pending 00/01 baseline. Failure => narrow profiling and fix, not relaxed gates. No performance/quality/rights PASS now.
+ 
+## 5. Verification/recovery
+`node wor12d/design/design05/verify-spec.mjs` reads exact pinned Git objects; ensure source refs available (fetch exact SHA if absent). No npm/install or model generation. Checks spec only; source types and asset mapping pinned rather than recomputing economy. `source-checks.json` is executed Chat JS validation report with negative mutations, not device/CI evidence. No Codex, paid tool, merge/deploy or model fabrication. New branch from Hero2; old assets and ARCH05 stay intact. Request 06/01/07 review on placement, asset budget and shared style without runtime changes.

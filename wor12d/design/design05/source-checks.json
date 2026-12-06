@@ -1,0 +1,58 @@
+{
+  "checks": 227,
+  "states": 19,
+  "existing": 6,
+  "unbuilt": 13,
+  "maxScene": {
+    "triangles": 21600,
+    "drawCalls": 74,
+    "glbKiB": 1952,
+    "instances": 12,
+    "cells": 49
+  },
+  "total": {
+    "triangles": 39600,
+    "drawCalls": 102,
+    "glbKiB": 3104
+  },
+  "catalogL0KiB": 2544,
+  "scope": "spec cross-check only; no geometry, rendering, device, runtime or economy tests",
+  "negative": [
+    {
+      "name": "missing state",
+      "rejected": "19 states"
+    },
+    {
+      "name": "duplicate ID",
+      "rejected": "id"
+    },
+    {
+      "name": "footprint drift",
+      "rejected": "footprint"
+    },
+    {
+      "name": "asset substitution",
+      "rejected": "world source"
+    },
+    {
+      "name": "fabrication level",
+      "rejected": "world fields"
+    },
+    {
+      "name": "unknown module",
+      "rejected": "module refs"
+    },
+    {
+      "name": "budget drift",
+      "rejected": "budget sums"
+    },
+    {
+      "name": "phase order",
+      "rejected": "phase"
+    },
+    {
+      "name": "production enabled",
+      "rejected": "spec no build"
+    }
+  ]
+}

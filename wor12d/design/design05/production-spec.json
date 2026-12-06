@@ -1,0 +1,1296 @@
+{
+  "version": "design05-production-spec-v1-HOLD",
+  "status": "SPEC_CANDIDATE_ONLY",
+  "pins": {
+    "world04": {
+      "commit": "1c9cda369a50fff2ced46e3c92edbabe6f576790",
+      "assets": "wor12d/world-04/assets.json",
+      "catalog": "wor12d/world-04/catalog.mjs",
+      "types": "wor12d/world-03/model.mjs"
+    },
+    "design02": {
+      "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+      "manifest": "wor12d/design/design02/blender-v021/asset-manifest.json"
+    },
+    "hero2": {
+      "commit": "ab899cd418efdab8b303cea25e1cd9f465c19884",
+      "report": "wor12d/design/design04/hero2/evidence/verification.json",
+      "referenceOnly": true,
+      "command": {
+        "bytes": 95284,
+        "sha256": "9fe0685596d48360e342b43d04b6ec102fe12e0a8451083d27260726fcc4c2eb",
+        "issues": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "numInfos": 0,
+          "numHints": 0,
+          "messages": [],
+          "truncated": false
+        }
+      },
+      "triangles": 1632,
+      "primitives": 7
+    }
+  },
+  "contract": {
+    "cellMetres": 4,
+    "voxelMetres": 0.25,
+    "handedness": "right",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "ground-center",
+    "anchor": "integer min X/Z cell",
+    "turns": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "foundation": {
+      "heightStep": 0.5,
+      "maxRise": 1,
+      "pivotY": "max surveyed occupied cell elevation",
+      "separateMesh": true
+    },
+    "boards": [
+      [
+        8,
+        7
+      ],
+      [
+        12,
+        12
+      ]
+    ],
+    "immutableTerrainMask": true,
+    "appearanceNeverChangesOccupancy": true
+  },
+  "materials": {
+    "navy": [
+      "#25384B",
+      0.33,
+      0.57,
+      0
+    ],
+    "line": [
+      "#485462",
+      0.7,
+      0.44,
+      0
+    ],
+    "titanium": [
+      "#9AB0BC",
+      0.87,
+      0.3,
+      0
+    ],
+    "white": [
+      "#D5CFBC",
+      0.04,
+      0.7,
+      0
+    ],
+    "glass": [
+      "#1B485D",
+      0.42,
+      0.16,
+      0
+    ],
+    "cyan": [
+      "#70D2D8",
+      0.2,
+      0.32,
+      0.2
+    ],
+    "amber": [
+      "#F7AC54",
+      0.18,
+      0.39,
+      0.32
+    ]
+  },
+  "modules": {
+    "base": "수평 기단·외곽 턱, 타입별 폭/깊이 파라미터; foundation 별도",
+    "hull": "압력 외피 직교 볼륨, 노출면 union",
+    "rib": "기단과 상부 덱을 연결하는 하중 지지대",
+    "ceramic": "분절 열 차폐 패널, 구조 프레임 안쪽",
+    "airlock": "매립 출입구·턱·계단; 실제 캐비티, 외부 평면 중첩 금지",
+    "glazing": "불투명 매립 창과 멀리언; 알파·반사 텍스처 불필요",
+    "radiator": "핀·케이싱·정비 공간; 실루엣에 보이는 간격",
+    "mast": "안테나·계측기 마스트, 타입에 따라 다른 실루엣",
+    "duct": "열·전력 연결 덕트와 서비스 스파인",
+    "marker": "짧은 시안/앰버 표시등, 색만으로 기능이나 레벨 표현 금지",
+    "reactor": "발전소 전용 보호 코어 뱅크",
+    "rack": "데이터 전용 세로 랙·냉각 슬롯",
+    "growth": "생태 전용 계단형 재배실",
+    "instrument": "연구 전용 관측기·센서 하우징",
+    "bay": "격납고/제작용 넓은 베이 쉘; 각 타입 고유 문",
+    "gantry": "서비스/조립용 레일·프레임, 동작 없음",
+    "assembly": "제작 전용 조립 홀·갠트리 연결 구역"
+  },
+  "phases": [
+    [
+      "std-command-l1",
+      "std-power-l1"
+    ],
+    [
+      "std-data-l1",
+      "std-bio-l1",
+      "std-research-l1",
+      "std-hangar-l1"
+    ],
+    [
+      "std-command-l2",
+      "std-power-l2",
+      "std-fabrication-l1"
+    ],
+    [
+      "std-data-l2",
+      "std-bio-l2",
+      "std-research-l2",
+      "std-hangar-l2"
+    ],
+    [
+      "std-command-l3",
+      "std-power-l3",
+      "std-data-l3",
+      "std-bio-l3",
+      "std-research-l3",
+      "std-hangar-l3"
+    ]
+  ],
+  "states": [
+    {
+      "id": "std-command-l1",
+      "type": "command",
+      "level": 1,
+      "direction": "Central tower and command plinth",
+      "status": "existing-development-candidate-HOLD",
+      "source": {
+        "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+        "path": "wor12d/design/design02/blender-v021/glb/command.glb",
+        "gitBlobSha": "f88c78a337084c05dd01cdd626abef6bf1c64b1b",
+        "sha256": "d794d953e173affaa2367fa5a06cd02cd30003d19c48388519b785a654302029",
+        "footprint": [
+          2,
+          2
+        ],
+        "bounds": [
+          [
+            -4,
+            0,
+            -4
+          ],
+          [
+            4,
+            9.25,
+            4
+          ]
+        ],
+        "triangles": 816,
+        "primitives": 6
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 9.25,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "identity": "중앙 관제·통신: 계단형 수직 매스, recessed 관제창, 정면 출입구, 상부 안테나",
+      "signature": "관제 크라운·통신 마스트",
+      "structure": "중앙 탑과 기단; Hero.2의 깊은 양개문·분절 외장·후면 정비부를 품질 참조로 삼음",
+      "levelCue": "단일 관제 크라운, 한 개 통신 배열",
+      "reuse": "기존 DESIGN02 command 유지; Hero.2와 구분된 L1 승인 필요",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "radiator",
+        "mast",
+        "duct",
+        "marker"
+      ],
+      "budget": {
+        "triangles": 1800,
+        "materialPrimitives": 7,
+        "glbKiB": 128
+      },
+      "phase": 0,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-command-l2",
+      "type": "command",
+      "level": 2,
+      "direction": "Layered command annex, articulated antenna",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 9.25,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "identity": "중앙 관제·통신: 계단형 수직 매스, recessed 관제창, 정면 출입구, 상부 안테나",
+      "signature": "관제 크라운·통신 마스트",
+      "structure": "기단 안쪽 좌우 관제 별관·분절된 통신 팔; 중앙 탑 유지",
+      "levelCue": "좌우 별관과 관절형 안테나",
+      "reuse": "L1 기단/코어/문 유지, 상부 덱 일부 교체",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "radiator",
+        "mast",
+        "duct",
+        "marker"
+      ],
+      "budget": {
+        "triangles": 2200,
+        "materialPrimitives": 7,
+        "glbKiB": 160
+      },
+      "phase": 2,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-command-l3",
+      "type": "command",
+      "level": 3,
+      "direction": "Expanded observation crown and comms lattice",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 9.25,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "identity": "중앙 관제·통신: 계단형 수직 매스, recessed 관제창, 정면 출입구, 상부 안테나",
+      "signature": "관제 크라운·통신 마스트",
+      "structure": "상부 전망 크라운을 넓히고 다축 통신 격자 및 보호 프레임; 같은 높이 범위",
+      "levelCue": "넓은 계단형 전망층과 다축 배열",
+      "reuse": "L2 별관·하부 유지, 상부 크라운/통신 모듈 교체",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "radiator",
+        "mast",
+        "duct",
+        "marker"
+      ],
+      "budget": {
+        "triangles": 2600,
+        "materialPrimitives": 7,
+        "glbKiB": 192
+      },
+      "phase": 4,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-power-l1",
+      "type": "power",
+      "level": 1,
+      "direction": "Compact power modules",
+      "status": "existing-development-candidate-HOLD",
+      "source": {
+        "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+        "path": "wor12d/design/design02/blender-v021/glb/power.glb",
+        "gitBlobSha": "acf5bc9ca95037fb6b615ea119366e97293a4e23",
+        "sha256": "69993a8e5e10322bbbf891ec08f56109534596d9eab6aeae22e8163281828adb",
+        "footprint": [
+          2,
+          2
+        ],
+        "bounds": [
+          [
+            -4,
+            0,
+            -4
+          ],
+          [
+            4,
+            5.5,
+            4
+          ]
+        ],
+        "triangles": 120,
+        "primitives": 6
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 5.5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "identity": "전력: 굵은 에너지 모듈·방열 구조·보호된 연결부",
+      "signature": "반복 반응기 뱅크와 방열핀",
+      "structure": "한 개의 조밀한 발전 모듈, 외장 케이지와 앰버 상태 표시",
+      "levelCue": "단일 보호 코어",
+      "reuse": "기존 발전소 후보의 큰 중앙 덩어리 유지",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "radiator",
+        "duct",
+        "marker",
+        "reactor"
+      ],
+      "budget": {
+        "triangles": 1000,
+        "materialPrimitives": 6,
+        "glbKiB": 96
+      },
+      "phase": 0,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-power-l2",
+      "type": "power",
+      "level": 2,
+      "direction": "Twin reactor banks with cooling ribs",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 6.5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6.5,
+          4
+        ]
+      ],
+      "identity": "전력: 굵은 에너지 모듈·방열 구조·보호된 연결부",
+      "signature": "반복 반응기 뱅크와 방열핀",
+      "structure": "두 반응기 뱅크를 나란히 배치, 사이 열교환 통로와 냉각핀",
+      "levelCue": "분리된 두 코어와 중앙 냉각부",
+      "reuse": "L1 코어 모듈 복제/재배치, 기단과 색 체계 유지",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "radiator",
+        "duct",
+        "marker",
+        "reactor"
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 128
+      },
+      "phase": 2,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-power-l3",
+      "type": "power",
+      "level": 3,
+      "direction": "Integrated energy manifold and shielded converters",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 7.5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          7.5,
+          4
+        ]
+      ],
+      "identity": "전력: 굵은 에너지 모듈·방열 구조·보호된 연결부",
+      "signature": "반복 반응기 뱅크와 방열핀",
+      "structure": "두 뱅크를 중앙 상부 매니폴드로 연결하고 변환기 보호 케이지 추가",
+      "levelCue": "상부 브리지형 에너지 매니폴드와 외곽 변환기",
+      "reuse": "L2 뱅크 유지, 연결 덕트와 보호 외장 교체",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "radiator",
+        "duct",
+        "marker",
+        "reactor"
+      ],
+      "budget": {
+        "triangles": 1800,
+        "materialPrimitives": 6,
+        "glbKiB": 160
+      },
+      "phase": 4,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-data-l1",
+      "type": "data",
+      "level": 1,
+      "direction": "Server block",
+      "status": "existing-development-candidate-HOLD",
+      "source": {
+        "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+        "path": "wor12d/design/design02/blender-v021/glb/data.glb",
+        "gitBlobSha": "6c63670856d63270c25c69605a1e9cf1b9839b54",
+        "sha256": "163802e45f33745e5aee55424a5708748693df89f12af62ba2757dce77d73ebe",
+        "footprint": [
+          1,
+          2
+        ],
+        "bounds": [
+          [
+            -2,
+            0,
+            -4
+          ],
+          [
+            2,
+            5,
+            4
+          ]
+        ],
+        "triangles": 108,
+        "primitives": 5
+      },
+      "footprint": [
+        1,
+        2
+      ],
+      "maxHeightMetres": 5,
+      "boundsEnvelope": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "identity": "데이터: 좁고 긴 직립 서버 매스, 일정한 랙 리듬, 정돈된 냉각 덕트",
+      "signature": "세로 랙·슬롯과 냉각 연결부",
+      "structure": "좁은 직립 서버 블록, 세로 슬롯과 정비 패널",
+      "levelCue": "단일 랙 블록",
+      "reuse": "기존 지붕과 좁은 길이 방향 유지",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "radiator",
+        "duct",
+        "marker",
+        "rack"
+      ],
+      "budget": {
+        "triangles": 800,
+        "materialPrimitives": 6,
+        "glbKiB": 80
+      },
+      "phase": 1,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-data-l2",
+      "type": "data",
+      "level": 2,
+      "direction": "Stacked data modules with cooling ducts",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        1,
+        2
+      ],
+      "maxHeightMetres": 6,
+      "boundsEnvelope": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "identity": "데이터: 좁고 긴 직립 서버 매스, 일정한 랙 리듬, 정돈된 냉각 덕트",
+      "signature": "세로 랙·슬롯과 냉각 연결부",
+      "structure": "두 층의 랙 스택, 중간 분절 및 외부 냉각 덕트",
+      "levelCue": "수직 분절된 두 데이터 층",
+      "reuse": "L1 랙 반복, 층간 구조 추가",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "radiator",
+        "duct",
+        "marker",
+        "rack"
+      ],
+      "budget": {
+        "triangles": 1100,
+        "materialPrimitives": 6,
+        "glbKiB": 112
+      },
+      "phase": 3,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-data-l3",
+      "type": "data",
+      "level": 3,
+      "direction": "Dense compute stacks and protected service bridge",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        1,
+        2
+      ],
+      "maxHeightMetres": 7.5,
+      "boundsEnvelope": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          7.5,
+          4
+        ]
+      ],
+      "identity": "데이터: 좁고 긴 직립 서버 매스, 일정한 랙 리듬, 정돈된 냉각 덕트",
+      "signature": "세로 랙·슬롯과 냉각 연결부",
+      "structure": "조밀한 컴퓨트 스택과 보호된 상부 서비스 브리지",
+      "levelCue": "상부 연결된 스택과 정비 통로",
+      "reuse": "L2 랙/덕트 재사용, 상부 보호 프레임 교체",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "radiator",
+        "duct",
+        "marker",
+        "rack"
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 144
+      },
+      "phase": 4,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-bio-l1",
+      "type": "bio",
+      "level": 1,
+      "direction": "Stepped cultivation dome",
+      "status": "existing-development-candidate-HOLD",
+      "source": {
+        "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+        "path": "wor12d/design/design02/blender-v021/glb/bio.glb",
+        "gitBlobSha": "0301292e211d75315d495a63c62ca6d21fa5e342",
+        "sha256": "4d715f3b17dc44220700ded5e95e02bd514991ae29d1f2fb731596e824418642",
+        "footprint": [
+          2,
+          2
+        ],
+        "bounds": [
+          [
+            -4,
+            0,
+            -4
+          ],
+          [
+            4,
+            4,
+            4
+          ]
+        ],
+        "triangles": 108,
+        "primitives": 6
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 4,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "identity": "생태: 계단형 저층 재배 돔, 시안 계열 불투명 외피, 생장실 구조",
+      "signature": "단차가 있는 온실 크라운",
+      "structure": "단일 계단형 재배실, 작은 에어록; 반투명 효과 없이 돔 형태로 표현",
+      "levelCue": "한 개의 계단형 크라운",
+      "reuse": "기존 밝은 돔 실루엣 유지",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "duct",
+        "marker",
+        "growth"
+      ],
+      "budget": {
+        "triangles": 1000,
+        "materialPrimitives": 6,
+        "glbKiB": 96
+      },
+      "phase": 1,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-bio-l2",
+      "type": "bio",
+      "level": 2,
+      "direction": "Paired growth chambers",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5,
+          4
+        ]
+      ],
+      "identity": "생태: 계단형 저층 재배 돔, 시안 계열 불투명 외피, 생장실 구조",
+      "signature": "단차가 있는 온실 크라운",
+      "structure": "분리된 두 생장실과 중앙 환경 제어 통로",
+      "levelCue": "두 개의 계단형 크라운",
+      "reuse": "L1 돔 파생 모듈 재배치, 중앙 통로 추가",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "duct",
+        "marker",
+        "growth"
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 128
+      },
+      "phase": 3,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-bio-l3",
+      "type": "bio",
+      "level": 3,
+      "direction": "Integrated biolab dome and controlled environment galleries",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        2
+      ],
+      "maxHeightMetres": 6,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6,
+          4
+        ]
+      ],
+      "identity": "생태: 계단형 저층 재배 돔, 시안 계열 불투명 외피, 생장실 구조",
+      "signature": "단차가 있는 온실 크라운",
+      "structure": "중앙 통합 바이오랩 돔과 낮은 환경 제어 갤러리",
+      "levelCue": "중앙 크라운과 낮은 측면 갤러리",
+      "reuse": "L2 재배실 부품 재사용, 통합 중앙 돔 신규",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "duct",
+        "marker",
+        "growth"
+      ],
+      "budget": {
+        "triangles": 1800,
+        "materialPrimitives": 6,
+        "glbKiB": 160
+      },
+      "phase": 4,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-research-l1",
+      "type": "research",
+      "level": 1,
+      "direction": "Compact research wing",
+      "status": "existing-development-candidate-HOLD",
+      "source": {
+        "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+        "path": "wor12d/design/design02/blender-v021/glb/research.glb",
+        "gitBlobSha": "89bba3bb8f7c50ab7cafc7daa445ac4de6663956",
+        "sha256": "63b30621303125374e1893bf3e1e62901bc1c1b64857e75c8d4a7f77d8ccfba8",
+        "footprint": [
+          2,
+          1
+        ],
+        "bounds": [
+          [
+            -4,
+            0,
+            -2
+          ],
+          [
+            4,
+            4.5,
+            2
+          ]
+        ],
+        "triangles": 84,
+        "primitives": 6
+      },
+      "footprint": [
+        2,
+        1
+      ],
+      "maxHeightMetres": 4.5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "identity": "연구: 길고 낮은 실험동, 정밀 관측 장비와 센서",
+      "signature": "연구동·관측 센서",
+      "structure": "낮은 실험동, 단일 관측 유닛과 정비 출입구",
+      "levelCue": "낮은 실험동과 단일 센서",
+      "reuse": "기존 2×1 수평 구조 유지",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "mast",
+        "marker",
+        "instrument"
+      ],
+      "budget": {
+        "triangles": 800,
+        "materialPrimitives": 6,
+        "glbKiB": 80
+      },
+      "phase": 1,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-research-l2",
+      "type": "research",
+      "level": 2,
+      "direction": "Instrumented lab wing and sensor mast",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        1
+      ],
+      "maxHeightMetres": 5.5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          5.5,
+          2
+        ]
+      ],
+      "identity": "연구: 길고 낮은 실험동, 정밀 관측 장비와 센서",
+      "signature": "연구동·관측 센서",
+      "structure": "센서 마스트와 분리된 기기 구역을 가진 실험동",
+      "levelCue": "상부 마스트와 측면 장비 구역",
+      "reuse": "L1 실험동·문 유지, 장비 유닛 추가",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "mast",
+        "marker",
+        "instrument"
+      ],
+      "budget": {
+        "triangles": 1100,
+        "materialPrimitives": 6,
+        "glbKiB": 112
+      },
+      "phase": 3,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-research-l3",
+      "type": "research",
+      "level": 3,
+      "direction": "Modular research complex with observation instruments",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        2,
+        1
+      ],
+      "maxHeightMetres": 6.5,
+      "boundsEnvelope": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          6.5,
+          2
+        ]
+      ],
+      "identity": "연구: 길고 낮은 실험동, 정밀 관측 장비와 센서",
+      "signature": "연구동·관측 센서",
+      "structure": "모듈화된 연구동과 복수 관측 장비, 분절된 관측 지붕",
+      "levelCue": "두 관측 장비와 연결된 연구 모듈",
+      "reuse": "L2 마스트/기기 프레임 재사용, 지붕 교체",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "glazing",
+        "mast",
+        "marker",
+        "instrument"
+      ],
+      "budget": {
+        "triangles": 1400,
+        "materialPrimitives": 6,
+        "glbKiB": 144
+      },
+      "phase": 4,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-hangar-l1",
+      "type": "hangar",
+      "level": 1,
+      "direction": "Single enclosed bay",
+      "status": "existing-development-candidate-HOLD",
+      "source": {
+        "commit": "719b82887f1c2a581faa058a009ed9262373d149",
+        "path": "wor12d/design/design02/blender-v021/glb/hangar.glb",
+        "gitBlobSha": "b0f4e79df039865625d628babc3f996f1ae589dd",
+        "sha256": "01d23e8d0baf9c1ebedd476fe8d19780a02fee6e990d485baa18b92d21f17bcd",
+        "footprint": [
+          3,
+          2
+        ],
+        "bounds": [
+          [
+            -6,
+            0,
+            -4
+          ],
+          [
+            6,
+            5,
+            4
+          ]
+        ],
+        "triangles": 144,
+        "primitives": 6
+      },
+      "footprint": [
+        3,
+        2
+      ],
+      "maxHeightMetres": 5,
+      "boundsEnvelope": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "identity": "격납: 넓고 낮은 문 중심 건물, 큰 출입구와 서비스 구조",
+      "signature": "넓은 격납문 및 상부 서비스 덱",
+      "structure": "단일 넓은 밀폐 베이, 분명한 격납문 프레임",
+      "levelCue": "넓은 단일 문과 낮은 지붕",
+      "reuse": "기존 3×2 지붕과 문 정체성 유지",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "duct",
+        "marker",
+        "bay",
+        "gantry"
+      ],
+      "budget": {
+        "triangles": 1200,
+        "materialPrimitives": 6,
+        "glbKiB": 112
+      },
+      "phase": 1,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-hangar-l2",
+      "type": "hangar",
+      "level": 2,
+      "direction": "Reinforced segmented bay and service gantry",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        3,
+        2
+      ],
+      "maxHeightMetres": 6,
+      "boundsEnvelope": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          6,
+          4
+        ]
+      ],
+      "identity": "격납: 넓고 낮은 문 중심 건물, 큰 출입구와 서비스 구조",
+      "signature": "넓은 격납문 및 상부 서비스 덱",
+      "structure": "분절된 보강 베이와 측면 서비스 갠트리",
+      "levelCue": "문 프레임 분절과 외부 갠트리",
+      "reuse": "L1 베이/기단 유지, 갠트리와 보강부 추가",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "duct",
+        "marker",
+        "bay",
+        "gantry"
+      ],
+      "budget": {
+        "triangles": 1600,
+        "materialPrimitives": 6,
+        "glbKiB": 144
+      },
+      "phase": 3,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-hangar-l3",
+      "type": "hangar",
+      "level": 3,
+      "direction": "Integrated service decks and larger door articulation",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        3,
+        2
+      ],
+      "maxHeightMetres": 7,
+      "boundsEnvelope": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          7,
+          4
+        ]
+      ],
+      "identity": "격납: 넓고 낮은 문 중심 건물, 큰 출입구와 서비스 구조",
+      "signature": "넓은 격납문 및 상부 서비스 덱",
+      "structure": "통합 상부 서비스 덱, 더 복잡한 문 접합 및 측면 정비 시설",
+      "levelCue": "넓은 문 위 상부 서비스 덱",
+      "reuse": "L2 갠트리/베이 모듈 재사용, 상부 덱 교체",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "duct",
+        "marker",
+        "bay",
+        "gantry"
+      ],
+      "budget": {
+        "triangles": 2000,
+        "materialPrimitives": 6,
+        "glbKiB": 176
+      },
+      "phase": 4,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    },
+    {
+      "id": "std-fabrication-l1",
+      "type": "fabrication",
+      "level": 1,
+      "direction": "Enclosed modular fabrication hall with visible assembly gantry",
+      "status": "unbuilt-HOLD",
+      "source": null,
+      "footprint": [
+        3,
+        3
+      ],
+      "maxHeightMetres": 8,
+      "boundsEnvelope": [
+        [
+          -6,
+          0,
+          -6
+        ],
+        [
+          6,
+          8,
+          6
+        ]
+      ],
+      "identity": "제작: 대형 밀폐 조립 공장, 외부에서 읽히는 조립 갠트리와 작업 구역",
+      "signature": "공장형 매스·조립 갠트리 (격납문 중심이 아님)",
+      "structure": "12×12m 밀폐형 조립 홀, 분절 지붕·갠트리 레일·재료 반입문·정비 구역; 생산 애니메이션 약속 없음",
+      "levelCue": "격납고와 다른 중앙 조립 갠트리/다중 작업 구역",
+      "reuse": "공용 구조 및 hangar 갠트리 어휘 재사용, 고유 공장 본체 신규",
+      "moduleFamilies": [
+        "base",
+        "hull",
+        "rib",
+        "ceramic",
+        "airlock",
+        "radiator",
+        "duct",
+        "marker",
+        "bay",
+        "gantry",
+        "assembly"
+      ],
+      "budget": {
+        "triangles": 2200,
+        "materialPrimitives": 7,
+        "glbKiB": 192
+      },
+      "phase": 2,
+      "production": "NOT_AUTHORIZED",
+      "lod": "L0 game; L1 optional after measured need; cinematic separate, no new required state"
+    }
+  ],
+  "budgets": {
+    "status": "engineering proposals; not measured device limits",
+    "maxBuildingScene": {
+      "triangles": 21600,
+      "drawCalls": 74,
+      "glbKiB": 1952,
+      "instances": 12,
+      "cells": 49
+    },
+    "ancillary": {
+      "terrain": {
+        "triangles": 12000,
+        "drawCalls": 8,
+        "glbKiB": 768
+      },
+      "foundations": {
+        "triangles": 4000,
+        "drawCalls": 12,
+        "glbKiB": 256
+      },
+      "interaction": {
+        "triangles": 2000,
+        "drawCalls": 8,
+        "glbKiB": 128
+      }
+    },
+    "mainPassTotal": {
+      "triangles": 39600,
+      "drawCalls": 102,
+      "glbKiB": 3104
+    },
+    "catalogL0KiB": 2544,
+    "excludes": "shadow passes, render targets, texture/decode/CPU/GPU memory, UI, other effects and cinematics; draw call ceilings assume one main-pass draw per material primitive per instance, no batching assumed; GLB KiB sum is conservative per-instance count, not unique-file disk or RAM"
+  },
+  "benchmark": {
+    "stage": "only after separate production approval",
+    "views": [
+      [
+        900,
+        720
+      ],
+      [
+        390,
+        420
+      ],
+      [
+        320,
+        420
+      ],
+      [
+        430,
+        420
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "selectedMaskMinFraction": 0.2,
+    "selectedMaskMinMarginPx": 8,
+    "negativeControlPixels": 0,
+    "beautyChangedSubjectMinFraction": 0.6,
+    "review": "same camera/lighting/scale, compare front/rear/low, grayscale type and level cues, 02 and 00 visual review; selected frame quantitative threshold only, overview separately judged; no final art by counts",
+    "physicalDevice": "minimum supported iPhone to be selected by 00/01; record model/OS/render backend, DPR, resolution, AA/shadow options, actual scene counts",
+    "workload": "6 starter / 7 Colony / 12 max witness incl all Lv3 + mixed levels, four rotations, pick/move/upgrade/camera pans and zoom; include terrain/foundation/overlay and shadows on/off; no gameplay simulation",
+    "target": "60fps preferred (p95 frame interval <=16.7ms), provisional minimum 30fps (p95 <=33.3ms); 5 min warmup + 10 min measured on each configuration; 30 min sustained max scene before release. Record p50/p95/p99 frame intervals, draw counts per pass, peak memory if measurable, heat/thermal status, load/reload latency and correctness; no crash/context loss/interaction errors. No numeric memory/thermal gate until baseline; HOLD if missing evidence."
+  }
+}
