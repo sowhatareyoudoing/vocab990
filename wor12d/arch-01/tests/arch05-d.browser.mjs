@@ -42,7 +42,8 @@ for(const [name,engine] of Object.entries({chromium,webkit}))test(name+" D exact
   await pick(created);await coord(x,z);await click("이동");await status.filter({hasText:reason}).waitFor();assert.deepEqual(await load(),stable);await click("상태 다시 읽기");await status.filter({hasText:"저장된 상태 확인"}).waitFor();
  }
  assert.equal(stable.events.length,10);assert.equal(stable.world.credits,0);assert.equal(stable.world.buildings.length,7);
- const q1=await qa();assert.equal(q1.triangles,1476);assert.equal(q1.calls,43);
+ const q1=await qa();assert.equal(q1.triangles,1476);assert.equal(q1.calls,44); // 43 model/board calls + one selected outline
+ await p.getByRole("combobox",{name:"건축물 선택"}).selectOption("");await p.waitForFunction(()=>JSON.parse(document.querySelector(".stage canvas").dataset.qa).calls===43);assert.equal((await qa()).triangles,1476);
  await p.reload();await status.filter({hasText:"통합 저장소 준비"}).waitFor();await wr(14);await click("세계");await p.getByTestId("model-status").filter({hasText:"GLB 6/6"}).waitFor();await pick(created);assert.deepEqual(await load(),stable);
  // Stop the dev server and close the actual journal connection, then reopen
  // the same file explicitly as existing. No IDB or fallback path.
