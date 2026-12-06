@@ -1,0 +1,32 @@
+name: ALPHA-01 WORLD contract
+on:
+  push:
+    branches: [feature/wor12d-alpha-world]
+    paths: ['wor12d/alpha-world/**', '.github/workflows/wor12d-alpha-world.yml']
+  pull_request:
+    branches: [feature/wor12d-world-04]
+    paths: ['wor12d/alpha-world/**', '.github/workflows/wor12d-alpha-world.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ae622d1a2a152f5693fdba51caf4129e7dde5b0c
+          path: .alpha-design
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3
+          path: .alpha-arch
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: node --test wor12d/alpha-world/adapter.test.mjs
