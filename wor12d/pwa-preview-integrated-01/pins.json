@@ -5,7 +5,7 @@
     ".gitignore": "b7712e14451184f1626c6208694e02cabb7e2fd8",
     "style.css": "220a2f65fd81ec7a6092d8d59d2428834401fbee",
     "projection.mjs": "62ac856bdc78e24f1180bbaf5fd3f4e3ffd6df66",
-    "renderer.mjs": "9bee09bd510e72a6a97f98485b672084eaed81e0",
+    "renderer.mjs": "1768db8f0a84d21278b57bfa87d5671b75365005",
     "asset-pin.json": "e3879231648df81509e27144add8489d06b6f925",
     "verify-assets.mjs": "c9877b7508eca8d4fe5d66545eebbc34352f1d7e",
     "vite.config.mjs": "bdf50a3e9b76da6e57199f0f45c4fa87e64183ab",
@@ -34,5 +34,10 @@
     "public/models/std-research-l1.glb": "97fea343634e8e3c35838259eb3086dd0b0234e3",
     "public/models/std-research-l2.glb": "342f1c6b5dafec59a407b60fe10ff55bef42d58e",
     "public/models/std-research-l3.glb": "be73e24acc090819a5a087c12316213906b18206"
+  },
+  "rendererCorrection": {
+    "commit": "222ffceeb09e608421124b27aa57b381003f3e00",
+    "path": "wor12d/alpha-ui/renderer.mjs",
+    "previousBlob": "9bee09bd510e72a6a97f98485b672084eaed81e0"
   }
 }
