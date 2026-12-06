@@ -26,6 +26,9 @@ export function verify(){throw Error("revision-signatures-not-supported");}
 export class DatabaseSync{
  constructor(path){if(path!=="native-owned")throw Error("native-path");}
  exec(sql){host("exec",{sql});}
- prepare(sql){return {get:(...args)=>host("query",{sql,args})[0],all:(...args)=>host("query",{sql,args}),run:(...args)=>host("run",{sql,args})};}
+ prepare(sql){
+  const all=(...args)=>{const v=host("query",{sql,args});return v.rows.map(r=>Object.fromEntries(v.columns.map((k,i)=>[k,r[i]])));};
+  return {get:(...args)=>all(...args)[0],all,run:(...args)=>host("run",{sql,args})};
+ }
  close(){} // Swift owns the handle and closes it on every invocation.
 }

@@ -51,27 +51,27 @@ enum AlphaDomainStore {
             try require(status==SQLITE_OK,"host-bind")
         }
         if op=="run"{try require(sqlite3_step(stmt)==SQLITE_DONE,"host-write");return ["changes":Int(sqlite3_changes(db))]}
-        var rows=[[String:Any]]()
+        let columns=(0..<sqlite3_column_count(stmt)).map{String(cString:sqlite3_column_name(stmt,$0))}
+        var rows=[[Any]]()
         while true{
             let code=sqlite3_step(stmt)
             if code==SQLITE_DONE{break}
             try require(code==SQLITE_ROW,"host-read")
-            var row=[String:Any]()
+            var row=[Any]()
             for i in 0..<sqlite3_column_count(stmt){
-                let name=String(cString:sqlite3_column_name(stmt,i))
                 switch sqlite3_column_type(stmt,i){
-                case SQLITE_NULL:row[name]=NSNull()
-                case SQLITE_INTEGER:row[name]=Int(sqlite3_column_int64(stmt,i))
+                case SQLITE_NULL:row.append(NSNull())
+                case SQLITE_INTEGER:row.append(Int(sqlite3_column_int64(stmt,i)))
                 case SQLITE_TEXT:
                     guard let s=sqlite3_column_text(stmt,i) else{throw fail("host-text-column")}
-                    row[name]=String(decoding:UnsafeBufferPointer(start:s,count:Int(sqlite3_column_bytes(stmt,i))),as:UTF8.self)
+                    row.append(String(decoding:UnsafeBufferPointer(start:s,count:Int(sqlite3_column_bytes(stmt,i))),as:UTF8.self))
                 default:throw fail("host-column-type")
                 }
             }
             rows.append(row)
             try require(rows.count<=100000,"host-row-limit")
         }
-        return rows
+        return ["columns":columns,"rows":rows]
     }
     static func handle(_ op:String,intent:[String:Any]?=nil)throws->[String:Any]{
         // No release or real-device clock authority is fabricated. All Gate2 writes are simulator Debug only.
@@ -114,10 +114,8 @@ enum AlphaDomainStore {
         }
         guard let result=context.objectForKeyedSubscript("alphaDispatch")?.call(withArguments:[try json(input)])?.toString() else{throw fail("engine-dispatch")}
         if let e=jsError{throw fail("engine-exception "+e)}
-        guard let envelope=try decode(result) as? [String:Any],envelope["ok"] as? Bool==true,let v=envelope["value"] as? [String:Any] else{
-            let err=(try? decode(result) as? [String:Any])?["error"] as? String ?? "engine-rejected"
-            throw fail(err)
-        }
+        guard let envelope=try decode(result) as? [String:Any] else{throw fail("engine-envelope")}
+        guard envelope["ok"] as? Bool==true,let v=envelope["value"] as? [String:Any] else{throw fail(envelope["error"] as? String ?? "engine-rejected")}
         return v
         #else
         throw fail("real-time-HOLD")
