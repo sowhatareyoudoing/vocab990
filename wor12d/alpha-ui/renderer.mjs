@@ -45,11 +45,11 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     surface.addEventListener("webglcontextlost",loss);
     cleanup.push(()=>{surface.removeEventListener("webglcontextlost",loss);surface.remove();});
     const antialias=options.antialias!==false;
-    gl=surface.getContext("webgl2",{alpha:false,antialias,depth:true,stencil:false});
+    gl=surface.getContext("webgl2",{alpha:false,antialias,depth:true,stencil:false,preserveDrawingBuffer:true});
     if(!gl)throw Error("webgl2-unavailable");
     cleanup.push(()=>{surface.removeEventListener("webglcontextlost",loss);if(!gl.isContextLost())gl.getExtension("WEBGL_lose_context")?.loseContext();});
     diagnostic("preflight",JSON.stringify(probeGL(gl)));
-    renderer=new T.WebGLRenderer({canvas:surface,context:gl,antialias});
+    renderer=new T.WebGLRenderer({canvas:surface,context:gl,antialias,preserveDrawingBuffer:true});
     renderer.debug.checkShaderErrors=true;
     renderer.debug.onShaderError=(context,program,vertex,fragment)=>{throw Error("shader-link: "+[context.getProgramInfoLog(program),context.getShaderInfoLog(vertex),context.getShaderInfoLog(fragment)].join(" ").slice(0,1000));};
     cleanup.push(()=>renderer.dispose());
