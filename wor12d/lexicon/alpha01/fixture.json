@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "mode": "synthetic-test",
+  "partition": "alpha01-test-only-v1",
+  "usage": "INTERNAL_ALPHA_TEST_ONLY",
+  "displayLabelKo": "내부 시험용 합성 어휘 · 정식 학습 콘텐츠 아님",
+  "releaseEligible": false,
+  "commercialRights": "HOLD",
+  "independentHuman": "NOT_RUN",
+  "records": [
+    {
+      "lexemeId": "lex_0000000000000001",
+      "senseId": "sen_0000000000000001",
+      "cardId": "crd_0000000000000001",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "orbit",
+      "answer": "궤도",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000002",
+      "senseId": "sen_0000000000000002",
+      "cardId": "crd_0000000000000002",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "discover",
+      "answer": "발견하다",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000003",
+      "senseId": "sen_0000000000000003",
+      "cardId": "crd_0000000000000003",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "signal",
+      "answer": "신호",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000004",
+      "senseId": "sen_0000000000000004",
+      "cardId": "crd_0000000000000004",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "planet",
+      "answer": "행성",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000005",
+      "senseId": "sen_0000000000000005",
+      "cardId": "crd_0000000000000005",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "energy",
+      "answer": "에너지",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000006",
+      "senseId": "sen_0000000000000006",
+      "cardId": "crd_0000000000000006",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "light",
+      "answer": "빛",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000007",
+      "senseId": "sen_0000000000000007",
+      "cardId": "crd_0000000000000007",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "map",
+      "answer": "지도",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000008",
+      "senseId": "sen_0000000000000008",
+      "cardId": "crd_0000000000000008",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "stone",
+      "answer": "돌",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000009",
+      "senseId": "sen_0000000000000009",
+      "cardId": "crd_0000000000000009",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "river",
+      "answer": "강",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_000000000000000a",
+      "senseId": "sen_000000000000000a",
+      "cardId": "crd_000000000000000a",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "forest",
+      "answer": "숲",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_000000000000000b",
+      "senseId": "sen_000000000000000b",
+      "cardId": "crd_000000000000000b",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "cloud",
+      "answer": "구름",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_000000000000000c",
+      "senseId": "sen_000000000000000c",
+      "cardId": "crd_000000000000000c",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "bridge",
+      "answer": "다리",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000000001",
+      "senseId": "sen_0000000000000001",
+      "cardId": "crd_0000000000000100",
+      "promptKind": "production",
+      "contentRevision": 1,
+      "prompt": "궤도",
+      "answer": "orbit",
+      "status": "SYNTHETIC_TEST"
+    }
+  ]
+}

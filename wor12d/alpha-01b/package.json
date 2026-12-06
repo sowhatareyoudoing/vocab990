@@ -1,0 +1,20 @@
+{
+  "name": "wor12d-alpha-01",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  },
+  "scripts": {
+    "build": "node prepare.mjs && node ../arch-01/node_modules/vite/bin/vite.js build",
+    "native:generate": "cap add ios --packagemanager SPM && node inject-native.mjs && cap sync ios"
+  },
+  "engines": {
+    "node": "22.16.0"
+  }
+}
