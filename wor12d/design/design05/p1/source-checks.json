@@ -1,0 +1,114 @@
+{
+  "scope": "Chat JS source/exterior and exact binary checks",
+  "base": "3788df531efa806432c1a2562a85abaa9c59d5b3",
+  "models": {
+    "data": {
+      "triangles": 378,
+      "primitives": 6,
+      "bytes": 24864,
+      "rectangles": 189,
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "checkedUnitFaces": 2762,
+      "occupiedVoxels": 6262,
+      "connected": true,
+      "boxes": 37,
+      "gitBlobSha": "1bbc7b4a6319bedf05b9b1faa9788e2bc296679c"
+    },
+    "bio": {
+      "triangles": 420,
+      "primitives": 6,
+      "bytes": 27104,
+      "rectangles": 210,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 3518,
+      "occupiedVoxels": 8096,
+      "connected": true,
+      "boxes": 36,
+      "gitBlobSha": "0d8e1c5292bddea533ac4a00f5d9298f2bcc57a5"
+    },
+    "research": {
+      "triangles": 342,
+      "primitives": 6,
+      "bytes": 22908,
+      "rectangles": 171,
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "checkedUnitFaces": 2440,
+      "occupiedVoxels": 4341,
+      "connected": true,
+      "boxes": 28,
+      "gitBlobSha": "97fea343634e8e3c35838259eb3086dd0b0234e3"
+    },
+    "hangar": {
+      "triangles": 518,
+      "primitives": 6,
+      "bytes": 32440,
+      "rectangles": 259,
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "footprint": [
+        3,
+        2
+      ],
+      "checkedUnitFaces": 6502,
+      "occupiedVoxels": 18955,
+      "connected": true,
+      "boxes": 40,
+      "gitBlobSha": "bdc164e9da41261b42f1befec491c8d086f891a5"
+    }
+  }
+}
