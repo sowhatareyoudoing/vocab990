@@ -1,0 +1,66 @@
+name: WOR12D QA-01 ARCH-05 D independent integration
+on:
+  push:
+    branches: [qa/wor12d-arch05-d]
+    paths: ['wor12d/arch-01/tests/qa01-arch05-d*', '.github/workflows/wor12d-qa01-arch05-d.yml']
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen D plus QA-only additions
+        run: |
+          git merge-base --is-ancestor 6b16114d6eec8a0d180c4e579636978f204050d7 HEAD
+          git diff --exit-code 6b16114d6eec8a0d180c4e579636978f204050d7 HEAD -- . ':!.github/workflows/wor12d-qa01-arch05-d.yml' ':!wor12d/arch-01/tests/qa01-arch05-d.test.mjs' ':!wor12d/arch-01/tests/qa01-arch05-d.browser.mjs'
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '09eb7057a9ee99b19295c1fab8aaa2ee2ec31b76'
+          path: .qa-d-baseline
+          persist-credentials: false
+      - run: |
+          test "$(git -C .qa-d-baseline rev-parse HEAD)" = 09eb7057a9ee99b19295c1fab8aaa2ee2ec31b76
+          node --test wor12d/arch-01/tests/qa01-arch05-d.test.mjs
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen D plus QA-only additions
+        run: |
+          git merge-base --is-ancestor 6b16114d6eec8a0d180c4e579636978f204050d7 HEAD
+          git -C ../.. diff --exit-code 6b16114d6eec8a0d180c4e579636978f204050d7 HEAD -- . ':!.github/workflows/wor12d-qa01-arch05-d.yml' ':!wor12d/arch-01/tests/qa01-arch05-d.test.mjs' ':!wor12d/arch-01/tests/qa01-arch05-d.browser.mjs'
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '09eb7057a9ee99b19295c1fab8aaa2ee2ec31b76'
+          path: .qa-d-baseline
+          persist-credentials: false
+      - run: |
+          test "$(git -C ../../.qa-d-baseline rev-parse HEAD)" = 09eb7057a9ee99b19295c1fab8aaa2ee2ec31b76
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run predev
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node --test tests/qa01-arch05-d.browser.mjs
