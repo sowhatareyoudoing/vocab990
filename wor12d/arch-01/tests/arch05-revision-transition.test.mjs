@@ -4,6 +4,7 @@ import {mkdtempSync,rmSync,statSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {performance} from "node:perf_hooks";
+import {fileURLToPath} from "node:url";
 import {execFileSync} from "node:child_process";
 import {openRevisionJournal,assertTransitionDelta} from "../src/arch05-revision/sqlite.mjs";
 import {initial} from "../src/arch05-revision/transaction.mjs";
@@ -57,7 +58,7 @@ test("ordinary mixed accepted command prefixes: stored delta equals each acknowl
  }finally{closeAll();rmSync(dir,{recursive:true,force:true});}
 });
 test("exact previous B valid format502 history opens unchanged; measured actual SQLite I/O before/after",{timeout:240000},async()=>{
- assert.equal(execFileSync("git",["-C",baseDir.pathname.replace(/^\/(?=[A-Za-z]:)/,""),"rev-parse","HEAD"],{encoding:"utf8"}).trim(),oldRef);
+ assert.equal(execFileSync("git",["-C",fileURLToPath(baseDir),"rev-parse","HEAD"],{encoding:"utf8"}).trim(),oldRef);
  const dir=mkdtempSync(join(tmpdir(),"arch05-semantic-io-"));let now=T;
  try{
  const path=join(dir,"old.db"),db=use(baseline.openRevisionJournal,path,{mode:"create",clock:()=>now,checkpointEvery:128}),h=await harness(db);
@@ -67,8 +68,8 @@ test("exact previous B valid format502 history opens unchanged; measured actual 
  await h.commit(await h.revision([change(h.bytes(first.event.cardId),{},"UNCHANGED")]));
  for(let i=0;i<9;i++){await h.prep();await h.commit(h.recall("good"));}
  await h.commit(h.world({kind:"build",instanceId:h.id("bld"),typeId:"research",x:0,z:0,turn:0}));
- const instanceId=h.s.world.buildings.at(-1).instanceId;
- while(h.s.revision<128)await h.commit(h.world({kind:"move",instanceId,x:3,z:h.s.revision%2?3:4}));
+ const instanceId="bld_0000000000000003"; // original research, known free alternating footprints
+ while(h.s.revision<128){const b=h.s.world.buildings.find(x=>x.instanceId===instanceId);await h.commit(h.world({kind:"move",instanceId,x:3,z:b.z===4?3:4}));}
  const expected=h.s,anchor=await db.receipt(),backup=await db.exportBackup(),sizes={backupBytes:Buffer.byteLength(backup),dbBytes:statSync(path).size};
  closeAll();
  const measures=[];
