@@ -26,8 +26,8 @@ const adapter={name:"native-format502",setup(b){
   s=replace(s,'checkpointEvery=128,anchor=null','checkpointEvery=128,anchor=null,expectedHead=()=>null');
   s=replace(s,'const v=current();ok(v,"not-initialized");const out=stage','const v=current();ok(v,"not-initialized");ok(v.head.boundary===expectedHead(),"native-head-conflict");const out=stage');
   // Original methods contain no await: run synchronously inside native-owned DB queue.
-  const count=(s.match(/async(?=\s*\()/g)||[]).length;if(count!==8)throw Error("async-adapter-count "+count);
-  s=s.replace(/async(?=\s*\()/g,"");return {contents:s,loader:"js"};
+  const count=(s.match(/async(?=\s*\()/g)||[]).length;if(count!==7)throw Error("async-adapter-count "+count);
+  s=s.replace(/async(?=\s*\()/g,"");s=replace(s,"readback:async command=>","readback:command=>");return {contents:s,loader:"js"};
  });
  b.onLoad({filter:/arch05-revision[\\/]contract\.mjs$/},({path})=>{
   let s=readFileSync(path,"utf8");
