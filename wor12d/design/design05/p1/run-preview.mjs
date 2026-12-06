@@ -11,6 +11,6 @@ try{
  jobs.push(['old','context','overviewClose',390,844,false],['p0','context','overviewClose',390,844,false],['p0','context','overviewClose',390,844,true]);
  let result;for(const j of jobs){const [v,id,view,w,h,gray]=j;await page.setViewportSize({width:w,height:h});try{result=await page.evaluate(args=>window.renderP0(...args),j)}catch(e){throw Error(JSON.stringify(j)+' '+e.message)}await page.locator('canvas').screenshot({path:path.join(out,[v,id,view,w,gray?'gray':'color'].join('-')+'.png')})}
  for(const a of result.frames.filter(f=>f.version==='old')){const b=result.frames.find(f=>f.version==='p0'&&f.id===a.id&&f.view===a.view&&f.w===a.w&&!f.gray);assert.deepEqual(a.camera,b.camera);assert.deepEqual(a.projection,b.projection)}
- 
+
  assert.deepEqual(errors,[]);await fs.writeFile(path.join(out,'browser.json'),JSON.stringify(result,null,2));await fs.writeFile(path.join(out,'khronos.json'),JSON.stringify(validation,null,2));console.log(JSON.stringify({checks:result.checks,stats:result.stats,frames:result.frames.map(({camera,projection,...f})=>f),validation},null,2));
 }finally{await browser?.close();await new Promise(r=>server.close(r))}
