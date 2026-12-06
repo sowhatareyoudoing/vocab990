@@ -28,6 +28,13 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: node --test tests/arch05-journal.test.mjs tests/arch05-journal-crash.test.mjs
       - run: node scripts/verify-arch05-revision-pins.mjs && node --test tests/arch05-revision.test.mjs tests/arch05-revision-crash.test.mjs
+      - name: Checkout exact prior B for normal format compatibility and I/O comparison
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: '0f179062f0aa0ae0b89f79929f75d5330b264571'
+          path: .arch05-b-baseline
+          persist-credentials: false
+      - run: node --test tests/arch05-revision-transition.test.mjs
       - run: npm test
       - name: Synthetic release gate
         run: |

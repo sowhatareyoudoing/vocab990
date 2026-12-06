@@ -3,7 +3,7 @@ import {DatabaseSync} from "node:sqlite";
 import {openSync,closeSync,statSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {isDeepStrictEqual as eq} from "node:util";
-import {initial,validate,stage,readback} from "./transaction.mjs";
+import {initial,validate,stage,readback,replayAcceptedTransition} from "./transaction.mjs";
 import {canonical} from "../../../learning/revision-manifest.mjs";
 const VERSION="arch05-guarded-revision-journal-v1",sha=s=>createHash("sha256").update(s,"utf8").digest("hex"),json=JSON.stringify;
 const genesis=sha(json({version:VERSION,pin:initial().pin}));
@@ -29,6 +29,14 @@ function delta(a,b){
  for(const k of Object.keys(b.world))if(!worldLists.includes(k)&&!eq(a.world[k],b.world[k]))world[k]=b.world[k];
  for(const k of worldLists){ok(b.world[k].length>=a.world[k].length,"world-shrink");if(b.world[k].length>a.world[k].length)worldAppend[k]=b.world[k].slice(a.world[k].length);}
  return {fields,append,states,statesDelete,world,worldAppend};
+}
+// Compare the complete semantic delta (including all WORLD fields, ledger,
+ // registry, receipt, archive and state deletions), not only a final projection.
+ // Parsed JSON object key order is immaterial; array order and value types are not.
+export function assertTransitionDelta(before,acceptedRow,priorJournalBoundary,storedDelta){
+ const expected=replayAcceptedTransition(before,acceptedRow,priorJournalBoundary);
+ ok(eq(storedDelta,delta(before,expected)),"journal-transition-mismatch");
+ return expected;
 }
 function apply(s,d){
  ok(d&&Object.keys(d).length===6&&d.fields&&d.append&&d.states&&Array.isArray(d.statesDelete)&&d.world&&d.worldAppend,"delta-shape");
@@ -64,7 +72,13 @@ function verified(bundle,{anchor=null}={}){
   ok(row.ordinal===s.revision+1&&row.previous===boundary&&row.digest===sha(json([VERSION,boundary,idx,row.payload])),"journal-chain");
   ok(!seen.has(row.commandId)&&(!row.eventId||!events.has(row.eventId))&&(!row.worldId||!world.has(row.worldId))&&(!row.decisionId||!decisions.has(row.decisionId)),"journal-unique");
   seen.add(row.commandId);if(row.eventId)events.add(row.eventId);if(row.worldId)world.add(row.worldId);if(row.decisionId)decisions.add(row.decisionId);boundaries.push(boundary);
-  const prior=s.revision;apply(s,JSON.parse(row.payload));ok(s.revision===prior+1&&eq(idx,index(s))&&s.commands.length===s.revision,"journal-index");
+  const prior=s.revision,d=JSON.parse(row.payload);
+  // Exactly one accepted command per row. Re-derive from the already checked
+  // prior state and actual chain boundary; later commands cannot mask a mismatch.
+  ok(Array.isArray(d?.append?.commands)&&d.append.commands.length===1,"journal-command-count");
+  const expected=assertTransitionDelta(s,d.append.commands[0],boundary,d);
+  apply(s,d);ok(s.revision===prior+1&&eq(idx,index(s))&&s.commands.length===s.revision,"journal-index");
+  ok(eq(s,expected),"journal-transition-projection");
   boundary=row.digest;if(cp.ordinal===s.revision)checkCP();
  }
  ok(cpSeen&&eq(head,{ordinal:s.revision,boundary}),"head-mismatch");

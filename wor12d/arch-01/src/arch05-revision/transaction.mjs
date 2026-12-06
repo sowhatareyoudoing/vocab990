@@ -95,6 +95,14 @@ function apply(n,c,now,priorJournalBoundary,replay=null){
  }
  n.commands.push({command:clone(c),acceptedAtMs:now});n.lastCommandAtMs=now;n.revision++;return n;
 }
+// Single accepted transition for the durable journal's sequential replay. The
+// caller starts at genesis, checks row identity and boundaries, and validates
+// the complete final projection. Never a replacement for stage() on live writes.
+export function replayAcceptedTransition(s,row,priorJournalBoundary){
+ ok(exact(row,["command","acceptedAtMs"]),"journal-shape");
+ ok(typeof priorJournalBoundary==="string"&&/^[0-9a-f]{64}$/.test(priorJournalBoundary),"journal-boundary-history");
+ return apply(clone(s),row.command,row.acceptedAtMs,priorJournalBoundary);
+}
 export function validate(s,boundaries){
  ok(s&&s.schema===6&&eq(s.pin,pin)&&Number.isSafeInteger(s.revision)&&Array.isArray(s.commands)&&s.commands.length===s.revision&&s.revision<=MAX_COMMANDS,"snapshot-invalid-or-pin");
  ok(Array.isArray(boundaries)&&boundaries.length===s.revision&&boundaries.every(b=>typeof b==="string"&&/^[0-9a-f]{64}$/.test(b)),"journal-boundary-history");
