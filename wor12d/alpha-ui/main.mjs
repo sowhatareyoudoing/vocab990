@@ -29,3 +29,6 @@ for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>navigate(b.
 $('start').onclick=begin;$('lex-start').onclick=begin;$('explore').onclick=()=>navigate('world');$('search').oninput=lex;$('end').onclick=async()=>{await send({kind:'end'});navigate('home');};$('retry').onclick=()=>{if(tab==='world')void startRender();};
 $('zoom-in').onclick=()=>view?.zoomBy(1.25);$('zoom-out').onclick=()=>view?.zoomBy(.8);$('reset-camera').onclick=()=>view?.resetCamera();$('rotate-left').onclick=()=>view?.rotateBy(-Math.PI/8);$('rotate-right').onclick=()=>view?.rotateBy(Math.PI/8);
 window.addEventListener('pagehide',stopRender);window.addEventListener('pageshow',e=>{if(e.persisted&&tab==='world')void startRender();});renderStats();lex();mini();status('idle','3D 준비 전');
+
+// Observe launch mode only. No install prompt, service worker or storage access.
+const standalone=matchMedia('(display-mode: standalone)');function launchMode(){text('launch-mode',standalone.matches||navigator.standalone===true?'홈 화면 앱 실행':'브라우저 실행');}standalone.addEventListener?.('change',launchMode);launchMode();
