@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Instrument generated proof app, not a replacement controller; verify exact storyboard wiring."""
+from pathlib import Path
+import re, xml.etree.ElementTree as ET
+root=Path("ios/App/App")
+p=root/"Base.lproj/Main.storyboard"
+doc=ET.parse(p).getroot()
+initial=doc.attrib["initialViewController"]
+vc=[v for v in doc.iter("viewController") if v.attrib.get("id")==initial]
+assert len(vc)==1 and vc[0].attrib.get("customClass")=="ProofViewController"
+assert vc[0].attrib.get("customModule")=="App" and vc[0].attrib.get("customModuleProvider")=="target"
+print("ARCH06B_GENERATED_MAIN",initial,vc[0].attrib)
+p=root/"AppDelegate.swift"
+s=p.read_text()
+# UIKit loads the main storyboard before didFinishLaunching in the legacy
+# AppDelegate lifecycle; observe the real window root, never replace it.
+s,n=re.subn(r'(func application\([^\n]*didFinishLaunchingWithOptions[^\n]*-> Bool\s*\{)',r'\1\n        NSLog("ARCH06B_APP_DID_FINISH_LAUNCHING")\n        DispatchQueue.main.async { ARCH06BObserver.shared.start(self.window?.rootViewController) }',s)
+assert n==1,"AppDelegate template changed"
+p.write_text(s+"\n"+Path("arch06b/Observer.swift").read_text())
