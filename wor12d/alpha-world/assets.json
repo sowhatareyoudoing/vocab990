@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "world04": "1c9cda369a50fff2ced46e3c92edbabe6f576790",
+  "design05": "ae622d1a2a152f5693fdba51caf4129e7dde5b0c",
+  "arch06c": "4c747a4f4ac1230ece2a578ba5a9ca2b32f57ca3",
+  "policy": "world01-pilot-v2",
+  "art": "candidate-HOLD",
+  "assets": [
+    {
+      "id": "std-command-l1",
+      "typeId": "command",
+      "level": 1,
+      "path": "wor12d/design/design05/p0/assets/command.glb",
+      "gitBlobSha": "cfbfa5b26785bd50e15714505132e7db9953a650",
+      "bytes": 93280,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "triangles": 1632,
+      "primitives": 7
+    },
+    {
+      "id": "std-command-l2",
+      "typeId": "command",
+      "level": 2,
+      "path": "wor12d/design/design05/p2/assets/std-command-l2.glb",
+      "gitBlobSha": "5ca945795b1f7acaf69e6388ec82e9a42f6490e5",
+      "bytes": 99356,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "triangles": 1744,
+      "primitives": 7
+    },
+    {
+      "id": "std-command-l3",
+      "typeId": "command",
+      "level": 3,
+      "path": "wor12d/design/design05/p4/assets/std-command-l3.glb",
+      "gitBlobSha": "189ba91d6d59b5bef0015230fe4389ba96a12e59",
+      "bytes": 98388,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          9.25,
+          4
+        ]
+      ],
+      "triangles": 1726,
+      "primitives": 7
+    },
+    {
+      "id": "std-power-l1",
+      "typeId": "power",
+      "level": 1,
+      "path": "wor12d/design/design05/p0/assets/power.glb",
+      "gitBlobSha": "a3d199e9d60ecfd3a9f305fed34ca114f2446dcd",
+      "bytes": 44388,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5.5,
+          4
+        ]
+      ],
+      "triangles": 752,
+      "primitives": 5
+    },
+    {
+      "id": "std-power-l2",
+      "typeId": "power",
+      "level": 2,
+      "path": "wor12d/design/design05/p2/assets/std-power-l2.glb",
+      "gitBlobSha": "461d3327b259b05152b1939923cf2378938d1cfb",
+      "bytes": 38032,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6.5,
+          4
+        ]
+      ],
+      "triangles": 634,
+      "primitives": 5
+    },
+    {
+      "id": "std-power-l3",
+      "typeId": "power",
+      "level": 3,
+      "path": "wor12d/design/design05/p4/assets/std-power-l3.glb",
+      "gitBlobSha": "97edbefc8478e61ece59e1f3e600e58c3e024066",
+      "bytes": 49052,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          7.5,
+          4
+        ]
+      ],
+      "triangles": 838,
+      "primitives": 5
+    },
+    {
+      "id": "std-data-l1",
+      "typeId": "data",
+      "level": 1,
+      "path": "wor12d/design/design05/p1/assets/data.glb",
+      "gitBlobSha": "1bbc7b4a6319bedf05b9b1faa9788e2bc296679c",
+      "bytes": 24864,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          5,
+          4
+        ]
+      ],
+      "triangles": 378,
+      "primitives": 6
+    },
+    {
+      "id": "std-data-l2",
+      "typeId": "data",
+      "level": 2,
+      "path": "wor12d/design/design05/p3/assets/std-data-l2.glb",
+      "gitBlobSha": "8b0563890dbf4f2fdbac554328dcee02185f5be0",
+      "bytes": 37592,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "triangles": 626,
+      "primitives": 5
+    },
+    {
+      "id": "std-data-l3",
+      "typeId": "data",
+      "level": 3,
+      "path": "wor12d/design/design05/p4/assets/std-data-l3.glb",
+      "gitBlobSha": "c0564288cf85d794e82d0fcd61749c3359e41c09",
+      "bytes": 49704,
+      "footprint": [
+        1,
+        2
+      ],
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          7.5,
+          4
+        ]
+      ],
+      "triangles": 838,
+      "primitives": 6
+    },
+    {
+      "id": "std-bio-l1",
+      "typeId": "bio",
+      "level": 1,
+      "path": "wor12d/design/design05/p1/assets/bio.glb",
+      "gitBlobSha": "0d8e1c5292bddea533ac4a00f5d9298f2bcc57a5",
+      "bytes": 27104,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "triangles": 420,
+      "primitives": 6
+    },
+    {
+      "id": "std-bio-l2",
+      "typeId": "bio",
+      "level": 2,
+      "path": "wor12d/design/design05/p3/assets/std-bio-l2.glb",
+      "gitBlobSha": "db21b71352e0bc1c90ff576eb67eca3c0f88bc96",
+      "bytes": 25720,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5,
+          4
+        ]
+      ],
+      "triangles": 394,
+      "primitives": 6
+    },
+    {
+      "id": "std-bio-l3",
+      "typeId": "bio",
+      "level": 3,
+      "path": "wor12d/design/design05/p4/assets/std-bio-l3.glb",
+      "gitBlobSha": "38ba2b80aa5eb20b93c60b54fcdbaa521a853464",
+      "bytes": 29392,
+      "footprint": [
+        2,
+        2
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          6,
+          4
+        ]
+      ],
+      "triangles": 462,
+      "primitives": 6
+    },
+    {
+      "id": "std-research-l1",
+      "typeId": "research",
+      "level": 1,
+      "path": "wor12d/design/design05/p1/assets/research.glb",
+      "gitBlobSha": "97fea343634e8e3c35838259eb3086dd0b0234e3",
+      "bytes": 22908,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          4.5,
+          2
+        ]
+      ],
+      "triangles": 342,
+      "primitives": 6
+    },
+    {
+      "id": "std-research-l2",
+      "typeId": "research",
+      "level": 2,
+      "path": "wor12d/design/design05/p3/assets/std-research-l2.glb",
+      "gitBlobSha": "342f1c6b5dafec59a407b60fe10ff55bef42d58e",
+      "bytes": 30172,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          5.5,
+          2
+        ]
+      ],
+      "triangles": 476,
+      "primitives": 6
+    },
+    {
+      "id": "std-research-l3",
+      "typeId": "research",
+      "level": 3,
+      "path": "wor12d/design/design05/p4/assets/std-research-l3.glb",
+      "gitBlobSha": "be73e24acc090819a5a087c12316213906b18206",
+      "bytes": 33080,
+      "footprint": [
+        2,
+        1
+      ],
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          6.5,
+          2
+        ]
+      ],
+      "triangles": 530,
+      "primitives": 6
+    },
+    {
+      "id": "std-hangar-l1",
+      "typeId": "hangar",
+      "level": 1,
+      "path": "wor12d/design/design05/p1/assets/hangar.glb",
+      "gitBlobSha": "bdc164e9da41261b42f1befec491c8d086f891a5",
+      "bytes": 32440,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          5,
+          4
+        ]
+      ],
+      "triangles": 518,
+      "primitives": 6
+    },
+    {
+      "id": "std-hangar-l2",
+      "typeId": "hangar",
+      "level": 2,
+      "path": "wor12d/design/design05/p3/assets/std-hangar-l2.glb",
+      "gitBlobSha": "fb1c46dd045436de9e727df45a5f70ac7906b1df",
+      "bytes": 47684,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          6,
+          4
+        ]
+      ],
+      "triangles": 800,
+      "primitives": 6
+    },
+    {
+      "id": "std-hangar-l3",
+      "typeId": "hangar",
+      "level": 3,
+      "path": "wor12d/design/design05/p4/assets/std-hangar-l3.glb",
+      "gitBlobSha": "a629616c104853a73908b457471382817cb99eed",
+      "bytes": 61192,
+      "footprint": [
+        3,
+        2
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          7,
+          4
+        ]
+      ],
+      "triangles": 1050,
+      "primitives": 6
+    },
+    {
+      "id": "std-fabrication-l1",
+      "typeId": "fabrication",
+      "level": 1,
+      "path": "wor12d/design/design05/p2/assets/std-fabrication-l1.glb",
+      "gitBlobSha": "b270783bc010abac685a98fa047e7a52ec08ecf3",
+      "bytes": 48040,
+      "footprint": [
+        3,
+        3
+      ],
+      "bounds": [
+        [
+          -6,
+          0,
+          -6
+        ],
+        [
+          6,
+          8,
+          6
+        ]
+      ],
+      "triangles": 794,
+      "primitives": 7
+    }
+  ]
+}
