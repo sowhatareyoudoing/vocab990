@@ -1,0 +1,134 @@
+{
+  "scope": "Chat JS source/exterior and binary audits",
+  "base": "bbe56b22be27dbb32b7ebb18eed7c889d6b7ef14",
+  "models": {
+    "std-data-l2": {
+      "triangles": 626,
+      "primitives": 5,
+      "bytes": 37592,
+      "rectangles": 313,
+      "bounds": [
+        [
+          -2,
+          0,
+          -4
+        ],
+        [
+          2,
+          6,
+          4
+        ]
+      ],
+      "footprint": [
+        1,
+        2
+      ],
+      "checkedUnitFaces": 3778,
+      "boxes": 51,
+      "occupiedVoxels": 6910,
+      "connected": true,
+      "delta": {
+        "added": 1212,
+        "removed": 564,
+        "old": 6262
+      },
+      "gitBlobSha": "8b0563890dbf4f2fdbac554328dcee02185f5be0"
+    },
+    "std-bio-l2": {
+      "triangles": 394,
+      "primitives": 6,
+      "bytes": 25720,
+      "rectangles": 197,
+      "bounds": [
+        [
+          -4,
+          0,
+          -4
+        ],
+        [
+          4,
+          5,
+          4
+        ]
+      ],
+      "footprint": [
+        2,
+        2
+      ],
+      "checkedUnitFaces": 4072,
+      "boxes": 46,
+      "occupiedVoxels": 9898,
+      "connected": true,
+      "delta": {
+        "added": 2058,
+        "removed": 256,
+        "old": 8096
+      },
+      "gitBlobSha": "db21b71352e0bc1c90ff576eb67eca3c0f88bc96"
+    },
+    "std-research-l2": {
+      "triangles": 476,
+      "primitives": 6,
+      "bytes": 30172,
+      "rectangles": 238,
+      "bounds": [
+        [
+          -4,
+          0,
+          -2
+        ],
+        [
+          4,
+          5.5,
+          2
+        ]
+      ],
+      "footprint": [
+        2,
+        1
+      ],
+      "checkedUnitFaces": 2712,
+      "boxes": 41,
+      "occupiedVoxels": 4774,
+      "connected": true,
+      "delta": {
+        "added": 433,
+        "removed": 0,
+        "old": 4341
+      },
+      "gitBlobSha": "342f1c6b5dafec59a407b60fe10ff55bef42d58e"
+    },
+    "std-hangar-l2": {
+      "triangles": 800,
+      "primitives": 6,
+      "bytes": 47684,
+      "rectangles": 400,
+      "bounds": [
+        [
+          -6,
+          0,
+          -4
+        ],
+        [
+          6,
+          6,
+          4
+        ]
+      ],
+      "footprint": [
+        3,
+        2
+      ],
+      "checkedUnitFaces": 7034,
+      "boxes": 64,
+      "occupiedVoxels": 19643,
+      "connected": true,
+      "delta": {
+        "added": 688,
+        "removed": 0,
+        "old": 18955
+      },
+      "gitBlobSha": "fb1c46dd045436de9e727df45a5f70ac7906b1df"
+    }
+  }
+}
