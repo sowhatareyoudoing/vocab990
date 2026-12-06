@@ -35,9 +35,30 @@ jobs:
           path: .arch05-b-baseline
           persist-credentials: false
       - run: node --test tests/arch05-revision-transition.test.mjs
+      - run: node --test tests/arch05-c.test.mjs
       - run: npm test
       - name: Synthetic release gate
         run: |
           if npm run build:release > release-gate.log 2>&1; then cat release-gate.log; exit 1; fi
           cat release-gate.log
           grep -q release-packaging-HOLD release-gate.log
+  stage-c-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: wor12d/arch-01
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium webkit
+      - run: |
+          npm run dev > vite-c.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..60}; do if curl -fsS http://127.0.0.1:5173/core-loop.html >/dev/null; then break; fi; sleep 1; done
+          node --test tests/arch05-c.browser.mjs tests/core-loop.browser.mjs

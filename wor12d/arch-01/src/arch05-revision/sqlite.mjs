@@ -5,6 +5,7 @@ import {createHash} from "node:crypto";
 import {isDeepStrictEqual as eq} from "node:util";
 import {initial,validate,stage,readback,replayAcceptedTransition} from "./transaction.mjs";
 import {canonical} from "../../../learning/revision-manifest.mjs";
+import {clockStatus} from "../clock-status.mjs";
 const VERSION="arch05-guarded-revision-journal-v1",sha=s=>createHash("sha256").update(s,"utf8").digest("hex"),json=JSON.stringify;
 const genesis=sha(json({version:VERSION,pin:initial().pin}));
 const ok=(p,m)=>{if(!p)throw Error(m);};
@@ -132,6 +133,7 @@ export function openRevisionJournal(path,{mode="existing",clock=Date.now,afterWr
   init:async()=>update(tx(()=>{const old=current();if(old)return old;const s=initial(),h={ordinal:0,boundary:genesis};const cp=checkpoint(s,genesis);writeHead(h);writeCP(cp);const m=writeMarker(h,cp);afterWrite?.();return {snapshot:s,head:h,marker:m,boundaries:[]};})),
   load:async()=>{const v=tx(()=>full());if(!v)return null;return update(v);},
   receipt:async()=>{const v=tx(()=>current());return v?copy(v.head):null;},
+  recoveryStatus:async()=>tx(()=>{const v=full();ok(v,"not-initialized");return {...clockStatus(v.snapshot,clock()),head:copy(v.head)};}),
   execute:async(expected,command)=>{
    const c=copy(command);const result=tx(()=>{
     const v=current();ok(v,"not-initialized");const out=stage(v.snapshot,c,expected,clock(),v.boundaries,v.head.boundary);if(out.status!=="staged")return {v,status:out.status};

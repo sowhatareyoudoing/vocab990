@@ -49,6 +49,7 @@ function duplicate(s,c,now,catalogNow=activeCatalog(s)){
   if(existingEvent){
    const prior=s.commands.find(x=>x.command.kind==="recall"&&x.command.event.eventId===existingEvent.eventId);
    ok(prior&&prior.command.attemptId===c.attemptId,"attempt-id-conflict");
+   ok(prior.command.id===c.id,"recall-command-alias");
    const p=stageBudgetedRecall({catalog:catalogNow,states:new Map(),event:c.event,existingEvent,lastCommittedAtMs:s.lastCommittedAtMs,nowMs:now});
    ok(p.status==="duplicate"&&p.rewardEvent===null,"duplicate-contract");
    // validate() has already checked exact journal-to-learning bijection.
