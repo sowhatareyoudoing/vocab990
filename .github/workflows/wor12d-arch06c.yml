@@ -1,0 +1,27 @@
+name: WOR12D ARCH06C renderer isolation
+on:
+  push:
+    branches: [integration/wor12d-arch06c]
+    paths: ['wor12d/arch-06/**', 'wor12d/arch-01/src/integration/render.mjs', '.github/workflows/wor12d-arch06c.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: wor12d/arch-06
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: npm install --ignore-scripts --no-audit --no-fund && npm run build
+      - run: npx playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - run: node --test arch06c/browser.test.mjs
