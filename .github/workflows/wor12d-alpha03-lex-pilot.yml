@@ -1,0 +1,31 @@
+name: WOR12D ALPHA03 lexical pilot
+on:
+  push:
+    branches: [feature/wor12d-alpha03-lex-pilot]
+    paths: ['wor12d/lexicon/alpha03-pilot/**', '.github/workflows/wor12d-alpha03-lex-pilot.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Reproduce exact internal pilot and targeted tests
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 31ef6c6563be2b7298d4454601081d5c1897c554
+          export LEX03_OLD_CATALOG="$RUNNER_TEMP/alpha03-old-catalog.json"
+          git show 31ef6c6563be2b7298d4454601081d5c1897c554:workstreams/04-vocab/catalog500.json > "$LEX03_OLD_CATALOG"
+          node wor12d/lexicon/alpha03-pilot/pipeline.cjs
+          node --test wor12d/lexicon/alpha03-pilot/pipeline.test.cjs
