@@ -1,9 +1,9 @@
 {
-  "id": "/wor12d-preview/",
-  "name": "WOR12D 시험용",
+  "id": "/wor12d-alpha02-save/",
+  "name": "WOR12D 저장 시험",
   "short_name": "WOR12D",
   "lang": "ko",
-  "description": "영어 어휘 학습 및 우주 기지 시험용 앱. 학습 기록은 영구 저장되지 않습니다.",
+  "description": "합성 시험 기록 IndexedDB 저장 · 실제 UTC 및 정식 학습 기록 아님",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

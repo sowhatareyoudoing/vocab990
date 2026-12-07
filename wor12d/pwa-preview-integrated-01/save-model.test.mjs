@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {fresh,envelope,transition,validateRecord,viewRecord,exportBackup,inspectBackup,forkRestore} from './save-model.mjs';
+const send=(r,i)=>transition(r,envelope(r,i)).record;
+test('aggregate exact replay, historical retry before CAS, recovery and backup integrity',async()=>{
+ let r=fresh();const e=envelope(r,{kind:'start'});r=transition(r,e).record;const stale=envelope(r,{kind:'end'});
+ for(let i=0;i<10;i++){let p=viewRecord(r).practice;r=send(r,{kind:'expose',cardId:p.card.id});r=send(r,{kind:'prepare',cardId:p.card.id,unaided:i!==0});const raw=await exportBackup(r);assert.deepEqual(await inspectBackup(raw),r);assert.equal(viewRecord(await inspectBackup(raw)).practice.phase,'grade');r=send(r,{kind:'grade',cardId:p.card.id,grade:i===0?'again':'good'});}
+ assert.equal(viewRecord(r).credits,10);assert.throws(()=>transition(r,stale),/revision-conflict/);r=send(r,{kind:'build'});assert.equal(r.snapshot.revision,32);assert.equal(viewRecord(r).world.buildings.length,7);assert.equal(viewRecord(r).credits,0);assert.equal(transition(r,e).duplicate,true);
+ const raw=await exportBackup(r),restored=forkRestore(await inspectBackup(raw));assert.deepEqual(restored.snapshot,r.snapshot);assert.deepEqual(restored.journal,r.journal);assert.notEqual(restored.slotId,r.slotId);assert.equal(restored.slot,'restored');
+ const bad=JSON.parse(raw);bad.payload.snapshot.revision++;await assert.rejects(inspectBackup(JSON.stringify(bad)),/backup-digest/);bad.version=99;await assert.rejects(inspectBackup(JSON.stringify(bad)),/backup-format/);
+ const corrupt=structuredClone(r);corrupt.journal[0].receipt.revision=77;assert.throws(()=>validateRecord(corrupt),/receipt-integrity/);const damaged=structuredClone(r);damaged.snapshot.world.credits=99;assert.throws(()=>validateRecord(damaged));
+});

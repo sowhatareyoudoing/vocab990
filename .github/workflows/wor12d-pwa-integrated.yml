@@ -1,7 +1,7 @@
 name: WOR12D integrated PWA preview candidate
 on:
   push:
-    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02]
+    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02, feature/wor12d-alpha02-save-01]
     paths: ['wor12d/pwa-preview-integrated-01/**', '.github/workflows/wor12d-pwa-integrated.yml']
   workflow_dispatch:
 permissions:
@@ -24,6 +24,9 @@ jobs:
           if [ "$GITHUB_REF_NAME" = "integration/wor12d-pwa-visual-02" ]; then
             git diff --exit-code 24e4321382db1d630212b9921fffc29e384cfa35 -- . ':!wor12d/pwa-preview-integrated-01/renderer.mjs' ':!wor12d/pwa-preview-integrated-01/pins.json' ':!wor12d/pwa-preview-integrated-01/integrated.browser.test.mjs' ':!wor12d/pwa-preview-integrated-01/README.md' ':!wor12d/pwa-preview-integrated-01/DEPLOY-PREVIEW.md' ':!.github/workflows/wor12d-pwa-integrated.yml'
           fi
+          if [ "$GITHUB_REF_NAME" = "feature/wor12d-alpha02-save-01" ]; then
+            git diff --exit-code d0fe16605b8a9771d771f4374a1a303947366978 -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          fi
           node wor12d/pwa-engine-01/verify-pins.mjs
           node wor12d/pwa-preview-integrated-01/verify-pins.mjs
           node wor12d/pwa-preview-integrated-01/verify-assets.mjs
@@ -39,7 +42,13 @@ jobs:
         working-directory: wor12d/arch-01
       - name: Actual integrated subpath tests
         working-directory: wor12d/pwa-preview-integrated-01
-        run: node --test integrated.browser.test.mjs
+        run: |
+          if [ "$GITHUB_REF_NAME" = "feature/wor12d-alpha02-save-01" ]; then
+            node --test ../pwa-engine-01/adapter.test.mjs save-model.test.mjs
+            node --test save.browser.test.mjs
+          else
+            node --test integrated.browser.test.mjs
+          fi
       - name: Freeze verified package and checksum
         if: success()
         working-directory: wor12d/pwa-preview-integrated-01
