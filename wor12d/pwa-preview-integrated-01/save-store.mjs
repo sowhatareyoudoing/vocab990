@@ -55,7 +55,7 @@ export async function connect(slot,{create=false,restore=null,onHold=()=>{},afte
  db.onclose=()=>{closed=true;hold(err("HOLD",Error("connection-closed")));};
  try{current=await read(db,slot);if(seed)assert(equals(current,seed),"creation-readback");}catch(e){db.close();throw seed?unconfirmed(e,{creation:structuredClone(seed)}):fail(e);}
  const identity=v=>{assert(v.slotId===current.slotId&&v.lineage===current.lineage,"slot-identity-changed");assert(v.snapshot.revision>=current.snapshot.revision,"revision-rollback");assert(equals(v.journal.slice(0,current.journal.length),current.journal),"history-divergence");};
- const healthy=()=>{if(held||closed)throw err("HOLD");};
+ const healthy=()=>{if(held||closed||pending)throw err("HOLD");};
  const issue=i=>{healthy();if(stale)throw err("CONFLICT");assert(issued.size<128,"issued-limit");const e=envelope(current,i);assert(!issued.has(e.id),"command-id-collision");issued.set(e.id,structuredClone(e));return e;};
  const exclusive=async fn=>{healthy();if(busy)throw err("CONFLICT");busy=true;try{return await fn();}catch(e){if(e.code==="CONFLICT")stale=true;else if(e.code!=="REJECT"){hold(fail(e));}throw e;}finally{busy=false;}};
  const execute=e=>exclusive(async()=>{
@@ -83,7 +83,7 @@ export async function connect(slot,{create=false,restore=null,onHold=()=>{},afte
   if(!pending||closed||busy)throw err("HOLD",Error("read-only-confirmation-unavailable"));
   busy=true;try{return await verifyPending();}catch(cause){const e=unconfirmed(cause,{commandId:pending.envelope.id});hold(e);throw e;}finally{busy=false;}
  }
- const api=Object.freeze({get:()=>viewRecord(current),snapshot:()=>structuredClone(current),issue,execute,dispatch:i=>execute(issue(i)),hasPending:()=>pending!==null,reconcile,retryLast:()=>{healthy();const e=current.journal.at(-1)?.envelope;if(!e)throw err("REJECT",Error("no-receipt"));return execute(structuredClone(e));},
+ const api=Object.freeze({get:()=>viewRecord(current,current.journal.at(-1)?.receipt??null),snapshot:()=>structuredClone(current),issue,execute,dispatch:i=>execute(issue(i)),hasPending:()=>pending!==null,reconcile,retryLast:()=>{healthy();const e=current.journal.at(-1)?.envelope;if(!e)throw err("REJECT",Error("no-receipt"));return execute(structuredClone(e));},
  refresh:()=>exclusive(async()=>{const v=await read(db,slot);identity(v);current=v;stale=false;return viewRecord(current);}),
  backup:()=>exclusive(async()=>{const v=await read(db,slot);identity(v);current=v;stale=false;return exportBackup(v);}),
  close:()=>{closed=true;db.close();}});
