@@ -1,0 +1,40 @@
+name: WOR12D ALPHA03 conditional evidence integration owner tests
+on:
+  push:
+    branches: [integration/wor12d-alpha03-integrate-01]
+    paths: ['wor12d/alpha03-integrate-01/**', '.github/workflows/wor12d-alpha03-integrate-01.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Exact frozen scope and imported source pins
+        run: |
+          git diff --exit-code 2c4a3efb24ceb63b59ccdae668d061201363b4f8 -- . ':!wor12d/alpha03-integrate-01/**' ':!wor12d/alpha03-time-01/adapter.mjs' ':!wor12d/time-01/time-model.mjs' ':!wor12d/lexicon/alpha03-pilot/catalog.json' ':!.github/workflows/wor12d-alpha03-integrate-01.yml'
+          test "$(git hash-object wor12d/alpha03-time-01/adapter.mjs)" = b0b88ecaf637d9df42fbc45a7cf9a84adfbb9c5a
+          test "$(git hash-object wor12d/time-01/time-model.mjs)" = e30d7b56bcca83b8042b66214145b5158dc2f4c9
+          test "$(git hash-object wor12d/lexicon/alpha03-pilot/catalog.json)" = 3810f563879ceca90d639cd72945686220a4e8fb
+          test "$(git hash-object wor12d/pwa-preview-integrated-01/save-store.mjs)" = fb6752e5e532839835feb06005231fa22af536f9
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Build separate normal, owner-test and lexical entrypoints
+        working-directory: wor12d/alpha03-integrate-01/
+        run: |
+          node ../arch-01/node_modules/vite/bin/vite.js build
+          node ../arch-01/node_modules/vite/bin/vite.js build --mode owner-test
+          node ../arch-01/node_modules/vite/bin/vite.js build --mode lex-pilot
+          node verify-build.mjs
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Actual browser IndexedDB and isolated lexicon
+        working-directory: wor12d/alpha03-integrate-01/
+        run: node --test integration.browser.test.mjs
