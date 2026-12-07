@@ -21,7 +21,7 @@ $client = New-Object System.Net.Http.HttpClient($handler)
 $client.Timeout = [TimeSpan]::FromSeconds(20)
 $count = 0
 function Probe($path,$method,$token,$expected,$expectedMarker) {
-  $request = New-Object System.Net.Http.HttpRequestMessage([System.Net.Http.HttpMethod]::new($method),($origin+$path))
+  $request = [System.Net.Http.HttpRequestMessage]::new([System.Net.Http.HttpMethod]::new($method),[uri]($origin+$path))
   if ($token) { $request.Headers.Authorization = [System.Net.Http.Headers.AuthenticationHeaderValue]::new('Basic',$token) }
   try {
     $response = $client.SendAsync($request).GetAwaiter().GetResult()
@@ -29,6 +29,12 @@ function Probe($path,$method,$token,$expected,$expectedMarker) {
       $status = [int]$response.StatusCode
       $body = $response.Content.ReadAsStringAsync().GetAwaiter().GetResult()
       if ($status -ne $expected -or ($method -eq 'HEAD' -and $body.Length -ne 0) -or ($expectedMarker -and $method -eq 'GET' -and !$body.Contains($marker)) -or (!$expectedMarker -and $body.Contains($marker))) { throw "FAIL $method $path status=$status expected=$expected" }
+      if ($expectedMarker -and $method -eq 'GET') {
+        $rel = ($path.Split('?')[0]).Substring($base.Length)
+        if (!$rel) { $rel = 'index.html' }
+        $local = [IO.File]::ReadAllText((Join-Path (Join-Path $PSScriptRoot 'public/wor12d-web-preview-02') $rel),[Text.Encoding]::UTF8)
+        if ($body -cne $local) { throw "FAIL sentinel mismatch: $method $path" }
+      }
       if (!$response.Headers.CacheControl -or !$response.Headers.CacheControl.NoStore) { throw "FAIL missing no-store: $method $path" }
       if ($expected -eq 401 -and !($response.Headers.WwwAuthenticate | Where-Object {$_.Scheme -eq 'Basic'})) { throw "FAIL challenge: $method $path" }
       $script:count++
