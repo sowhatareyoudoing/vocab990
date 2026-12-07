@@ -1,7 +1,7 @@
 name: WOR12D integrated PWA preview candidate
 on:
   push:
-    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02]
+    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02, integration/wor12d-web-preview-02]
     paths: ['wor12d/pwa-preview-integrated-01/**', '.github/workflows/wor12d-pwa-integrated.yml']
   workflow_dispatch:
 permissions:
@@ -20,9 +20,12 @@ jobs:
           node-version: '22.16.0'
       - name: Verify preserved parent and exact source pins
         run: |
-          git diff --exit-code 6bf45aae5c88be54ee2ddf206e08224af2b8b0ac -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          git diff --exit-code 6bf45aae5c88be54ee2ddf206e08224af2b8b0ac -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml' ':!wor12d/lexicon/web-preview01/**'
           if [ "$GITHUB_REF_NAME" = "integration/wor12d-pwa-visual-02" ]; then
             git diff --exit-code 24e4321382db1d630212b9921fffc29e384cfa35 -- . ':!wor12d/pwa-preview-integrated-01/renderer.mjs' ':!wor12d/pwa-preview-integrated-01/pins.json' ':!wor12d/pwa-preview-integrated-01/integrated.browser.test.mjs' ':!wor12d/pwa-preview-integrated-01/README.md' ':!wor12d/pwa-preview-integrated-01/DEPLOY-PREVIEW.md' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          fi
+          if [ "$GITHUB_REF_NAME" = "integration/wor12d-web-preview-02" ]; then
+            git diff --exit-code d0fe16605b8a9771d771f4374a1a303947366978 -- . ':!wor12d/pwa-preview-integrated-01/**' ':!wor12d/lexicon/web-preview01/**' ':!.github/workflows/wor12d-pwa-integrated.yml'
           fi
           node wor12d/pwa-engine-01/verify-pins.mjs
           node wor12d/pwa-preview-integrated-01/verify-pins.mjs
@@ -35,6 +38,7 @@ jobs:
           node make-pwa-icons.mjs
           node ../arch-01/node_modules/vite/bin/vite.js build
           node verify-pwa-package.mjs
+          if [ "$GITHUB_REF_NAME" = "integration/wor12d-web-preview-02" ]; then node verify-preview-exclusion.mjs; fi
       - run: npx --no-install playwright install --with-deps chromium webkit
         working-directory: wor12d/arch-01
       - name: Actual integrated subpath tests

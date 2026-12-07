@@ -1,3 +1,4 @@
+import fixture from '../lexicon/web-preview01/fixture.json' with {type:'json'};
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs/promises';
 import {serve,route} from './pwa-static.mjs';
 import {chromium,webkit} from '../arch-01/node_modules/playwright/index.mjs';
@@ -19,7 +20,7 @@ async function run(engine,name){
   const manifest=await p.evaluate(async()=>{const l=document.querySelector('link[rel=manifest]'),r=await fetch(l.href),m=await r.json();const i=new Image();i.src=document.querySelector('link[rel=apple-touch-icon]').href;await i.decode();return {id:m.id,scope:new URL(m.scope,l.href).href,start:new URL(m.start_url,l.href).href,display:m.display,apple:[i.naturalWidth,i.naturalHeight],secure:isSecureContext,controller:!!navigator.serviceWorker?.controller,warning:document.querySelector('.preview-info').textContent};});
   assert.equal(manifest.id,route);assert.equal(manifest.scope,url);assert.equal(manifest.start,url);assert.equal(manifest.display,'standalone');assert.deepEqual(manifest.apple,[180,180]);assert(manifest.secure&&!manifest.controller&&manifest.warning.includes('영구 저장되지 않습니다'));
   assert.equal((await p.request.get(new URL('/',url).href)).status(),404);
-  const layouts={home:await layout(p)};await tab(p,'lexicon');await p.locator('#search').fill('orbit');assert.equal(await p.locator('.word').count(),1);await p.locator('#search').fill('');assert.equal(await p.locator('.word').count(),12);layouts.lexicon=await layout(p);
+  const layouts={home:await layout(p)};await tab(p,'lexicon');await p.locator('#search').fill('orbit');assert.equal(await p.locator('.word').count(),0);await p.locator('#search').fill('');assert.equal(await p.locator('.word').count(),12);const rows=await p.locator('.word').evaluateAll(xs=>xs.map(x=>[x.querySelector('strong').textContent,x.querySelector('span').textContent]));assert.deepEqual(rows,fixture.records.map(x=>[x.prompt,x.answer]));layouts.lexicon=await layout(p);
   // Actual browser-composited pixels, not only renderer health.
   await tab(p,'world');await ready(p,'ready');const initialCanvas=p.locator('#scene canvas');assert.equal(await initialCanvas.count(),1);const initialQa=JSON.parse(await initialCanvas.getAttribute('data-qa'));assert.equal(initialQa.loaded.length,19);assert.equal(Object.keys(initialQa.picks).length,6);
   const initialVisible=await visibleFrame(p,name+'-initial');await p.screenshot({path:new URL(name+'-initial-world.png',out).pathname,fullPage:true});
