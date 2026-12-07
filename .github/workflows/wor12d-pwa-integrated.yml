@@ -1,7 +1,7 @@
 name: WOR12D integrated PWA preview candidate
 on:
   push:
-    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02, feature/wor12d-alpha02-save-01]
+    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02, feature/wor12d-alpha02-save-01, integration/wor12d-alpha02-integrate-01]
     paths: ['wor12d/pwa-preview-integrated-01/**', '.github/workflows/wor12d-pwa-integrated.yml']
   workflow_dispatch:
 permissions:
@@ -20,12 +20,16 @@ jobs:
           node-version: '22.16.0'
       - name: Verify preserved parent and exact source pins
         run: |
-          git diff --exit-code 6bf45aae5c88be54ee2ddf206e08224af2b8b0ac -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          git diff --exit-code 6bf45aae5c88be54ee2ddf206e08224af2b8b0ac -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml' ':!wor12d/alpha02-world-01/upgrade.mjs'
           if [ "$GITHUB_REF_NAME" = "integration/wor12d-pwa-visual-02" ]; then
             git diff --exit-code 24e4321382db1d630212b9921fffc29e384cfa35 -- . ':!wor12d/pwa-preview-integrated-01/renderer.mjs' ':!wor12d/pwa-preview-integrated-01/pins.json' ':!wor12d/pwa-preview-integrated-01/integrated.browser.test.mjs' ':!wor12d/pwa-preview-integrated-01/README.md' ':!wor12d/pwa-preview-integrated-01/DEPLOY-PREVIEW.md' ':!.github/workflows/wor12d-pwa-integrated.yml'
           fi
           if [ "$GITHUB_REF_NAME" = "feature/wor12d-alpha02-save-01" ]; then
             git diff --exit-code d0fe16605b8a9771d771f4374a1a303947366978 -- . ':!wor12d/pwa-preview-integrated-01/**' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          fi
+          if [ "$GITHUB_REF_NAME" = "integration/wor12d-alpha02-integrate-01" ]; then
+            git diff --exit-code 97003769d71cf35f46d30bf8e4546f94358176a4 -- . ':!wor12d/pwa-preview-integrated-01/**' ':!wor12d/alpha02-world-01/upgrade.mjs' ':!.github/workflows/wor12d-pwa-integrated.yml'
+            test "$(git hash-object wor12d/alpha02-world-01/upgrade.mjs)" = "6ed5f127c3cd840a1c90115ce406441a5870578f"
           fi
           node wor12d/pwa-engine-01/verify-pins.mjs
           node wor12d/pwa-preview-integrated-01/verify-pins.mjs
@@ -46,6 +50,9 @@ jobs:
           if [ "$GITHUB_REF_NAME" = "feature/wor12d-alpha02-save-01" ]; then
             node --test ../pwa-engine-01/adapter.test.mjs save-model.test.mjs
             node --test save.browser.test.mjs
+          elif [ "$GITHUB_REF_NAME" = "integration/wor12d-alpha02-integrate-01" ]; then
+            node --test save-model.test.mjs
+            node --test integrate.browser.test.mjs
           else
             node --test integrated.browser.test.mjs
           fi

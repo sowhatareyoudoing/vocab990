@@ -1,10 +1,10 @@
 import {fresh,validateRecord,transition,viewRecord,envelope,equals,forkRestore,exportBackup,inspectBackup,slots} from "./save-model.mjs";
-export const DB_PREFIX="wor12d-alpha02-save-v1-";
+export const DB_PREFIX="wor12d-alpha02-integrate-v1-";
 const STORE="trial",KEY="aggregate",VERSION=1;
 const assert=(v,m)=>{if(!v)throw Error(m)};
 const err=(code,cause)=>Object.assign(new Error(code+(cause?": "+cause.message:"")),{code});
 const fail=e=>e?.code?e:err("HOLD",e);
-export function allowedOrigin(loc=location){return isSecureContext&&loc.pathname==="/wor12d-alpha02-save/"&&loc.hostname!=="sowhatareyoudoing.github.io"&&loc.hostname!=="";}
+export function allowedOrigin(loc=location){return isSecureContext&&loc.pathname==="/wor12d-alpha02-integrate/"&&loc.hostname!=="sowhatareyoudoing.github.io"&&loc.hostname!=="";}
 function openDb(slot,seed=null){
  assert(slots.includes(slot),"slot-invalid");
  return new Promise((resolve,reject)=>{
