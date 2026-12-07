@@ -1,0 +1,36 @@
+name: WOR12D WEB-PREVIEW-AUTH-01 dummy only
+on:
+  push:
+    branches: [feature/wor12d-web-preview-auth-01]
+    paths: ['wor12d/web-preview-auth-01/**','.github/workflows/wor12d-web-preview-auth-01.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Preserve frozen PR61
+        run: git diff --exit-code 11275328ebd2b3a7b4d4b6f617f0183c8dbdfacd -- . ':!wor12d/web-preview-auth-01/**' ':!.github/workflows/wor12d-web-preview-auth-01.yml'
+      - name: Generate harmless files and test handler
+        working-directory: wor12d/web-preview-auth-01/
+        run: |
+          node make-dummy.mjs
+          node --test worker.test.mjs
+          mkdir -p ../../auth-dummy-only
+          cp worker.mjs inventory.json wrangler.jsonc verify-live.ps1 README.md worker.test.mjs ../../auth-dummy-only/
+          cp -r public ../../auth-dummy-only/
+          find ../../auth-dummy-only -type f | sort
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: WOR12D-AUTH-DUMMY-ONLY
+          path: auth-dummy-only/
+          if-no-files-found: error
+          retention-days: 30
