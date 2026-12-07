@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "mode": "synthetic-test",
+  "profile": "pwa-preview-numerals-v1",
+  "partition": "web-preview01-numerals-memory-v1",
+  "usage": "PREVIEW_CANDIDATE_INTERNAL_ONLY",
+  "releaseEligible": false,
+  "externalHosting": "HOLD",
+  "commercialRights": "HOLD",
+  "independentHuman": "NOT_RUN",
+  "records": [
+    {
+      "lexemeId": "lex_0000000000002001",
+      "senseId": "sen_0000000000002001",
+      "cardId": "crd_0000000000002001",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "one",
+      "answer": "하나",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002002",
+      "senseId": "sen_0000000000002002",
+      "cardId": "crd_0000000000002002",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "two",
+      "answer": "둘",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002003",
+      "senseId": "sen_0000000000002003",
+      "cardId": "crd_0000000000002003",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "three",
+      "answer": "셋",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002004",
+      "senseId": "sen_0000000000002004",
+      "cardId": "crd_0000000000002004",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "four",
+      "answer": "넷",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002005",
+      "senseId": "sen_0000000000002005",
+      "cardId": "crd_0000000000002005",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "five",
+      "answer": "다섯",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002006",
+      "senseId": "sen_0000000000002006",
+      "cardId": "crd_0000000000002006",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "six",
+      "answer": "여섯",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002007",
+      "senseId": "sen_0000000000002007",
+      "cardId": "crd_0000000000002007",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "seven",
+      "answer": "일곱",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002008",
+      "senseId": "sen_0000000000002008",
+      "cardId": "crd_0000000000002008",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "eight",
+      "answer": "여덟",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_0000000000002009",
+      "senseId": "sen_0000000000002009",
+      "cardId": "crd_0000000000002009",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "nine",
+      "answer": "아홉",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_000000000000200a",
+      "senseId": "sen_000000000000200a",
+      "cardId": "crd_000000000000200a",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "ten",
+      "answer": "열",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_000000000000200b",
+      "senseId": "sen_000000000000200b",
+      "cardId": "crd_000000000000200b",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "eleven",
+      "answer": "열하나",
+      "status": "SYNTHETIC_TEST"
+    },
+    {
+      "lexemeId": "lex_000000000000200c",
+      "senseId": "sen_000000000000200c",
+      "cardId": "crd_000000000000200c",
+      "promptKind": "recognition",
+      "contentRevision": 1,
+      "prompt": "twelve",
+      "answer": "열둘",
+      "status": "SYNTHETIC_TEST"
+    }
+  ]
+}
