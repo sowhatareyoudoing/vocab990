@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "scope": "ALPHA04_LEX_REFINE_INTERNAL_ONLY",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7479443858",
+  "baseCommit": "f207271fa3009f0d7e3b5fd866151400bd1b1552",
+  "priorBlobs": {
+    "authoring.json": "e7cd4f90f276df9bf7ef1c08cb86b04f45523f8b",
+    "catalog.json": "3810f563879ceca90d639cd72945686220a4e8fb",
+    "id-registry.json": "b46077ba2f24591c84b3db7c9eae05ccfdc84c70",
+    "ai-self-review.json": "eca3e8b71308d132ce96800d3bd62bafb0bc9cd4",
+    "rights.json": "c5c41d1c1142a70562b214c4a4d45b7ca9521984",
+    "manifest.json": "a4b3fe31b1037f02bd1d294981969996d56cda63",
+    "review-packets.json": "8e580e0aa54320ee03037ddfb0c04a4f8877d825",
+    "pipeline.cjs": "d99b8f654d8d77a3fe7a071b8b9b9bf17d8c8faf"
+  },
+  "review": {
+    "url": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643",
+    "bodySha256": "1540c97ab5964a00f09aa0668ffa55ce81917bcf04ae2e98b47032e878c66d4f",
+    "scope": "05 second-pass AI separate authoring workflow, not independent model or human"
+  },
+  "files": {
+    "delta.json": {
+      "sha256": "d4be8526ac2eb6d8522c7d88cbdb72d1f0741e1b5eaeff0cc54b03fa8c260fc1",
+      "bytes": 1370
+    },
+    "authoring-v2.json": {
+      "sha256": "f977af910913421bd93e85b6d4a031050a538a7e6090a08e5ce5508c96465684",
+      "bytes": 10963
+    },
+    "catalog.json": {
+      "sha256": "d398128f9e816a843678b6f3cc59e21c5d1ae21c297a724122d7dfc56bcfe18e",
+      "bytes": 84212
+    },
+    "review-history.json": {
+      "sha256": "6d29ed0b6faefe3c7e12d99beaf1037e60240974aecf17313c4c32ed5e41987b",
+      "bytes": 70699
+    },
+    "review-packets.json": {
+      "sha256": "8e6996505e0497cbb0fe04ab89b838ef7aaef55eca63b0299fb0069aae004a5f",
+      "bytes": 147123
+    },
+    "sense-card-plan.json": {
+      "sha256": "bdd9fb3e74dc38e07bc35afb0ab04c9e692ac60b2df72d6dd6337644ac72c6f7",
+      "bytes": 23797
+    },
+    "qa05-review.txt": {
+      "sha256": "1540c97ab5964a00f09aa0668ffa55ce81917bcf04ae2e98b47032e878c66d4f",
+      "bytes": 4474
+    }
+  },
+  "engine": {
+    "commit": "030ca9d9e9686c5c113c1919385c780164299a49",
+    "domainBlob": "d2800ed544b8b2040a0f405242e6dda4b4901c9a",
+    "coreContentBlob": "d2fe53232a4425ebf6a3e764e52f1e756125a43b",
+    "revisionContractBlob": "2cf771c680228bda689255d76e42d6bd13f731e9",
+    "lexViewBlob": "8da465819a6deb931f40ec2e383e506cd802fc7f"
+  },
+  "counts": {
+    "senses": 24,
+    "unchangedFields": 141,
+    "changedFields": 3,
+    "reservedLexemeIds": 24,
+    "reservedSenseIds": 24,
+    "runtimeCards": 0,
+    "newIndependentAI": 0,
+    "humanReviewed": 0,
+    "releaseEligible": 0
+  }
+}

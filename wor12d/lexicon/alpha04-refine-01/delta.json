@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7479443858",
+  "reviewUrl": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643",
+  "reviewBodySha256": "1540c97ab5964a00f09aa0668ffa55ce81917bcf04ae2e98b47032e878c66d4f",
+  "baseCommit": "f207271fa3009f0d7e3b5fd866151400bd1b1552",
+  "sourceKey": "alpha04-refine-20261207-v1",
+  "editor": "04 ChatGPT",
+  "date": "2026-12-07 KST",
+  "edits": [
+    {
+      "key": "shelter.noun.place-protection",
+      "field": "meaningKo",
+      "before": "대피소",
+      "after": "피신처; 대피소",
+      "reason": "05 recommends broaden gloss within existing protection-place sense; does not create another sense."
+    },
+    {
+      "key": "gentle.adjective.not-rough",
+      "field": "exampleKo",
+      "before": "화면을 닦을 때는 부드럽게 손을 대세요.",
+      "after": "화면을 닦을 때는 힘을 주지 말고 살살 닦으세요.",
+      "reason": "05 recommends explicit low pressure and cleaning action."
+    },
+    {
+      "key": "narrow.adjective.small-width",
+      "field": "exampleKo",
+      "before": "좁은 길이 호수 쪽으로 이어져 있었다.",
+      "after": "좁은 길을 따라 내려가면 호수가 나왔다.",
+      "reason": "05 recommends preserve down/to in natural Korean."
+    }
+  ]
+}
