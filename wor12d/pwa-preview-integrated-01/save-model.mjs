@@ -15,7 +15,7 @@ const hex=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),v=>v.toString
 const DAY30=30*86400000;
 const instant=(rev,day=0)=>({event:T+day*DAY30+rev*1000,accepted:T+day*DAY30+rev*1000+20});
 const dayOf=s=>s.lastCommandAtMs>=T+DAY30?1:0;
-export const canAdvance=s=>dayOf(s)===0&&!s.session&&!s.pending&&s.events.length===10&&s.world.credits===0&&project(s.world,assets).buildings.length===7;
+export const canAdvance=s=>dayOf(s)===0&&!s.session&&!s.pending&&s.events.length===10&&s.world.revision===11&&s.world.credits===0&&project(s.world,assets).buildings.length===7;
 const cards=FIXTURES.map(c=>({id:c.cardId,prompt:c.prompt,answer:c.answer}));
 ok(fixture.mode==="synthetic-test"&&fixture.releaseEligible===false&&same(fixture.records.filter(c=>c.promptKind==="recognition"),FIXTURES),"fixture-pin");
 export function projection(s,receipt=null,duplicate=false){
@@ -62,7 +62,7 @@ export function validateRecord(r,slot=r?.slot){
  ok(r.snapshot&&Number.isSafeInteger(r.snapshot.revision)&&r.snapshot.revision>=0&&r.snapshot.revision<=LIMIT&&Array.isArray(r.journal)&&r.journal.length===r.snapshot.revision,"record-revision");
  validate(r.snapshot);
  const ids=new Set();let day=0,worldRev=0,recalls=0,built=0,active=false;
- for(let i=0;i<r.journal.length;i++){const x=r.journal[i],j=r.snapshot.commands[i];ok(exact(x,["envelope","receipt"]),"journal-shape");checkEnvelope(x.envelope,r);ok(x.envelope.expectedRevision===i&&!ids.has(x.envelope.id),"journal-order");ids.add(x.envelope.id);const k=x.envelope.intent.kind;ok(x.envelope.expectedWorldRevision===worldRev,"world-envelope-revision");if(k==="advance"){ok(day===0&&!active&&recalls===10&&built===1&&worldRev===11,"scenario-advance");day=1;}ok(j.acceptedAtMs===instant(i,day).accepted,"virtual-clock");commandMatches(x.envelope,j.command,i,day);ok(same(x.receipt,receipt(j.command,i,day)),"receipt-integrity");if(k==="start"||k==="advance")active=true;if(k==="end")active=false;if(k==="grade"){worldRev++;recalls++;}if(k==="build"){worldRev++;built++;}if(k==="upgrade")worldRev++;}
+ for(let i=0;i<r.journal.length;i++){const x=r.journal[i],j=r.snapshot.commands[i];ok(exact(x,["envelope","receipt"]),"journal-shape");checkEnvelope(x.envelope,r);ok(x.envelope.expectedRevision===i&&!ids.has(x.envelope.id),"journal-order");ids.add(x.envelope.id);const k=x.envelope.intent.kind;ok(x.envelope.expectedWorldRevision===worldRev,"world-envelope-revision");if(k==="advance"){ok(day===0&&!active&&recalls===10&&built===1&&worldRev===11,"scenario-advance");day=1;}ok(j.acceptedAtMs===instant(i,day).accepted,"virtual-clock");commandMatches(x.envelope,j.command,i,day);ok(same(x.receipt,receipt(j.command,i,day)),"receipt-integrity");if(k==="start"||k==="advance")active=true;if(k==="end")active=false;if(k==="grade"){worldRev++;recalls++;}if(k==="build"){worldRev++;built++;}if(k==="upgrade"){ok(day===1,"scenario-upgrade-day");worldRev++;}}
  return r;
 }
 export function viewRecord(r,rec=null,duplicate=false){return {...projection(r.snapshot,rec,duplicate),slot:r.slot,slotId:r.slotId};}
@@ -75,7 +75,7 @@ export function transition(r,e){
  switch(i.kind){
  case "start":ok(!p.active,"session-active");break;
  case "advance":ok(canAdvance(s),"scenario-advance");command={id:e.id,kind:"start"};break;
- case "upgrade":ok(upgradeOption(projection(s),i.instanceId).enabled,"upgrade-unavailable");command=upgradeCommand(i,e.id,e.expectedWorldRevision);break;
+ case "upgrade":ok(day===1,"scenario-upgrade-day");ok(upgradeOption(projection(s),i.instanceId).enabled,"upgrade-unavailable");command=upgradeCommand(i,e.id,e.expectedWorldRevision);break;
  case "end":ok(p.active,"session-required");break;
  case "cancel":ok(!!s.pending,"no-pending-attempt");break;
  case "expose":ok(p.phase==="exposure"&&p.card.id===i.cardId,"stale-exposure");command={...c,cardId:i.cardId};break;
