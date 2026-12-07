@@ -34,3 +34,25 @@ for(const [name,mut] of [
  ['fabricated frequency',x=>x[0].records[0].frequency=100]
 ])test('reject '+name,()=>{const x=clone(args);mut(x);a.throws(()=>build(...x));});
 test('exact file pin rejects semantically equivalent byte tampering',()=>{for(const [n,p] of Object.entries(m.files))a.throws(()=>verifyPinned(Buffer.concat([read(n),Buffer.from(' ')]),p),/exact-byte-pin/);});
+
+test('reject swapped valid permanent reservations despite unique IDs',()=>{
+ const x=clone(args),[a0,a1]=x[1].records;
+ [a0.lexemeId,a1.lexemeId]=[a1.lexemeId,a0.lexemeId];
+ [a0.senseId,a1.senseId]=[a1.senseId,a0.senseId];
+ a.throws(()=>build(...x),/immutable-id-reservation/);
+});
+test('reject new valid-shaped unreserved ID',()=>{
+ const x=clone(args);x[1].records[0].senseId='sen_a10300000000ffff';
+ a.throws(()=>build(...x),/immutable-id-reservation/);
+});
+test('reject coordinated draft and self-review digest forgery',()=>{
+ const x=clone(args);const row=x[0].records[0],review=x[3].records[0];
+ row.exampleEn='A shelter stood nearby.';
+ review.sourceRecordSha256=hash(canonical(row));
+ review.fields.exampleEn.sha256=hash(canonical(row.exampleEn));
+ a.throws(()=>build(...x),/pinned-review-evidence/);
+});
+test('reject altered rights narrative even with HOLD unchanged',()=>{
+ const x=clone(args);x[2].origin='AI_ORIGINAL_AUTHORING_DECLARATION_NOT_INDEPENDENTLY_CERTIFIED';x[2].pronunciation.reason='unverified claim';
+ a.throws(()=>build(...x),/pinned-rights/);
+});

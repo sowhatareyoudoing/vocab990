@@ -6,6 +6,14 @@ const ok=(p,m)=>{if(!p)throw Error(m)};
 const exact=(x,k)=>x&&Object.getPrototypeOf(x)===Object.prototype&&Object.keys(x).length===k.length&&k.every(y=>Object.hasOwn(x,y));
 const digest=x=>hash(canonical(x));
 const F=['headword','pos','senseScopeKo','meaningKo','exampleEn','exampleKo'];
+const read=n=>fs.readFileSync(path.resolve(__dirname,n));
+// Repository-pinned pilot evidence, not a cryptographic signature or external trust authority.
+// Allow selection/reordering only, never a different reservation or a caller-authored review.
+const pinnedManifest=JSON.parse(read('manifest.json'));
+const pinned=n=>verifyPinned(read(n),pinnedManifest.files[n]);
+const ordered=x=>({...x,records:x.records.slice().sort((a,b)=>a.key<b.key?-1:a.key>b.key?1:0)});
+const samePinned=(x,n)=>canonical(ordered(x))===canonical(ordered(pinned(n)));
+
 const text=s=>typeof s==='string'&&s.isWellFormed()&&s.length>0&&s.length<=500&&s===s.trim()&&!/[\u0000-\u001f\u007f]/u.test(s);
 const norm=s=>s.normalize('NFKC').toLowerCase().trim().replace(/\s+/gu,' ');
 const unique=(xs,k)=>{const m=new Map();for(const x of xs){ok(!m.has(x[k]),'duplicate-'+k);m.set(x[k],x);}return m;};
@@ -18,10 +26,15 @@ function validateRights(s,r){
 function build(s,reg,r,review){
  ok(exact(s,['schemaVersion','sourceKey','authoring','records'])&&s.schemaVersion===1&&s.sourceKey==='alpha03-original-general-english-20261207-v1'&&s.authoring.actor==='ChatGPT AI / WOR12D 04'&&s.authoring.human==='NOT_RUN'&&Array.isArray(s.authoring.externalInputs)&&s.authoring.externalInputs.length===0,'source-scope');
  validateRights(s,r);
+ ok(canonical(r)===canonical(pinned('rights.json')),'pinned-rights');
+ const {records:ignored,...sourceMeta}=s,{records:priorIgnored,...originalMeta}=pinned('authoring.json');
+ ok(canonical(sourceMeta)===canonical(originalMeta),'pinned-source-metadata');
  ok(reg.schemaVersion===1&&reg.namespace==='a10300000000'&&Array.isArray(reg.records)&&reg.records.length===24,'registry-scope');
+ ok(samePinned(reg,'id-registry.json'),'immutable-id-reservation');
  const ids=unique(reg.records,'key');unique(reg.records,'lexemeId');unique(reg.records,'senseId');
  for(const i of reg.records)ok(exact(i,['key','lexemeId','senseId','headword','pos','status','activation'])&&/^lex_a10300000000[0-9a-f]{4}$/.test(i.lexemeId)&&/^sen_a10300000000[0-9a-f]{4}$/.test(i.senseId)&&i.status==='PERMANENT_RESERVED_INTERNAL'&&i.activation===false,'id-scope');
  ok(review.sourceKey===s.sourceKey&&review.reviewer==='ChatGPT AI / same author, non-independent self-review'&&review.status==='COMPLETED_SELF_REVIEW_ONLY'&&review.human==='NOT_RUN'&&review.independentAI==='NOT_RUN'&&Array.isArray(review.records)&&review.records.length===24,'review-scope');
+ ok(samePinned(review,'ai-self-review.json'),'pinned-review-evidence');
  const rev=unique(review.records,'key');
  ok(Array.isArray(s.records)&&s.records.length>=1&&s.records.length<=24,'bounded-batch-size');
  unique(s.records,'key');const seen=new Set(),examples=new Set();
@@ -42,7 +55,6 @@ function build(s,reg,r,review){
  return {catalog,packets};
 }
 function exportInternal(s,reg,r,review,mode){ok(mode==='internal-research','release-host-activation-HOLD');return wire(build(s,reg,r,review).catalog)}
-const read=n=>fs.readFileSync(path.resolve(__dirname,n));
 function load(){const m=JSON.parse(read('manifest.json')),d=Object.fromEntries(Object.entries(m.files).map(([n,p])=>[n,verifyPinned(read(n),p)]));return {m,d}}
 module.exports={build,exportInternal,load};
 if(require.main===module){const {d}=load(),args=['authoring.json','id-registry.json','rights.json','ai-self-review.json'].map(n=>d[n]),x=build(...args);ok(wire(x.catalog).equals(read('catalog.json'))&&wire(x.packets).equals(read('review-packets.json')),'reproduction');ok(exportInternal(...args,'internal-research').equals(read('catalog.json')),'export');console.log('ALPHA03_LEX_REPRODUCED 24 words / 24 senses / 144 fields / 4 packets / release HOLD');}
