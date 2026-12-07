@@ -18,7 +18,7 @@ export async function mount({clock=null,testOnly=false}={}){
   $("next").textContent=card?card.prompt:"확인 가능한 신규 학습 없음";
   $("create").disabled=busy||!!adapter||!!hold||!!creation||!testOnly||slot!=="primary"||!allowedOrigin();
   $("recover").disabled=busy||!uncertain;$("retry").disabled=!ready||!v?.receipt;
-  $("backup").disabled=!ready;$("restore").disabled=!ready||!testOnly||!candidate;$("file").disabled=!ready||!testOnly;
+  $("backup").disabled=!ready;$("restore").disabled=!ready||!testOnly||!candidate;$("file").disabled=!ready||!testOnly;for(const link of document.querySelectorAll("a[href]")){link.inert=uncertain||busy;link.setAttribute("aria-disabled",String(uncertain||busy));}
   $("actions").replaceChildren();
   if(ready&&testOnly&&v.time.status==="eligible-time"){
    const add=(label,intent)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>act(intent);$("actions").append(b);};
