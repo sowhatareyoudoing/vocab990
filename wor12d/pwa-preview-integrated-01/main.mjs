@@ -1,5 +1,5 @@
 import './style.css';
-import {createPwaAdapter} from '../pwa-engine-01/adapter.mjs';
+import {createPwaAdapter} from './preview-adapter.mjs';
 import {NAMES} from './projection.mjs';
 const $=id=>document.getElementById(id),adapter=createPwaAdapter();let state=adapter.get(),tab='home',selected=null,busy=false,attempt=0,abort=null,view=null;
 const tabs=['home','lexicon','world','stats','practice'];

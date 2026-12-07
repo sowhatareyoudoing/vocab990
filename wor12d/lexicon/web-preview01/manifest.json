@@ -1,0 +1,1091 @@
+{
+  "schemaVersion": 1,
+  "scope": "WEB_PREVIEW01_ALPHA02_PRODUCTION_PILOT",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7473333658",
+  "sourceCommit": "9c33bb685af3685cd3b8b4cdfcb5a411ba6db9",
+  "sourceBranch": "feature/lexical-engine-adr028",
+  "adrReuse": {
+    "exactModule": {
+      "path": "workstreams/04-vocab/lexical-engine/replay-genesis.cjs",
+      "blob": "235844b6246d84e7c309881227ce00d24c8e9309",
+      "scope": "canonical and hash only; frozen genesis replay not called"
+    },
+    "rightsRegistry": {
+      "path": "workstreams/04-vocab/lexical-engine/source-rights-registry-v1.json",
+      "blob": "b540b72f6d2be0f181eb35bc025020c69e8550c9",
+      "scope": "metadata model and fail-closed rights rules adapted; legacy registry unchanged"
+    },
+    "reviewPacket": "ADR028 B4 shape principle adapted, legacy B2/B4 pinned to 500/616; no fake evidence or old genesis edits"
+  },
+  "files": {
+    "source": {
+      "file": "authoring.json",
+      "sha256": "78ee27877f32c0c3bcb4f8ae545259ce646626e37e1282de783a199e7c4313a9",
+      "bytes": 2725
+    },
+    "rights": {
+      "file": "rights-proposal.json",
+      "sha256": "1efb194a232874f3460feb8e353c44f7b9bd7504b17c87384d3f135fc8b39544",
+      "bytes": 1795
+    },
+    "fixture": {
+      "file": "fixture.json",
+      "sha256": "061671ebb149f41828d89f313b780b6b7e8ab8d89e7d6e64e5774915e254eaea",
+      "bytes": 3707
+    }
+  },
+  "baseline": {
+    "commit": "45fe1cae62419c1e0aa2e35eaf6d08dcd26fde95",
+    "oldFixtureBlob": "bd6e8b67c9549289e2ae09dd311a4ee8127b0490",
+    "researchQuoteBlob": "aaec19445e3389c27beae3a409a9d6e0d4f905ed",
+    "researchV3Blob": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c",
+    "pwaCommit": "d0fe16605b8a9771d771f4374a1a303947366978",
+    "oldPwaAdapterBlob": "fa8d10fb6a507d5b9511ed4405e87c5f064fc666",
+    "domainBlob": "d2800ed544b8b2040a0f405242e6dda4b4901c9a"
+  },
+  "counts": {
+    "words": 12,
+    "senses": 12,
+    "cards": 12,
+    "reviewPackets": 2,
+    "releaseEligible": 0,
+    "externalHostingApproved": 0,
+    "humanReviewed": 0
+  },
+  "rows": [
+    {
+      "cardId": "crd_0000000000002001",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[0]",
+      "sourceRecordSha256": "54bf88b0daf8b5e65d71464782173d383f0f1144126e0457fdecb54a1812879d",
+      "fields": {
+        "headword": {
+          "sha256": "49e9fcfb5617aad332d56d58ffd0c7020d29ec1d0d0a03b7d7c47f268820acf3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "4865b7d3cb44d273047c04c7f4ba1e2efdd2c489c365b9f5308f8e4c25c4ffe3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002002",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[1]",
+      "sourceRecordSha256": "41e284eb21d1f317fd9e879f9b050b848fa621cd4c392243d22b8aca74fb5be4",
+      "fields": {
+        "headword": {
+          "sha256": "b85d38dc71a8027700bebd3c30d39424852cf532883d88f0a0d992d3bf0eba9b",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "54f6f26d54a9f881dc98fed4b08248d2f00544f85a6c9ef231594d8389eadd1b",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002003",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[2]",
+      "sourceRecordSha256": "ee02e25100ca016b18bc2e62ab7a65b5c57c8add0762d42f6538d0b2bfd6b3b8",
+      "fields": {
+        "headword": {
+          "sha256": "097a4dfb7f430ff3e44aa2399549a038c1f29465540d1e18701e8b5cd3fd2ccb",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "d79e344ee129a74f8a4212c256a5b80f071b1a8dbbeeded084e3e4ff046e6b9d",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002004",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[3]",
+      "sourceRecordSha256": "bdc60a4f477e9b8c090b9a4ffb8206ad820b2972736c564c5b351e78eee294e4",
+      "fields": {
+        "headword": {
+          "sha256": "f57fc2f9195f61a9084aea651e3c9cb5ab0412c14438fa2f38ac52b8f59a0dc3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "e59f364f775c0f9c35b6d10fe51b619e8ab96c11cf8da992bc06029e3d0f1d37",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002005",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[4]",
+      "sourceRecordSha256": "ef0c22f44d262bc7ccd1466d8d1aa76b15c718393f5bf6a55622d55e1f0ed4b8",
+      "fields": {
+        "headword": {
+          "sha256": "3d1425b3e5a011206ff44b47322ee7b7b0720f88ad186e953608563faaf44b77",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "85662c79a7da0157be376388613950f14efd961d11dc4918f7ceb3f8b5a87c6d",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002006",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[5]",
+      "sourceRecordSha256": "32591c7d8720551648f65fe6161b56922e0f82be39f2fb60fe6ba843887df806",
+      "fields": {
+        "headword": {
+          "sha256": "eff10d4c89cd50a926d3856120bb51db6c27f2d9d5c3a851a1698d581a99381b",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "cdb3d4e6e62355db4248cab7b1c1ffb6a3b381d16534c7bdab2b66d4f655688b",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002007",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[6]",
+      "sourceRecordSha256": "a7d545fc54faabbc23c376e45fa99ec3a0011f4faaa66abfeffa7f5014d6145a",
+      "fields": {
+        "headword": {
+          "sha256": "4deb971179c356413cb0a188bfeeb2d9498bdec43a78cc7e14415370f4cd9ff0",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "8708f4f2a79bf78f97f51d933a89dd25924309e39bc8ce863a18675d33aa6aae",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002008",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[7]",
+      "sourceRecordSha256": "5509e0d0a6e1d88507e5cf3e34c558d47e2a59490cf1189258022e64b1d3f5b4",
+      "fields": {
+        "headword": {
+          "sha256": "a617586d5938befa8a029bd48e8c003b8f5f710df3ecf3e9e699e1c1b90f4b7d",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "0d69107ef88a2330a9ae98f541307c80491ec2e0d2cbaa085d0b2ccdb4ab8a0b",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_0000000000002009",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[8]",
+      "sourceRecordSha256": "6aba4c3a4581f3f1d05f453666df0fc45e88cf0cf4566842fe6b619b015f276e",
+      "fields": {
+        "headword": {
+          "sha256": "42dedc7894c416004c7f897a50e7629dffcc436c3ecc56b9498986a393235b7c",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "e9c0b4b5874aa37dc2587999c6e6c82437f6a9a9f9f6478b86cc89b1c585c941",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_000000000000200a",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[9]",
+      "sourceRecordSha256": "97b334814d53c63dceebcf7ded591217e9368ab3123c8fd05ffe5200c5689ba0",
+      "fields": {
+        "headword": {
+          "sha256": "406bfb5c4dcf34d021d9351763f700e7d93791220726c7645a829d13b8e1c6d9",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "7502ee3bb6c7fcb6483d700bf145e8eee06b24db84f0eb90fb82dae84ce41f19",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_000000000000200b",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[10]",
+      "sourceRecordSha256": "d6270a34fc7dbca18c0ff29c2087b0e880fb217c6d9c70a7dd8e334fed283709",
+      "fields": {
+        "headword": {
+          "sha256": "aeb4811b2a983a4de3ea79e5fc64f777610a8eb8294d110b17b2fdae6a4ef3c7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "30696ef6eab61ab351aa3960a7d98971b86153c14d36a631ee02b2da416c4608",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    },
+    {
+      "cardId": "crd_000000000000200c",
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "locator": "records[11]",
+      "sourceRecordSha256": "07849d46bab5c797a6e721ab2c83a892b99e73f71c97536a89fecdcba53334cd",
+      "fields": {
+        "headword": {
+          "sha256": "89be6aaa7a53fb77c6b15a35afe4483af01e06164756af77b4e5a0693ef1a2fa",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "sha256": "09bac22b07b443970f76f57c11ae5e87f62e4d096b1dcd58a06121116d49025f",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        },
+        "scope": {
+          "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+          "status": "HOLD",
+          "human": "NOT_RUN"
+        }
+      },
+      "missingReleaseFields": [
+        "ipa",
+        "stress",
+        "variants",
+        "grammar",
+        "collocations",
+        "examples",
+        "translation",
+        "frequency",
+        "difficulty",
+        "media"
+      ],
+      "status": "HOLD",
+      "releaseEligible": false
+    }
+  ],
+  "packets": [
+    {
+      "packetId": "packet-0f48dc69d6763cc8cf8ff23d5060499c8eb25ebb65fb5521af6036e1a414814b",
+      "schemaVersion": 1,
+      "index": 0,
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "status": "HOLD",
+      "fields": [
+        {
+          "cardId": "crd_0000000000002001",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[0]",
+          "sourceRecordSha256": "54bf88b0daf8b5e65d71464782173d383f0f1144126e0457fdecb54a1812879d",
+          "fields": {
+            "headword": {
+              "sha256": "49e9fcfb5617aad332d56d58ffd0c7020d29ec1d0d0a03b7d7c47f268820acf3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "4865b7d3cb44d273047c04c7f4ba1e2efdd2c489c365b9f5308f8e4c25c4ffe3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002002",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[1]",
+          "sourceRecordSha256": "41e284eb21d1f317fd9e879f9b050b848fa621cd4c392243d22b8aca74fb5be4",
+          "fields": {
+            "headword": {
+              "sha256": "b85d38dc71a8027700bebd3c30d39424852cf532883d88f0a0d992d3bf0eba9b",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "54f6f26d54a9f881dc98fed4b08248d2f00544f85a6c9ef231594d8389eadd1b",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002003",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[2]",
+          "sourceRecordSha256": "ee02e25100ca016b18bc2e62ab7a65b5c57c8add0762d42f6538d0b2bfd6b3b8",
+          "fields": {
+            "headword": {
+              "sha256": "097a4dfb7f430ff3e44aa2399549a038c1f29465540d1e18701e8b5cd3fd2ccb",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "d79e344ee129a74f8a4212c256a5b80f071b1a8dbbeeded084e3e4ff046e6b9d",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002004",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[3]",
+          "sourceRecordSha256": "bdc60a4f477e9b8c090b9a4ffb8206ad820b2972736c564c5b351e78eee294e4",
+          "fields": {
+            "headword": {
+              "sha256": "f57fc2f9195f61a9084aea651e3c9cb5ab0412c14438fa2f38ac52b8f59a0dc3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "e59f364f775c0f9c35b6d10fe51b619e8ab96c11cf8da992bc06029e3d0f1d37",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002005",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[4]",
+          "sourceRecordSha256": "ef0c22f44d262bc7ccd1466d8d1aa76b15c718393f5bf6a55622d55e1f0ed4b8",
+          "fields": {
+            "headword": {
+              "sha256": "3d1425b3e5a011206ff44b47322ee7b7b0720f88ad186e953608563faaf44b77",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "85662c79a7da0157be376388613950f14efd961d11dc4918f7ceb3f8b5a87c6d",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002006",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[5]",
+          "sourceRecordSha256": "32591c7d8720551648f65fe6161b56922e0f82be39f2fb60fe6ba843887df806",
+          "fields": {
+            "headword": {
+              "sha256": "eff10d4c89cd50a926d3856120bb51db6c27f2d9d5c3a851a1698d581a99381b",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "cdb3d4e6e62355db4248cab7b1c1ffb6a3b381d16534c7bdab2b66d4f655688b",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        }
+      ]
+    },
+    {
+      "packetId": "packet-58ea47b7176dc3e70fde4395a45bd719151b00a60afa09590affa85a27f8191d",
+      "schemaVersion": 1,
+      "index": 1,
+      "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+      "status": "HOLD",
+      "fields": [
+        {
+          "cardId": "crd_0000000000002007",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[6]",
+          "sourceRecordSha256": "a7d545fc54faabbc23c376e45fa99ec3a0011f4faaa66abfeffa7f5014d6145a",
+          "fields": {
+            "headword": {
+              "sha256": "4deb971179c356413cb0a188bfeeb2d9498bdec43a78cc7e14415370f4cd9ff0",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "8708f4f2a79bf78f97f51d933a89dd25924309e39bc8ce863a18675d33aa6aae",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002008",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[7]",
+          "sourceRecordSha256": "5509e0d0a6e1d88507e5cf3e34c558d47e2a59490cf1189258022e64b1d3f5b4",
+          "fields": {
+            "headword": {
+              "sha256": "a617586d5938befa8a029bd48e8c003b8f5f710df3ecf3e9e699e1c1b90f4b7d",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "0d69107ef88a2330a9ae98f541307c80491ec2e0d2cbaa085d0b2ccdb4ab8a0b",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_0000000000002009",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[8]",
+          "sourceRecordSha256": "6aba4c3a4581f3f1d05f453666df0fc45e88cf0cf4566842fe6b619b015f276e",
+          "fields": {
+            "headword": {
+              "sha256": "42dedc7894c416004c7f897a50e7629dffcc436c3ecc56b9498986a393235b7c",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "e9c0b4b5874aa37dc2587999c6e6c82437f6a9a9f9f6478b86cc89b1c585c941",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_000000000000200a",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[9]",
+          "sourceRecordSha256": "97b334814d53c63dceebcf7ded591217e9368ab3123c8fd05ffe5200c5689ba0",
+          "fields": {
+            "headword": {
+              "sha256": "406bfb5c4dcf34d021d9351763f700e7d93791220726c7645a829d13b8e1c6d9",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "7502ee3bb6c7fcb6483d700bf145e8eee06b24db84f0eb90fb82dae84ce41f19",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_000000000000200b",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[10]",
+          "sourceRecordSha256": "d6270a34fc7dbca18c0ff29c2087b0e880fb217c6d9c70a7dd8e334fed283709",
+          "fields": {
+            "headword": {
+              "sha256": "aeb4811b2a983a4de3ea79e5fc64f777610a8eb8294d110b17b2fdae6a4ef3c7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "30696ef6eab61ab351aa3960a7d98971b86153c14d36a631ee02b2da416c4608",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        },
+        {
+          "cardId": "crd_000000000000200c",
+          "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+          "locator": "records[11]",
+          "sourceRecordSha256": "07849d46bab5c797a6e721ab2c83a892b99e73f71c97536a89fecdcba53334cd",
+          "fields": {
+            "headword": {
+              "sha256": "89be6aaa7a53fb77c6b15a35afe4483af01e06164756af77b4e5a0693ef1a2fa",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "meaningKo": {
+              "sha256": "09bac22b07b443970f76f57c11ae5e87f62e4d096b1dcd58a06121116d49025f",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "pos": {
+              "sha256": "f0e9f6a016362dd7f0ebcd2ba09cd9d6ea89eedf098dbd29b922ec04aca6eea7",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            },
+            "scope": {
+              "sha256": "6751446803c756cfaf9c9ccd3aeff16091cb78eebdbf49cdf80c18b6f98664b3",
+              "status": "HOLD",
+              "human": "NOT_RUN"
+            }
+          },
+          "missingReleaseFields": [
+            "ipa",
+            "stress",
+            "variants",
+            "grammar",
+            "collocations",
+            "examples",
+            "translation",
+            "frequency",
+            "difficulty",
+            "media"
+          ],
+          "status": "HOLD",
+          "releaseEligible": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a small original factual-pair pilot, not a validated general English content production system.",
+    "No dictionary reference or independent expert review, no certification of additional fields.",
+    "New synthetic IDs only, no permanent production IDs; do not migrate old or ALPHA02 storage.",
+    "Host rights not granted; package candidate not external-deployable until separate approval and actual integration validation."
+  ]
+}
