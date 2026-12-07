@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "scope": "ALPHA03_LEX_PILOT_INTERNAL_ONLY",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7474524869",
+  "base": "1278183dd8a609780330b6935e910f20188d1687",
+  "baselinePins": {
+    "../alpha01/fixture.json": "bd6e8b67c9549289e2ae09dd311a4ee8127b0490",
+    "../web-preview01/fixture.json": "3cbe0f388b0b2884ce46d0a1f30e8902c426e6fd",
+    "../pilot-revision-v3.json": "41c9b4ccacb32f2f0ed8459e0302129ba4dcc31c",
+    "../specialist-quote-final.json": "aaec19445e3389c27beae3a409a9d6e0d4f905ed",
+    "../reference-rights-v3.json": "387a5682d62feae39bf222d30768611dd75daab6",
+    "../web-preview01/pipeline.cjs": "657641040034adeb67e1e0b280dbe6991327442b",
+    "../web-preview01/vendor/replay-genesis.cjs": "235844b6246d84e7c309881227ce00d24c8e9309",
+    "../web-preview01/manifest.json": "42b5adf55ba667e764da84815ee5e5117759dbe0"
+  },
+  "legacy": {
+    "commit": "31ef6c6563be2b7298d4454601081d5c1897c554",
+    "path": "workstreams/04-vocab/catalog500.json",
+    "blob": "b1f3f5904f9655f8299f69a2f3e6c3f6f717267e",
+    "comparison": "normalized headword only, no old definitions or sentences imported",
+    "count": 500
+  },
+  "adr028": {
+    "moduleBlob": "235844b6246d84e7c309881227ce00d24c8e9309",
+    "pr59PipelineBlob": "657641040034adeb67e1e0b280dbe6991327442b",
+    "reuse": "Exact canonical/hash and PR59 wire/verifyPinned; prior numeral-specific build and legacy fixed genesis not relaxed."
+  },
+  "files": {
+    "authoring.json": {
+      "sha256": "1c695396395a71cc4036ee527ea20151c09f0a2b1f00750fcf7013a407a2674a",
+      "bytes": 11064
+    },
+    "id-registry.json": {
+      "sha256": "73cd45ecec316f518842e9f288d21b8f7061d760f9a9409c9d02e03af3f5a1f1",
+      "bytes": 6721
+    },
+    "rights.json": {
+      "sha256": "84acd94f5eaed55a2fec281780d18ee92d7d7e98d701d9928f8eb0099a5481c8",
+      "bytes": 1002
+    },
+    "ai-self-review.json": {
+      "sha256": "52cd83c24cdd316b4c237b8a5a9d9f1c4a28d37c7ffa9c1878d0768e0f560911",
+      "bytes": 33771
+    },
+    "catalog.json": {
+      "sha256": "bf6bdb0f3990420dbbb93b2c310143e6d66c5537ba765031c7a375554ca768c9",
+      "bytes": 84311
+    },
+    "review-packets.json": {
+      "sha256": "10ef5ba6141522accceb4fe75f885f5e9dc586963aef4ca645fcc395704b6e36",
+      "bytes": 83492
+    }
+  },
+  "counts": {
+    "headwords": 24,
+    "senses": 24,
+    "examples": 24,
+    "internalReservedLexemes": 24,
+    "internalReservedSenses": 24,
+    "fieldsSelfReviewed": 144,
+    "packets": 4,
+    "pronunciation": 0,
+    "cefr": 0,
+    "frequency": 0,
+    "independentHuman": 0,
+    "releaseEligible": 0
+  },
+  "limitations": [
+    "Single sense per headword; no claim of representative frequency, difficulty, full coverage or corpus validation.",
+    "Self-review by author not independent AI or human; exact field bytes pinned.",
+    "No production activation, runtime card IDs, deployment, external hosting or legal clearance.",
+    "Capacity tests only 1/6/7/12/24 existing rows; not large-scale production or general performance benchmark."
+  ]
+}

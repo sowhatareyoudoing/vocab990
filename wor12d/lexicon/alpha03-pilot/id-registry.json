@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "namespace": "a10300000000",
+  "policy": "Project-internal permanent reservation, never reuse/rebind; no active production ID/card or old-state migration; future project-wide registry acceptance required before activation. Meaning changes require new sense identity under approved revision contract.",
+  "records": [
+    {
+      "key": "shelter.noun.place-protection",
+      "lexemeId": "lex_a103000000000001",
+      "senseId": "sen_a103000000000001",
+      "headword": "shelter",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "habit.noun.regular-behavior",
+      "lexemeId": "lex_a103000000000002",
+      "senseId": "sen_a103000000000002",
+      "headword": "habit",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "effort.noun.energy-exerted",
+      "lexemeId": "lex_a103000000000003",
+      "senseId": "sen_a103000000000003",
+      "headword": "effort",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "neighbor.noun.nearby-resident",
+      "lexemeId": "lex_a103000000000004",
+      "senseId": "sen_a103000000000004",
+      "headword": "neighbor",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "journey.noun.travel-between-places",
+      "lexemeId": "lex_a103000000000005",
+      "senseId": "sen_a103000000000005",
+      "headword": "journey",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "choice.noun.selected-decision",
+      "lexemeId": "lex_a103000000000006",
+      "senseId": "sen_a103000000000006",
+      "headword": "choice",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "whisper.verb.speak-quietly",
+      "lexemeId": "lex_a103000000000007",
+      "senseId": "sen_a103000000000007",
+      "headword": "whisper",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "fold.verb.bend-over-itself",
+      "lexemeId": "lex_a103000000000008",
+      "senseId": "sen_a103000000000008",
+      "headword": "fold",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "stretch.verb.extend-body-part",
+      "lexemeId": "lex_a103000000000009",
+      "senseId": "sen_a103000000000009",
+      "headword": "stretch",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "gather.verb.collect-things",
+      "lexemeId": "lex_a10300000000000a",
+      "senseId": "sen_a10300000000000a",
+      "headword": "gather",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "avoid.verb.keep-away-from",
+      "lexemeId": "lex_a10300000000000b",
+      "senseId": "sen_a10300000000000b",
+      "headword": "avoid",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "improve.verb.make-better",
+      "lexemeId": "lex_a10300000000000c",
+      "senseId": "sen_a10300000000000c",
+      "headword": "improve",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "gentle.adjective.not-rough",
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "headword": "gentle",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "narrow.adjective.small-width",
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "headword": "narrow",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "reliable.adjective.dependable",
+      "lexemeId": "lex_a10300000000000f",
+      "senseId": "sen_a10300000000000f",
+      "headword": "reliable",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "curious.adjective.wanting-to-know",
+      "lexemeId": "lex_a103000000000010",
+      "senseId": "sen_a103000000000010",
+      "headword": "curious",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "patient.adjective.tolerant-waiting",
+      "lexemeId": "lex_a103000000000011",
+      "senseId": "sen_a103000000000011",
+      "headword": "patient",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "sturdy.adjective.physically-strong",
+      "lexemeId": "lex_a103000000000012",
+      "senseId": "sen_a103000000000012",
+      "headword": "sturdy",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "gradually.adverb.little-by-little",
+      "lexemeId": "lex_a103000000000013",
+      "senseId": "sen_a103000000000013",
+      "headword": "gradually",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "rarely.adverb.not-often",
+      "lexemeId": "lex_a103000000000014",
+      "senseId": "sen_a103000000000014",
+      "headword": "rarely",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "nearby.adverb.at-short-distance",
+      "lexemeId": "lex_a103000000000015",
+      "senseId": "sen_a103000000000015",
+      "headword": "nearby",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "nearly.adverb.almost",
+      "lexemeId": "lex_a103000000000016",
+      "senseId": "sen_a103000000000016",
+      "headword": "nearly",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "instead.adverb.alternative-action",
+      "lexemeId": "lex_a103000000000017",
+      "senseId": "sen_a103000000000017",
+      "headword": "instead",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "safely.adverb.without-harm",
+      "lexemeId": "lex_a103000000000018",
+      "senseId": "sen_a103000000000018",
+      "headword": "safely",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    }
+  ]
+}

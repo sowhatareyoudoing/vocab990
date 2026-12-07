@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "sourceKey": "alpha03-original-general-english-20261207-v1",
+  "origin": "AI_ORIGINAL_AUTHORING_DECLARATION_NOT_INDEPENDENTLY_CERTIFIED",
+  "externalSources": [],
+  "rightsStatus": "HOLD",
+  "legalPermissions": {
+    "acquisition": "UNKNOWN",
+    "internalResearch": "UNKNOWN",
+    "derivativeProduction": "UNKNOWN",
+    "appDistribution": "UNKNOWN"
+  },
+  "projectApproval": {
+    "internalAuthoring": "APPROVED_7474524869",
+    "internalReview": "APPROVED_7474524869",
+    "externalHosting": "NOT_APPROVED",
+    "commercialRelease": "NOT_APPROVED"
+  },
+  "license": {
+    "status": "NOT_ESTABLISHED",
+    "evidence": null
+  },
+  "pronunciation": {
+    "status": "NOT_RUN",
+    "reason": "Existing CMU evidence covers different words; exact new field validation and applicable project use approval not established. No IPA or audio copied."
+  },
+  "independentHuman": "NOT_RUN",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7474524869"
+}
