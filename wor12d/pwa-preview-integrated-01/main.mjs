@@ -1,21 +1,41 @@
 import './style.css';
 import {fresh,viewRecord,inspectBackup} from './save-model.mjs';
-import {connect,allowedOrigin} from './save-store.mjs';
+import {connect,allowedOrigin,verifyCreation} from './save-store.mjs';
 import {upgradeOption} from '../alpha02-world-01/upgrade.mjs';
 import {NAMES} from './projection.mjs';
-const $=id=>document.getElementById(id);let adapter=null,slot=new URL(location.href).searchParams.get('slot')==='restored'?'restored':'primary',storage='loading',candidate=null,selectionVersion=0;
+const $=id=>document.getElementById(id);let adapter=null,slot=new URL(location.href).searchParams.get('slot')==='restored'?'restored':'primary',storage='loading',candidate=null,selectionVersion=0,creationPending=null,restorePrevious=null;
 let state=viewRecord(fresh(slot)),tab='home',selected=null,busy=false,attempt=0,abort=null,view=null;
-function storageStatus(s,msg){storage=s;$('save-status').dataset.state=s;$('save-status').textContent=msg;$('save-create').hidden=s!=='absent'||slot!=='primary';$('save-reload').disabled=busy||!adapter||!['ready','conflict'].includes(s);$('save-export').disabled=busy||!adapter||s!=='ready';$('save-confirm').disabled=busy||!candidate;controls();}
-function hold(e){storageStatus('hold','HOLD · 기록 확인 또는 저장 실패. 쓰기 중지 · '+e.message);notice('기록을 변경하지 않습니다. 마지막 표시 값은 확인 전 값일 수 있습니다.');}
-async function openTrial(create=false){if(busy)return;busy=true;storageStatus('loading','저장소 확인 중 · 미기록');try{adapter=await connect(slot,{create,onHold:hold});state=adapter.get();storageStatus('ready','저장 확인 · '+slot+' · 가상 시각');refresh();}catch(e){if(e.code==='ABSENT')storageStatus('absent','저장소 없음 또는 전체 삭제 가능 · 미기록');else hold(e);}finally{busy=false;storageStatus(storage,$('save-status').textContent);}}
+function storageStatus(s,msg){storage=s;if(s!=='hold')delete $('save-status').dataset.outcome;$('save-status').dataset.state=s;$('save-status').textContent=msg;$('save-create').hidden=s!=='absent'||slot!=='primary'||!!creationPending||!allowedOrigin();$('save-reload').disabled=busy||!adapter||!['ready','conflict'].includes(s);$('save-export').disabled=busy||!adapter||s!=='ready';$('save-confirm').disabled=busy||!candidate;controls();}
+function hold(e){
+ if(e.creation)creationPending=structuredClone(e.creation);
+ const code=e.code;
+ $('save-status').dataset.outcome=code||'HOLD';
+ storageStatus('hold',code==='COMMIT_UNCONFIRMED'?'HOLD · 저장 완료 또는 생성 가능 · 확인 미완료 · '+e.message:code==='ABORTED'?'HOLD · 트랜잭션 중단 확인 · '+e.message:'HOLD · 저장소 확인 실패 · 결과 단정 불가 · '+e.message);
+ notice(code==='COMMIT_UNCONFIRMED'?'같은 요청을 반복하지 마세요. 기록 확인 버튼으로 원래 결과를 읽기 전용 확인하세요.':code==='ABORTED'?'이번 트랜잭션은 중단되었습니다. 다시 열어 현재 기록을 확인하세요.':'추가 변경을 중지합니다. 마지막 표시 값은 확인 전 값일 수 있습니다.');
+}
+async function openTrial(create=false){if(busy)return;busy=true;storageStatus('loading','저장소 확인 중 · 미기록');try{adapter=await connect(slot,{create,onHold:hold});state=adapter.get();storageStatus('ready','저장 확인 · '+slot+' · 가상 시각');refresh();}catch(e){if(e.code==='ABSENT'&&!creationPending)storageStatus('absent','저장소 없음 또는 전체 삭제 가능 · 미기록');else hold(e);}finally{busy=false;storageStatus(storage,$('save-status').textContent);}}
 function goSlot(s){const u=new URL(location.href);u.searchParams.set('slot',s);location.assign(u.href);}
 async function storageAction(fn){if(busy||!adapter)return;busy=true;controls();try{await fn();}catch(e){if(e.code==='CONFLICT')storageStatus('conflict','다른 탭에서 변경됨 · 기록 다시 읽기 필요');else if(e.code==='REJECT')notice('요청 거부: '+e.message);else hold(e);}finally{busy=false;storageStatus(storage,$('save-status').textContent);refresh();}}
 $('save-create').onclick=()=>{if(confirm('이전 저장소가 완전히 삭제되었는지 판별할 수 없습니다. 새 합성 시험 프로필을 명시적으로 생성합니까?'))void openTrial(true);};
 $('save-primary').onclick=()=>goSlot('primary');$('save-restored').onclick=()=>goSlot('restored');
 $('save-reload').onclick=()=>storageAction(async()=>{state=await adapter.refresh();storageStatus('ready','저장 확인 · '+slot+' · 가상 시각');notice();});
+$('save-recover').onclick=async()=>{
+ if(busy||!(creationPending||adapter?.hasPending()))return;busy=true;controls();
+ try{
+  if(creationPending){
+   const seed=creationPending;
+   const verified=await verifyCreation(seed,{onHold:hold});
+   if(seed.slot===slot){adapter?.close();adapter=verified;state=adapter.get();creationPending=null;storageStatus('ready','저장 확인 · '+slot+' · 가상 시각');}
+   else {verified.close();creationPending=null;if(adapter&&restorePrevious==='ready'){state=await adapter.refresh();storageStatus('ready','저장 확인 · '+slot+' · 가상 시각');}else storageStatus(restorePrevious||'hold','복원 슬롯 확인 · 원본 상태 별도 확인 필요');}
+   text('save-validation','생성/복원 결과 확인 완료 · '+seed.slot+' · 다시 쓰지 않음');restorePrevious=null;
+  }else{state=await adapter.reconcile();storageStatus('ready','저장 확인 · '+slot+' · 가상 시각');text('receipt-status','원래 명령 확인 완료 · '+state.receipt.command.id+' · 추가 보상 및 차감 없음');}
+  notice('읽기 전용 확인 완료');
+ }catch(e){hold(e);if(creationPending)text('save-validation','복원/생성 결과 확인 미완료 · 대상 슬롯이 존재할 수 있음');}
+ finally{busy=false;storageStatus(storage,$('save-status').textContent);refresh();}
+};
 $('save-export').onclick=()=>storageAction(async()=>{const raw=await adapter.backup();state=adapter.get();const u=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='wor12d-alpha02-integrate-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),10000);});
-$('save-file').onchange=async()=>{const version=++selectionVersion;candidate=null;$('save-confirm').disabled=true;try{const f=$('save-file').files[0];if(!f||f.size>4*1024*1024)throw Error('backup-size');const raw=await f.text(),r=await inspectBackup(raw);if(version!==selectionVersion)return;candidate=raw;text('save-validation','검증 완료 · Revision '+r.snapshot.revision+' · 기존 기록 변경 없음');}catch(e){if(version===selectionVersion)text('save-validation','복원 검증 거부 · '+e.message);}finally{if(version===selectionVersion)$('save-confirm').disabled=!candidate||busy;}};
-$('save-confirm').onclick=async()=>{if(busy||!candidate)return;if(!confirm('새 별도 복원 슬롯에만 기록합니다. 기존 슬롯은 덮어쓰지 않습니다. 계속합니까?'))return;const raw=candidate;busy=true;controls();try{const restored=await connect('restored',{restore:raw});restored.close();candidate=null;text('save-validation','복원 완료 · 복원 슬롯 열기');}catch(e){text('save-validation','복원 중지 · '+e.message+' · 원본 변경 없음');}finally{busy=false;$('save-confirm').disabled=!candidate;storageStatus(storage,$('save-status').textContent);}};
+$('save-file').onchange=async()=>{const version=++selectionVersion;candidate=null;$('save-confirm').disabled=true;try{const f=$('save-file').files[0];if(!f||f.size>4*1024*1024)throw Error('backup-size');const raw=await f.text(),r=await inspectBackup(raw);if(version!==selectionVersion)return;candidate=raw;text('save-validation','검증 완료 · Revision '+r.snapshot.revision+' · 기존 기록 변경 없음');}catch(e){if(version===selectionVersion)text('save-validation','복원 검증 거부 · '+e.message);}finally{if(version===selectionVersion)controls();}};
+$('save-confirm').onclick=async()=>{if(busy||!candidate||creationPending||adapter?.hasPending())return;if(!confirm('새 별도 복원 슬롯에만 기록합니다. 기존 슬롯은 덮어쓰지 않습니다. 계속합니까?'))return;const raw=candidate;restorePrevious=storage;busy=true;controls();try{const restored=await connect('restored',{restore:raw});restored.close();candidate=null;restorePrevious=null;text('save-validation','복원 완료 · 복원 슬롯 열기');}catch(e){if(e.code==='COMMIT_UNCONFIRMED'){candidate=null;hold(e);text('save-validation','복원 확인 미완료 · 대상 슬롯 생성 가능 · 재복원 금지');}else {restorePrevious=null;text('save-validation','복원 중지 · '+e.message+' · 원본 변경 없음, 대상 상태 별도 확인');}}finally{busy=false;$('save-confirm').disabled=!candidate;storageStatus(storage,$('save-status').textContent);}};
 const tabs=['home','lexicon','world','stats','practice'];
 const text=(id,value)=>$(id).textContent=String(value);
 function button(label,fn,primary=false){const b=document.createElement('button');b.textContent=label;b.className=primary?'primary':'secondary';b.onclick=fn;return b;}
@@ -29,7 +49,7 @@ function study(){const p=state.practice,c=p.card,actions=$('study-actions');text
  else if(p.phase==='grade'){text('study-phase','03 / 자기 평가');text('study-hint',p.unaided?'혼자 정확히 떠올렸을 때만 Good을 선택하세요.':'도움을 받은 회상이므로 Again만 가능합니다.');add('Again · 다시 학습',{kind:'grade',cardId:c.id,grade:'again'});if(p.unaided)add('Good · 정확히 회상',{kind:'grade',cardId:c.id,grade:'good'},true);}
  else{text('study-phase','SESSION');text('study-hint','현재 가능한 시험용 학습이 없습니다.');}
 }
-function controls(){const enabled=storage==='ready'&&!busy&&state.revision<64;const option=upgradeOption(state,selected);$('upgrade').disabled=!enabled||state.scenarioDay!==1||!option.enabled;$('upgrade').textContent=option.cost===null?'선택 시설 업그레이드':'업그레이드 · '+option.cost+' Credits';$('advance').disabled=!enabled||!state.canAdvance;text('scenario-day',state.scenarioDay===1?'가상 +30일':'가상 첫날');$('start').disabled=$('lex-start').disabled=!enabled;$('end').disabled=!enabled||!state.practice.active;$('build').disabled=!enabled||state.credits<10||state.world.buildings.filter(b=>b.type==='research').length!==1;$('retry-command').disabled=storage!=='ready'||busy||state.revision===0;$('save-reload').disabled=busy||!adapter||!['ready','conflict'].includes(storage);$('save-export').disabled=busy||!adapter||storage!=='ready';$('save-confirm').disabled=busy||!candidate;$('save-file').disabled=busy;for(const b of $('study-actions').querySelectorAll('button'))b.disabled=!enabled;}
+function controls(){const enabled=storage==='ready'&&!busy&&state.revision<64;const option=upgradeOption(state,selected);$('upgrade').disabled=!enabled||state.scenarioDay!==1||!option.enabled;$('upgrade').textContent=option.cost===null?'선택 시설 업그레이드':'업그레이드 · '+option.cost+' Credits';$('advance').disabled=!enabled||!state.canAdvance;text('scenario-day',state.scenarioDay===1?'가상 +30일':'가상 첫날');$('start').disabled=$('lex-start').disabled=!enabled;$('end').disabled=!enabled||!state.practice.active;$('build').disabled=!enabled||state.credits<10||state.world.buildings.filter(b=>b.type==='research').length!==1;$('retry-command').disabled=storage!=='ready'||busy||state.revision===0;$('save-reload').disabled=busy||!adapter||!['ready','conflict'].includes(storage);$('save-export').disabled=busy||!adapter||storage!=='ready';const uncertain=!!creationPending||!!adapter?.hasPending();$('save-confirm').disabled=busy||!candidate||uncertain||!allowedOrigin();$('save-file').disabled=busy||uncertain||!allowedOrigin();$('save-recover').disabled=busy||!uncertain;$('save-primary').disabled=$('save-restored').disabled=busy||uncertain;for(const b of $('study-actions').querySelectorAll('button'))b.disabled=!enabled;}
 function refresh(){renderStats();study();mini();listBuildings();select(selected);controls();}
 async function send(intent,focus=false){if(storage!=='ready'||busy||!adapter||state.revision>=64)return false;busy=true;controls();notice();try{state=await adapter.dispatch(intent);text('receipt-status','시험 명령 '+state.receipt.revision+' 완료');return true;}catch(e){if(e.code==='CONFLICT')storageStatus('conflict','다른 탭에서 변경됨 · 기록 다시 읽기 필요');else if(e.code==='REJECT')notice('시험 요청 거부: '+e.message);else hold(e);return false;}finally{busy=false;refresh();if(focus)$('study-actions').querySelector('button:not(:disabled)')?.focus();}}
 async function begin(){if(storage==='ready'&&(state.practice.active||await send({kind:'start'})))if(state.practice.active)navigate('practice');}

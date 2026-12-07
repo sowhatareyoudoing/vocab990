@@ -1,7 +1,7 @@
 name: WOR12D integrated PWA preview candidate
 on:
   push:
-    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02, feature/wor12d-alpha02-save-01, integration/wor12d-alpha02-integrate-01]
+    branches: [integration/wor12d-pwa-preview-01, integration/wor12d-pwa-visual-02, feature/wor12d-alpha02-save-01, integration/wor12d-alpha02-integrate-01, feature/wor12d-alpha03-safety-01]
     paths: ['wor12d/pwa-preview-integrated-01/**', '.github/workflows/wor12d-pwa-integrated.yml']
   workflow_dispatch:
 permissions:
@@ -31,6 +31,9 @@ jobs:
             git diff --exit-code 97003769d71cf35f46d30bf8e4546f94358176a4 -- . ':!wor12d/pwa-preview-integrated-01/**' ':!wor12d/alpha02-world-01/upgrade.mjs' ':!.github/workflows/wor12d-pwa-integrated.yml'
             test "$(git hash-object wor12d/alpha02-world-01/upgrade.mjs)" = "6ed5f127c3cd840a1c90115ce406441a5870578f"
           fi
+          if [ "$GITHUB_REF_NAME" = "feature/wor12d-alpha03-safety-01" ]; then
+            git diff --exit-code 3e1bedfa8c0a847560a3bcd13ae426e1e5edb1b9 -- . ':!wor12d/pwa-preview-integrated-01/save-store.mjs' ':!wor12d/pwa-preview-integrated-01/main.mjs' ':!wor12d/pwa-preview-integrated-01/index.html' ':!wor12d/pwa-preview-integrated-01/pwa-static.mjs' ':!wor12d/pwa-preview-integrated-01/pins.json' ':!wor12d/pwa-preview-integrated-01/safety.browser.test.mjs' ':!wor12d/pwa-preview-integrated-01/safety-origin.test.mjs' ':!wor12d/pwa-preview-integrated-01/ALPHA03-SAFETY-01.md' ':!.github/workflows/wor12d-pwa-integrated.yml'
+          fi
           node wor12d/pwa-engine-01/verify-pins.mjs
           node wor12d/pwa-preview-integrated-01/verify-pins.mjs
           node wor12d/pwa-preview-integrated-01/verify-assets.mjs
@@ -53,6 +56,9 @@ jobs:
           elif [ "$GITHUB_REF_NAME" = "integration/wor12d-alpha02-integrate-01" ]; then
             node --test save-model.test.mjs
             node --test integrate.browser.test.mjs
+          elif [ "$GITHUB_REF_NAME" = "feature/wor12d-alpha03-safety-01" ]; then
+            node --test save-model.test.mjs safety-origin.test.mjs
+            node --test safety.browser.test.mjs
           else
             node --test integrated.browser.test.mjs
           fi
