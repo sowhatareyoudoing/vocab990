@@ -1,0 +1,33 @@
+name: WOR12D ALPHA04 lexical refinement
+on:
+  push:
+    branches: [feature/wor12d-alpha04-lex-refine-01]
+    paths: ['wor12d/lexicon/alpha04-refine-01/**', '.github/workflows/wor12d-alpha04-lex-refine.yml']
+permissions:
+  contents: read
+jobs:
+  refine:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Reproduce only three approved refinements and inactive mapping
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 030ca9d9e9686c5c113c1919385c780164299a49
+          export REFINE_ENGINE_ROOT="$RUNNER_TEMP/refine-engine"
+          mkdir -p "$REFINE_ENGINE_ROOT/wor12d/core" "$REFINE_ENGINE_ROOT/wor12d/arch-01/src/core-loop"
+          git show 030ca9d9e9686c5c113c1919385c780164299a49:wor12d/core/domain.mjs > "$REFINE_ENGINE_ROOT/wor12d/core/domain.mjs"
+          git show 030ca9d9e9686c5c113c1919385c780164299a49:wor12d/arch-01/src/core-loop/content.mjs > "$REFINE_ENGINE_ROOT/wor12d/arch-01/src/core-loop/content.mjs"
+          node wor12d/lexicon/alpha04-refine-01/refine.cjs
+          node --test wor12d/lexicon/alpha04-refine-01/refine.test.cjs

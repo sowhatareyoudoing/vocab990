@@ -1,0 +1,3 @@
+*.cjs text eol=lf
+*.json text eol=lf
+qa05-review.txt -text

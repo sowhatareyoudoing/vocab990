@@ -1,0 +1,1463 @@
+{
+  "schemaVersion": 1,
+  "sourceKey": "alpha04-refine-20261207-v1",
+  "baseCommit": "f207271fa3009f0d7e3b5fd866151400bd1b1552",
+  "reviewUrl": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643",
+  "reviewBodySha256": "1540c97ab5964a00f09aa0668ffa55ce81917bcf04ae2e98b47032e878c66d4f",
+  "counts": {
+    "priorReviewed": 144,
+    "priorAcceptedAsIs": 141,
+    "priorRefine": 3,
+    "unchangedFields": 141,
+    "changedFields": 3,
+    "currentExactUnchangedRowsFields": 126,
+    "unchangedFieldsInChangedRows": 15,
+    "newIndependentAI": 0,
+    "humanReviewed": 0,
+    "releaseEligible": 0
+  },
+  "changes": [
+    {
+      "key": "shelter.noun.place-protection",
+      "lexemeId": "lex_a103000000000001",
+      "senseId": "sen_a103000000000001",
+      "field": "meaningKo",
+      "before": "대피소",
+      "after": "피신처; 대피소",
+      "beforeValueSha256": "ff26129bf1ad901b605780ba209d1be376c98965d40c82b1e300f7a1e59059d4",
+      "afterValueSha256": "16935099d118adfac3833a0a3165dc7418c051a68c27803afce7b35c59043b0e",
+      "beforeRecordSha256": "c376e2e54f873e72ea2a4917d5e2509aed2d3850e7c4b32ccd0c8a9b45e10cc8",
+      "afterRecordSha256": "86023a8c3adbb0f47dbcedbb5d3b86309d251e29ebf671e41167b4ef6f30882b",
+      "beforeCatalogRowSha256": "ea0eab9a8a49bfd176731db386cb720c37d9508907fa0bb0a9ffd2684cb2bf4a",
+      "afterCatalogRowSha256": "5e06b80e2c276cbcf1aa31f54381d9d2d06168a3e1341587587ed6c6577cce97",
+      "priorFieldReview": {
+        "valueSha256": "ff26129bf1ad901b605780ba209d1be376c98965d40c82b1e300f7a1e59059d4",
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "shelter.noun.place-protection.meaningKo",
+        "rights": "HOLD",
+        "automated": "STRUCTURAL_VALIDATION_ONLY",
+        "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+        "human": "NOT_RUN"
+      },
+      "newFieldReview": {
+        "valueSha256": "16935099d118adfac3833a0a3165dc7418c051a68c27803afce7b35c59043b0e",
+        "sourceKey": "alpha04-refine-20261207-v1",
+        "locator": "shelter.noun.place-protection.meaningKo",
+        "rights": "HOLD",
+        "automated": "STRUCTURAL_VALIDATION_ONLY",
+        "ai": "EDITOR_REVISED_PENDING_05_RECHECK",
+        "human": "NOT_RUN"
+      },
+      "priorIndependentAI": "RECOMMENDED_REFINEMENT",
+      "newIndependentAI": "NOT_RUN_CHANGED_VALUE",
+      "human": "NOT_RUN",
+      "rights": "HOLD",
+      "lexicalRevisionBefore": 1,
+      "lexicalRevisionAfter": 2,
+      "reason": "05 recommends broaden gloss within existing protection-place sense; does not create another sense.",
+      "reviewUrl": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643"
+    },
+    {
+      "key": "gentle.adjective.not-rough",
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "field": "exampleKo",
+      "before": "화면을 닦을 때는 부드럽게 손을 대세요.",
+      "after": "화면을 닦을 때는 힘을 주지 말고 살살 닦으세요.",
+      "beforeValueSha256": "7ed484ae3601b83fe7fb9aad5f96b48268c4e6a3a8f10ff0abf8fe653af5ee16",
+      "afterValueSha256": "f9536705bbd56204d860e485d16b64cdb1525d2fb48614ead4282a8251ddd89c",
+      "beforeRecordSha256": "fc28fa33670503d6084841ffe00cbe810ae690d106751e4384e1e9510f24d022",
+      "afterRecordSha256": "d89a5b5b1618022544942745d7f1782a0ff7e81226ec1442b79ad57be3d5acce",
+      "beforeCatalogRowSha256": "c70c82c35f236e60b9712ad20d7b88865ea51ef92708eae1fd26e2a9ac35527a",
+      "afterCatalogRowSha256": "086231c69f354259825c6037a4cff7719d5d96d941f0f7cbeac9efccd74545d8",
+      "priorFieldReview": {
+        "valueSha256": "7ed484ae3601b83fe7fb9aad5f96b48268c4e6a3a8f10ff0abf8fe653af5ee16",
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "gentle.adjective.not-rough.exampleKo",
+        "rights": "HOLD",
+        "automated": "STRUCTURAL_VALIDATION_ONLY",
+        "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+        "human": "NOT_RUN"
+      },
+      "newFieldReview": {
+        "valueSha256": "f9536705bbd56204d860e485d16b64cdb1525d2fb48614ead4282a8251ddd89c",
+        "sourceKey": "alpha04-refine-20261207-v1",
+        "locator": "gentle.adjective.not-rough.exampleKo",
+        "rights": "HOLD",
+        "automated": "STRUCTURAL_VALIDATION_ONLY",
+        "ai": "EDITOR_REVISED_PENDING_05_RECHECK",
+        "human": "NOT_RUN"
+      },
+      "priorIndependentAI": "RECOMMENDED_REFINEMENT",
+      "newIndependentAI": "NOT_RUN_CHANGED_VALUE",
+      "human": "NOT_RUN",
+      "rights": "HOLD",
+      "lexicalRevisionBefore": 1,
+      "lexicalRevisionAfter": 2,
+      "reason": "05 recommends explicit low pressure and cleaning action.",
+      "reviewUrl": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643"
+    },
+    {
+      "key": "narrow.adjective.small-width",
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "field": "exampleKo",
+      "before": "좁은 길이 호수 쪽으로 이어져 있었다.",
+      "after": "좁은 길을 따라 내려가면 호수가 나왔다.",
+      "beforeValueSha256": "56d85a3e68710dedf6b9f4ae5bd42ca5877c6f9c62f31f6fd42c1b0a889c58b0",
+      "afterValueSha256": "4afeedf1614715ac2afa556a74c4371b58117ef6b591acfce94ad823a3a97296",
+      "beforeRecordSha256": "5f027e07dac8d9674198f58d3806abd7d2c1e385c6199bc0fde9b1b4781a0e6b",
+      "afterRecordSha256": "d87b75ed68f0594c029a792c5468f1852a21870bb5782016424b617a89cea054",
+      "beforeCatalogRowSha256": "2a53b37ab6be2399d15e32c11ef81fc981051b2a075668192489fbd2e724d529",
+      "afterCatalogRowSha256": "af12583603f4201e5d1dc0b60e7856e128d5c7a704749cacb20922b43a3d43a2",
+      "priorFieldReview": {
+        "valueSha256": "56d85a3e68710dedf6b9f4ae5bd42ca5877c6f9c62f31f6fd42c1b0a889c58b0",
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "narrow.adjective.small-width.exampleKo",
+        "rights": "HOLD",
+        "automated": "STRUCTURAL_VALIDATION_ONLY",
+        "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+        "human": "NOT_RUN"
+      },
+      "newFieldReview": {
+        "valueSha256": "4afeedf1614715ac2afa556a74c4371b58117ef6b591acfce94ad823a3a97296",
+        "sourceKey": "alpha04-refine-20261207-v1",
+        "locator": "narrow.adjective.small-width.exampleKo",
+        "rights": "HOLD",
+        "automated": "STRUCTURAL_VALIDATION_ONLY",
+        "ai": "EDITOR_REVISED_PENDING_05_RECHECK",
+        "human": "NOT_RUN"
+      },
+      "priorIndependentAI": "RECOMMENDED_REFINEMENT",
+      "newIndependentAI": "NOT_RUN_CHANGED_VALUE",
+      "human": "NOT_RUN",
+      "rights": "HOLD",
+      "lexicalRevisionBefore": 1,
+      "lexicalRevisionAfter": 2,
+      "reason": "05 recommends preserve down/to in natural Korean.",
+      "reviewUrl": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643"
+    }
+  ],
+  "fields": [
+    {
+      "key": "avoid.verb.keep-away-from",
+      "lexemeId": "lex_a10300000000000b",
+      "senseId": "sen_a10300000000000b",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "c9273f5a2be7dd443cd2aff45fdd5bf4c234ffb72e39e95caf48311a7dc101b6",
+          "currentValueSha256": "c9273f5a2be7dd443cd2aff45fdd5bf4c234ffb72e39e95caf48311a7dc101b6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "currentValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "c0656f7c0a052fa345a060c2318b16332c5c535b7b7b6f8489d4669ff2a26fad",
+          "currentValueSha256": "c0656f7c0a052fa345a060c2318b16332c5c535b7b7b6f8489d4669ff2a26fad",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "84f073f8cbfe9023688abef4a433e7605e897f992b020a13e7c3ececd7aff704",
+          "currentValueSha256": "84f073f8cbfe9023688abef4a433e7605e897f992b020a13e7c3ececd7aff704",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "ffb37be9ab2f6a2a24205e11315e0ad6eb460f197e997e37e75408c42c9ea172",
+          "currentValueSha256": "ffb37be9ab2f6a2a24205e11315e0ad6eb460f197e997e37e75408c42c9ea172",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "d9e0b47e57644bbc732c71297eb6c8022c7c10a2fac9521ff9a907d679c12427",
+          "currentValueSha256": "d9e0b47e57644bbc732c71297eb6c8022c7c10a2fac9521ff9a907d679c12427",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "choice.noun.selected-decision",
+      "lexemeId": "lex_a103000000000006",
+      "senseId": "sen_a103000000000006",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "a5b7bf5479b9deadc22c17d106268f65a5010da7d852d45b75e0fd36d4c714cf",
+          "currentValueSha256": "a5b7bf5479b9deadc22c17d106268f65a5010da7d852d45b75e0fd36d4c714cf",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "currentValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "33511166981a07ca612485587498c3a2af237f341825641e8960263f15d94812",
+          "currentValueSha256": "33511166981a07ca612485587498c3a2af237f341825641e8960263f15d94812",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "054035bdd6ce8769b9434e90d81521c746ae322dfe22fc17da852175ee2a16aa",
+          "currentValueSha256": "054035bdd6ce8769b9434e90d81521c746ae322dfe22fc17da852175ee2a16aa",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "51c90411eb86639e977460274246f97253a9c1a329f73a266910cb8b9edb303e",
+          "currentValueSha256": "51c90411eb86639e977460274246f97253a9c1a329f73a266910cb8b9edb303e",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "c84d73a389744773f866da7c1f2ba7ce50c304f38cce23e439db844719e2d8b6",
+          "currentValueSha256": "c84d73a389744773f866da7c1f2ba7ce50c304f38cce23e439db844719e2d8b6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "curious.adjective.wanting-to-know",
+      "lexemeId": "lex_a103000000000010",
+      "senseId": "sen_a103000000000010",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "891877720af116925867ab8102ed92e362499ce8b88f8657ec382dc624552538",
+          "currentValueSha256": "891877720af116925867ab8102ed92e362499ce8b88f8657ec382dc624552538",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "currentValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "31e59f1346fdc2e529965ed2a4ae49002e9df1dc526e371033248732978ab650",
+          "currentValueSha256": "31e59f1346fdc2e529965ed2a4ae49002e9df1dc526e371033248732978ab650",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "81a1c0a951c26055965255398b4ae8ee1941765a3f22e830ae01ad2d1faa8272",
+          "currentValueSha256": "81a1c0a951c26055965255398b4ae8ee1941765a3f22e830ae01ad2d1faa8272",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "61fd09df02a11089e7882e5f5e7b0d7fe03e66d546ec337d40bab008b6a3be5a",
+          "currentValueSha256": "61fd09df02a11089e7882e5f5e7b0d7fe03e66d546ec337d40bab008b6a3be5a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "31204b0a196ac540dd742fdb2ae810f23e82766eb5bb2d20135acc4d2861564f",
+          "currentValueSha256": "31204b0a196ac540dd742fdb2ae810f23e82766eb5bb2d20135acc4d2861564f",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "effort.noun.energy-exerted",
+      "lexemeId": "lex_a103000000000003",
+      "senseId": "sen_a103000000000003",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "9fb875820e8d9dae2852526ea72d6986707f984e34f018ac410cbb8185967ced",
+          "currentValueSha256": "9fb875820e8d9dae2852526ea72d6986707f984e34f018ac410cbb8185967ced",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "currentValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "95dcaa3a7e33aa39b3a62921eeb0227ee14223d04a13dab691ecfa648090050b",
+          "currentValueSha256": "95dcaa3a7e33aa39b3a62921eeb0227ee14223d04a13dab691ecfa648090050b",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "fc16ba41294b7f8d3ec6b75362de910e53d2c038fdedb0ca503a3e02ae432e55",
+          "currentValueSha256": "fc16ba41294b7f8d3ec6b75362de910e53d2c038fdedb0ca503a3e02ae432e55",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "3c55a314f255d47bd9a3a4213396836717ecbd9ebe608c1936878705a820ee79",
+          "currentValueSha256": "3c55a314f255d47bd9a3a4213396836717ecbd9ebe608c1936878705a820ee79",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "7457a7046e7c410f266755f99ad6306ae212d9d1b5324a01a1617c45e9357feb",
+          "currentValueSha256": "7457a7046e7c410f266755f99ad6306ae212d9d1b5324a01a1617c45e9357feb",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "fold.verb.bend-over-itself",
+      "lexemeId": "lex_a103000000000008",
+      "senseId": "sen_a103000000000008",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "7b3c79ef51c5d9c1b858b8bca87b97e9200e900464fa8407782d0b5b6dadaef3",
+          "currentValueSha256": "7b3c79ef51c5d9c1b858b8bca87b97e9200e900464fa8407782d0b5b6dadaef3",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "currentValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "c12e9a4776017ebccbb658122b3703a3ade3022b4c80ff70ac3fb9e4657ea60e",
+          "currentValueSha256": "c12e9a4776017ebccbb658122b3703a3ade3022b4c80ff70ac3fb9e4657ea60e",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "79f2b01c0f8cb0a20d4ef3cfdc77898eb4e3e04213649ca9e3e935d76607fde9",
+          "currentValueSha256": "79f2b01c0f8cb0a20d4ef3cfdc77898eb4e3e04213649ca9e3e935d76607fde9",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "745dceef4c27209f5b75ea250b6945321f4e556c3c8f341fb86411e1c0b8d167",
+          "currentValueSha256": "745dceef4c27209f5b75ea250b6945321f4e556c3c8f341fb86411e1c0b8d167",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "aee87b81684412181a10aebe186978f83b9d67d6a091e62cf60e4331fb84237b",
+          "currentValueSha256": "aee87b81684412181a10aebe186978f83b9d67d6a091e62cf60e4331fb84237b",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "gather.verb.collect-things",
+      "lexemeId": "lex_a10300000000000a",
+      "senseId": "sen_a10300000000000a",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "bfd653935a44849d3de7ebff5f4df4f19fd30bc4634770260bbab4e4805232ae",
+          "currentValueSha256": "bfd653935a44849d3de7ebff5f4df4f19fd30bc4634770260bbab4e4805232ae",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "currentValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "05b3a8881379f1f991c325ef1430e965bd3fa0bf2fc96916cc37ea65f186e4eb",
+          "currentValueSha256": "05b3a8881379f1f991c325ef1430e965bd3fa0bf2fc96916cc37ea65f186e4eb",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "48b1401dddf06504f22fa40a38f74e0d250084fe0249156b73ccf57617b75a9f",
+          "currentValueSha256": "48b1401dddf06504f22fa40a38f74e0d250084fe0249156b73ccf57617b75a9f",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "d80737aa4f0c2ea6914e76c8da9a444fb57a419cc701613417ff6c4ac0baef37",
+          "currentValueSha256": "d80737aa4f0c2ea6914e76c8da9a444fb57a419cc701613417ff6c4ac0baef37",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "c6f409e70c973f9e90e20fa328693cef475a5d9898178adf76f8510cc2bee138",
+          "currentValueSha256": "c6f409e70c973f9e90e20fa328693cef475a5d9898178adf76f8510cc2bee138",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "gentle.adjective.not-rough",
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "10f63390228fd34e71749f9a2ffca4d6718ef3f3d25bbf6f33922c11756b671e",
+          "currentValueSha256": "10f63390228fd34e71749f9a2ffca4d6718ef3f3d25bbf6f33922c11756b671e",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "currentValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "7afe1b6a35b7ae7ebc493424952453848c98febd2d1a306edf4d0f84392ade94",
+          "currentValueSha256": "7afe1b6a35b7ae7ebc493424952453848c98febd2d1a306edf4d0f84392ade94",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "6f9609e598f2427e66690a4182d924393840340e74df75a0fef7953c0f2c651c",
+          "currentValueSha256": "6f9609e598f2427e66690a4182d924393840340e74df75a0fef7953c0f2c651c",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "7d213a1f8ce2daed680c9219782edd3c4b54ec5ec54d11c3615262122b443727",
+          "currentValueSha256": "7d213a1f8ce2daed680c9219782edd3c4b54ec5ec54d11c3615262122b443727",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "7ed484ae3601b83fe7fb9aad5f96b48268c4e6a3a8f10ff0abf8fe653af5ee16",
+          "currentValueSha256": "f9536705bbd56204d860e485d16b64cdb1525d2fb48614ead4282a8251ddd89c",
+          "priorIndependentAI": "RECOMMENDED_REFINEMENT",
+          "currentEvidence": "NOT_RUN_CHANGED_VALUE",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "gradually.adverb.little-by-little",
+      "lexemeId": "lex_a103000000000013",
+      "senseId": "sen_a103000000000013",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "48ca65ef93de814e2b16f20a614ca6dee9061a6915a9e17124962bd40a1987cb",
+          "currentValueSha256": "48ca65ef93de814e2b16f20a614ca6dee9061a6915a9e17124962bd40a1987cb",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "currentValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "314242c51eb1768c4ee42d389ab148b728afb3b69283ff3d27289f693a2e9a69",
+          "currentValueSha256": "314242c51eb1768c4ee42d389ab148b728afb3b69283ff3d27289f693a2e9a69",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "3613ce275aca9f223ef7e4813bd0658ef1098787301be493e8680881b124117d",
+          "currentValueSha256": "3613ce275aca9f223ef7e4813bd0658ef1098787301be493e8680881b124117d",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "9d6df69dfedd87da0ed4dac5c63305bc28d9fb5395d202b7244470036a0e3b99",
+          "currentValueSha256": "9d6df69dfedd87da0ed4dac5c63305bc28d9fb5395d202b7244470036a0e3b99",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "6c2c7f76fda1f07d87257038ac3941eb3f2e9f4fb8082318ebc74efd75281eef",
+          "currentValueSha256": "6c2c7f76fda1f07d87257038ac3941eb3f2e9f4fb8082318ebc74efd75281eef",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "habit.noun.regular-behavior",
+      "lexemeId": "lex_a103000000000002",
+      "senseId": "sen_a103000000000002",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "9d2746dcec92cb6c19fc2323f1480944c59b08923c8acb91e51a286def024a08",
+          "currentValueSha256": "9d2746dcec92cb6c19fc2323f1480944c59b08923c8acb91e51a286def024a08",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "currentValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "d77ec54552b53f7df0b68587762f096bf3897fefde02c7e7f80ecdfca8af3dc4",
+          "currentValueSha256": "d77ec54552b53f7df0b68587762f096bf3897fefde02c7e7f80ecdfca8af3dc4",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "ac3e2c2c989c65419aa49ecc3bc1b4aa1716c60a91c9041d6898d1d9cd21a484",
+          "currentValueSha256": "ac3e2c2c989c65419aa49ecc3bc1b4aa1716c60a91c9041d6898d1d9cd21a484",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "d0d9535207d61c8612adcf47c27ca3e62a92c0d337bee204f5b58600acd6cb19",
+          "currentValueSha256": "d0d9535207d61c8612adcf47c27ca3e62a92c0d337bee204f5b58600acd6cb19",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "8e6eb8f380cecb5ccbedb69605284de23fb8de6fced9983af4da134c5c19f431",
+          "currentValueSha256": "8e6eb8f380cecb5ccbedb69605284de23fb8de6fced9983af4da134c5c19f431",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "improve.verb.make-better",
+      "lexemeId": "lex_a10300000000000c",
+      "senseId": "sen_a10300000000000c",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "dc738ec8220f84a1b3f920c8b54d8636f88958716a1b4ef065f98d796d0e1f6a",
+          "currentValueSha256": "dc738ec8220f84a1b3f920c8b54d8636f88958716a1b4ef065f98d796d0e1f6a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "currentValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "aaee12d1c26ae1fbbf1770178d6262cf1f821c5b42e824f0a210a6039a2b3059",
+          "currentValueSha256": "aaee12d1c26ae1fbbf1770178d6262cf1f821c5b42e824f0a210a6039a2b3059",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "b919f2132386ab33a523d15f8f53f3c914779da26fc73ca8992f568ffb6e0b6d",
+          "currentValueSha256": "b919f2132386ab33a523d15f8f53f3c914779da26fc73ca8992f568ffb6e0b6d",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "38375b639ed0ca3c5237dc67c8eba482da69842ba593eed1e7588fbcbe7ccba5",
+          "currentValueSha256": "38375b639ed0ca3c5237dc67c8eba482da69842ba593eed1e7588fbcbe7ccba5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "06f74132eb4a0b851b65926e28af057d7a9f9fe3adbabd687341c7b87dd5aba0",
+          "currentValueSha256": "06f74132eb4a0b851b65926e28af057d7a9f9fe3adbabd687341c7b87dd5aba0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "instead.adverb.alternative-action",
+      "lexemeId": "lex_a103000000000017",
+      "senseId": "sen_a103000000000017",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "abcd85178872fcd81fae28c3ca3c9c0853c8380454ff0377f5a78b6d4f272452",
+          "currentValueSha256": "abcd85178872fcd81fae28c3ca3c9c0853c8380454ff0377f5a78b6d4f272452",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "currentValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "79ec6fee2121ac1e533ec1ab0c070aa8851950a6e95bad2fd2569657c2a2f846",
+          "currentValueSha256": "79ec6fee2121ac1e533ec1ab0c070aa8851950a6e95bad2fd2569657c2a2f846",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "3ecb394ad8ddde421cafb1c76a5205a42f35652f66e065417c9ff53ea49052c8",
+          "currentValueSha256": "3ecb394ad8ddde421cafb1c76a5205a42f35652f66e065417c9ff53ea49052c8",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "2c03b4707a85c1619cfe465698ae3220d5a4daaf86474aad1a67565a794bf23a",
+          "currentValueSha256": "2c03b4707a85c1619cfe465698ae3220d5a4daaf86474aad1a67565a794bf23a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "3bce47f6fe324103e276c3cce8d2732d81aa3d5f4704045647e33198edc9e619",
+          "currentValueSha256": "3bce47f6fe324103e276c3cce8d2732d81aa3d5f4704045647e33198edc9e619",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "journey.noun.travel-between-places",
+      "lexemeId": "lex_a103000000000005",
+      "senseId": "sen_a103000000000005",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "4e83001cd078db9d808ce0b881577f15469f1f7372b3a1b7df7c79afd090151f",
+          "currentValueSha256": "4e83001cd078db9d808ce0b881577f15469f1f7372b3a1b7df7c79afd090151f",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "currentValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "c8eb1d095d6d46bdd7bf7f5f9daa2e393241dbed3b70f77b99209dea4a6fe10f",
+          "currentValueSha256": "c8eb1d095d6d46bdd7bf7f5f9daa2e393241dbed3b70f77b99209dea4a6fe10f",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "a628a889fc1ee0caeb011b47777a7f9796496250f37f923d581a4698ea584968",
+          "currentValueSha256": "a628a889fc1ee0caeb011b47777a7f9796496250f37f923d581a4698ea584968",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "8674b21853a91c57731e28f1264ff54d560cfa9f8b692ea5af6647da2985a218",
+          "currentValueSha256": "8674b21853a91c57731e28f1264ff54d560cfa9f8b692ea5af6647da2985a218",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "df234082c5351fd94bd8b9ad7dd5d06be4b4bd8d9ca0e96d8a2308c5b01f7c80",
+          "currentValueSha256": "df234082c5351fd94bd8b9ad7dd5d06be4b4bd8d9ca0e96d8a2308c5b01f7c80",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "narrow.adjective.small-width",
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "84ab7c2dc5ed259ca225d95c28ae76b7014396a564a633325184bf2b32e56633",
+          "currentValueSha256": "84ab7c2dc5ed259ca225d95c28ae76b7014396a564a633325184bf2b32e56633",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "currentValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "b3326c97a09924ac01957c14507c377edde83d7fbeaa82062206235500326498",
+          "currentValueSha256": "b3326c97a09924ac01957c14507c377edde83d7fbeaa82062206235500326498",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "a07c49ef406df07df6d47a96bd35e77a7fc1e955fbad1561c007bc1ac76ee9f1",
+          "currentValueSha256": "a07c49ef406df07df6d47a96bd35e77a7fc1e955fbad1561c007bc1ac76ee9f1",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "23c11a4abd1308644256ab4d9a58c94418c8505b9f1a6eb1d14da2915722caff",
+          "currentValueSha256": "23c11a4abd1308644256ab4d9a58c94418c8505b9f1a6eb1d14da2915722caff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "56d85a3e68710dedf6b9f4ae5bd42ca5877c6f9c62f31f6fd42c1b0a889c58b0",
+          "currentValueSha256": "4afeedf1614715ac2afa556a74c4371b58117ef6b591acfce94ad823a3a97296",
+          "priorIndependentAI": "RECOMMENDED_REFINEMENT",
+          "currentEvidence": "NOT_RUN_CHANGED_VALUE",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "nearby.adverb.at-short-distance",
+      "lexemeId": "lex_a103000000000015",
+      "senseId": "sen_a103000000000015",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "a0c585209a00bad703fd9164b47ae5987bf5bad637f50d014ac0ec9799e6b47a",
+          "currentValueSha256": "a0c585209a00bad703fd9164b47ae5987bf5bad637f50d014ac0ec9799e6b47a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "currentValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "6ecf243fd7ac9946ca26cabb8c95e4a8bb6d505c2412eb3ee98a5873dbe665d4",
+          "currentValueSha256": "6ecf243fd7ac9946ca26cabb8c95e4a8bb6d505c2412eb3ee98a5873dbe665d4",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "5548b6c91d521c3dbb2512dc734e88da19c11fe7a4c3d077e3aff635488a90b7",
+          "currentValueSha256": "5548b6c91d521c3dbb2512dc734e88da19c11fe7a4c3d077e3aff635488a90b7",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "75742bfe5dc1afb5960df111f6709b28f2687a958b3f3fe9d773e661aad2e024",
+          "currentValueSha256": "75742bfe5dc1afb5960df111f6709b28f2687a958b3f3fe9d773e661aad2e024",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "d3ab29e268258d94e77f29ac68cca0d3bc73b2816a6e360f0e66de93d023d39e",
+          "currentValueSha256": "d3ab29e268258d94e77f29ac68cca0d3bc73b2816a6e360f0e66de93d023d39e",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "nearly.adverb.almost",
+      "lexemeId": "lex_a103000000000016",
+      "senseId": "sen_a103000000000016",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "f4a3daca510f18c362f56850fad91e09ade4b5203ce13999a904df7a9f8a3b17",
+          "currentValueSha256": "f4a3daca510f18c362f56850fad91e09ade4b5203ce13999a904df7a9f8a3b17",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "currentValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "3c54ff0edb75b7ea1f01fa162b79aae32f07fd758334b264991866b807c5c38b",
+          "currentValueSha256": "3c54ff0edb75b7ea1f01fa162b79aae32f07fd758334b264991866b807c5c38b",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "783d894c1f0fbb7a57f1cbf56da7a00fd71caa5b4e43f11d0a9b8797170553a7",
+          "currentValueSha256": "783d894c1f0fbb7a57f1cbf56da7a00fd71caa5b4e43f11d0a9b8797170553a7",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "e9e660e4c1c1db410448febee0125c7155dfc125b1d481b359dae22f47b48a95",
+          "currentValueSha256": "e9e660e4c1c1db410448febee0125c7155dfc125b1d481b359dae22f47b48a95",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "20af6841359db3e741c6fcd6eeecd89c2c672d34cd31ac1441e38e355d638d2f",
+          "currentValueSha256": "20af6841359db3e741c6fcd6eeecd89c2c672d34cd31ac1441e38e355d638d2f",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "neighbor.noun.nearby-resident",
+      "lexemeId": "lex_a103000000000004",
+      "senseId": "sen_a103000000000004",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "88c7d7b2c66b030b0727da5a6d7555ea6a0e47017c8654148f7027280360f62e",
+          "currentValueSha256": "88c7d7b2c66b030b0727da5a6d7555ea6a0e47017c8654148f7027280360f62e",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "currentValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "65795955878842dd50714cdc8d46c8c746decbc5e63790ca45148b1bc3841cf7",
+          "currentValueSha256": "65795955878842dd50714cdc8d46c8c746decbc5e63790ca45148b1bc3841cf7",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "8fe66e444c005d2037ece238d55fd79b997f2b3bfb37680d3b9cdd1eba1d760f",
+          "currentValueSha256": "8fe66e444c005d2037ece238d55fd79b997f2b3bfb37680d3b9cdd1eba1d760f",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "b6bf2aafed989f3f6269be982b01db5efcb15463452d2976f9c53f373891337b",
+          "currentValueSha256": "b6bf2aafed989f3f6269be982b01db5efcb15463452d2976f9c53f373891337b",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "67ab940c2ca3c05991bfe1993812f57bd03a57e3b3c32e9b9b3350653f712600",
+          "currentValueSha256": "67ab940c2ca3c05991bfe1993812f57bd03a57e3b3c32e9b9b3350653f712600",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "patient.adjective.tolerant-waiting",
+      "lexemeId": "lex_a103000000000011",
+      "senseId": "sen_a103000000000011",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663",
+          "currentValueSha256": "ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "currentValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "8839cc1f34988005f4cba4ec0ea1a7bb970c4747be7e91d26a4c8d5401bab463",
+          "currentValueSha256": "8839cc1f34988005f4cba4ec0ea1a7bb970c4747be7e91d26a4c8d5401bab463",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "67afcfd3f7126f2986e2177206e2deae0c505d3d24883b37861b52377e94eeb0",
+          "currentValueSha256": "67afcfd3f7126f2986e2177206e2deae0c505d3d24883b37861b52377e94eeb0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "6ddbdd9ff83bd96c473ce58dba40ffb03eefd758a19e19bb38ff68cba5e2daff",
+          "currentValueSha256": "6ddbdd9ff83bd96c473ce58dba40ffb03eefd758a19e19bb38ff68cba5e2daff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "5721e1b890ea07b2a5eba1b8bdfcba5ce111cc348c2b06cb60ac34531e5226ac",
+          "currentValueSha256": "5721e1b890ea07b2a5eba1b8bdfcba5ce111cc348c2b06cb60ac34531e5226ac",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "rarely.adverb.not-often",
+      "lexemeId": "lex_a103000000000014",
+      "senseId": "sen_a103000000000014",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "211a32f681aa7de137b98e8835946969e0551f7d734d4e8da0f85524c5924f9d",
+          "currentValueSha256": "211a32f681aa7de137b98e8835946969e0551f7d734d4e8da0f85524c5924f9d",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "currentValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "8fb4e7a91688b1bc9e3ed009257229a136d5d2c1e8a710f11b2dd6da7ba59ab0",
+          "currentValueSha256": "8fb4e7a91688b1bc9e3ed009257229a136d5d2c1e8a710f11b2dd6da7ba59ab0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "2662759d0d1ae143a4f7496f0d717b23941154f385d66ea98d7ac9afc56207cd",
+          "currentValueSha256": "2662759d0d1ae143a4f7496f0d717b23941154f385d66ea98d7ac9afc56207cd",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "b3342a50cb19833db3cac50478dbbc1a018c5167832d543f000817a0b055c787",
+          "currentValueSha256": "b3342a50cb19833db3cac50478dbbc1a018c5167832d543f000817a0b055c787",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "481224611b5df136a34ffaab6e58b349cc7fc9ca688b9bd64097be07ad213566",
+          "currentValueSha256": "481224611b5df136a34ffaab6e58b349cc7fc9ca688b9bd64097be07ad213566",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "reliable.adjective.dependable",
+      "lexemeId": "lex_a10300000000000f",
+      "senseId": "sen_a10300000000000f",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "2253880e66c2c13288a8367e1839f8df239924e029cada94f34fcd52c6201c6a",
+          "currentValueSha256": "2253880e66c2c13288a8367e1839f8df239924e029cada94f34fcd52c6201c6a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "currentValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "d55e91da8a1b01e47e4b81ce20bd3328aaeb8abd48cd26ec9d3d95c7fa671337",
+          "currentValueSha256": "d55e91da8a1b01e47e4b81ce20bd3328aaeb8abd48cd26ec9d3d95c7fa671337",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "f3d714e297554093dfee61d338307f07494360d418fd9ee985edecbedf132a61",
+          "currentValueSha256": "f3d714e297554093dfee61d338307f07494360d418fd9ee985edecbedf132a61",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "a3465c39d5bdf2e4d4cd1b4ff2dc46ba2c2a8d3d06608d9b52dfc6ceb22543d9",
+          "currentValueSha256": "a3465c39d5bdf2e4d4cd1b4ff2dc46ba2c2a8d3d06608d9b52dfc6ceb22543d9",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "45f542dcc8b2c782376479d39d5612853fb99cc2fe38b7b57ea08a6cd625db29",
+          "currentValueSha256": "45f542dcc8b2c782376479d39d5612853fb99cc2fe38b7b57ea08a6cd625db29",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "safely.adverb.without-harm",
+      "lexemeId": "lex_a103000000000018",
+      "senseId": "sen_a103000000000018",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "ccabdd8db87f55e394b359ed1c10fa255b9dccbd97a89b9d6b7247454b19ece2",
+          "currentValueSha256": "ccabdd8db87f55e394b359ed1c10fa255b9dccbd97a89b9d6b7247454b19ece2",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "currentValueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "620c194ca164ce86d6c9e0ae2c5f1cc21f9a4986b1c0a3f50729a9c0fe924f5b",
+          "currentValueSha256": "620c194ca164ce86d6c9e0ae2c5f1cc21f9a4986b1c0a3f50729a9c0fe924f5b",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "659e3b7fe6f4d8a180ebd02bef7721cd61e0ae95d9980404306a56dea15c51d4",
+          "currentValueSha256": "659e3b7fe6f4d8a180ebd02bef7721cd61e0ae95d9980404306a56dea15c51d4",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "bbf5a05086747916d390110ff5f56398700c52c4b8f5ce5c21610d4480c617f3",
+          "currentValueSha256": "bbf5a05086747916d390110ff5f56398700c52c4b8f5ce5c21610d4480c617f3",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "0241695ad7178c1aff6d7b1c5af95212f1715e317cbb5b703cf141884a3656a0",
+          "currentValueSha256": "0241695ad7178c1aff6d7b1c5af95212f1715e317cbb5b703cf141884a3656a0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "shelter.noun.place-protection",
+      "lexemeId": "lex_a103000000000001",
+      "senseId": "sen_a103000000000001",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "1d25b0df4ca6cf8963a7d82cc11f740065293a2575a1f793c2d50fee158e8908",
+          "currentValueSha256": "1d25b0df4ca6cf8963a7d82cc11f740065293a2575a1f793c2d50fee158e8908",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "currentValueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "e456f373742979117af405e40985e9939f6feb3fcbf9434082869356f471709c",
+          "currentValueSha256": "e456f373742979117af405e40985e9939f6feb3fcbf9434082869356f471709c",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "ff26129bf1ad901b605780ba209d1be376c98965d40c82b1e300f7a1e59059d4",
+          "currentValueSha256": "16935099d118adfac3833a0a3165dc7418c051a68c27803afce7b35c59043b0e",
+          "priorIndependentAI": "RECOMMENDED_REFINEMENT",
+          "currentEvidence": "NOT_RUN_CHANGED_VALUE",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "216e4565b7acb02680d94c0587aa9884c6b726a7251f679946a67a65f65347d9",
+          "currentValueSha256": "216e4565b7acb02680d94c0587aa9884c6b726a7251f679946a67a65f65347d9",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "664b6cb4ff97ab375ee124dec7fe8a248a405c716974b137835bf83f463d6b42",
+          "currentValueSha256": "664b6cb4ff97ab375ee124dec7fe8a248a405c716974b137835bf83f463d6b42",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_VALUE_PRIOR_CONTEXT_RECHECK_PENDING",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "stretch.verb.extend-body-part",
+      "lexemeId": "lex_a103000000000009",
+      "senseId": "sen_a103000000000009",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "116425a10c24fb172207e676e3845fd262e1b31a331abf7225d4b3df0546697b",
+          "currentValueSha256": "116425a10c24fb172207e676e3845fd262e1b31a331abf7225d4b3df0546697b",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "currentValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "92d2f3b4ef73e36360a3053c4c655ba661ffde5ab43b27d7abdd3912434ea069",
+          "currentValueSha256": "92d2f3b4ef73e36360a3053c4c655ba661ffde5ab43b27d7abdd3912434ea069",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "c414ca69fa9f5b45c782b0d996d38614a79d06e6511926c05bdf46519c263a1c",
+          "currentValueSha256": "c414ca69fa9f5b45c782b0d996d38614a79d06e6511926c05bdf46519c263a1c",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "46aaf92bc01e39eb63185312a3c7e45b06bdd8cb43315420aee04663b00eb148",
+          "currentValueSha256": "46aaf92bc01e39eb63185312a3c7e45b06bdd8cb43315420aee04663b00eb148",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "5f958a7f25d71243de20912bb0b651897e38dbd9fb77e873c1404a0eb64ea5c9",
+          "currentValueSha256": "5f958a7f25d71243de20912bb0b651897e38dbd9fb77e873c1404a0eb64ea5c9",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "sturdy.adjective.physically-strong",
+      "lexemeId": "lex_a103000000000012",
+      "senseId": "sen_a103000000000012",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "8ea3fd0bf0a66dd07dea1994f13186127afebb0b465fb4557645772dad88a86a",
+          "currentValueSha256": "8ea3fd0bf0a66dd07dea1994f13186127afebb0b465fb4557645772dad88a86a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "currentValueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "97ef93c6280d62ef5743e232256d97d98f5e00ed003df244768e47a39628db9c",
+          "currentValueSha256": "97ef93c6280d62ef5743e232256d97d98f5e00ed003df244768e47a39628db9c",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "9a29f58847c186b2b1e45b1bf5bfc0251525b7f5657e199694b072932bccb4e3",
+          "currentValueSha256": "9a29f58847c186b2b1e45b1bf5bfc0251525b7f5657e199694b072932bccb4e3",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "0d65f8dcf0bcad407625452d03f8954bf25fe8e7630c13c5baacfa09127621fb",
+          "currentValueSha256": "0d65f8dcf0bcad407625452d03f8954bf25fe8e7630c13c5baacfa09127621fb",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "6a4a6c7bedeaefb6437c9a045db4785855a41ad6f5b75c84fcf13f01de15c59d",
+          "currentValueSha256": "6a4a6c7bedeaefb6437c9a045db4785855a41ad6f5b75c84fcf13f01de15c59d",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    },
+    {
+      "key": "whisper.verb.speak-quietly",
+      "lexemeId": "lex_a103000000000007",
+      "senseId": "sen_a103000000000007",
+      "fields": {
+        "headword": {
+          "priorValueSha256": "b5aecc3e4840ede55d3b00b080033e93958810452c0b51ad04651bf35468040e",
+          "currentValueSha256": "b5aecc3e4840ede55d3b00b080033e93958810452c0b51ad04651bf35468040e",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "pos": {
+          "priorValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "currentValueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "senseScopeKo": {
+          "priorValueSha256": "55ef26262297abf89ed376328b3a0fe3688f7479f02d0c11fc6f91381556a113",
+          "currentValueSha256": "55ef26262297abf89ed376328b3a0fe3688f7479f02d0c11fc6f91381556a113",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "meaningKo": {
+          "priorValueSha256": "77d0d6988105355512ce33809dd3229f9dc57d639ece39d6415edea9c2da8d99",
+          "currentValueSha256": "77d0d6988105355512ce33809dd3229f9dc57d639ece39d6415edea9c2da8d99",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleEn": {
+          "priorValueSha256": "7c87a705549145e58f2627460734b7157c52fea5e7a74a504187c6f5ea6af381",
+          "currentValueSha256": "7c87a705549145e58f2627460734b7157c52fea5e7a74a504187c6f5ea6af381",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        },
+        "exampleKo": {
+          "priorValueSha256": "9d0953a37459de02de026e7a7e57ceaedc574171a0f8b8c69b98906e3e77785a",
+          "currentValueSha256": "9d0953a37459de02de026e7a7e57ceaedc574171a0f8b8c69b98906e3e77785a",
+          "priorIndependentAI": "ACCEPTED_AS_IS_AT_PR64",
+          "currentEvidence": "UNCHANGED_ROW_PRIOR_REVIEW_RETAINED",
+          "human": "NOT_RUN",
+          "rights": "HOLD"
+        }
+      }
+    }
+  ]
+}

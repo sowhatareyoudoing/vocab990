@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "version": "alpha04-sense-card-plan-v1",
+  "mode": "INACTIVE_RESEARCH_PLAN",
+  "profile": "alpha04-general-lex-refined-v1",
+  "catalogSha256": "d398128f9e816a843678b6f3cc59e21c5d1ae21c297a724122d7dfc56bcfe18e",
+  "activation": false,
+  "releaseEligible": false,
+  "cardCount": 0,
+  "assessmentProposal": "binary-self-report-v1",
+  "recallMediaProposal": "none",
+  "cueProposal": "headword + explicit POS + selected English example; no answer leakage; homonym/multisense cue ambiguity requires separate approval",
+  "answerProposal": "selected Korean meaning as display only; accepted-answer set requires explicit review, never split semicolons or infer aliases",
+  "records": [
+    {
+      "lexemeId": "lex_a10300000000000b",
+      "senseId": "sen_a10300000000000b",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "60e4e4b5b9f188fb77eb3383fd1d1cffa3c6b2baba37d353dd64971f6478d03d",
+      "fieldPins": {
+        "headword": "c9273f5a2be7dd443cd2aff45fdd5bf4c234ffb72e39e95caf48311a7dc101b6",
+        "pos": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+        "senseScopeKo": "c0656f7c0a052fa345a060c2318b16332c5c535b7b7b6f8489d4669ff2a26fad",
+        "meaningKo": "84f073f8cbfe9023688abef4a433e7605e897f992b020a13e7c3ececd7aff704",
+        "exampleEn": "ffb37be9ab2f6a2a24205e11315e0ad6eb460f197e997e37e75408c42c9ea172",
+        "exampleKo": "d9e0b47e57644bbc732c71297eb6c8022c7c10a2fac9521ff9a907d679c12427"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000006",
+      "senseId": "sen_a103000000000006",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "b28e21a63e31b9c09a3db37d5a0a2c51f5870719fa385ed1add1b3445c48cc6b",
+      "fieldPins": {
+        "headword": "a5b7bf5479b9deadc22c17d106268f65a5010da7d852d45b75e0fd36d4c714cf",
+        "pos": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+        "senseScopeKo": "33511166981a07ca612485587498c3a2af237f341825641e8960263f15d94812",
+        "meaningKo": "054035bdd6ce8769b9434e90d81521c746ae322dfe22fc17da852175ee2a16aa",
+        "exampleEn": "51c90411eb86639e977460274246f97253a9c1a329f73a266910cb8b9edb303e",
+        "exampleKo": "c84d73a389744773f866da7c1f2ba7ce50c304f38cce23e439db844719e2d8b6"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000010",
+      "senseId": "sen_a103000000000010",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "83836f822c1e5b59f6fd10d1c34bb3aa7133bfd5d78cebd4907280f43f0f58f6",
+      "fieldPins": {
+        "headword": "891877720af116925867ab8102ed92e362499ce8b88f8657ec382dc624552538",
+        "pos": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+        "senseScopeKo": "31e59f1346fdc2e529965ed2a4ae49002e9df1dc526e371033248732978ab650",
+        "meaningKo": "81a1c0a951c26055965255398b4ae8ee1941765a3f22e830ae01ad2d1faa8272",
+        "exampleEn": "61fd09df02a11089e7882e5f5e7b0d7fe03e66d546ec337d40bab008b6a3be5a",
+        "exampleKo": "31204b0a196ac540dd742fdb2ae810f23e82766eb5bb2d20135acc4d2861564f"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000003",
+      "senseId": "sen_a103000000000003",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "822bd3ab5532a7902c5fdc59d48131950658fd7e355200ecfe24598b11f29984",
+      "fieldPins": {
+        "headword": "9fb875820e8d9dae2852526ea72d6986707f984e34f018ac410cbb8185967ced",
+        "pos": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+        "senseScopeKo": "95dcaa3a7e33aa39b3a62921eeb0227ee14223d04a13dab691ecfa648090050b",
+        "meaningKo": "fc16ba41294b7f8d3ec6b75362de910e53d2c038fdedb0ca503a3e02ae432e55",
+        "exampleEn": "3c55a314f255d47bd9a3a4213396836717ecbd9ebe608c1936878705a820ee79",
+        "exampleKo": "7457a7046e7c410f266755f99ad6306ae212d9d1b5324a01a1617c45e9357feb"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000008",
+      "senseId": "sen_a103000000000008",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "e6aeccd8a38d5aa986fcf8c8211def027b6b53549e46e802a9d6741a13219dcb",
+      "fieldPins": {
+        "headword": "7b3c79ef51c5d9c1b858b8bca87b97e9200e900464fa8407782d0b5b6dadaef3",
+        "pos": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+        "senseScopeKo": "c12e9a4776017ebccbb658122b3703a3ade3022b4c80ff70ac3fb9e4657ea60e",
+        "meaningKo": "79f2b01c0f8cb0a20d4ef3cfdc77898eb4e3e04213649ca9e3e935d76607fde9",
+        "exampleEn": "745dceef4c27209f5b75ea250b6945321f4e556c3c8f341fb86411e1c0b8d167",
+        "exampleKo": "aee87b81684412181a10aebe186978f83b9d67d6a091e62cf60e4331fb84237b"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000a",
+      "senseId": "sen_a10300000000000a",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "537e6503c57fb63032e4fc820d0b48230285726d3edeb747f29e97fb4a53b0fa",
+      "fieldPins": {
+        "headword": "bfd653935a44849d3de7ebff5f4df4f19fd30bc4634770260bbab4e4805232ae",
+        "pos": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+        "senseScopeKo": "05b3a8881379f1f991c325ef1430e965bd3fa0bf2fc96916cc37ea65f186e4eb",
+        "meaningKo": "48b1401dddf06504f22fa40a38f74e0d250084fe0249156b73ccf57617b75a9f",
+        "exampleEn": "d80737aa4f0c2ea6914e76c8da9a444fb57a419cc701613417ff6c4ac0baef37",
+        "exampleKo": "c6f409e70c973f9e90e20fa328693cef475a5d9898178adf76f8510cc2bee138"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "lexicalDraftRevision": 2,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "d89a5b5b1618022544942745d7f1782a0ff7e81226ec1442b79ad57be3d5acce",
+      "fieldPins": {
+        "headword": "10f63390228fd34e71749f9a2ffca4d6718ef3f3d25bbf6f33922c11756b671e",
+        "pos": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+        "senseScopeKo": "7afe1b6a35b7ae7ebc493424952453848c98febd2d1a306edf4d0f84392ade94",
+        "meaningKo": "6f9609e598f2427e66690a4182d924393840340e74df75a0fef7953c0f2c651c",
+        "exampleEn": "7d213a1f8ce2daed680c9219782edd3c4b54ec5ec54d11c3615262122b443727",
+        "exampleKo": "f9536705bbd56204d860e485d16b64cdb1525d2fb48614ead4282a8251ddd89c"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000013",
+      "senseId": "sen_a103000000000013",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "d5cd9fbf341d643d0d542e9de4536bedb7ab835f1901c58fa2ce5d3e6bf07d04",
+      "fieldPins": {
+        "headword": "48ca65ef93de814e2b16f20a614ca6dee9061a6915a9e17124962bd40a1987cb",
+        "pos": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+        "senseScopeKo": "314242c51eb1768c4ee42d389ab148b728afb3b69283ff3d27289f693a2e9a69",
+        "meaningKo": "3613ce275aca9f223ef7e4813bd0658ef1098787301be493e8680881b124117d",
+        "exampleEn": "9d6df69dfedd87da0ed4dac5c63305bc28d9fb5395d202b7244470036a0e3b99",
+        "exampleKo": "6c2c7f76fda1f07d87257038ac3941eb3f2e9f4fb8082318ebc74efd75281eef"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000002",
+      "senseId": "sen_a103000000000002",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "1b25c79269c1daaf7cc4d17f0a200e803e52c6052fb579a41b094e582869cd87",
+      "fieldPins": {
+        "headword": "9d2746dcec92cb6c19fc2323f1480944c59b08923c8acb91e51a286def024a08",
+        "pos": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+        "senseScopeKo": "d77ec54552b53f7df0b68587762f096bf3897fefde02c7e7f80ecdfca8af3dc4",
+        "meaningKo": "ac3e2c2c989c65419aa49ecc3bc1b4aa1716c60a91c9041d6898d1d9cd21a484",
+        "exampleEn": "d0d9535207d61c8612adcf47c27ca3e62a92c0d337bee204f5b58600acd6cb19",
+        "exampleKo": "8e6eb8f380cecb5ccbedb69605284de23fb8de6fced9983af4da134c5c19f431"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000c",
+      "senseId": "sen_a10300000000000c",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "3d87c79c892a22a86524b9ef90764d03c1c3802bef94847524e168d84947f7c7",
+      "fieldPins": {
+        "headword": "dc738ec8220f84a1b3f920c8b54d8636f88958716a1b4ef065f98d796d0e1f6a",
+        "pos": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+        "senseScopeKo": "aaee12d1c26ae1fbbf1770178d6262cf1f821c5b42e824f0a210a6039a2b3059",
+        "meaningKo": "b919f2132386ab33a523d15f8f53f3c914779da26fc73ca8992f568ffb6e0b6d",
+        "exampleEn": "38375b639ed0ca3c5237dc67c8eba482da69842ba593eed1e7588fbcbe7ccba5",
+        "exampleKo": "06f74132eb4a0b851b65926e28af057d7a9f9fe3adbabd687341c7b87dd5aba0"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000017",
+      "senseId": "sen_a103000000000017",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "bffb679e8a44bb122f22ddb4a52fb6a440dae80608a1895783388c646b1c350a",
+      "fieldPins": {
+        "headword": "abcd85178872fcd81fae28c3ca3c9c0853c8380454ff0377f5a78b6d4f272452",
+        "pos": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+        "senseScopeKo": "79ec6fee2121ac1e533ec1ab0c070aa8851950a6e95bad2fd2569657c2a2f846",
+        "meaningKo": "3ecb394ad8ddde421cafb1c76a5205a42f35652f66e065417c9ff53ea49052c8",
+        "exampleEn": "2c03b4707a85c1619cfe465698ae3220d5a4daaf86474aad1a67565a794bf23a",
+        "exampleKo": "3bce47f6fe324103e276c3cce8d2732d81aa3d5f4704045647e33198edc9e619"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000005",
+      "senseId": "sen_a103000000000005",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "820800a91af85436e254bb31c1f0784791d95db87a8ffadcad57625aa05272c6",
+      "fieldPins": {
+        "headword": "4e83001cd078db9d808ce0b881577f15469f1f7372b3a1b7df7c79afd090151f",
+        "pos": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+        "senseScopeKo": "c8eb1d095d6d46bdd7bf7f5f9daa2e393241dbed3b70f77b99209dea4a6fe10f",
+        "meaningKo": "a628a889fc1ee0caeb011b47777a7f9796496250f37f923d581a4698ea584968",
+        "exampleEn": "8674b21853a91c57731e28f1264ff54d560cfa9f8b692ea5af6647da2985a218",
+        "exampleKo": "df234082c5351fd94bd8b9ad7dd5d06be4b4bd8d9ca0e96d8a2308c5b01f7c80"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "lexicalDraftRevision": 2,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "d87b75ed68f0594c029a792c5468f1852a21870bb5782016424b617a89cea054",
+      "fieldPins": {
+        "headword": "84ab7c2dc5ed259ca225d95c28ae76b7014396a564a633325184bf2b32e56633",
+        "pos": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+        "senseScopeKo": "b3326c97a09924ac01957c14507c377edde83d7fbeaa82062206235500326498",
+        "meaningKo": "a07c49ef406df07df6d47a96bd35e77a7fc1e955fbad1561c007bc1ac76ee9f1",
+        "exampleEn": "23c11a4abd1308644256ab4d9a58c94418c8505b9f1a6eb1d14da2915722caff",
+        "exampleKo": "4afeedf1614715ac2afa556a74c4371b58117ef6b591acfce94ad823a3a97296"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000015",
+      "senseId": "sen_a103000000000015",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "d9778bec5d2fe1f0e1c569548c38d04a3837ef875516bee8aeacafd8f8d6415d",
+      "fieldPins": {
+        "headword": "a0c585209a00bad703fd9164b47ae5987bf5bad637f50d014ac0ec9799e6b47a",
+        "pos": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+        "senseScopeKo": "6ecf243fd7ac9946ca26cabb8c95e4a8bb6d505c2412eb3ee98a5873dbe665d4",
+        "meaningKo": "5548b6c91d521c3dbb2512dc734e88da19c11fe7a4c3d077e3aff635488a90b7",
+        "exampleEn": "75742bfe5dc1afb5960df111f6709b28f2687a958b3f3fe9d773e661aad2e024",
+        "exampleKo": "d3ab29e268258d94e77f29ac68cca0d3bc73b2816a6e360f0e66de93d023d39e"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000016",
+      "senseId": "sen_a103000000000016",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "6de152e4853b39fefb9c8efb556e04311a06bb333927cf79b2d3d7cd6cfb6e5b",
+      "fieldPins": {
+        "headword": "f4a3daca510f18c362f56850fad91e09ade4b5203ce13999a904df7a9f8a3b17",
+        "pos": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+        "senseScopeKo": "3c54ff0edb75b7ea1f01fa162b79aae32f07fd758334b264991866b807c5c38b",
+        "meaningKo": "783d894c1f0fbb7a57f1cbf56da7a00fd71caa5b4e43f11d0a9b8797170553a7",
+        "exampleEn": "e9e660e4c1c1db410448febee0125c7155dfc125b1d481b359dae22f47b48a95",
+        "exampleKo": "20af6841359db3e741c6fcd6eeecd89c2c672d34cd31ac1441e38e355d638d2f"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000004",
+      "senseId": "sen_a103000000000004",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "abb0265f8505e2383623cb6b03184eadc0a5cdb674bf9ebc06ce8c60aca8e052",
+      "fieldPins": {
+        "headword": "88c7d7b2c66b030b0727da5a6d7555ea6a0e47017c8654148f7027280360f62e",
+        "pos": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+        "senseScopeKo": "65795955878842dd50714cdc8d46c8c746decbc5e63790ca45148b1bc3841cf7",
+        "meaningKo": "8fe66e444c005d2037ece238d55fd79b997f2b3bfb37680d3b9cdd1eba1d760f",
+        "exampleEn": "b6bf2aafed989f3f6269be982b01db5efcb15463452d2976f9c53f373891337b",
+        "exampleKo": "67ab940c2ca3c05991bfe1993812f57bd03a57e3b3c32e9b9b3350653f712600"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000011",
+      "senseId": "sen_a103000000000011",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "fb17d8f2404d23c92f0e77ec6c00fa36b384327691791b45140738966ec228a2",
+      "fieldPins": {
+        "headword": "ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663",
+        "pos": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+        "senseScopeKo": "8839cc1f34988005f4cba4ec0ea1a7bb970c4747be7e91d26a4c8d5401bab463",
+        "meaningKo": "67afcfd3f7126f2986e2177206e2deae0c505d3d24883b37861b52377e94eeb0",
+        "exampleEn": "6ddbdd9ff83bd96c473ce58dba40ffb03eefd758a19e19bb38ff68cba5e2daff",
+        "exampleKo": "5721e1b890ea07b2a5eba1b8bdfcba5ce111cc348c2b06cb60ac34531e5226ac"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000014",
+      "senseId": "sen_a103000000000014",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "9af191934b5a51a1e4f75b9a0e99854c7999e44c130de9f908ad84559e19b541",
+      "fieldPins": {
+        "headword": "211a32f681aa7de137b98e8835946969e0551f7d734d4e8da0f85524c5924f9d",
+        "pos": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+        "senseScopeKo": "8fb4e7a91688b1bc9e3ed009257229a136d5d2c1e8a710f11b2dd6da7ba59ab0",
+        "meaningKo": "2662759d0d1ae143a4f7496f0d717b23941154f385d66ea98d7ac9afc56207cd",
+        "exampleEn": "b3342a50cb19833db3cac50478dbbc1a018c5167832d543f000817a0b055c787",
+        "exampleKo": "481224611b5df136a34ffaab6e58b349cc7fc9ca688b9bd64097be07ad213566"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000f",
+      "senseId": "sen_a10300000000000f",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "e62e57a8adbfc9546da1e70f86b9596d1aa6b4feee5a9028df53b6e639bdcb9c",
+      "fieldPins": {
+        "headword": "2253880e66c2c13288a8367e1839f8df239924e029cada94f34fcd52c6201c6a",
+        "pos": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+        "senseScopeKo": "d55e91da8a1b01e47e4b81ce20bd3328aaeb8abd48cd26ec9d3d95c7fa671337",
+        "meaningKo": "f3d714e297554093dfee61d338307f07494360d418fd9ee985edecbedf132a61",
+        "exampleEn": "a3465c39d5bdf2e4d4cd1b4ff2dc46ba2c2a8d3d06608d9b52dfc6ceb22543d9",
+        "exampleKo": "45f542dcc8b2c782376479d39d5612853fb99cc2fe38b7b57ea08a6cd625db29"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000018",
+      "senseId": "sen_a103000000000018",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "62a76b9003e7bfb59add364eff115c5a34a84c0ac5f73c18d852426e826b3a89",
+      "fieldPins": {
+        "headword": "ccabdd8db87f55e394b359ed1c10fa255b9dccbd97a89b9d6b7247454b19ece2",
+        "pos": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+        "senseScopeKo": "620c194ca164ce86d6c9e0ae2c5f1cc21f9a4986b1c0a3f50729a9c0fe924f5b",
+        "meaningKo": "659e3b7fe6f4d8a180ebd02bef7721cd61e0ae95d9980404306a56dea15c51d4",
+        "exampleEn": "bbf5a05086747916d390110ff5f56398700c52c4b8f5ce5c21610d4480c617f3",
+        "exampleKo": "0241695ad7178c1aff6d7b1c5af95212f1715e317cbb5b703cf141884a3656a0"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000001",
+      "senseId": "sen_a103000000000001",
+      "lexicalDraftRevision": 2,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "86023a8c3adbb0f47dbcedbb5d3b86309d251e29ebf671e41167b4ef6f30882b",
+      "fieldPins": {
+        "headword": "1d25b0df4ca6cf8963a7d82cc11f740065293a2575a1f793c2d50fee158e8908",
+        "pos": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+        "senseScopeKo": "e456f373742979117af405e40985e9939f6feb3fcbf9434082869356f471709c",
+        "meaningKo": "16935099d118adfac3833a0a3165dc7418c051a68c27803afce7b35c59043b0e",
+        "exampleEn": "216e4565b7acb02680d94c0587aa9884c6b726a7251f679946a67a65f65347d9",
+        "exampleKo": "664b6cb4ff97ab375ee124dec7fe8a248a405c716974b137835bf83f463d6b42"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000009",
+      "senseId": "sen_a103000000000009",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "e7bc2de9016de9c38bf88a5c4aed9db6f78f2884d3444608ae6457e00384e208",
+      "fieldPins": {
+        "headword": "116425a10c24fb172207e676e3845fd262e1b31a331abf7225d4b3df0546697b",
+        "pos": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+        "senseScopeKo": "92d2f3b4ef73e36360a3053c4c655ba661ffde5ab43b27d7abdd3912434ea069",
+        "meaningKo": "c414ca69fa9f5b45c782b0d996d38614a79d06e6511926c05bdf46519c263a1c",
+        "exampleEn": "46aaf92bc01e39eb63185312a3c7e45b06bdd8cb43315420aee04663b00eb148",
+        "exampleKo": "5f958a7f25d71243de20912bb0b651897e38dbd9fb77e873c1404a0eb64ea5c9"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000012",
+      "senseId": "sen_a103000000000012",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "25ed821ea09db06ec7eb91fa3f1eda2640f02c6d2b0fad53cb0a330c50b297f4",
+      "fieldPins": {
+        "headword": "8ea3fd0bf0a66dd07dea1994f13186127afebb0b465fb4557645772dad88a86a",
+        "pos": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+        "senseScopeKo": "97ef93c6280d62ef5743e232256d97d98f5e00ed003df244768e47a39628db9c",
+        "meaningKo": "9a29f58847c186b2b1e45b1bf5bfc0251525b7f5657e199694b072932bccb4e3",
+        "exampleEn": "0d65f8dcf0bcad407625452d03f8954bf25fe8e7630c13c5baacfa09127621fb",
+        "exampleKo": "6a4a6c7bedeaefb6437c9a045db4785855a41ad6f5b75c84fcf13f01de15c59d"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000007",
+      "senseId": "sen_a103000000000007",
+      "lexicalDraftRevision": 1,
+      "promptKind": "recognition",
+      "cardId": null,
+      "cardContentRevision": null,
+      "acceptedAnswers": null,
+      "sourceRecordSha256": "193e5337843e7fd99ef1d10ace7d50d66d7abfe30d5e5549d909dfa036e7523e",
+      "fieldPins": {
+        "headword": "b5aecc3e4840ede55d3b00b080033e93958810452c0b51ad04651bf35468040e",
+        "pos": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+        "senseScopeKo": "55ef26262297abf89ed376328b3a0fe3688f7479f02d0c11fc6f91381556a113",
+        "meaningKo": "77d0d6988105355512ce33809dd3229f9dc57d639ece39d6415edea9c2da8d99",
+        "exampleEn": "7c87a705549145e58f2627460734b7157c52fea5e7a74a504187c6f5ea6af381",
+        "exampleKo": "9d0953a37459de02de026e7a7e57ceaedc574171a0f8b8c69b98906e3e77785a"
+      },
+      "eligibility": "HOLD",
+      "activation": false
+    }
+  ]
+}
