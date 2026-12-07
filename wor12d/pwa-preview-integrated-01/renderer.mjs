@@ -75,7 +75,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
         // QA-only coordinates; test still sends a real pointer event.
         obj.traverse(o=>{if(!o.isMesh||picks[id])return;const center=new T.Box3().setFromObject(o).getCenter(new T.Vector3()),xy=point(center.x,center.y,center.z);ray.setFromCamera(new T.Vector2(xy[0]/canvas.clientWidth*2-1,1-xy[1]/canvas.clientHeight*2),camera);if(instanceId(ray.intersectObjects(group.children,true)[0]?.object)===id)picks[id]=xy;});
       }
-      canvas.dataset.qa=JSON.stringify({points,picks,camera:"orthographic",loaded:[...models.keys()],calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
+      canvas.dataset.qa=JSON.stringify({points,picks,camera:"orthographic",loaded:[...models.keys()],instances:Object.fromEntries(group.children.map(obj=>[obj.userData.building,obj.userData.appearance])),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
     }
     }catch(e){if(!managed)throw e;fail("draw",e);}
   }
@@ -101,7 +101,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       scene.add(board);
       resetCamera();
     }
-    group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;group.add(obj);}
+    group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;group.add(obj);}
     if(outline){scene.remove(outline);outline.geometry.dispose();outline.material.dispose();outline=null;}
     const b=draft||s.buildings.find(x=>x.id===selected);
     if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);const box=new T.BoxGeometry(w*CELL,.12,d*CELL),edges=new T.EdgesGeometry(box);box.dispose();outline=new T.LineSegments(edges,new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,p.y+.1,p.z);scene.add(outline);}
