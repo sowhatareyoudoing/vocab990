@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "sourceKey": "wor12d-preview-independent-numerals-20261207-v1",
+  "authoring": {
+    "actor": "ChatGPT AI, WOR12D 04",
+    "date": "2026-12-07 KST",
+    "instruction": "Independently write English cardinal numerals one through twelve and standalone native Korean number names from ordinary linguistic knowledge. No dictionary, corpus, example, audio, frequency or previous dataset expression copied or consulted for authoring.",
+    "priorContext": "Existing unrelated synthetic and LEX records visible; no clean-room certification claimed.",
+    "externalInputs": [],
+    "method": "direct original factual pairing; selected number sequence specified by user",
+    "humanReview": "NOT_RUN",
+    "activeTimeMs": null,
+    "activeTimeStatus": "NOT_MEASURED"
+  },
+  "records": [
+    {
+      "number": 1,
+      "headword": "one",
+      "meaningKo": "하나",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 2,
+      "headword": "two",
+      "meaningKo": "둘",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 3,
+      "headword": "three",
+      "meaningKo": "셋",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 4,
+      "headword": "four",
+      "meaningKo": "넷",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 5,
+      "headword": "five",
+      "meaningKo": "다섯",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 6,
+      "headword": "six",
+      "meaningKo": "여섯",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 7,
+      "headword": "seven",
+      "meaningKo": "일곱",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 8,
+      "headword": "eight",
+      "meaningKo": "여덟",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 9,
+      "headword": "nine",
+      "meaningKo": "아홉",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 10,
+      "headword": "ten",
+      "meaningKo": "열",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 11,
+      "headword": "eleven",
+      "meaningKo": "열하나",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    },
+    {
+      "number": 12,
+      "headword": "twelve",
+      "meaningKo": "열둘",
+      "pos": "numeral",
+      "scope": "standalone-cardinal-number-name"
+    }
+  ]
+}
