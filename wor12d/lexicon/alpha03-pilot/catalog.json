@@ -1,0 +1,1954 @@
+{
+  "schemaVersion": 1,
+  "profile": "alpha03-general-lex-pilot-v1",
+  "mode": "internal-research",
+  "releaseEligible": false,
+  "externalHosting": "HOLD",
+  "independentHuman": "NOT_RUN",
+  "records": [
+    {
+      "lexemeId": "lex_a10300000000000b",
+      "senseId": "sen_a10300000000000b",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "avoid",
+      "pos": "verb",
+      "senseScopeKo": "어떤 대상과 접촉하거나 그곳에 가는 것을 피하다",
+      "meaningKo": "피하다",
+      "example": {
+        "en": "We avoid the main road during rush hour.",
+        "ko": "우리는 출퇴근 시간에는 큰길을 피한다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "avoid.verb.keep-away-from",
+        "recordSha256": "60e4e4b5b9f188fb77eb3383fd1d1cffa3c6b2baba37d353dd64971f6478d03d"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "c9273f5a2be7dd443cd2aff45fdd5bf4c234ffb72e39e95caf48311a7dc101b6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "avoid.verb.keep-away-from.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "avoid.verb.keep-away-from.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "c0656f7c0a052fa345a060c2318b16332c5c535b7b7b6f8489d4669ff2a26fad",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "avoid.verb.keep-away-from.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "84f073f8cbfe9023688abef4a433e7605e897f992b020a13e7c3ececd7aff704",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "avoid.verb.keep-away-from.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "ffb37be9ab2f6a2a24205e11315e0ad6eb460f197e997e37e75408c42c9ea172",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "avoid.verb.keep-away-from.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "d9e0b47e57644bbc732c71297eb6c8022c7c10a2fac9521ff9a907d679c12427",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "avoid.verb.keep-away-from.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000006",
+      "senseId": "sen_a103000000000006",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "choice",
+      "pos": "noun",
+      "senseScopeKo": "여러 가능성 중 하나를 고른 결정",
+      "meaningKo": "선택",
+      "example": {
+        "en": "Taking the early train was a good choice.",
+        "ko": "이른 기차를 타기로 한 것은 좋은 선택이었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "choice.noun.selected-decision",
+        "recordSha256": "b28e21a63e31b9c09a3db37d5a0a2c51f5870719fa385ed1add1b3445c48cc6b"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "a5b7bf5479b9deadc22c17d106268f65a5010da7d852d45b75e0fd36d4c714cf",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "choice.noun.selected-decision.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "choice.noun.selected-decision.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "33511166981a07ca612485587498c3a2af237f341825641e8960263f15d94812",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "choice.noun.selected-decision.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "054035bdd6ce8769b9434e90d81521c746ae322dfe22fc17da852175ee2a16aa",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "choice.noun.selected-decision.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "51c90411eb86639e977460274246f97253a9c1a329f73a266910cb8b9edb303e",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "choice.noun.selected-decision.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "c84d73a389744773f866da7c1f2ba7ce50c304f38cce23e439db844719e2d8b6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "choice.noun.selected-decision.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000010",
+      "senseId": "sen_a103000000000010",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "curious",
+      "pos": "adjective",
+      "senseScopeKo": "무언가에 관해 알고 싶은 마음이 있는",
+      "meaningKo": "궁금해하는",
+      "example": {
+        "en": "The child was curious about the strange sound in the attic.",
+        "ko": "그 아이는 다락에서 나는 이상한 소리가 궁금했다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "curious.adjective.wanting-to-know",
+        "recordSha256": "83836f822c1e5b59f6fd10d1c34bb3aa7133bfd5d78cebd4907280f43f0f58f6"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "891877720af116925867ab8102ed92e362499ce8b88f8657ec382dc624552538",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "curious.adjective.wanting-to-know.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "curious.adjective.wanting-to-know.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "31e59f1346fdc2e529965ed2a4ae49002e9df1dc526e371033248732978ab650",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "curious.adjective.wanting-to-know.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "81a1c0a951c26055965255398b4ae8ee1941765a3f22e830ae01ad2d1faa8272",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "curious.adjective.wanting-to-know.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "61fd09df02a11089e7882e5f5e7b0d7fe03e66d546ec337d40bab008b6a3be5a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "curious.adjective.wanting-to-know.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "31204b0a196ac540dd742fdb2ae810f23e82766eb5bb2d20135acc4d2861564f",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "curious.adjective.wanting-to-know.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000003",
+      "senseId": "sen_a103000000000003",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "effort",
+      "pos": "noun",
+      "senseScopeKo": "어떤 일을 해내기 위해 들이는 힘",
+      "meaningKo": "노력",
+      "example": {
+        "en": "It takes effort to keep a small garden tidy.",
+        "ko": "작은 정원을 깔끔하게 가꾸려면 노력이 필요하다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "effort.noun.energy-exerted",
+        "recordSha256": "822bd3ab5532a7902c5fdc59d48131950658fd7e355200ecfe24598b11f29984"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "9fb875820e8d9dae2852526ea72d6986707f984e34f018ac410cbb8185967ced",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "effort.noun.energy-exerted.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "effort.noun.energy-exerted.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "95dcaa3a7e33aa39b3a62921eeb0227ee14223d04a13dab691ecfa648090050b",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "effort.noun.energy-exerted.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "fc16ba41294b7f8d3ec6b75362de910e53d2c038fdedb0ca503a3e02ae432e55",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "effort.noun.energy-exerted.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "3c55a314f255d47bd9a3a4213396836717ecbd9ebe608c1936878705a820ee79",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "effort.noun.energy-exerted.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "7457a7046e7c410f266755f99ad6306ae212d9d1b5324a01a1617c45e9357feb",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "effort.noun.energy-exerted.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000008",
+      "senseId": "sen_a103000000000008",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "fold",
+      "pos": "verb",
+      "senseScopeKo": "물건의 한 부분을 다른 부분 위로 겹치게 접다",
+      "meaningKo": "접다",
+      "example": {
+        "en": "Fold the paper in half before placing it in the envelope.",
+        "ko": "종이를 봉투에 넣기 전에 반으로 접어라."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "fold.verb.bend-over-itself",
+        "recordSha256": "e6aeccd8a38d5aa986fcf8c8211def027b6b53549e46e802a9d6741a13219dcb"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "7b3c79ef51c5d9c1b858b8bca87b97e9200e900464fa8407782d0b5b6dadaef3",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "fold.verb.bend-over-itself.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "fold.verb.bend-over-itself.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "c12e9a4776017ebccbb658122b3703a3ade3022b4c80ff70ac3fb9e4657ea60e",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "fold.verb.bend-over-itself.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "79f2b01c0f8cb0a20d4ef3cfdc77898eb4e3e04213649ca9e3e935d76607fde9",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "fold.verb.bend-over-itself.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "745dceef4c27209f5b75ea250b6945321f4e556c3c8f341fb86411e1c0b8d167",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "fold.verb.bend-over-itself.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "aee87b81684412181a10aebe186978f83b9d67d6a091e62cf60e4331fb84237b",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "fold.verb.bend-over-itself.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000a",
+      "senseId": "sen_a10300000000000a",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "gather",
+      "pos": "verb",
+      "senseScopeKo": "흩어진 물건을 한곳에 모으다",
+      "meaningKo": "모으다",
+      "example": {
+        "en": "We gathered dry branches before sunset.",
+        "ko": "우리는 해가 지기 전에 마른 나뭇가지를 모았다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "gather.verb.collect-things",
+        "recordSha256": "537e6503c57fb63032e4fc820d0b48230285726d3edeb747f29e97fb4a53b0fa"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "bfd653935a44849d3de7ebff5f4df4f19fd30bc4634770260bbab4e4805232ae",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gather.verb.collect-things.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gather.verb.collect-things.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "05b3a8881379f1f991c325ef1430e965bd3fa0bf2fc96916cc37ea65f186e4eb",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gather.verb.collect-things.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "48b1401dddf06504f22fa40a38f74e0d250084fe0249156b73ccf57617b75a9f",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gather.verb.collect-things.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "d80737aa4f0c2ea6914e76c8da9a444fb57a419cc701613417ff6c4ac0baef37",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gather.verb.collect-things.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "c6f409e70c973f9e90e20fa328693cef475a5d9898178adf76f8510cc2bee138",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gather.verb.collect-things.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "gentle",
+      "pos": "adjective",
+      "senseScopeKo": "움직임이나 행동이 거칠거나 세지 않은",
+      "meaningKo": "부드러운",
+      "example": {
+        "en": "Use a gentle touch when cleaning the screen.",
+        "ko": "화면을 닦을 때는 부드럽게 손을 대세요."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "gentle.adjective.not-rough",
+        "recordSha256": "fc28fa33670503d6084841ffe00cbe810ae690d106751e4384e1e9510f24d022"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "10f63390228fd34e71749f9a2ffca4d6718ef3f3d25bbf6f33922c11756b671e",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gentle.adjective.not-rough.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gentle.adjective.not-rough.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "7afe1b6a35b7ae7ebc493424952453848c98febd2d1a306edf4d0f84392ade94",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gentle.adjective.not-rough.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "6f9609e598f2427e66690a4182d924393840340e74df75a0fef7953c0f2c651c",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gentle.adjective.not-rough.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "7d213a1f8ce2daed680c9219782edd3c4b54ec5ec54d11c3615262122b443727",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gentle.adjective.not-rough.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "7ed484ae3601b83fe7fb9aad5f96b48268c4e6a3a8f10ff0abf8fe653af5ee16",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gentle.adjective.not-rough.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000013",
+      "senseId": "sen_a103000000000013",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "gradually",
+      "pos": "adverb",
+      "senseScopeKo": "시간이 지나면서 조금씩 변화하는 방식으로",
+      "meaningKo": "점차",
+      "example": {
+        "en": "The sky gradually grew darker after sunset.",
+        "ko": "해가 진 뒤 하늘이 점차 어두워졌다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "gradually.adverb.little-by-little",
+        "recordSha256": "d5cd9fbf341d643d0d542e9de4536bedb7ab835f1901c58fa2ce5d3e6bf07d04"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "48ca65ef93de814e2b16f20a614ca6dee9061a6915a9e17124962bd40a1987cb",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gradually.adverb.little-by-little.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gradually.adverb.little-by-little.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "314242c51eb1768c4ee42d389ab148b728afb3b69283ff3d27289f693a2e9a69",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gradually.adverb.little-by-little.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "3613ce275aca9f223ef7e4813bd0658ef1098787301be493e8680881b124117d",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gradually.adverb.little-by-little.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "9d6df69dfedd87da0ed4dac5c63305bc28d9fb5395d202b7244470036a0e3b99",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gradually.adverb.little-by-little.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "6c2c7f76fda1f07d87257038ac3941eb3f2e9f4fb8082318ebc74efd75281eef",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "gradually.adverb.little-by-little.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000002",
+      "senseId": "sen_a103000000000002",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "habit",
+      "pos": "noun",
+      "senseScopeKo": "반복적으로 하게 된 행동 방식",
+      "meaningKo": "습관",
+      "example": {
+        "en": "Reading a few pages before bed became a habit.",
+        "ko": "잠들기 전에 책을 몇 쪽 읽는 것이 습관이 되었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "habit.noun.regular-behavior",
+        "recordSha256": "1b25c79269c1daaf7cc4d17f0a200e803e52c6052fb579a41b094e582869cd87"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "9d2746dcec92cb6c19fc2323f1480944c59b08923c8acb91e51a286def024a08",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "habit.noun.regular-behavior.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "habit.noun.regular-behavior.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "d77ec54552b53f7df0b68587762f096bf3897fefde02c7e7f80ecdfca8af3dc4",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "habit.noun.regular-behavior.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "ac3e2c2c989c65419aa49ecc3bc1b4aa1716c60a91c9041d6898d1d9cd21a484",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "habit.noun.regular-behavior.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "d0d9535207d61c8612adcf47c27ca3e62a92c0d337bee204f5b58600acd6cb19",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "habit.noun.regular-behavior.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "8e6eb8f380cecb5ccbedb69605284de23fb8de6fced9983af4da134c5c19f431",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "habit.noun.regular-behavior.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000c",
+      "senseId": "sen_a10300000000000c",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "improve",
+      "pos": "verb",
+      "senseScopeKo": "어떤 것의 상태나 수준을 더 좋게 만들다",
+      "meaningKo": "향상시키다",
+      "example": {
+        "en": "Daily practice can improve your handwriting.",
+        "ko": "매일 연습하면 글씨를 더 잘 쓸 수 있다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "improve.verb.make-better",
+        "recordSha256": "3d87c79c892a22a86524b9ef90764d03c1c3802bef94847524e168d84947f7c7"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "dc738ec8220f84a1b3f920c8b54d8636f88958716a1b4ef065f98d796d0e1f6a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "improve.verb.make-better.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "improve.verb.make-better.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "aaee12d1c26ae1fbbf1770178d6262cf1f821c5b42e824f0a210a6039a2b3059",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "improve.verb.make-better.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "b919f2132386ab33a523d15f8f53f3c914779da26fc73ca8992f568ffb6e0b6d",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "improve.verb.make-better.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "38375b639ed0ca3c5237dc67c8eba482da69842ba593eed1e7588fbcbe7ccba5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "improve.verb.make-better.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "06f74132eb4a0b851b65926e28af057d7a9f9fe3adbabd687341c7b87dd5aba0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "improve.verb.make-better.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000017",
+      "senseId": "sen_a103000000000017",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "instead",
+      "pos": "adverb",
+      "senseScopeKo": "앞서 언급한 일이나 대상 대신 다른 것을 택하여",
+      "meaningKo": "대신",
+      "example": {
+        "en": "The bus was full, so we walked instead.",
+        "ko": "버스가 만원이어서 우리는 대신 걸어갔다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "instead.adverb.alternative-action",
+        "recordSha256": "bffb679e8a44bb122f22ddb4a52fb6a440dae80608a1895783388c646b1c350a"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "abcd85178872fcd81fae28c3ca3c9c0853c8380454ff0377f5a78b6d4f272452",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "instead.adverb.alternative-action.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "instead.adverb.alternative-action.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "79ec6fee2121ac1e533ec1ab0c070aa8851950a6e95bad2fd2569657c2a2f846",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "instead.adverb.alternative-action.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "3ecb394ad8ddde421cafb1c76a5205a42f35652f66e065417c9ff53ea49052c8",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "instead.adverb.alternative-action.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "2c03b4707a85c1619cfe465698ae3220d5a4daaf86474aad1a67565a794bf23a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "instead.adverb.alternative-action.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "3bce47f6fe324103e276c3cce8d2732d81aa3d5f4704045647e33198edc9e619",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "instead.adverb.alternative-action.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000005",
+      "senseId": "sen_a103000000000005",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "journey",
+      "pos": "noun",
+      "senseScopeKo": "한 장소에서 다른 장소로 이동하는 여정",
+      "meaningKo": "여정",
+      "example": {
+        "en": "The journey through the mountains took two hours.",
+        "ko": "산을 가로질러 이동하는 데 두 시간이 걸렸다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "journey.noun.travel-between-places",
+        "recordSha256": "820800a91af85436e254bb31c1f0784791d95db87a8ffadcad57625aa05272c6"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "4e83001cd078db9d808ce0b881577f15469f1f7372b3a1b7df7c79afd090151f",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "journey.noun.travel-between-places.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "journey.noun.travel-between-places.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "c8eb1d095d6d46bdd7bf7f5f9daa2e393241dbed3b70f77b99209dea4a6fe10f",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "journey.noun.travel-between-places.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "a628a889fc1ee0caeb011b47777a7f9796496250f37f923d581a4698ea584968",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "journey.noun.travel-between-places.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "8674b21853a91c57731e28f1264ff54d560cfa9f8b692ea5af6647da2985a218",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "journey.noun.travel-between-places.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "df234082c5351fd94bd8b9ad7dd5d06be4b4bd8d9ca0e96d8a2308c5b01f7c80",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "journey.noun.travel-between-places.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "narrow",
+      "pos": "adjective",
+      "senseScopeKo": "가로 폭이 작은",
+      "meaningKo": "좁은",
+      "example": {
+        "en": "A narrow path led down to the lake.",
+        "ko": "좁은 길이 호수 쪽으로 이어져 있었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "narrow.adjective.small-width",
+        "recordSha256": "5f027e07dac8d9674198f58d3806abd7d2c1e385c6199bc0fde9b1b4781a0e6b"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "84ab7c2dc5ed259ca225d95c28ae76b7014396a564a633325184bf2b32e56633",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "narrow.adjective.small-width.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "narrow.adjective.small-width.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "b3326c97a09924ac01957c14507c377edde83d7fbeaa82062206235500326498",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "narrow.adjective.small-width.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "a07c49ef406df07df6d47a96bd35e77a7fc1e955fbad1561c007bc1ac76ee9f1",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "narrow.adjective.small-width.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "23c11a4abd1308644256ab4d9a58c94418c8505b9f1a6eb1d14da2915722caff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "narrow.adjective.small-width.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "56d85a3e68710dedf6b9f4ae5bd42ca5877c6f9c62f31f6fd42c1b0a889c58b0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "narrow.adjective.small-width.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000015",
+      "senseId": "sen_a103000000000015",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "nearby",
+      "pos": "adverb",
+      "senseScopeKo": "가까운 장소에 또는 가까운 장소에서",
+      "meaningKo": "근처에; 근처에서",
+      "example": {
+        "en": "We ate nearby after the meeting.",
+        "ko": "회의가 끝난 뒤 우리는 근처에서 식사했다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "nearby.adverb.at-short-distance",
+        "recordSha256": "d9778bec5d2fe1f0e1c569548c38d04a3837ef875516bee8aeacafd8f8d6415d"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "a0c585209a00bad703fd9164b47ae5987bf5bad637f50d014ac0ec9799e6b47a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearby.adverb.at-short-distance.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearby.adverb.at-short-distance.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "6ecf243fd7ac9946ca26cabb8c95e4a8bb6d505c2412eb3ee98a5873dbe665d4",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearby.adverb.at-short-distance.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "5548b6c91d521c3dbb2512dc734e88da19c11fe7a4c3d077e3aff635488a90b7",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearby.adverb.at-short-distance.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "75742bfe5dc1afb5960df111f6709b28f2687a958b3f3fe9d773e661aad2e024",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearby.adverb.at-short-distance.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "d3ab29e268258d94e77f29ac68cca0d3bc73b2816a6e360f0e66de93d023d39e",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearby.adverb.at-short-distance.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000016",
+      "senseId": "sen_a103000000000016",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "nearly",
+      "pos": "adverb",
+      "senseScopeKo": "어떤 상태나 수량에 거의 도달했음을 나타내어",
+      "meaningKo": "거의",
+      "example": {
+        "en": "The bottle was nearly empty.",
+        "ko": "병은 거의 비어 있었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "nearly.adverb.almost",
+        "recordSha256": "6de152e4853b39fefb9c8efb556e04311a06bb333927cf79b2d3d7cd6cfb6e5b"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "f4a3daca510f18c362f56850fad91e09ade4b5203ce13999a904df7a9f8a3b17",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearly.adverb.almost.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearly.adverb.almost.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "3c54ff0edb75b7ea1f01fa162b79aae32f07fd758334b264991866b807c5c38b",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearly.adverb.almost.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "783d894c1f0fbb7a57f1cbf56da7a00fd71caa5b4e43f11d0a9b8797170553a7",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearly.adverb.almost.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "e9e660e4c1c1db410448febee0125c7155dfc125b1d481b359dae22f47b48a95",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearly.adverb.almost.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "20af6841359db3e741c6fcd6eeecd89c2c672d34cd31ac1441e38e355d638d2f",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "nearly.adverb.almost.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000004",
+      "senseId": "sen_a103000000000004",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "neighbor",
+      "pos": "noun",
+      "senseScopeKo": "가까운 곳에 사는 사람",
+      "meaningKo": "이웃",
+      "example": {
+        "en": "Our neighbor watered the plants while we were away.",
+        "ko": "우리가 집을 비운 동안 이웃이 식물에 물을 주었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "neighbor.noun.nearby-resident",
+        "recordSha256": "abb0265f8505e2383623cb6b03184eadc0a5cdb674bf9ebc06ce8c60aca8e052"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "88c7d7b2c66b030b0727da5a6d7555ea6a0e47017c8654148f7027280360f62e",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "neighbor.noun.nearby-resident.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "neighbor.noun.nearby-resident.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "65795955878842dd50714cdc8d46c8c746decbc5e63790ca45148b1bc3841cf7",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "neighbor.noun.nearby-resident.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "8fe66e444c005d2037ece238d55fd79b997f2b3bfb37680d3b9cdd1eba1d760f",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "neighbor.noun.nearby-resident.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "b6bf2aafed989f3f6269be982b01db5efcb15463452d2976f9c53f373891337b",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "neighbor.noun.nearby-resident.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "67ab940c2ca3c05991bfe1993812f57bd03a57e3b3c32e9b9b3350653f712600",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "neighbor.noun.nearby-resident.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000011",
+      "senseId": "sen_a103000000000011",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "patient",
+      "pos": "adjective",
+      "senseScopeKo": "시간이 걸리거나 어려운 상황에서도 쉽게 짜증 내지 않는",
+      "meaningKo": "참을성 있는",
+      "example": {
+        "en": "Mina stayed patient as her younger brother tried to tie his shoes.",
+        "ko": "미나는 남동생이 신발 끈을 묶으려고 애쓰는 동안 참을성을 잃지 않았다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "patient.adjective.tolerant-waiting",
+        "recordSha256": "fb17d8f2404d23c92f0e77ec6c00fa36b384327691791b45140738966ec228a2"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "patient.adjective.tolerant-waiting.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "patient.adjective.tolerant-waiting.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "8839cc1f34988005f4cba4ec0ea1a7bb970c4747be7e91d26a4c8d5401bab463",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "patient.adjective.tolerant-waiting.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "67afcfd3f7126f2986e2177206e2deae0c505d3d24883b37861b52377e94eeb0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "patient.adjective.tolerant-waiting.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "6ddbdd9ff83bd96c473ce58dba40ffb03eefd758a19e19bb38ff68cba5e2daff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "patient.adjective.tolerant-waiting.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "5721e1b890ea07b2a5eba1b8bdfcba5ce111cc348c2b06cb60ac34531e5226ac",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "patient.adjective.tolerant-waiting.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000014",
+      "senseId": "sen_a103000000000014",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "rarely",
+      "pos": "adverb",
+      "senseScopeKo": "어떤 일이 자주 일어나지 않음을 나타내어",
+      "meaningKo": "좀처럼 ~하지 않다",
+      "example": {
+        "en": "We rarely eat out on weekdays.",
+        "ko": "우리는 평일에는 좀처럼 외식하지 않는다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "rarely.adverb.not-often",
+        "recordSha256": "9af191934b5a51a1e4f75b9a0e99854c7999e44c130de9f908ad84559e19b541"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "211a32f681aa7de137b98e8835946969e0551f7d734d4e8da0f85524c5924f9d",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "rarely.adverb.not-often.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "rarely.adverb.not-often.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "8fb4e7a91688b1bc9e3ed009257229a136d5d2c1e8a710f11b2dd6da7ba59ab0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "rarely.adverb.not-often.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "2662759d0d1ae143a4f7496f0d717b23941154f385d66ea98d7ac9afc56207cd",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "rarely.adverb.not-often.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "b3342a50cb19833db3cac50478dbbc1a018c5167832d543f000817a0b055c787",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "rarely.adverb.not-often.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "481224611b5df136a34ffaab6e58b349cc7fc9ca688b9bd64097be07ad213566",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "rarely.adverb.not-often.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000f",
+      "senseId": "sen_a10300000000000f",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "reliable",
+      "pos": "adjective",
+      "senseScopeKo": "기대한 대로 작동하거나 도움을 줄 것으로 믿을 수 있는",
+      "meaningKo": "믿을 수 있는",
+      "example": {
+        "en": "We need a reliable way to get to work on rainy days.",
+        "ko": "비 오는 날에도 믿고 이용할 수 있는 출근 방법이 필요하다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "reliable.adjective.dependable",
+        "recordSha256": "e62e57a8adbfc9546da1e70f86b9596d1aa6b4feee5a9028df53b6e639bdcb9c"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "2253880e66c2c13288a8367e1839f8df239924e029cada94f34fcd52c6201c6a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "reliable.adjective.dependable.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "reliable.adjective.dependable.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "d55e91da8a1b01e47e4b81ce20bd3328aaeb8abd48cd26ec9d3d95c7fa671337",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "reliable.adjective.dependable.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "f3d714e297554093dfee61d338307f07494360d418fd9ee985edecbedf132a61",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "reliable.adjective.dependable.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "a3465c39d5bdf2e4d4cd1b4ff2dc46ba2c2a8d3d06608d9b52dfc6ceb22543d9",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "reliable.adjective.dependable.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "45f542dcc8b2c782376479d39d5612853fb99cc2fe38b7b57ea08a6cd625db29",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "reliable.adjective.dependable.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000018",
+      "senseId": "sen_a103000000000018",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "safely",
+      "pos": "adverb",
+      "senseScopeKo": "위험이나 피해가 없이",
+      "meaningKo": "안전하게",
+      "example": {
+        "en": "We arrived safely before midnight.",
+        "ko": "우리는 자정 전에 안전하게 도착했다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "safely.adverb.without-harm",
+        "recordSha256": "62a76b9003e7bfb59add364eff115c5a34a84c0ac5f73c18d852426e826b3a89"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "ccabdd8db87f55e394b359ed1c10fa255b9dccbd97a89b9d6b7247454b19ece2",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "safely.adverb.without-harm.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "d6877fa9a2b2d599705e9fcb1141cb758f6ae2c31aa2694f83d12d53c7dbd3d6",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "safely.adverb.without-harm.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "620c194ca164ce86d6c9e0ae2c5f1cc21f9a4986b1c0a3f50729a9c0fe924f5b",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "safely.adverb.without-harm.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "659e3b7fe6f4d8a180ebd02bef7721cd61e0ae95d9980404306a56dea15c51d4",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "safely.adverb.without-harm.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "bbf5a05086747916d390110ff5f56398700c52c4b8f5ce5c21610d4480c617f3",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "safely.adverb.without-harm.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "0241695ad7178c1aff6d7b1c5af95212f1715e317cbb5b703cf141884a3656a0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "safely.adverb.without-harm.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000001",
+      "senseId": "sen_a103000000000001",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "shelter",
+      "pos": "noun",
+      "senseScopeKo": "비바람이나 위험을 피할 수 있는 장소",
+      "meaningKo": "대피소",
+      "example": {
+        "en": "The hikers rested in a shelter while the wind was strong.",
+        "ko": "바람이 세게 부는 동안 등산객들은 대피소에서 쉬었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "shelter.noun.place-protection",
+        "recordSha256": "c376e2e54f873e72ea2a4917d5e2509aed2d3850e7c4b32ccd0c8a9b45e10cc8"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "1d25b0df4ca6cf8963a7d82cc11f740065293a2575a1f793c2d50fee158e8908",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "shelter.noun.place-protection.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "ee6cded62768e6c16d3827858c031126ddf50060a94cbf7a9189a28919686bf5",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "shelter.noun.place-protection.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "e456f373742979117af405e40985e9939f6feb3fcbf9434082869356f471709c",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "shelter.noun.place-protection.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "ff26129bf1ad901b605780ba209d1be376c98965d40c82b1e300f7a1e59059d4",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "shelter.noun.place-protection.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "216e4565b7acb02680d94c0587aa9884c6b726a7251f679946a67a65f65347d9",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "shelter.noun.place-protection.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "664b6cb4ff97ab375ee124dec7fe8a248a405c716974b137835bf83f463d6b42",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "shelter.noun.place-protection.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000009",
+      "senseId": "sen_a103000000000009",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "stretch",
+      "pos": "verb",
+      "senseScopeKo": "신체의 일부를 길게 뻗다",
+      "meaningKo": "쭉 뻗다",
+      "example": {
+        "en": "She stretched her arms above her head.",
+        "ko": "그녀는 두 팔을 머리 위로 쭉 뻗었다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "stretch.verb.extend-body-part",
+        "recordSha256": "e7bc2de9016de9c38bf88a5c4aed9db6f78f2884d3444608ae6457e00384e208"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "116425a10c24fb172207e676e3845fd262e1b31a331abf7225d4b3df0546697b",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "stretch.verb.extend-body-part.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "stretch.verb.extend-body-part.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "92d2f3b4ef73e36360a3053c4c655ba661ffde5ab43b27d7abdd3912434ea069",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "stretch.verb.extend-body-part.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "c414ca69fa9f5b45c782b0d996d38614a79d06e6511926c05bdf46519c263a1c",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "stretch.verb.extend-body-part.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "46aaf92bc01e39eb63185312a3c7e45b06bdd8cb43315420aee04663b00eb148",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "stretch.verb.extend-body-part.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "5f958a7f25d71243de20912bb0b651897e38dbd9fb77e873c1404a0eb64ea5c9",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "stretch.verb.extend-body-part.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000012",
+      "senseId": "sen_a103000000000012",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "sturdy",
+      "pos": "adjective",
+      "senseScopeKo": "쉽게 부서지거나 흔들리지 않을 만큼 튼튼한",
+      "meaningKo": "튼튼한",
+      "example": {
+        "en": "The sturdy shelf held all of our heavy books.",
+        "ko": "튼튼한 선반은 무거운 책을 모두 지탱했다."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "sturdy.adjective.physically-strong",
+        "recordSha256": "25ed821ea09db06ec7eb91fa3f1eda2640f02c6d2b0fad53cb0a330c50b297f4"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "8ea3fd0bf0a66dd07dea1994f13186127afebb0b465fb4557645772dad88a86a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "sturdy.adjective.physically-strong.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "6d389de27e5d2abe73aaa44a8b8f898f382e7704f0e6059b026694dd020dc4d0",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "sturdy.adjective.physically-strong.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "97ef93c6280d62ef5743e232256d97d98f5e00ed003df244768e47a39628db9c",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "sturdy.adjective.physically-strong.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "9a29f58847c186b2b1e45b1bf5bfc0251525b7f5657e199694b072932bccb4e3",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "sturdy.adjective.physically-strong.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "0d65f8dcf0bcad407625452d03f8954bf25fe8e7630c13c5baacfa09127621fb",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "sturdy.adjective.physically-strong.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "6a4a6c7bedeaefb6437c9a045db4785855a41ad6f5b75c84fcf13f01de15c59d",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "sturdy.adjective.physically-strong.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000007",
+      "senseId": "sen_a103000000000007",
+      "identityStatus": "PERMANENT_RESERVED_INTERNAL",
+      "contentRevision": 1,
+      "headword": "whisper",
+      "pos": "verb",
+      "senseScopeKo": "목소리를 매우 낮추어 말하다",
+      "meaningKo": "속삭이다",
+      "example": {
+        "en": "Please whisper while the baby is asleep.",
+        "ko": "아기가 자는 동안에는 속삭여 주세요."
+      },
+      "pronunciation": null,
+      "cefr": null,
+      "frequency": null,
+      "source": {
+        "sourceKey": "alpha03-original-general-english-20261207-v1",
+        "locator": "whisper.verb.speak-quietly",
+        "recordSha256": "193e5337843e7fd99ef1d10ace7d50d66d7abfe30d5e5549d909dfa036e7523e"
+      },
+      "fieldReview": {
+        "headword": {
+          "valueSha256": "b5aecc3e4840ede55d3b00b080033e93958810452c0b51ad04651bf35468040e",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "whisper.verb.speak-quietly.headword",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "pos": {
+          "valueSha256": "8a2b49b006c72755f21f9d8e8b2bcf4fa20678a466bf4781b7117b230f60afff",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "whisper.verb.speak-quietly.pos",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "senseScopeKo": {
+          "valueSha256": "55ef26262297abf89ed376328b3a0fe3688f7479f02d0c11fc6f91381556a113",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "whisper.verb.speak-quietly.senseScopeKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "meaningKo": {
+          "valueSha256": "77d0d6988105355512ce33809dd3229f9dc57d639ece39d6415edea9c2da8d99",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "whisper.verb.speak-quietly.meaningKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleEn": {
+          "valueSha256": "7c87a705549145e58f2627460734b7157c52fea5e7a74a504187c6f5ea6af381",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "whisper.verb.speak-quietly.exampleEn",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        },
+        "exampleKo": {
+          "valueSha256": "9d0953a37459de02de026e7a7e57ceaedc574171a0f8b8c69b98906e3e77785a",
+          "sourceKey": "alpha03-original-general-english-20261207-v1",
+          "locator": "whisper.verb.speak-quietly.exampleKo",
+          "rights": "HOLD",
+          "automated": "STRUCTURAL_VALIDATION_ONLY",
+          "ai": "SELF_REVIEW_ACCEPTED_FOR_INTERNAL_DRAFT",
+          "human": "NOT_RUN"
+        }
+      },
+      "rights": "HOLD",
+      "releaseStatus": "HOLD",
+      "activation": false
+    }
+  ]
+}
