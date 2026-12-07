@@ -42,6 +42,19 @@ test("no authority/reload/reboot/regression and wall jumps: hold or same canonic
  for(const wall of [T+30*DAY,T-DAY,NaN])assert.equal(view(h.r,h.a,R(10000,"page-A",wall)).time.nowMs,now);
  const b=R(0,"page-B"),newAnchor=A(b,T+DAY);assert.equal(view(h.r,newAnchor,R(100,"page-B")).time.status,"eligible-time");
  assert.equal(JSON.stringify(h.r),before);
+ const reopened=JSON.parse(before),q=harness(h.a,reopened),cardId=q.prepare(100),e=q.issue({kind:"grade",cardId,grade:"good"}),saved=JSON.stringify(q.r);
+ assert.equal(capture(q.r,e,null,R(1000)).reason,"no-anchor");
+ const cap=capture(q.r,e,h.a,R(1000));assert.equal(cap.status,"captured");
+ assert.equal(transition(q.r,e,cap,null,R(1020)).reason,"anchor-changed");
+ assert.equal(transition(q.r,e,cap,h.a,R(1020,"page-B")).reason,"continuity-lost");
+ assert.equal(JSON.stringify(q.r),saved);
+ // New verified-domain fixture reopens the same durable record. Cancel expired old pending
+ // under ordinary guard, then reprepare; no old grade is carried into the new domain.
+ const resumed=harness(newAnchor,JSON.parse(saved));resumed.run({kind:"cancel"},200);
+ const next=resumed.prepare(300);assert.equal(next,cardId);
+ resumed.run({kind:"grade",cardId:next,grade:"good"},1000);
+ assert.equal(resumed.r.snapshot.events.length,1);assert.equal(resumed.r.snapshot.world.credits,1);
+ assert.equal(resumed.r.snapshot.states[next].last,resumed.r.snapshot.events[0].occurredAtMs);
 });
 test("capture cannot cross anchor/domain, stale head, attempt identity or command identity",()=>{
  const h=harness();h.run({kind:"start"},10);const cardId=h.prepare(),e=h.issue({kind:"grade",cardId,grade:"again"}),c=capture(h.r,e,h.a,R(1000)),before=JSON.stringify(h.r);
