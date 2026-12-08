@@ -24,7 +24,10 @@ async function run(engine,name){
   for(const b of w.buildings){assert.deepEqual(qa.transforms[b.instanceId].position,b.pivot);assert.equal(qa.transforms[b.instanceId].rotationY,b.turn*Math.PI/2);}
   assert(qa.calls>0&&qa.triangles>0);
   if(camera===null)camera=qa.cameraState;else assert.deepEqual(qa.cameraState,camera,"fixed camera/viewport");
-  const png=await cv.screenshot({animations:"disabled"});
+  // Integer-aligned capture only: keep the canvas buffer/scale unchanged, move the scene
+  // temporarily above the page to avoid fractional CSS document coordinates and occlusion.
+  const previous=await p.locator("#scene").evaluate(el=>{const old=el.getAttribute("style"),w=el.clientWidth,h=el.clientHeight;Object.assign(el.style,{position:"fixed",left:"31px",top:"100px",width:w+"px",height:h+"px",zIndex:"1000",background:"#080e19"});return old;});
+  let png;try{const rect=await cv.boundingBox();assert.deepEqual([rect.x,rect.y,rect.width,rect.height],[31,100,...camera.buffer]);png=await cv.screenshot({animations:"disabled"});await fs.writeFile(new URL(name+"-"+label+".png",dir),png);}finally{await p.locator("#scene").evaluate((el,old)=>{if(old===null)el.removeAttribute("style");else el.setAttribute("style",old);},previous);}
   const pix=await p.evaluate(async url=>{const im=new Image();im.src=url;await im.decode();const cv=document.createElement("canvas");cv.width=im.naturalWidth;cv.height=im.naturalHeight;const x=cv.getContext("2d");x.drawImage(im,0,0);const a=x.getImageData(0,0,cv.width,cv.height).data;let bright=0,black=0;const colors=new Set();for(let i=0;i<a.length;i+=4){const m=Math.max(a[i],a[i+1],a[i+2]);if(m>=80)bright++;if(m<=5)black++;colors.add((a[i]>>4)*256+(a[i+1]>>4)*16+(a[i+2]>>4));}return {width:cv.width,height:cv.height,bright:bright/(cv.width*cv.height),black:black/(cv.width*cv.height),colors:colors.size};},"data:image/png;base64,"+png.toString("base64"));
   assert(pix.bright>=.02&&pix.colors>=12&&pix.black<.95,"blank frame "+label+JSON.stringify(pix));assert.deepEqual([pix.width,pix.height],camera.buffer);
   const image=name+"-"+label+".png";await fs.writeFile(new URL(image,dir),png);
