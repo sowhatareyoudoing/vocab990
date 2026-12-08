@@ -1,0 +1,40 @@
+name: WOR12D ALPHA04 meaning learning targeted verification
+on:
+  push:
+    branches: [integration/wor12d-alpha04-learning-01]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Scope and frozen engine pins
+        run: |
+          git diff --exit-code 83e738dcea3814a58421a0b207bd8cf96bd6d33e -- . ':!wor12d/arch-01/src/core-loop/transaction.mjs' ':!wor12d/alpha04-learning-01/**' ':!.github/workflows/wor12d-alpha04-learning-01.yml'
+          test "$(git hash-object wor12d/learning/engine.mjs)" = fe4886adc3f289c0669920e30c0ec5faa9156c05
+          test "$(git hash-object wor12d/learning/commit-guard.mjs)" = c43be9035d37531118c97d835f8c8e810c774088
+          test "$(git hash-object wor12d/world-01/engine.mjs)" = f208eaf0d58086ff2ca9fa2dda67a84b1ff49705
+          test "$(git hash-object wor12d/lexicon/alpha04-refine-01/catalog.json)" = def47ff0d8f43706ebc1fe3b816a6722278f10c8
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Compatibility and namespace contract
+        run: |
+          git show 83e738dcea3814a58421a0b207bd8cf96bd6d33e:wor12d/arch-01/src/core-loop/transaction.mjs > wor12d/arch-01/src/core-loop/transaction.frozen.mjs
+          node --test wor12d/alpha04-learning-01/contract.test.mjs
+          rm wor12d/arch-01/src/core-loop/transaction.frozen.mjs
+      - name: Build isolated owner-only page
+        working-directory: wor12d/alpha04-learning-01/
+        run: node ../arch-01/node_modules/vite/bin/vite.js build
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Actual browser learning and storage
+        working-directory: wor12d/alpha04-learning-01/
+        run: node --test learning.browser.test.mjs

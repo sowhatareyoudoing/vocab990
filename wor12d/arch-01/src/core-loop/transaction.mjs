@@ -11,8 +11,10 @@ const exact=(v,keys)=>v!==null&&typeof v==="object"&&!Array.isArray(v)&&[Object.
 function eq(a,b){if(Object.is(a,b))return true;if(!a||!b||typeof a!=="object"||typeof b!=="object"||Array.isArray(a)!==Array.isArray(b))return false;if(Array.isArray(b))return a.length===b.length&&Reflect.ownKeys(a).length===a.length+1&&b.every((v,i)=>Object.hasOwn(a,i)&&eq(a[i],v));return exact(a,Object.keys(b))&&Object.keys(b).every(k=>eq(a[k],b[k]));}
 const clone=structuredClone;
 export const dayLabel=t=>new Date(dayIndex(t,OFFSET)*DAY).toISOString().slice(0,10);
-const pin=Object.freeze({learn:"ea705c4587622bc591b5a39dea6d17ccc51fde3e",world:"7cb9e9352de32ba88c3711d02f11cfcc8dbe72e2",model:POLICY.model,policy:POLICY.id,guard:GUARD_VERSION,worldPolicy:WORLD_POLICY,catalog:"arch03-synthetic-12-v1",offsetMinutes:OFFSET,attemptTtlMs:ATTEMPT_TTL});
-const catalog=new Map(fixtureCatalog);
+import {buildCatalog} from "../../../core/domain.mjs";
+function makeCore(activeCatalog,catalogPin){
+const pin=Object.freeze({learn:"ea705c4587622bc591b5a39dea6d17ccc51fde3e",world:"7cb9e9352de32ba88c3711d02f11cfcc8dbe72e2",model:POLICY.model,policy:POLICY.id,guard:GUARD_VERSION,worldPolicy:WORLD_POLICY,catalog:catalogPin,offsetMinutes:OFFSET,attemptTtlMs:ATTEMPT_TTL});
+const catalog=new Map(activeCatalog);
 const initial=()=>({schema:4,pin:{...pin},revision:0,lastCommandAtMs:null,lastCommittedAtMs:null,lastAcceptedAtMs:null,commands:[],events:[],states:{},audits:[],day:null,exposed:[],session:null,pending:null,world:initialWorld()});
 function shape(c){
  const keys={start:["id","kind"],end:["id","kind"],cancel:["id","kind"],expose:["id","kind","cardId"],prepare:["id","kind","cardId","unaided"],recall:["id","kind","attemptId","event"],world:["id","kind","expectedWorldRevision","payload"]};
@@ -23,12 +25,12 @@ function shape(c){
 }
 function clock(s,now){ok(time(now)&&(s.lastCommandAtMs===null||now>=s.lastCommandAtMs),"clock-rollback");}
 function context(s,now,active=catalog){return {catalog:active,states:new Map(Object.entries(s.states)),lastCommittedAtMs:s.lastCommittedAtMs,lastAcceptedAtMs:s.lastAcceptedAtMs,nowMs:now,offsetMinutes:OFFSET,day:s.day||{index:dayIndex(now,OFFSET),attempts:0,newCards:0},session:s.session};}
-export function plan(s,now,active=catalog){
+function plan(s,now,active=catalog){
  clock(s,now);const today=dayIndex(now,OFFSET),day=s.day?.index===today?s.day:{index:today,attempts:0,newCards:0};
  if(!s.session)return {day,remainingSession:0,next:null,reviewCardIds:[],newCardIds:[]};
  const p=planGuarded(context(s,now,active));return {...p,day,remainingSession:30-s.session.attempts,next:p.reviewCardIds[0]??p.newCardIds[0]??null};
 }
-export function pendingIssue(s,now,active=catalog){
+function pendingIssue(s,now,active=catalog){
  if(!s.pending)return null;
  clock(s,now);if(dayIndex(s.pending.preparedAtMs,OFFSET)!==dayIndex(now,OFFSET))return "attempt-day-changed";
  if(now-s.pending.preparedAtMs>=ATTEMPT_TTL)return "attempt-expired";
@@ -91,7 +93,7 @@ function apply(n,c,now,replay=null){
  }
  n.commands.push({command:clone(c),acceptedAtMs:now});n.lastCommandAtMs=now;n.revision++;return n;
 }
-export function validate(s){
+function validate(s){
  ok(s&&s.schema===4&&eq(s.pin,pin)&&Number.isSafeInteger(s.revision)&&Array.isArray(s.commands)&&s.commands.length===s.revision&&s.revision<=MAX_COMMANDS,"snapshot-invalid-or-pin");
  const n=initial(),ids=new Set(),events=new Set(),worldEntries=[];
  for(const x of s.commands){ok(exact(x,["command","acceptedAtMs"]),"journal-shape");const c=x.command;shape(c);ok(!ids.has(c.id),"command-id-conflict");ids.add(c.id);
@@ -102,13 +104,25 @@ export function validate(s){
  n.world=validateWorld(s.world);ok(eq(n.world.journal,worldEntries),"world-journal-mismatch");
  ok(eq(s,n),"snapshot-projection-mismatch");return s;
 }
-export function stage(s,c,expected,now){
+function stage(s,c,expected,now){
  validate(s);if(duplicate(s,c,now))return {status:"duplicate",snapshot:s};
  ok(s.revision===expected,"revision-conflict");ok(s.revision<MAX_COMMANDS,"fixture-limit");
  return {status:"staged",snapshot:apply(clone(s),c,now)};
 }
-export function readback(s,c,now){validate(s);return duplicate(s,c,now)?{status:"duplicate",snapshot:s}:null;}
-export function historicalRetry(s,c,now,active){validate(s);return duplicate(s,c,now,active);}
-export function backup(s){validate(s);return JSON.stringify({format:"wor12d-core-loop-synthetic",version:1,snapshot:s});}
-export function parseBackup(raw){ok(typeof raw==="string"&&raw.length<=32000000,"backup-size");const b=JSON.parse(raw);ok(exact(b,["format","version","snapshot"])&&b.format==="wor12d-core-loop-synthetic"&&b.version===1,"backup-format");return clone(validate(b.snapshot));}
-export {initial,estimatedRetention,POLICY};
+function readback(s,c,now){validate(s);return duplicate(s,c,now)?{status:"duplicate",snapshot:s}:null;}
+function historicalRetry(s,c,now,active){validate(s);return duplicate(s,c,now,active);}
+function backup(s){validate(s);return JSON.stringify({format:"wor12d-core-loop-synthetic",version:1,snapshot:s});}
+function parseBackup(raw){ok(typeof raw==="string"&&raw.length<=32000000,"backup-size");const b=JSON.parse(raw);ok(exact(b,["format","version","snapshot"])&&b.format==="wor12d-core-loop-synthetic"&&b.version===1,"backup-format");return clone(validate(b.snapshot));}
+return Object.freeze({initial,plan,pendingIssue,validate,stage,readback,historicalRetry,backup,parseBackup});
+
+}
+const legacy=makeCore(fixtureCatalog,"arch03-synthetic-12-v1");
+export const {initial,plan,pendingIssue,validate,stage,readback,historicalRetry,backup,parseBackup}=legacy;
+export {estimatedRetention,POLICY};
+// Only the bounded ALPHA04 synthetic namespace is accepted. Real lexical IDs are rejected.
+export function createSyntheticCore(descriptors){
+ const map=buildCatalog(descriptors);ok(map.size>0&&map.size<=10,"synthetic-count");
+ for(const c of map.values())ok(c.contentRevision===1&&[c.lexemeId,c.senseId,c.cardId].every(v=>/^(lex|sen|crd)_fa0400000001[0-9a-f]{4}$/.test(v)),"synthetic-runtime-namespace");
+ const pin="alpha04-learning-test-v1:"+JSON.stringify([...map.values()].sort((a,b)=>a.cardId.localeCompare(b.cardId)).map(c=>[c.lexemeId,c.senseId,c.cardId,c.promptKind,c.contentRevision]));
+ return makeCore(map,pin);
+}
