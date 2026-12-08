@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "version": "alpha05-answer-refine-v1",
+  "mode": "INACTIVE_RESEARCH_ONLY",
+  "baseCommit": "b3c92839711b2ac13459eeaaf33a40ac60051b9d",
+  "baseCandidateBlob": "51ae421d8c7c981481cb9d0849825b6d20cc40ee",
+  "baseCandidateSha256": "5a7657c617f9737fa4794a2834e4e92e28361cd543ca1afeda521f6ba61de62e",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7519158883",
+  "qaReview": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+  "date": "2026-12-08 KST",
+  "counts": {
+    "questions": 24,
+    "priorCandidates": 55,
+    "addedCandidates": 8,
+    "candidates": 63,
+    "changedSenses": 7,
+    "unchangedSenses": 17,
+    "contrasts": 48,
+    "reservedIds": 48,
+    "runtimeCards": 0
+  },
+  "priorEvidence": "05 reviewed existing 24 questions, 55 positives and 48 contrasts; no new full review",
+  "newEvidence": "05 explicit recommended expressions; implementation recheck NOT_RUN",
+  "normalization": "NFC_ASCII_OUTER_SPACES_ONLY_V1",
+  "assessment": "OFFLINE_CANDIDATE_COMPARISON_ONLY",
+  "activation": false,
+  "releaseEligible": false,
+  "human": "NOT_RUN",
+  "rights": "HOLD",
+  "changes": [
+    {
+      "headword": "gentle",
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "lexicalDraftRevision": 2,
+      "sourceRecordSha256": "d89a5b5b1618022544942745d7f1782a0ff7e81226ec1442b79ad57be3d5acce",
+      "before": [
+        "부드러운",
+        "거칠지 않은",
+        "힘을 주지 않는"
+      ],
+      "added": [
+        "부드럽다"
+      ],
+      "after": [
+        "부드러운",
+        "거칠지 않은",
+        "힘을 주지 않는",
+        "부드럽다"
+      ],
+      "originalScopeNoteKo": "화면을 닦는 접촉의 약한 압력; 온화한 성품·경사 의미는 이 문항에서 채점 후보 아님.",
+      "refinementNoteKo": "접촉의 성질을 나타내는 형용사의 자연스러운 기본형.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    },
+    {
+      "headword": "gradually",
+      "lexemeId": "lex_a103000000000013",
+      "senseId": "sen_a103000000000013",
+      "lexicalDraftRevision": 1,
+      "sourceRecordSha256": "d5cd9fbf341d643d0d542e9de4536bedb7ab835f1901c58fa2ce5d3e6bf07d04",
+      "before": [
+        "점차",
+        "점점",
+        "서서히",
+        "조금씩"
+      ],
+      "added": [
+        "차츰"
+      ],
+      "after": [
+        "점차",
+        "점점",
+        "서서히",
+        "조금씩",
+        "차츰"
+      ],
+      "originalScopeNoteKo": "시간이 흐르며 조금씩 변화; 일정 속도나 특정 기간을 뜻하지 않음.",
+      "refinementNoteKo": "시간에 따라 조금씩 변화하는 문맥의 자연스러운 부사.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    },
+    {
+      "headword": "narrow",
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "lexicalDraftRevision": 2,
+      "sourceRecordSha256": "d87b75ed68f0594c029a792c5468f1852a21870bb5782016424b617a89cea054",
+      "before": [
+        "좁은",
+        "폭이 좁은"
+      ],
+      "added": [
+        "좁다"
+      ],
+      "after": [
+        "좁은",
+        "폭이 좁은",
+        "좁다"
+      ],
+      "originalScopeNoteKo": "길의 폭; 문장의 내려가는 경사는 별도 문맥이며 narrow의 뜻이 아님.",
+      "refinementNoteKo": "길의 폭을 나타내는 형용사의 기본형; 경사 의미는 아님.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    },
+    {
+      "headword": "nearby",
+      "lexemeId": "lex_a103000000000015",
+      "senseId": "sen_a103000000000015",
+      "lexicalDraftRevision": 1,
+      "sourceRecordSha256": "d9778bec5d2fe1f0e1c569548c38d04a3837ef875516bee8aeacafd8f8d6415d",
+      "before": [
+        "근처에서",
+        "가까운 곳에서"
+      ],
+      "added": [
+        "근처에",
+        "근처"
+      ],
+      "after": [
+        "근처에서",
+        "가까운 곳에서",
+        "근처에",
+        "근처"
+      ],
+      "originalScopeNoteKo": "식사 장소를 수식하는 부사; 표시 뜻의 근처에는 다른 문맥에서 가능하지만 이 질문에서는 미등록 검토 대상.",
+      "refinementNoteKo": "단어 의미를 짧게 답하는 질문에서는 허용 후보. 문장 전체 번역에서는 기존 근처에서가 자연스럽다.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    },
+    {
+      "headword": "patient",
+      "lexemeId": "lex_a103000000000011",
+      "senseId": "sen_a103000000000011",
+      "lexicalDraftRevision": 1,
+      "sourceRecordSha256": "fb17d8f2404d23c92f0e77ec6c00fa36b384327691791b45140738966ec228a2",
+      "before": [
+        "참을성 있는",
+        "인내심 있는",
+        "인내심이 있는"
+      ],
+      "added": [
+        "참을성이 있다"
+      ],
+      "after": [
+        "참을성 있는",
+        "인내심 있는",
+        "인내심이 있는",
+        "참을성이 있다"
+      ],
+      "originalScopeNoteKo": "stayed patient의 형용사; 명사 환자 제외.",
+      "refinementNoteKo": "기다리며 참는 형용사 의미의 자연스러운 서술형; 환자 의미 제외.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    },
+    {
+      "headword": "stretch",
+      "lexemeId": "lex_a103000000000009",
+      "senseId": "sen_a103000000000009",
+      "lexicalDraftRevision": 1,
+      "sourceRecordSha256": "e7bc2de9016de9c38bf88a5c4aed9db6f78f2884d3444608ae6457e00384e208",
+      "before": [
+        "쭉 뻗다",
+        "길게 뻗다"
+      ],
+      "added": [
+        "뻗다"
+      ],
+      "after": [
+        "쭉 뻗다",
+        "길게 뻗다",
+        "뻗다"
+      ],
+      "originalScopeNoteKo": "팔을 길게 뻗는 타동사; 시간·재료 늘어남 의미 제외.",
+      "refinementNoteKo": "팔을 뻗는 타동사 문맥의 기본형.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    },
+    {
+      "headword": "sturdy",
+      "lexemeId": "lex_a103000000000012",
+      "senseId": "sen_a103000000000012",
+      "lexicalDraftRevision": 1,
+      "sourceRecordSha256": "25ed821ea09db06ec7eb91fa3f1eda2640f02c6d2b0fad53cb0a330c50b297f4",
+      "before": [
+        "튼튼한",
+        "견고한"
+      ],
+      "added": [
+        "튼튼하다"
+      ],
+      "after": [
+        "튼튼한",
+        "견고한",
+        "튼튼하다"
+      ],
+      "originalScopeNoteKo": "선반의 물리적 견고함; 단순히 무거운 것과 구분.",
+      "refinementNoteKo": "선반의 물리적 견고함을 나타내는 기본형.",
+      "qaRecommendation": "https://github.com/sowhatareyoudoing/vocab990/pull/70#issuecomment-7519054669",
+      "editor": "04 ChatGPT",
+      "reviewStatus": "RECOMMENDED_BY_05_APPLIED_PENDING_TARGETED_RECHECK",
+      "human": "NOT_RUN",
+      "rights": "HOLD"
+    }
+  ]
+}
