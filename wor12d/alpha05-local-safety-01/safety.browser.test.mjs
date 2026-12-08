@@ -17,9 +17,16 @@ async function run(engine,name){
   await cmd(p,{kind:"grade",cardId:card,grade:"again"},R(1000),R(1020));const paid=await read(p);assert.equal(paid.snapshot.world.credits,1);assert.equal(paid.snapshot.states[card].due,T+601000);
   const out=await cmd(p,{kind:"end"},R(2000,"A",T+30*DAY),R(0,"B",T+2000));assert.equal(out.outcome,"hold");const held=await read(p);assert.deepEqual(held.snapshot,paid.snapshot);assert.equal(held.journal.length,paid.journal.length+2);assert.equal(held.clock.latch,"wall-discontinuity");assert.equal(held.clock.lost,true);assert.equal(held.safety.guard,null);
   const retry=paid.journal.findLast(x=>x.receipt).action.envelope;const calls=await p.evaluate(()=>window.calls);const dup=await p.evaluate(e=>a.retry(e),retry);assert.equal(dup.duplicate,true);assert.equal(await p.evaluate(()=>window.calls),calls);assert.deepEqual(await read(p),held);
-  const reject=await clock(p,"recheck",R(3000),true);assert.equal(reject.reason,"wall-discontinuity");const end=await read(p);assert.equal(end.clock.lost,true);assert.deepEqual(end.snapshot,paid.snapshot);
+  const reject=await clock(p,"recheck",R(3000),true);assert.equal(reject.reason,"continuity-lost");const end=await read(p);assert.equal(end.clock.lost,true);assert.deepEqual(end.snapshot,paid.snapshot);
   await p.reload();await p.waitForFunction(()=>window.safetyTest);await p.evaluate(async()=>{window.a=await safetyTest.connect("primary",{testOnly:true});window.calls=0});assert.equal(await p.evaluate(()=>a.get().plan),null);assert.deepEqual(await read(p),end);
   const raw=await p.evaluate(()=>a.backup());await p.evaluate(async raw=>{const restored=await safetyTest.connect("restored",{testOnly:true,restore:raw});restored.close()},raw);assert.deepEqual((await read(p,"restored")).clock,end.clock);assert.deepEqual((await read(p,"restored")).snapshot,end.snapshot);
+ });
+ await scenario(async(p)=>{
+  await open(p);await start(p);const before=await read(p);
+  // No commit sample was acquired: do not invent one or invoke lazy callback.
+  const count=await p.evaluate(()=>calls);
+  const out=await p.evaluate(()=>a.dispatch({kind:"end"},()=>{calls++;return {capture:{domain:"A",continuous:true,wall:0,before:100,after:100}}},()=>{calls+=100;return null}));
+  assert.equal(out.outcome,"hold");assert.equal(await p.evaluate(()=>calls),count+1);const after=await read(p);assert.equal(after.journal.length,before.journal.length+1);assert.deepEqual(after.snapshot,before.snapshot);assert.equal(after.clock.latch,"wall-discontinuity");
  });
  await scenario(async(p,c)=>{
   await open(p);await start(p);const old=await read(p);
@@ -40,12 +47,19 @@ async function run(engine,name){
   const e=before.journal.findLast(x=>x.receipt).action.envelope;assert.equal((await p.evaluate(e=>a.retry(e),e)).duplicate,true);assert.deepEqual(await read(p),guard);
  });
  await scenario(async(p)=>{
+  await open(p);const before=await read(p);
+  // Failed reservation readback: no observation callback may run.
+  await p.evaluate(()=>{const put=IDBObjectStore.prototype.put,get=IDBObjectStore.prototype.get;let armed=false;IDBObjectStore.prototype.put=function(...args){const v=put.apply(this,args),tx=this.transaction,done=tx.oncomplete;tx.oncomplete=function(e){armed=true;return done.call(this,e)};return v};IDBObjectStore.prototype.get=function(...args){if(armed&&this.transaction.mode==="readonly"){armed=false;throw new DOMException("arm readback","UnknownError")}return get.apply(this,args)}});
+  const n=await p.evaluate(()=>calls);const code=await p.evaluate(async()=>{try{await a.clock("observe",()=>{calls++;return null});return "accepted"}catch(e){return e.code}});assert.equal(code,"COMMIT_UNCONFIRMED");assert.equal(await p.evaluate(()=>calls),n);const guard=await read(p);assert(guard.safety.guard);assert.deepEqual(guard.snapshot,before.snapshot);assert.deepEqual(guard.journal,before.journal);
+  await p.evaluate(()=>a.reconcile());assert.equal(await p.evaluate(()=>a.get().reason),"unresolved-observation");assert.deepEqual(await read(p),guard);assert.equal(await p.evaluate(()=>calls),n);
+ });
+ await scenario(async(p)=>{
   await open(p);await start(p);const before=await read(p);
   // Fault the readback of the final transaction, not reservation.
   const error=await p.evaluate(async()=>{try{await a.clock("observe",()=>{calls++;const put=IDBObjectStore.prototype.put,get=IDBObjectStore.prototype.get;let armed=false;IDBObjectStore.prototype.put=function(...args){const v=put.apply(this,args),tx=this.transaction,done=tx.oncomplete;tx.oncomplete=function(e){armed=true;return done.call(this,e)};return v};IDBObjectStore.prototype.get=function(...args){if(armed&&this.transaction.mode==="readonly"){armed=false;throw new DOMException("readback","UnknownError")}return get.apply(this,args)};return {domain:"A",continuous:true,wall:0,before:100,after:100}});return "accepted"}catch(e){return e.code}});assert.equal(error,"COMMIT_UNCONFIRMED");const persisted=await read(p);assert.equal(persisted.clock.latch,"wall-discontinuity");assert.deepEqual(persisted.snapshot,before.snapshot);assert.equal(persisted.safety.guard,null);assert(await p.evaluate(()=>a.hasPending()));
   const count=await p.evaluate(()=>calls);await p.evaluate(()=>a.reconcile());assert.deepEqual(await read(p),persisted);assert.equal(await p.evaluate(()=>calls),count);assert.equal(await p.evaluate(()=>a.get().plan),null);
  });
- console.log("ALPHA05_LOCAL_SAFETY_PASS "+JSON.stringify({engine:name,earlyHoldObservedCommit:true,staleBeforeSample:true,lossPersisted:true,crashReopenHold:true,readbackRecovery:true,exactRetryReadOnly:true,restoreAudit:true,paidPolicy:true}));
+ console.log("ALPHA05_LOCAL_SAFETY_PASS "+JSON.stringify({engine:name,earlyHoldObservedCommit:true,lazyNotSampled:true,armReadbackHold:true,staleBeforeSample:true,lossPersisted:true,crashReopenHold:true,readbackRecovery:true,exactRetryReadOnly:true,restoreAudit:true,paidPolicy:true}));
  }finally{await b?.close();await new Promise(r=>server.close(r));}
 }
 test("Chromium targeted safety delta",{timeout:180000},()=>run(chromium,"chromium"));test("WebKit targeted safety delta",{timeout:180000},()=>run(webkit,"webkit"));
