@@ -1,0 +1,38 @@
+name: WOR12D ALPHA06 V2 compatibility
+on:
+  push:
+    branches: [feature/wor12d-alpha06-voxel-compat-02]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 539cfdf369d650af6e745985a8dcfcc6bc0f00ee
+          path: .voxel-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: node --test wor12d/alpha05-core-01/voxel-compat.geometry.test.mjs
+      - run: node ../arch-01/node_modules/vite/bin/vite.js build
+        working-directory: wor12d/alpha05-core-01
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - run: node --test wor12d/alpha05-core-01/voxel-compat.browser.test.mjs
+      - name: Preserve isolated evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: alpha06-voxel-compat-evidence
+          path: wor12d/alpha05-core-01/voxel-compat-evidence/
+          if-no-files-found: warn
+          retention-days: 30
