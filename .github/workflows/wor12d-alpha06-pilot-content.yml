@@ -1,0 +1,33 @@
+name: WOR12D ALPHA06 pilot content
+on:
+  push:
+    branches: [feature/wor12d-alpha06-pilot-content-01]
+    paths: ['wor12d/lexicon/alpha06-pilot-content-01/**', '.github/workflows/wor12d-alpha06-pilot-content.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify pinned package and dry-run self-report flow
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin a5adcc4fd45b36ff1add7aa6c69dceed5a07adb5
+          export PILOT_ENGINE_ROOT="$RUNNER_TEMP/pilot-engine"
+          mkdir -p "$PILOT_ENGINE_ROOT/wor12d/core" "$PILOT_ENGINE_ROOT/wor12d/arch-01/src/core-loop"
+          git show a5adcc4fd45b36ff1add7aa6c69dceed5a07adb5:wor12d/core/domain.mjs > "$PILOT_ENGINE_ROOT/wor12d/core/domain.mjs"
+          git show a5adcc4fd45b36ff1add7aa6c69dceed5a07adb5:wor12d/arch-01/src/core-loop/content.mjs > "$PILOT_ENGINE_ROOT/wor12d/arch-01/src/core-loop/content.mjs"
+          node wor12d/lexicon/alpha06-pilot-content-01/pilot.cjs
+          node --test wor12d/lexicon/alpha06-pilot-content-01/pilot.test.cjs

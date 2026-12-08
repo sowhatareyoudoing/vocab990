@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "namespace": "a10600000000",
+  "status": "PROVISIONAL_INTERNAL_ONLY",
+  "policy": "Explicit reservation keyed by sense+promptKind, not derived at runtime or reused for another task; global registry approval required before activation.",
+  "records": [
+    {
+      "lexemeId": "lex_a103000000000001",
+      "senseId": "sen_a103000000000001",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000001",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000002",
+      "senseId": "sen_a103000000000002",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000002",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000003",
+      "senseId": "sen_a103000000000003",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000003",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000004",
+      "senseId": "sen_a103000000000004",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000004",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000005",
+      "senseId": "sen_a103000000000005",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000005",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000006",
+      "senseId": "sen_a103000000000006",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000006",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000007",
+      "senseId": "sen_a103000000000007",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000007",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000008",
+      "senseId": "sen_a103000000000008",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000008",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000009",
+      "senseId": "sen_a103000000000009",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000009",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000a",
+      "senseId": "sen_a10300000000000a",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a10600000000000a",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000b",
+      "senseId": "sen_a10300000000000b",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a10600000000000b",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000c",
+      "senseId": "sen_a10300000000000c",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a10600000000000c",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000d",
+      "senseId": "sen_a10300000000000d",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a10600000000000d",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000e",
+      "senseId": "sen_a10300000000000e",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a10600000000000e",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a10300000000000f",
+      "senseId": "sen_a10300000000000f",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a10600000000000f",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000010",
+      "senseId": "sen_a103000000000010",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000010",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000011",
+      "senseId": "sen_a103000000000011",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000011",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000012",
+      "senseId": "sen_a103000000000012",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000012",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000013",
+      "senseId": "sen_a103000000000013",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000013",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000014",
+      "senseId": "sen_a103000000000014",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000014",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000015",
+      "senseId": "sen_a103000000000015",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000015",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000016",
+      "senseId": "sen_a103000000000016",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000016",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000017",
+      "senseId": "sen_a103000000000017",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000017",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    },
+    {
+      "lexemeId": "lex_a103000000000018",
+      "senseId": "sen_a103000000000018",
+      "promptKind": "recognition",
+      "provisionalCardId": "crd_a106000000000018",
+      "status": "RESERVED_PILOT_ONLY",
+      "activation": false
+    }
+  ]
+}

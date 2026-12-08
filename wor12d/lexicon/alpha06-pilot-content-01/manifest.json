@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "100131ccc03c09818e2829e6ff50da4171b2cb43",
+  "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7520100941",
+  "sourcePins": {
+    "../alpha04-answer-01/answer-candidates.json": {
+      "blob": "51ae421d8c7c981481cb9d0849825b6d20cc40ee",
+      "sha256": "5a7657c617f9737fa4794a2834e4e92e28361cd543ca1afeda521f6ba61de62e"
+    },
+    "../alpha05-answer-refine-01/delta.json": {
+      "blob": "5aaa6b330ab8b12d66824e9e614c0d4d0fc22798",
+      "sha256": "9353772254f943556f9312a99e1dc0d86187e858fe0998b5c6deb82857936c76"
+    },
+    "../alpha05-answer-refine-01/refine-review.cjs": {
+      "blob": "f2569ba5e821de3ecc831655b0377c89d24e8eec",
+      "sha256": "49b8525f3c4bd194f0bc6eb8de210b9d3e53407897a5ee301d85603c178af6c4"
+    },
+    "../alpha04-refine-01/catalog.json": {
+      "blob": "def47ff0d8f43706ebc1fe3b816a6722278f10c8",
+      "sha256": "d398128f9e816a843678b6f3cc59e21c5d1ae21c297a724122d7dfc56bcfe18e"
+    },
+    "../alpha03-pilot/id-registry.json": {
+      "blob": "b46077ba2f24591c84b3db7c9eae05ccfdc84c70",
+      "sha256": "73cd45ecec316f518842e9f288d21b8f7061d760f9a9409c9d02e03af3f5a1f1"
+    },
+    "../alpha01/fixture.json": {
+      "blob": "bd6e8b67c9549289e2ae09dd311a4ee8127b0490",
+      "sha256": "72b853a45ebd1e4ea40293e2edb89d2da2c1886f7ad496db773a7d7ed3c9dabd"
+    },
+    "../web-preview01/fixture.json": {
+      "blob": "3cbe0f388b0b2884ce46d0a1f30e8902c426e6fd",
+      "sha256": "061671ebb149f41828d89f313b780b6b7e8ab8d89e7d6e64e5774915e254eaea"
+    },
+    "../alpha04-refine-01/review-history.json": {
+      "blob": "e01e43fed14e7a1f842065b4aeee25fe81e81b06",
+      "sha256": "6d29ed0b6faefe3c7e12d99beaf1037e60240974aecf17313c4c32ed5e41987b"
+    },
+    "../alpha05-answer-refine-01/qa05-answer-review.txt": {
+      "blob": "80198a492957ad7967d441374e1581eb3e55a9b0",
+      "sha256": "8c8084460b05bf973fae5c50d024243fd2245de69b36b610480b7f92eb1f0ce3"
+    }
+  },
+  "files": {
+    "pilot-package.json": {
+      "blob": "967ca13f1bac7bd095271a5258e95a96a057ab3d",
+      "sha256": "aaf7a153d5727c9f19b57de186bbe5cfec59d3cfd75c5fd83e9f2d84686d0e25",
+      "bytes": 168498
+    },
+    "card-reservations.json": {
+      "blob": "6765541d5f2b991f625a2ecb0848c41089fd8775",
+      "sha256": "4a616ff921ab038e3b4e3af91c3101f6276cdb8840e66dda28d3dc8b0ba878e2",
+      "bytes": 6211
+    },
+    "qa05-final-answer-review.txt": {
+      "blob": "4d6c27ffed08b49a6ae1b2ecd8daeb0e2d4d72fd",
+      "sha256": "9611f8469a6d6e2c6fac87e7e0dc95b278e20671590562fc9cb52c8ba5b344e4",
+      "bytes": 2238
+    },
+    "lead-approval.txt": {
+      "blob": "3aaf0cf33562dbb2aac3cd0e5a3f0d4d869a3fa5",
+      "sha256": "ce316c18a767986fb79fcc6a320c2cef3d7ebe6842aaa8137da73f71b46932f6",
+      "bytes": 5373
+    }
+  },
+  "engineReference": {
+    "commit": "a5adcc4fd45b36ff1add7aa6c69dceed5a07adb5",
+    "domainBlob": "d2800ed544b8b2040a0f405242e6dda4b4901c9a",
+    "coreContentBlob": "d2fe53232a4425ebf6a3e764e52f1e756125a43b",
+    "revisionContractBlob": "2cf771c680228bda689255d76e42d6bd13f731e9",
+    "localRecordBlob": "74483a4494d1100ea97174052ed45a708d82182e",
+    "scope": "Shape-only compatibility; existing fixed synthetic and low-ID gates unchanged."
+  },
+  "counts": {
+    "lexemes": 24,
+    "senses": 24,
+    "questions": 24,
+    "answerCandidates": 63,
+    "contrastExamples": 48,
+    "provisionalCardIds": 24,
+    "existingLexicalIds": 48,
+    "runtimeCards": 0
+  },
+  "rights": "HOLD",
+  "activation": false
+}
