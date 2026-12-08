@@ -20,6 +20,8 @@ function ready(c,x,local,wallLocal,source,gap=null){
  return {status:"ready",clock:{...c,last:{domain:x.domain,wall:x.wall,tick:x.after,local,lowerLocalMs:lo,upperLocalMs:hi,source,gapMs:gap},high:x.after,lost:false},localMs:local,lowerLocalMs:lo,upperLocalMs:hi,source,gapMs:gap,utcVerified:false};
 }
 function open(c,x,confirm){
+ // An observed new execution domain retires the previous domain even if the new gap is refused.
+ if(c.epoch&&(!x||!x.continuous||x.domain!==c.epoch.domain))c={...c,lost:true};
  if(c.latch)return hold(c,"latched-"+c.latch);
  if(!x||!x.continuous)return hold(c,"new-domain-sample");
  if(c.domains.includes(x.domain))return hold(c,"domain-reuse");
@@ -34,10 +36,14 @@ function open(c,x,confirm){
 }
 function observe(c,x,recheck){
  if(!c.epoch)return hold(c,"no-domain");
- if(c.latch&&!recheck)return hold(c,"latched-"+c.latch);
- if(!x)return fault(c,"invalid-sample",x);
+ if(c.latch&&!recheck){
+  const same=x&&x.domain===c.epoch.domain&&x.continuous;
+  const high=same?Math.max(c.high,x.after):c.high;
+  return hold({...c,high,lost:c.lost||!same||(same&&x.before<c.high)},"latched-"+c.latch);
+ }
+ if(!x)return fault({...c,lost:true},"invalid-sample",x);
  if(c.lost||x.domain!==c.epoch.domain||!x.continuous)return hold({...c,lost:true},"continuity-lost");
- if(x.before<c.high)return fault(c,"monotonic-regression",x);
+ if(x.before<c.high)return fault({...c,lost:true},"monotonic-regression",x);
  const delta=x.after-c.epoch.tick0,local=add(c.epoch.local0,delta),wallLocal=add(c.epoch.local0,x.wall-c.epoch.wall0);
  if(local===null||wallLocal===null)return fault(c,"range-overflow",x);
  const cumulative=Math.abs(x.wall-c.epoch.wall0-delta);

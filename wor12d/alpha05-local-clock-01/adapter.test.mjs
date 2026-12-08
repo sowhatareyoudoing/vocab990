@@ -86,3 +86,18 @@ test("unchanged paid 24h window at exact local elapsed day, no duplicate payout"
  const dup=transition(reopen(h.r),second.e,null,null);assert.equal(dup.status,"duplicate");assert.equal(dup.record.snapshot.world.credits,2);
  assert.equal(first.out.receipt.creditDelta,1);
 });
+
+test("latched highwater, retired generation and local midnight/TTL admission guards",()=>{
+ const h=harness();h.act({kind:"start"},10);
+ const r=obs(h.r,R(1000,"A",T+30*DAY)).record;
+ const later=obs(r,R(5000)).record;assert.equal(later.clock.high,5000);
+ const reg=clockAction(later,"recheck",R(3000),{seq:later.journal.length,confirm:true});assert.equal(reg.reason,"monotonic-regression");assert.equal(reg.record.clock.lost,true);
+ const restarted=open(r,R(0,"B",T+2000),true).record;assert.equal(restarted.clock.lost,true);
+ assert.equal(clockAction(restarted,"recheck",R(2000),{seq:restarted.journal.length,confirm:true}).reason,"continuity-lost");
+ const refused=open(h.r,R(0,"B",T-1)).record;assert.equal(refused.clock.lost,true);assert.equal(obs(refused,R(100)).reason,"continuity-lost");
+ const q=harness();q.act({kind:"start"},10);const c=q.prep(100),e=q.issue({kind:"grade",cardId:c,grade:"good"}),p=q.r.snapshot.pending.preparedAtMs-T;
+ const x=transition(q.r,e,R(p+299990),R(p+300000));assert.equal(x.reason,"attempt-expired");assert.deepEqual(x.record.snapshot,q.r.snapshot);
+ // Local midnight: exact times individually valid but existing admission day guard rejects.
+ const m=harness();const midnight=12*3600000;m.act({kind:"start"},midnight-2000);const mc=m.prep(midnight-1000),me=m.issue({kind:"grade",cardId:mc,grade:"good"});
+ const y=transition(m.r,me,R(midnight-100),R(midnight));assert.equal(y.reason,"attempt-day-changed");assert.deepEqual(y.record.snapshot,m.r.snapshot);
+});
