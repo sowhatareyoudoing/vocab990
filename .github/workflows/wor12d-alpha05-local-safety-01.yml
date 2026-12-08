@@ -1,0 +1,28 @@
+name: WOR12D ALPHA05 local observation safety delta
+on:
+  push:
+    branches: [integration/wor12d-alpha05-local-safety-01]
+permissions:
+  contents: read
+jobs:
+  safety:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen scope
+        run: git diff --exit-code a5adcc4fd45b36ff1add7aa6c69dceed5a07adb5 -- . ':!wor12d/alpha05-local-safety-01/**' ':!.github/workflows/wor12d-alpha05-local-safety-01.yml'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: node ../arch-01/node_modules/vite/bin/vite.js build
+        working-directory: wor12d/alpha05-local-safety-01/
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - run: node --test safety.browser.test.mjs
+        working-directory: wor12d/alpha05-local-safety-01/
