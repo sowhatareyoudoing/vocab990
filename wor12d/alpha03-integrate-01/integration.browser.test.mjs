@@ -1,4 +1,4 @@
-import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs/promises";import {chromium,webkit} from "../arch-01/node_modules/playwright/index.mjs";import {serve} from "./server.mjs";import catalog from "../lexicon/alpha03-pilot/catalog.json" with {type:"json"};
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs/promises";import {chromium,webkit} from "../arch-01/node_modules/playwright/index.mjs";import {serve} from "./server.mjs";import catalog from "../lexicon/alpha04-refine-01/catalog.json" with {type:"json"};
 const read=(p,slot="primary")=>p.evaluate(slot=>new Promise((resolve,reject)=>{const r=indexedDB.open("wor12d-alpha03-conditional-time-v1-"+slot,1);r.onerror=()=>reject(r.error);r.onsuccess=()=>{const db=r.result,tx=db.transaction("trial","readonly"),q=tx.objectStore("trial").get("aggregate");tx.oncomplete=()=>{db.close();resolve(q.result);};tx.onabort=()=>{db.close();reject(tx.error);};};}),slot);
 async function run(engine,name){
  const host=await serve(),lex=await serve({lex:true});let browser;
