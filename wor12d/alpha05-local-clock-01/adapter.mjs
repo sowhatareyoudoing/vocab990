@@ -30,7 +30,7 @@ function append(r,action,clock,snapshot,status,reason=null,receipt=null){
  return {status,reason,record:{...r,clock,snapshot,journal:[...r.journal,row]},receipt:copy(receipt),write:true};
 }
 function recoveryShape(r,a){
- ok(exact(a,["kind","version","partition","id","seq","revision","worldRevision","first","second","confirm"])&&a.kind==="recover"&&a.version===RECOVERY&&a.partition===r.partition&&hex(a.id)&&[a.seq,a.revision,a.worldRevision].every(n=>Number.isSafeInteger(n)&&n>=0)&&typeof a.confirm==="boolean","recovery-shape");
+ ok(exact(a,["kind","version","partition","id","seq","revision","worldRevision","first","second","confirm"])&&a.kind==="recover"&&a.version===RECOVERY&&a.partition===r.partition&&hex(a.id)&&[a.seq,a.revision,a.worldRevision].every(n=>Number.isSafeInteger(n)&&n>=0)&&typeof a.confirm==="boolean"&&equals(a.first,sample(a.first))&&equals(a.second,sample(a.second)),"recovery-shape");
 }
 function recoveryPrior(r,a){
  recoveryShape(r,a);const old=r.journal.find(j=>j.action.kind==="recover"&&j.action.id===a.id);

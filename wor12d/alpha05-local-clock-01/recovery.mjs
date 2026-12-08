@@ -30,8 +30,9 @@ export function proposeRecovery(r,a){
  if(a.confirm!==true)return stop("recovery-confirmation-required");
  const x=sample(a.first),y=sample(a.second);
  if(!x||!y||!x.continuous||!y.continuous||x.domain!==y.domain||c.domains.includes(x.domain))return stop("recovery-domain");
- // Every rejected/accepted recovery attempt retires that proposed generation.
- if(r.journal.some(j=>j.action.kind==="recover"&&[j.action.first?.domain,j.action.second?.domain].includes(x.domain)))return stop("recovery-domain-reuse");
+ // Use a newly generated recovery domain, not a generation already observed
+ // in any prior action (including refused opens or recovery attempts).
+ if(r.journal.some(j=>[j.action.first,j.action.second,j.action.sample,j.action.capture,j.action.commit].some(s=>s?.domain===x.domain)))return stop("recovery-domain-reuse");
  const dt=y.after-x.after,dw=y.wall-x.wall;
  if(y.before<x.after||dt<STABLE_MS||dw<0||abs(dw-dt)>POLICY.toleranceMs)return stop("recovery-stability");
  const g0=x.wall-c.last.wall,g1=y.wall-c.last.wall;

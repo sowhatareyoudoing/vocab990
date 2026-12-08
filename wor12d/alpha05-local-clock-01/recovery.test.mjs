@@ -78,3 +78,21 @@ test("unsupported fault and missing continuity remain held, old strict profile n
  const {r:old}=fixture();assert.equal(recover(old,recoveryRequest(old,id(1),R(0,"C",T+10000,false),R(10000,"C",T+20000),true)).reason,"recovery-domain");
  assert.throws(()=>validateRecord({...old,utcVerified:true}),/record-identity/);
 });
+
+test("known elapsed, due boundary, prior refused open generation and noncanonical input are rejected",()=>{
+ const {r}=fixture();
+ assert.equal(recover(r,req(r,1,T+10000,"B")).reason,"recovery-domain-reuse");
+ const a=recoveryRequest(r,id(2),R(0,"C",T+590999),R(10000,"C",T+601001),true);
+ const out=recover(r,a);assert.equal(out.reason,"recovery-due-boundary");assert.deepEqual(out.record.snapshot,r.snapshot);assert.deepEqual(out.record.clock,r.clock);
+ assert.throws(()=>recover(r,{...a,first:{...a.first,extra:1}}),/recovery-shape/);
+ let o=open(fresh(P),R(0),true).record;o=obs(o,R(60000,"A",T+30*DAY)).record;o=open(o,R(0,"B",T+10000),true).record;
+ assert.equal(recover(o,req(o,3,T+10000)).reason,"recovery-known-elapsed");
+});
+test("fault at commit after valid capture is recoverable without accepting interrupted command",()=>{
+ let r=open(fresh(P),R(0),true).record;
+ const e=envelope(r,{kind:"start"},"cmd_"+id(1)),fault=transition(r,e,R(1000),R(1020,"A",T+30*DAY));
+ assert.equal(fault.reason,"wall-discontinuity");assert.deepEqual(fault.record.snapshot,r.snapshot);
+ r=open(fault.record,R(0,"B",T+4000),true).record;
+ const x=recover(r,req(r));assert.equal(x.status,"ready",x.reason);assert.deepEqual(x.record.snapshot,r.snapshot);assert.equal(x.record.snapshot.commands.length,0);
+ assert.throws(()=>transition(x.record,e,R(10100,"C",T+20100),R(10120,"C",T+20120)),/reused-intent/);
+});
