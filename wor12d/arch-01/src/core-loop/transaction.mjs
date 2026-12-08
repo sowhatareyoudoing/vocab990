@@ -126,3 +126,18 @@ export function createSyntheticCore(descriptors){
  const pin="alpha04-learning-test-v1:"+JSON.stringify([...map.values()].sort((a,b)=>a.cardId.localeCompare(b.cardId)).map(c=>[c.lexemeId,c.senseId,c.cardId,c.promptKind,c.contentRevision]));
  return makeCore(map,pin);
 }
+
+// ALPHA05 bounded synthetic content injection. The original factory/default remain unchanged.
+export function createSyntheticAlpha05Core(rows){
+ ok(Array.isArray(rows)&&rows.length===10,"alpha05-count");
+ const fields=["lexemeId","senseId","cardId","promptKind","contentRevision","prompt","answer","status"];
+ const descriptors=rows.map(r=>{
+  ok(exact(r,fields)&&r.status==="SYNTHETIC_TEST"&&r.contentRevision===1&&typeof r.prompt==="string"&&r.prompt.length>0&&r.prompt.length<=160&&typeof r.answer==="string"&&r.answer.length>0&&r.answer.length<=160,"alpha05-content");
+  ok([r.lexemeId,r.senseId,r.cardId].every(v=>typeof v==="string"&&/^(lex|sen|crd)_fa0500000001[0-9a-f]{4}$/.test(v)),"alpha05-namespace");
+  const {prompt,answer,status,...c}=r;return c;
+ });
+ const map=buildCatalog(descriptors);
+ // Canonical full content (including cue and answer), bound into every snapshot.
+ const contentPin="alpha05-synthetic-content-v1:"+JSON.stringify([...rows].sort((a,b)=>a.cardId.localeCompare(b.cardId)).map(r=>fields.map(k=>r[k])));
+ return makeCore(map,contentPin);
+}
