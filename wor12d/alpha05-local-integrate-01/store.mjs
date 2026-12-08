@@ -74,7 +74,7 @@ export async function connect(slot,{create=false,restore=null,onHold=()=>{},afte
   const known=issued.get(e.id)||current.journal.find(x=>x.receipt&&x.action.envelope?.id===e.id)?.action.envelope;
   if(!known||!equals(known,e))throw err("REJECT",Error("unissued-or-conflicting-envelope"));
   // For a known duplicate no capture or commit sample is taken.
-  const capture=current.journal.some(x=>x.receipt&&x.action.envelope?.id===e.id)?null:cloneSample("capture");
+  const historical=current.journal.some(x=>x.receipt&&x.action.envelope?.id===e.id);if(!historical&&(!activeDomain||!observed))throw err("REJECT",Error("new-observation-required"));const capture=historical?null:cloneSample("capture");
   const result=await transact(db,"readwrite",raw=>{
    const v=validateRecord(raw,slot);identity(v);
    const prior=v.journal.find(x=>x.receipt&&x.action.envelope?.id===e.id);
