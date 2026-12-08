@@ -20,6 +20,10 @@ export async function mount({clock=null,testOnly=false}={}){
   $("upgrade").textContent="시설 업그레이드"+(opt.cost===null?"":" · "+opt.cost+"C");
   $("map").replaceChildren(...(w?.buildings??[]).map(b=>{const el=document.createElement("button"),[x,z]=footprint(b.type,b.turn);el.textContent=NAMES[b.type]+" "+b.level;el.style.gridColumn=(b.x+1)+" / span "+x;el.style.gridRow=(b.z+1)+" / span "+z;el.dataset.id=b.id;el.onclick=()=>{selected=b.id;paint()};return el;}));
   $("show-3d").disabled=loading||!w||!!renderer;
+  $("clear-selection").disabled=!w;
+  $("reset-camera").disabled=!renderer;
+  $("scene").dataset.revision=String(v?.revision??0);
+  $("scene").dataset.confirmation=ready?"verified":"last-confirmed";
   if(renderer&&w)try{renderer.update(w,selected);if(!renderer.health().ready)throw Error("renderer-not-ready");}catch(e){renderer.dispose();renderer=null;graphicsError=true;$("graphics").textContent="3D 이용 불가 · 지도 사용 가능";$("show-3d").disabled=false;}
  }
  function paint(){
@@ -48,7 +52,9 @@ export async function mount({clock=null,testOnly=false}={}){
  async function act(i){if(!adapter||hold||creation||adapter.hasPending())return;await run(async()=>{const v=await adapter.dispatch(i);message("시험 명령 확인 "+v.receipt.command.id);});}
  $("build").onclick=()=>act({kind:"build"});
  $("upgrade").onclick=()=>{if(selected)void act({kind:"upgrade",instanceId:selected});};
- $("show-3d").onclick=async()=>{if(loading||renderer||!adapter)return;loading=true;graphicsError=false;$("graphics").textContent="3D 로딩";paint();try{const {mount}=await import("../pwa-preview-integrated-01/renderer.mjs");const candidate=await mount($("scene"),id=>{selected=id;paint()},()=>{graphicsError=true;renderer?.dispose();renderer=null;$("graphics").textContent="3D 이용 불가 · 지도 사용 가능";paint()},"models",{managed:true,antialias:false,maxDpr:1});if(graphicsError){candidate.dispose();return;}renderer=candidate;$("graphics").textContent="GLB "+renderer.health().models+"/19";}catch(e){graphicsError=true;$("graphics").textContent="3D 이용 불가 · 지도 사용 가능";}finally{loading=false;paint();}};
+ $("clear-selection").onclick=()=>{selected=null;paint();};
+ $("reset-camera").onclick=()=>{renderer?.resetCamera();};
+ $("show-3d").onclick=async()=>{if(loading||renderer||!adapter)return;loading=true;graphicsError=false;$("graphics").textContent="3D 로딩";paint();try{const {mount}=await import("../pwa-preview-integrated-01/renderer.mjs");const candidate=await mount($("scene"),id=>{selected=id;paint()},()=>{graphicsError=true;renderer?.dispose();renderer=null;$("graphics").textContent="3D 이용 불가 · 지도 사용 가능";paint()},"models",{managed:true,antialias:false,maxDpr:1,fixedComparison:testOnly&&new URLSearchParams(location.search).get("qa")==="1",onDiagnostic:d=>{$("graphics").dataset.diagnostic=d.stage+": "+d.detail;}});if(graphicsError){candidate.dispose();return;}renderer=candidate;$("graphics").textContent="GLB "+renderer.health().models+"/19";}catch(e){graphicsError=true;$("graphics").textContent="3D 이용 불가 · 지도 사용 가능";}finally{loading=false;paint();}};
  $("create").onclick=()=>{if(confirm("새 합성 시험 기록만 생성합니까? 기존 기록 삭제 여부는 판별할 수 없습니다."))void open(true);};
  $("retry").onclick=()=>run(async()=>{const v=await adapter.retryLast();message("원래 명령 확인 · 추가 보상 없음 · "+v.receipt.command.id);});
  $("recover").onclick=()=>run(async()=>{if(creation){const seed=creation,verified=await verifyCreation(seed,opts);if(seed.slot===slot){adapter?.close();adapter=verified;}else verified.close();creation=null;}else await adapter.reconcile();hold=null;message("원래 결과 읽기 전용 확인 완료");});

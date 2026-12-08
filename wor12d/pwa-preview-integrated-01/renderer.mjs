@@ -75,7 +75,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
         // QA-only coordinates; test still sends a real pointer event.
         obj.traverse(o=>{if(!o.isMesh||picks[id])return;const center=new T.Box3().setFromObject(o).getCenter(new T.Vector3()),xy=point(center.x,center.y,center.z);ray.setFromCamera(new T.Vector2(xy[0]/canvas.clientWidth*2-1,1-xy[1]/canvas.clientHeight*2),camera);if(instanceId(ray.intersectObjects(group.children,true)[0]?.object)===id)picks[id]=xy;});
       }
-      canvas.dataset.qa=JSON.stringify({points,picks,camera:"orthographic",loaded:[...models.keys()],instances:Object.fromEntries(group.children.map(obj=>[obj.userData.building,obj.userData.appearance])),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
+      canvas.dataset.qa=JSON.stringify({points,picks,camera:"orthographic",cameraState:{position:camera.position.toArray(),target:controls.target.toArray(),zoom:camera.zoom,frustum:[camera.left,camera.right,camera.top,camera.bottom,camera.near,camera.far],buffer:[canvas.width,canvas.height],dpr:renderer.getPixelRatio()},transforms:Object.fromEntries(group.children.map(obj=>[obj.userData.building,{position:obj.position.toArray(),rotationY:obj.rotation.y}])),loaded:[...models.keys()],instances:Object.fromEntries(group.children.map(obj=>[obj.userData.building,obj.userData.appearance])),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
     }
     }catch(e){if(!managed)throw e;fail("draw",e);}
   }
@@ -85,6 +85,8 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       for(const b of state.buildings){const p=pivot(b),[fw,fd]=footprint(b.model,b.turn),height=MODELS[b.model].bounds[1][1];for(const x of [-fw*CELL/2,fw*CELL/2])for(const y of [0,height])for(const z of [-fd*CELL/2,fd*CELL/2])points.push(new T.Vector3(p.x+x,p.y+y,p.z+z));}
       const center=controls.target.clone().applyMatrix4(camera.matrixWorldInverse);
       for(const p of points){p.applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(p.y-center.y),Math.abs(p.x-center.x)/aspect);}
+      // Local QA comparison uses a fixed conservative board envelope; ordinary camera fitting unchanged.
+      if(qa&&options.fixedComparison===true){span=0;const top=Math.max(...Object.values(MODELS).map(m=>m.bounds[1][1]))+4;for(const x of [0,w])for(const z of [0,d])for(const y of [0,top]){const p=new T.Vector3(x,y,z).applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(p.y-center.y),Math.abs(p.x-center.x)/aspect);}}
       const h=span*2*1.08;camera.left=-h*aspect/2;camera.right=h*aspect/2;camera.top=h/2;camera.bottom=-h/2;camera.updateProjectionMatrix();renderer.setSize(host.clientWidth,host.clientHeight);draw();}catch(e){if(!managed)throw e;fail("resize",e);}}
   function disposeBoard(){if(!board)return;scene.remove(board);board.traverse(o=>{o.geometry?.dispose();if(o.material)o.material.dispose();});}
   function resetCamera(){if(!state||dead)return;const w=state.width*CELL,d=state.depth*CELL,dist=Math.max(w,d)*1.5;controls.target.set(w/2,2,d/2);camera.position.copy(controls.target).add(new T.Vector3(dist*.48,dist*.85,dist));camera.zoom=1;controls.update();fit();}

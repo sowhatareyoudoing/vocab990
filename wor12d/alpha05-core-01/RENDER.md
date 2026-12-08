@@ -1,0 +1,2 @@
+# ALPHA05-RENDER-01
+Lead #7519158883. PR71 frozen. Existing renderer only: opt-in QA fixed comparison frustum and actual camera/instance transform evidence, ordinary fit unchanged. 390x844 viewport DPR1, unobstructed canvas captures, no selection outline. HTTP 19 asset blob verification. One actual learning/build/upgrade path and same-state reload/backup/restore, graphics failure only and retry. No learning/store/clock/economy/assets changes; no hosting or real records. Evidence is desktop CI WebGL, not physical iPhone or new art approval.
