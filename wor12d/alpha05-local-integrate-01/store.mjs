@@ -51,7 +51,7 @@ export async function connect(slot,{create=false,restore=null,onHold=()=>{},afte
  assert(slots.includes(slot)&&!(create&&restore),"slot-invalid");
  assert(!create||slot==="primary","creation-primary-only");
  const seed=restore?(assert(slot==="restored","restore-slot"),forkRestore(await inspectBackup(restore))):create?fresh(slot):null;
- const db=await openDb(slot,seed);let current,closed=false,held=false,stale=false,busy=false,pending=null,observed=false;const issued=new Map();
+ const db=await openDb(slot,seed);let current,closed=false,held=false,stale=false,busy=false,pending=null,observed=false,activeDomain=null;const issued=new Map();
  const hold=e=>{held=true;observed=false;onHold(e);};
  const lastReceipt=()=>current.journal.findLast(x=>x.receipt)?.receipt??null;
  const render=(rec=lastReceipt(),dup=false)=>viewRecord(current,rec,dup,observed&&!held&&!stale&&!pending);
@@ -66,8 +66,8 @@ export async function connect(slot,{create=false,restore=null,onHold=()=>{},afte
  // A clock-only action is a write, including a refused open or observed discontinuity.
  const clock= (kind,x,seq,confirm=false)=>exclusive(async()=>{
   const candidate=structuredClone(x);
-  const result=await transact(db,"readwrite",raw=>{const v=validateRecord(raw,slot);identity(v);sameHead(v);if(seq!==v.journal.length)throw err("CONFLICT",Error("confirmation-seq"));return clockAction(v,kind,candidate,seq,confirm);},{afterPut});
-  return confirmResult(result,null);
+  const result=await transact(db,"readwrite",raw=>{const v=validateRecord(raw,slot);identity(v);sameHead(v);if(seq!==v.journal.length)throw err("CONFLICT",Error("confirmation-seq"));if(kind!=="open"&&!activeDomain)throw err("REJECT",Error("new-domain-open-required"));if(kind!=="open"&&candidate?.domain!==activeDomain&&candidate?.domain!==undefined)throw err("REJECT",Error("host-domain-mismatch"));return clockAction(v,kind,candidate,seq,confirm);},{afterPut});
+  return confirmResult(result,null,kind==="open"&&candidate?.domain&&!current.clock.domains.includes(candidate.domain)?candidate.domain:null);
  });
  const issue=i=>{healthy();assert(issued.size<128,"issued-limit");let e;try{e=envelope(current,i);}catch(cause){throw err("REJECT",cause);}issued.set(e.id,structuredClone(e));return e;};
  const execute=e=>exclusive(async()=>{
@@ -78,24 +78,24 @@ export async function connect(slot,{create=false,restore=null,onHold=()=>{},afte
   const result=await transact(db,"readwrite",raw=>{
    const v=validateRecord(raw,slot);identity(v);
    const prior=v.journal.find(x=>x.receipt&&x.action.envelope?.id===e.id);
-   if(!prior){sameHead(v);if(e.seq!==v.journal.length||e.revision!==v.snapshot.revision||e.worldRevision!==v.snapshot.world.revision)throw err("CONFLICT",Error("clock-sequence-cas"));}
-   try{return transition(v,e,capture,()=>cloneSample("commit"));}catch(cause){throw err("REJECT",cause);}
+   if(!prior){sameHead(v);if(!activeDomain||!observed)throw err("REJECT",Error("new-observation-required"));if(e.seq!==v.journal.length||e.revision!==v.snapshot.revision||e.worldRevision!==v.snapshot.world.revision)throw err("CONFLICT",Error("clock-sequence-cas"));}
+   try{return transition(v,e,capture&&capture.domain!==activeDomain?{...capture,continuous:false}:capture,()=>{const x=cloneSample("commit");return x&&x.domain!==activeDomain?{...x,continuous:false}:x;});}catch(cause){throw err("REJECT",cause);}
   },{afterPut});
   return confirmResult(result,e);
  });
- async function confirmResult(result,e){
+ async function confirmResult(result,e,newDomain=null){
   // Always retain exact candidate prefix, including clock-only rows, after oncomplete.
-  pending={result:structuredClone(result),envelope:structuredClone(e)};
+  pending={result:structuredClone(result),envelope:structuredClone(e),newDomain};
   try{return await verifyPending();}catch(cause){throw unconfirmed(cause,{commandId:e?.id??null});}
  }
  async function verifyPending(){
-  assert(pending,"no-pending-confirmation");const {result,envelope:e}=pending;
+  assert(pending,"no-pending-confirmation");const {result,envelope:e,newDomain}=pending;
   const actual=await read(db,slot);identity(actual);
   assert(actual.journal.length>=result.record.journal.length&&equals(actual.journal.slice(0,result.record.journal.length),result.record.journal),"commit-readback");
   if(e){const found=actual.journal.find(x=>x.action.envelope?.id===e.id);assert(found&&equals(found.action.envelope,e)&&equals(found.receipt,result.receipt),"receipt-readback");issued.delete(e.id);}
-  current=actual;pending=null;held=false;stale=false;
+  if(result.duplicate&&actual.journal.length!==current.journal.length)observed=false;current=actual;pending=null;held=false;stale=false;if(newDomain)activeDomain=newDomain;
   // If another tab appended a row before readback, require a new observation.
-  if(!result.duplicate)observed=actual.journal.length===result.record.journal.length;
+  if(!result.duplicate)observed=actual.journal.length===result.record.journal.length&&!!activeDomain;
   return {...render(result.receipt,result.duplicate),outcome:result.status,outcomeReason:result.reason??null};
  }
  async function reconcile(){if(!pending||closed||busy)throw err("HOLD",Error("read-only-confirmation-unavailable"));busy=true;try{return await verifyPending();}catch(cause){const e=unconfirmed(cause,{commandId:pending.envelope?.id??null});hold(e);throw e;}finally{busy=false;}}
