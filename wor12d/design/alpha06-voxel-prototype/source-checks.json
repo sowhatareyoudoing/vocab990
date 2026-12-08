@@ -1,0 +1,49 @@
+{
+  "approval": "7519158883",
+  "candidateId": "alpha06-research-l1-v1",
+  "appearanceId": "std-research-l1",
+  "oldBlob": "97fea343634e8e3c35838259eb3086dd0b0234e3",
+  "base": "ae622d1a2a152f5693fdba51caf4129e7dde5b0c",
+  "detail": 1,
+  "attempts": [
+    {
+      "detail": 2,
+      "triangles": 832,
+      "bytes": 49508,
+      "unitFaces": 10142,
+      "boxes": 64,
+      "failure": "research: budget"
+    },
+    {
+      "detail": 1,
+      "triangles": 784,
+      "bytes": 46916,
+      "unitFaces": 10028,
+      "boxes": 58
+    }
+  ],
+  "unit": 0.125,
+  "boxes": 58,
+  "occupiedVoxels": 33188,
+  "connected": true,
+  "checkedUnitFaces": 10028,
+  "triangles": 784,
+  "primitives": 6,
+  "bytes": 46916,
+  "rectangles": 392,
+  "bounds": [
+    [
+      -4,
+      0,
+      -2
+    ],
+    [
+      4,
+      4.5,
+      2
+    ]
+  ],
+  "gitBlobSha": "ced120cd1c3eb2c17febeb56679e3c7b2582235b",
+  "rights": "HOLD",
+  "runtime": "NOT_INTEGRATED"
+}

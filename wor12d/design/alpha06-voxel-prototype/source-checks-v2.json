@@ -1,0 +1,35 @@
+{
+  "approval": "7519158883",
+  "candidateId": "alpha06-research-l1-v2",
+  "appearanceId": "std-research-l1",
+  "oldBlob": "97fea343634e8e3c35838259eb3086dd0b0234e3",
+  "v1Blob": "ced120cd1c3eb2c17febeb56679e3c7b2582235b",
+  "base": "ae622d1a2a152f5693fdba51caf4129e7dde5b0c",
+  "detail": 1,
+  "unit": 0.125,
+  "boxes": 58,
+  "occupiedVoxels": 33092,
+  "connected": true,
+  "checkedUnitFaces": 10016,
+  "triangles": 788,
+  "primitives": 6,
+  "bytes": 73160,
+  "rectangles": 394,
+  "bounds": [
+    [
+      -4,
+      0,
+      -2
+    ],
+    [
+      4,
+      4.5,
+      2
+    ]
+  ],
+  "gitBlobSha": "66bc5bf217173c8f7f73f63e09bfecd029f0050a",
+  "originalEmbeddedPanel": "48x48 RGB PNG, .75m UV repeat, no external image",
+  "vertexAO": "local exterior corner occupancy, approximate baked vertex colors",
+  "rights": "HOLD",
+  "runtime": "NOT_INTEGRATED"
+}
