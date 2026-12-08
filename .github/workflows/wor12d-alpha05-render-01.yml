@@ -1,0 +1,37 @@
+name: WOR12D ALPHA05 render evidence
+on:
+  push:
+    branches: [integration/wor12d-alpha05-render-01]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen scope
+        run: git diff --exit-code d6f401199342d93ed16bcb50e333bf3e7b5f45d2 -- . ':!wor12d/alpha05-core-01/ui.mjs' ':!wor12d/alpha05-core-01/test.html' ':!wor12d/alpha05-core-01/render.browser.test.mjs' ':!wor12d/alpha05-core-01/RENDER.md' ':!wor12d/pwa-preview-integrated-01/renderer.mjs' ':!.github/workflows/wor12d-alpha05-render-01.yml'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: node ../arch-01/node_modules/vite/bin/vite.js build
+        working-directory: wor12d/alpha05-core-01/
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Integrated actual WebGL and evidence
+        working-directory: wor12d/alpha05-core-01/
+        run: node --test render.browser.test.mjs
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: alpha05-render-evidence
+          path: wor12d/alpha05-core-01/render-evidence/
+          if-no-files-found: warn
+          retention-days: 30
