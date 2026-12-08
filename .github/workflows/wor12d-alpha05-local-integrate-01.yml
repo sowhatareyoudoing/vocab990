@@ -1,0 +1,32 @@
+name: WOR12D ALPHA05 local clock durable integration
+on:
+  push:
+    branches: [integration/wor12d-alpha05-local-integrate-01]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen scope and clock pins
+        run: |
+          git diff --exit-code b761c854cb6e0b947559929c103c1bbf1fe40ed4 -- . ':!wor12d/alpha05-local-integrate-01/**' ':!wor12d/alpha05-local-clock-01/**' ':!.github/workflows/wor12d-alpha05-local-integrate-01.yml'
+          test "$(git hash-object wor12d/alpha05-local-clock-01/clock.mjs)" = fe0d433352a94d8aaf1610b092ce8c0f195c1e78
+          test "$(git hash-object wor12d/alpha05-local-clock-01/adapter.mjs)" = 9230f8c31f1aaf836a5e9c5ab953f4ffcf89716a
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: node ../arch-01/node_modules/vite/bin/vite.js build
+        working-directory: wor12d/alpha05-local-integrate-01/
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Actual browser local clock storage integration
+        working-directory: wor12d/alpha05-local-integrate-01/
+        run: node --test local.browser.test.mjs
