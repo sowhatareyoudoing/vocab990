@@ -17,7 +17,7 @@ const add=(a,b)=>valid(a+b)?a+b:null;
 function ready(c,x,local,wallLocal,source,gap=null){
  const width=x.after-x.before,lo=Math.min(local,wallLocal)-width,hi=Math.max(local,wallLocal)+width;
  if(!valid(lo)||!valid(hi))return fault(c,"range-overflow",x);
- return {status:"ready",clock:{...c,last:{domain:x.domain,wall:x.wall,tick:x.after,local},high:x.after,lost:false},localMs:local,lowerLocalMs:lo,upperLocalMs:hi,source,gapMs:gap,utcVerified:false};
+ return {status:"ready",clock:{...c,last:{domain:x.domain,wall:x.wall,tick:x.after,local,lowerLocalMs:lo,upperLocalMs:hi,source,gapMs:gap},high:x.after,lost:false},localMs:local,lowerLocalMs:lo,upperLocalMs:hi,source,gapMs:gap,utcVerified:false};
 }
 function open(c,x,confirm){
  if(c.latch)return hold(c,"latched-"+c.latch);
@@ -28,8 +28,9 @@ function open(c,x,confirm){
  if((gap===null||gap>POLICY.autoGapMs)&&!confirm)return hold(c,gap===null?"opt-in-required":"long-gap-confirmation");
  const local=gap===null?x.wall:add(c.last.local,gap);
  if(local===null)return hold(c,"range-overflow");
- const n={...c,epoch:{domain:x.domain,wall0:x.wall,tick0:x.after,local0:local},domains:[...c.domains,x.domain],high:x.after,lost:false};
- return ready(n,x,local,local,gap===null?"device-wall-initial":gap>POLICY.autoGapMs?"learner-declared-gap":"device-reported-gap",gap);
+ const source=gap===null?"device-wall-initial":gap>POLICY.autoGapMs?"learner-declared-gap":"device-reported-gap";
+ const n={...c,epoch:{domain:x.domain,wall0:x.wall,tick0:x.after,local0:local,source,gapMs:gap},domains:[...c.domains,x.domain],high:x.after,lost:false};
+ return ready(n,x,local,local,source,gap);
 }
 function observe(c,x,recheck){
  if(!c.epoch)return hold(c,"no-domain");

@@ -51,10 +51,10 @@ test("monotonic regression, invalid sample, cumulative small drift, unknown cont
 test("offline restart: negative gap, <=24h opt-in, long confirmation, no old pending grade",()=>{
  const h=harness();h.act({kind:"start"},10);const cardId=h.prep(100),last=h.r.clock.last,base=reopen(h.r);
  assert.equal(open(base,R(0,"B",last.wall-1)).reason,"restart-backward");
- const six=open(base,R(0,"B",last.wall+6*3600000));assert.equal(six.status,"ready");assert.equal(six.record.clock.last.local,last.local+6*3600000);assert.deepEqual(six.record.snapshot,base.snapshot);
+ const six=open(base,R(0,"B",last.wall+6*3600000));assert.equal(six.status,"ready");assert.equal(six.record.clock.last.local,last.local+6*3600000);assert.equal(six.record.clock.epoch.source,"device-reported-gap");assert.equal(six.record.journal.at(-1).clockEvidence.epoch.gapMs,6*3600000);assert.deepEqual(six.record.snapshot,base.snapshot);
  assert.equal(open(base,R(0,"B",last.wall+23*3600000)).status,"ready"); // residual plausible spoof
  const long=open(base,R(0,"B",last.wall+30*DAY));assert.equal(long.reason,"long-gap-confirmation");assert.deepEqual(long.record.snapshot,base.snapshot);
- const yes=open(long.record,R(0,"B",last.wall+30*DAY),true);assert.equal(yes.status,"ready");assert.equal(yes.record.clock.last.local,last.local+30*DAY);assert.equal(yes.record.utcVerified,false);
+ const yes=open(long.record,R(0,"B",last.wall+30*DAY),true);assert.equal(yes.status,"ready");assert.equal(yes.record.clock.last.local,last.local+30*DAY);assert.equal(yes.record.clock.epoch.source,"learner-declared-gap");assert.equal(yes.record.utcVerified,false);
  h.r=six.record;const old=h.issue({kind:"grade",cardId,grade:"good"}),reject=transition(h.r,old,R(100,"B",last.wall+6*3600000+100),R(120,"B",last.wall+6*3600000+120));
  assert.equal(reject.reason,"attempt-domain");assert.deepEqual(reject.record.snapshot,base.snapshot);
  h.r=reject.record;h.act({kind:"cancel"},200,"B",last.wall+6*3600000+200);assert.equal(h.prep(300,"B",last.wall+6*3600000+300),cardId);
@@ -63,19 +63,25 @@ test("offline restart: negative gap, <=24h opt-in, long confirmation, no old pen
 test("local estimate boundary disagreement holds whole command; stale CAS, receipt tamper and reused rejection denied",()=>{
  const h=harness();h.act({kind:"start"},10);const c=h.prep(100);h.act({kind:"grade",cardId:c,grade:"again"},1000);
  const e=h.issue({kind:"end"}),old=h.r;
+ const ambiguous=obs(old,R(600999,"A",T+601001));assert.equal(view(ambiguous.record).reason,"due-boundary");assert.equal(view(ambiguous.record).plan,null);
  const hold=transition(old,e,R(600999,"A",T+601001),R(601010));assert.equal(hold.reason,"due-boundary");assert.deepEqual(hold.record.snapshot,old.snapshot);
  assert.throws(()=>transition(hold.record,e,R(602000),R(602020)),/reused-intent/);
  const stale=h.issue({kind:"end"});h.r=obs(h.r,R(2000)).record;assert.throws(()=>transition(h.r,stale,R(2010),R(2030)),/revision-conflict/);
  const bad=structuredClone(h.r);bad.journal.find(x=>x.receipt).receipt.utcVerified=true;assert.throws(()=>validateRecord(bad),/journal-replay/);
 });
 test("unchanged paid 24h window at exact local elapsed day, no duplicate payout",()=>{
- const h=harness();h.act({kind:"start"},10);const cardId=h.prep(100);const first=h.act({kind:"grade",cardId,grade:"good"},1000);
- assert.equal(h.r.snapshot.states[cardId].due,T+DAY+1000);
+ const h=harness();h.act({kind:"start"},10);const cardId=h.prep(100);const first=h.act({kind:"grade",cardId,grade:"again"},1000);
+ assert.equal(h.r.snapshot.states[cardId].due,T+601000);
  h.act({kind:"end"},2000);const last=h.r.clock.last;const gap=DAY-2000;
  h.r=open(reopen(h.r),R(0,"B",last.wall+gap)).record;
- const W=last.wall+gap;h.act({kind:"start"},10,"B",W+10);h.r=obs(h.r,R(1000,"B",W+1000)).record;
- assert.equal(h.prep(1010,"B",W+1010),cardId);
- const second=h.act({kind:"grade",cardId,grade:"good"},1100,"B",W+1100);
+ const W=last.wall+gap;h.act({kind:"start"},10,"B",W+10);
+ assert.equal(h.prep(100,"B",W+100),cardId);
+ // A 2ms local-estimate disagreement straddles the paid threshold and FSRS day.
+ const e=h.issue({kind:"grade",cardId,grade:"good"}),blocked=transition(h.r,e,R(979,"B",W+981),R(979,"B",W+981));
+ assert.equal(blocked.status,"hold");assert.match(blocked.reason,/fsrs-day-boundary|reward-window-boundary/);assert.deepEqual(blocked.record.snapshot,h.r.snapshot);
+ h.r=blocked.record;
+ const second=h.act({kind:"grade",cardId,grade:"good"},980,"B",W+980);
+ assert.equal(second.out.receipt.command.event.occurredAtMs-first.out.receipt.command.event.occurredAtMs,DAY);
  assert.equal(second.out.receipt.creditDelta,1);assert.equal(h.r.snapshot.world.credits,2);
  const dup=transition(reopen(h.r),second.e,null,null);assert.equal(dup.status,"duplicate");assert.equal(dup.record.snapshot.world.credits,2);
  assert.equal(first.out.receipt.creditDelta,1);

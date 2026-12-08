@@ -25,7 +25,7 @@ function prior(r,e){
 }
 function append(r,action,clock,snapshot,status,reason=null,receipt=null){
  ok(r.journal.length<LIMIT,"journal-limit");
- const row={action:copy(action),status,reason,receipt:copy(receipt)};
+ const row={action:copy(action),status,reason,clockEvidence:{epoch:copy(clock.epoch),last:copy(clock.last),latch:clock.latch,lost:clock.lost},receipt:copy(receipt)};
  return {status,reason,record:{...r,clock,snapshot,journal:[...r.journal,row]},receipt:copy(receipt),write:true};
 }
 function apply(r,a){
@@ -68,7 +68,7 @@ export function validateRecord(r){
  ok(r&&r.profile===PROFILE&&r.policy===POLICY.id&&r.utcVerified===false&&r.syntheticOnly===true&&r.fixture===FIXTURE&&hex(r.partition)&&Array.isArray(r.journal)&&r.journal.length<=LIMIT,"record-identity");
  core.validate(r.snapshot);let current=fresh(r.partition);
  for(const row of r.journal){
-  ok(exact(row,["action","status","reason","receipt"]),"journal-shape");
+  ok(exact(row,["action","status","reason","clockEvidence","receipt"]),"journal-shape");
   if(row.action.kind==="admit"){
    ok(!prior(current,row.action.envelope),"duplicate-journal");
    // A rejected intent ID cannot be recycled to create a new event.
@@ -96,6 +96,7 @@ export function transition(r,e,captureSample,commitSample){
 // Plan from last admitted clock observation only; host must first submit a fresh observation.
 export function view(r){
  validateRecord(r);const p=r.journal.at(-1),c=r.clock;
- const usable=c.last&&!c.latch&&!c.lost&&["ready","staged"].includes(p?.status);
- return {profile:PROFILE,utcVerified:false,syntheticOnly:true,clockStatus:c.latch?"hold":usable?"local-ready":"hold",localMs:c.last?.local??null,plan:usable?core.plan(r.snapshot,c.last.local):null,credits:r.snapshot.world.credits,states:copy(r.snapshot.states)};
+ const boundary=c.last?localBoundary(r.snapshot,{status:"ready",lowerLocalMs:c.last.lowerLocalMs,upperLocalMs:c.last.upperLocalMs}):"no-observation";
+ const usable=c.last&&!c.latch&&!c.lost&&!boundary&&["ready","staged"].includes(p?.status);
+ return {profile:PROFILE,utcVerified:false,syntheticOnly:true,clockStatus:usable?"local-ready":"hold",reason:usable?null:c.latch??p?.reason??boundary??"clock-not-ready",localMs:c.last?.local??null,plan:usable?core.plan(r.snapshot,c.last.local):null,credits:r.snapshot.world.credits,states:copy(r.snapshot.states)};
 }
