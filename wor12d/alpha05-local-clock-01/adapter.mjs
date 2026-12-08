@@ -2,6 +2,7 @@
 import {core,FIXTURE,FIXTURES,checkIntent} from "../alpha05-core-01/fixtures.mjs";
 import {equals} from "../pwa-preview-integrated-01/save-model.mjs";
 import {POLICY,freshClock,sample,stepClock,localBoundary} from "./clock.mjs";
+import {RECOVERY,proposeRecovery} from "./recovery.mjs";
 export const PROFILE="wor12d-alpha05-local-clock-test-v1";
 const LIMIT=512,COMMAND_LIMIT=64,copy=structuredClone;
 const ok=(v,m)=>{if(!v)throw Error(m)};
@@ -28,7 +29,21 @@ function append(r,action,clock,snapshot,status,reason=null,receipt=null){
  const row={action:copy(action),status,reason,clockEvidence:{epoch:copy(clock.epoch),last:copy(clock.last),latch:clock.latch,lost:clock.lost},receipt:copy(receipt)};
  return {status,reason,record:{...r,clock,snapshot,journal:[...r.journal,row]},receipt:copy(receipt),write:true};
 }
+function recoveryShape(r,a){
+ ok(exact(a,["kind","version","partition","id","seq","revision","worldRevision","first","second","confirm"])&&a.kind==="recover"&&a.version===RECOVERY&&a.partition===r.partition&&hex(a.id)&&[a.seq,a.revision,a.worldRevision].every(n=>Number.isSafeInteger(n)&&n>=0)&&typeof a.confirm==="boolean"&&equals(a.first,sample(a.first))&&equals(a.second,sample(a.second)),"recovery-shape");
+}
+function recoveryPrior(r,a){
+ recoveryShape(r,a);const old=r.journal.find(j=>j.action.kind==="recover"&&j.action.id===a.id);
+ if(!old)return null;ok(equals(old.action,a),"recovery-id-conflict");
+ return {status:"duplicate-recovery",originalStatus:old.status,reason:old.reason,record:r,receipt:null,write:false};
+}
 function apply(r,a){
+ if(a.kind==="recover"){
+  recoveryShape(r,a);ok(!recoveryPrior(r,a),"duplicate-recovery-journal");
+  ok(a.seq===r.journal.length&&a.revision===r.snapshot.revision&&a.worldRevision===r.snapshot.world.revision,"recovery-cas");
+  const p=proposeRecovery(r,a);
+  return append(r,a,p.clock,r.snapshot,p.status,p.reason??null);
+ }
  if(a.kind!=="admit"){
   ok(exact(a,["kind","seq","sample","confirm"])&&["open","observe","recheck"].includes(a.kind)&&typeof a.confirm==="boolean"&&a.seq===r.journal.length,"clock-cas");
   const p=stepClock(r.clock,a);
@@ -81,6 +96,16 @@ export function validateRecord(r){
 function checked(out){validateRecord(out.record);return out;}
 export function clockAction(r,kind,x,{seq,confirm=false}={}){
  validateRecord(r);return checked(apply(r,{kind,seq,sample:sample(x),confirm}));
+}
+// Prepare exact two-sample recovery request; confirmation is an explicit
+// declaration by the host after displaying these samples, not proof of UTC.
+export function recoveryRequest(r,id,first,second,confirm=false){
+ validateRecord(r);const a={kind:"recover",version:RECOVERY,partition:r.partition,id,seq:r.journal.length,revision:r.snapshot.revision,worldRevision:r.snapshot.world.revision,first:sample(first),second:sample(second),confirm};
+ recoveryShape(r,a);return a;
+}
+export function recover(r,a){
+ validateRecord(r);const old=recoveryPrior(r,a);if(old)return old;
+ return checked(apply(r,a));
 }
 export function envelope(r,i,id){
  validateRecord(r);intent(i);ok(cmd(id),"command-id");
