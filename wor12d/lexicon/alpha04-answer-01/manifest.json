@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "062352a5f801d5b5094e8bbbedd4df34e15f5065",
+  "sourceBlobs": {
+    "../alpha04-refine-01/catalog.json": "def47ff0d8f43706ebc1fe3b816a6722278f10c8",
+    "../alpha04-refine-01/sense-card-plan.json": "233838a3074c94376d1a95f3ec230c415d59d840",
+    "../alpha04-refine-01/review-history.json": "e01e43fed14e7a1f842065b4aeee25fe81e81b06",
+    "../alpha03-pilot/id-registry.json": "b46077ba2f24591c84b3db7c9eae05ccfdc84c70"
+  },
+  "files": {
+    "answer-candidates.json": "51ae421d8c7c981481cb9d0849825b6d20cc40ee",
+    "qa05-final.txt": "eeb376672d3337156fa3e5a6f467786e7b60fc19",
+    "qa05-prior.txt": "73e1a9f499c4c34ea6234019158a7a762162a84d"
+  },
+  "counts": {
+    "senses": 24,
+    "questions": 24,
+    "candidates": 55,
+    "contrasts": 48,
+    "reservedIds": 48,
+    "runtimeCards": 0
+  },
+  "review": {
+    "prior": "https://github.com/sowhatareyoudoing/vocab990/pull/64#issuecomment-7477398643",
+    "final": "https://github.com/sowhatareyoudoing/vocab990/pull/67#issuecomment-7486789551",
+    "new": "NOT_RUN"
+  },
+  "status": "INTERNAL_INACTIVE_HOLD",
+  "engineReference": {
+    "pr": 68,
+    "commit": "83e738dcea3814a58421a0b207bd8cf96bd6d33e",
+    "contractBlob": "e4c363187f76ded0386f68220e4b113c294ecde2",
+    "note": "Shape-only synthetic fa04 gate; real lexical IDs cannot be imported or rebound; no engine modifications."
+  }
+}
