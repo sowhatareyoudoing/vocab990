@@ -1,0 +1,38 @@
+name: WOR12D ALPHA06 bounded scene refinement
+on:
+  push:
+    branches: [feature/wor12d-alpha06-voxel-refine-01]
+    paths: ['wor12d/design/alpha06-voxel-prototype/**', '.github/workflows/wor12d-alpha06-refine.yml']
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen scope
+        run: |
+          git diff --check 539cfdf369d650af6e745985a8dcfcc6bc0f00ee HEAD
+          git diff --name-status 539cfdf369d650af6e745985a8dcfcc6bc0f00ee HEAD
+          git diff --name-status 539cfdf369d650af6e745985a8dcfcc6bc0f00ee HEAD | while IFS=$'\t' read -r status file; do test "$status" = A; case "$file" in wor12d/design/alpha06-voxel-prototype/refine*|wor12d/design/alpha06-voxel-prototype/run-refine.mjs|.github/workflows/wor12d-alpha06-refine.yml) ;; *) exit 1;; esac; done
+          node --check wor12d/design/alpha06-voxel-prototype/refine-preview.mjs
+          node --check wor12d/design/alpha06-voxel-prototype/run-refine.mjs
+          git cat-file -e 1c9cda369a50fff2ced46e3c92edbabe6f576790^{commit} || git fetch origin 1c9cda369a50fff2ced46e3c92edbabe6f576790
+          node wor12d/design/alpha06-voxel-prototype/layout.mjs
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/design/design04
+      - run: npx --no-install playwright install --with-deps chromium
+        working-directory: wor12d/design/design04
+      - run: node wor12d/design/alpha06-voxel-prototype/run-refine.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: alpha06-voxel-refine-evidence
+          path: wor12d/design/alpha06-voxel-prototype/out/refine/
+          retention-days: 30
