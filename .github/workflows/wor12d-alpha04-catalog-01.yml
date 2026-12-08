@@ -1,0 +1,40 @@
+name: WOR12D ALPHA04 internal catalog targeted verification
+on:
+  push:
+    branches: [integration/wor12d-alpha04-catalog-01]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Scope and frozen source pins
+        run: |
+          git diff --exit-code 030ca9d9e9686c5c113c1919385c780164299a49 -- . ':!wor12d/alpha03-integrate-01/lex.mjs' ':!wor12d/alpha03-integrate-01/lex.html' ':!wor12d/alpha03-integrate-01/vite.config.mjs' ':!wor12d/alpha03-integrate-01/verify-build.mjs' ':!wor12d/alpha03-integrate-01/integration.browser.test.mjs' ':!wor12d/alpha03-integrate-01/alpha04-*' ':!wor12d/lexicon/alpha04-refine-01/**' ':!.github/workflows/wor12d-alpha04-catalog-01.yml'
+          test "$(git hash-object wor12d/lexicon/alpha04-refine-01/catalog.json)" = def47ff0d8f43706ebc1fe3b816a6722278f10c8
+          test "$(git hash-object wor12d/lexicon/alpha04-refine-01/sense-card-plan.json)" = 233838a3074c94376d1a95f3ec230c415d59d840
+          test "$(git hash-object wor12d/lexicon/alpha04-refine-01/review-history.json)" = e01e43fed14e7a1f842065b4aeee25fe81e81b06
+          test "$(git hash-object wor12d/core/domain.mjs)" = d2800ed544b8b2040a0f405242e6dda4b4901c9a
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Targeted contract and build isolation
+        working-directory: wor12d/alpha03-integrate-01/
+        run: |
+          node --test alpha04-card-contract.test.mjs
+          node ../arch-01/node_modules/vite/bin/vite.js build
+          node ../arch-01/node_modules/vite/bin/vite.js build --mode owner-test
+          node ../arch-01/node_modules/vite/bin/vite.js build --mode lex-pilot
+          node verify-build.mjs
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Targeted real browser catalog test
+        working-directory: wor12d/alpha03-integrate-01/
+        run: node --test alpha04-catalog.browser.test.mjs
