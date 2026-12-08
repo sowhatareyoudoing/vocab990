@@ -1,0 +1,38 @@
+name: WOR12D ALPHA05 integrated core owner tests
+on:
+  push:
+    branches: [integration/wor12d-alpha05-core-01]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Frozen scope
+        run: |
+          git diff --exit-code 926e1a6e997bd3710498c5425ce9f19f884a692f -- . ':!wor12d/arch-01/src/core-loop/transaction.mjs' ':!wor12d/alpha05-core-01/**' ':!.github/workflows/wor12d-alpha05-core-01.yml'
+          test "$(git hash-object wor12d/learning/engine.mjs)" = fe4886adc3f289c0669920e30c0ec5faa9156c05
+          test "$(git hash-object wor12d/world-01/engine.mjs)" = f208eaf0d58086ff2ca9fa2dda67a84b1ff49705
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Content pin and compatibility
+        run: |
+          git show 926e1a6e997bd3710498c5425ce9f19f884a692f:wor12d/arch-01/src/core-loop/transaction.mjs > wor12d/arch-01/src/core-loop/transaction.frozen.mjs
+          node --test wor12d/alpha05-core-01/contract.test.mjs
+          rm wor12d/arch-01/src/core-loop/transaction.frozen.mjs
+      - name: Build local owner app
+        working-directory: wor12d/alpha05-core-01/
+        run: node ../arch-01/node_modules/vite/bin/vite.js build
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - name: Actual browser complete learning, building and storage
+        working-directory: wor12d/alpha05-core-01/
+        run: node --test learning.browser.test.mjs
