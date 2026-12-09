@@ -1,0 +1,13 @@
+'use strict';
+const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {load,exportRuntime}=require('./produce.cjs'),{hash,canonical}=require('../web-preview01/vendor/replay-genesis.cjs');
+const root=__dirname,bytes=fs.readFileSync(process.env.LEGACY_CATALOG),draft=load(bytes);
+test('48 exact new drafts, all source fields, questions and reservations, deterministic review packets',()=>{a.equal(draft.records.length,48);a.equal(draft.packets.length,8);a.deepEqual(load(bytes),draft);for(const pos of ['noun','verb','adjective','adverb'])a.equal(draft.records.filter(r=>r.pos===pos).length,12);for(const r of draft.records){a.equal(r.question.contextEn.slice(r.question.target.start,r.question.target.end),r.question.target.text);a.equal(r.questionSha256,hash(canonical(r.question)));a.equal(r.revealSha256,hash(canonical(r.reveal)));a.equal(r.independentAI,'NOT_RUN');a.equal(r.activation,false);a.equal(r.cardId,null);a.equal(r.rights,'HOLD');}a.equal(new Set(draft.records.map(r=>r.senseId)).size,48);a.throws(()=>exportRuntime(),/runtime-activation-HOLD/);a.throws(()=>load(Buffer.concat([bytes,Buffer.from(' ')])),/legacy-pin/);});
+test('exact PR80 browser-compatible trial admission and all 24 reveal/self-report flows',async()=>{const m=await import('./trial-bridge.mjs'),b=fs.readFileSync(path.join(root,'../alpha06-pilot-content-01/pilot-package.json')),ad={mode:'internal-non-user-test',profile:m.PROFILE,admission:m.ADMISSION,userRecords:false,externalHosting:false};
+ for(const bad of [undefined,{...ad,userRecords:true},{...ad,externalHosting:true},{...ad,profile:'synthetic-test'}])await a.rejects(m.openTrial(b,bad),/trial-admission-HOLD/);
+ const tampered=Buffer.from(b);tampered[100]^=1;await a.rejects(m.openTrial(tampered,ad),/package-digest/);
+ const t=await m.openTrial(b,ad),bindings=t.bindings();a.equal(bindings.length,24);a.equal(new Set(bindings.map(x=>x.cardId)).size,24);
+ const old=require('../alpha06-pilot-content-01/pilot.cjs').load();
+ for(const x of bindings){const prior=old.cards.find(c=>c.content.identity.provisionalCardId===x.cardId);a.equal(x.contentSha256,prior.contentSha256);const s=t.begin(x.cardId);a(!Object.hasOwn(s.view(),'reveal'));a.throws(()=>s.selfReport('good'),/self-report-phase/);a.deepEqual(s.reveal().reveal,prior.content.reveal);a.throws(()=>s.selfReport('피신처'),/explicit-choice/);const i=s.selfReport('again');a.deepEqual(i,{kind:'INTERNAL_TRIAL_SELF_REPORT_INTENT',...x,grade:'again',recorded:false});a.throws(()=>s.selfReport('again'),/self-report-phase/);a.equal(t.begin(x.cardId).view().phase,'RECALL');}
+ a.throws(()=>m.exportProduction(),/release-activation-HOLD/);
+});
