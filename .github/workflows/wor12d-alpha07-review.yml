@@ -47,13 +47,13 @@ jobs:
         with:
           name: wor12d-alpha07-local-review
           path: wor12d/alpha07-review-candidate-01/package/
-      - run: npx --no-install playwright install --with-deps chromium
+      - run: npx --no-install playwright install --with-deps chromium webkit
         working-directory: wor12d/arch-01
-      - run: node --test review.browser.test.mjs
+      - run: node --test native.browser.test.mjs world-upgrade.browser.test.mjs
         working-directory: wor12d/alpha07-review-candidate-01/
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: wor12d-alpha07-review-screens
+          name: wor12d-alpha07-review-delta-screens
           path: wor12d/alpha07-review-candidate-01/evidence/
           if-no-files-found: warn
