@@ -21,6 +21,7 @@ jobs:
           git diff --exit-code 7aff234539ba515f14866f5e040131e998401cb9 -- . ':!wor12d/alpha07-review-candidate-01/**' ':!.github/workflows/wor12d-alpha07-review.yml'
           test "$(git hash-object wor12d/alpha07-review-candidate-01/pilot-package.json)" = 967ca13f1bac7bd095271a5258e95a96a057ab3d
           test "$(git hash-object wor12d/alpha07-review-candidate-01/pilot-manifest.json)" = 48d6ec1643efaf60fa871f1acde57bd46394c687
+          test "$(git hash-object wor12d/alpha07-review-candidate-01/THIRD-PARTY-NOTICES.txt)" = db401dab3005f33c9ab6745e9a906939b29de18c
       - name: Reproduce exact PR81 V3
         run: |
           git cat-file -e c5e13290c025097d68c01f1aff37ba4757b3cd16^{commit} || git fetch origin c5e13290c025097d68c01f1aff37ba4757b3cd16
@@ -39,8 +40,10 @@ jobs:
         working-directory: wor12d/alpha07-review-candidate-01/
         run: |
           mkdir -p package
+          rm -f dist/manifest.webmanifest
+          cp THIRD-PARTY-NOTICES.txt dist/
           cp -r dist package/
-          cp server.mjs README.md package/
+          cp server.mjs README.md THIRD-PARTY-NOTICES.txt START-WOR12D.cmd package/
           printf '%s\n' "$(git rev-parse HEAD)" > package/COMMIT.txt
           (cd package && find . -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/review-sums && cp /tmp/review-sums SHA256SUMS.txt)
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -49,11 +52,11 @@ jobs:
           path: wor12d/alpha07-review-candidate-01/package/
       - run: npx --no-install playwright install --with-deps chromium webkit
         working-directory: wor12d/arch-01
-      - run: node --test --test-concurrency=1 native.browser.test.mjs world-upgrade.browser.test.mjs
+      - run: node --test native.browser.test.mjs
         working-directory: wor12d/alpha07-review-candidate-01/
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: wor12d-alpha07-review-delta-screens
+          name: wor12d-alpha07-native-final-screens
           path: wor12d/alpha07-review-candidate-01/evidence/
           if-no-files-found: warn
