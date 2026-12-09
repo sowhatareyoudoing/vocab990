@@ -49,7 +49,7 @@ jobs:
           path: wor12d/alpha07-review-candidate-01/package/
       - run: npx --no-install playwright install --with-deps chromium webkit
         working-directory: wor12d/arch-01
-      - run: node --test native.browser.test.mjs world-upgrade.browser.test.mjs
+      - run: node --test --test-concurrency=1 native.browser.test.mjs world-upgrade.browser.test.mjs
         working-directory: wor12d/alpha07-review-candidate-01/
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
