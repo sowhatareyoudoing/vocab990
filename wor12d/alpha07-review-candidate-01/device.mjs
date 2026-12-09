@@ -1,0 +1,1 @@
+import {createBrowserSampler} from "./device-host.mjs";const s=createBrowserSampler();document.getElementById("read").onclick=()=>document.getElementById("sample").textContent=JSON.stringify({sample:s.read(),status:s.status()},null,2);window.deviceProbe=s;

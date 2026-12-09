@@ -1,0 +1,151 @@
+import * as T from "three";
+import {OrbitControls} from "three/addons/controls/OrbitControls.js";
+import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
+import {CELL,MODELS,pivot,worldCell,footprint} from "../pwa-preview-integrated-01/projection.mjs";
+// Adapted from pinned ARCH06C managed renderer; no edits to original.
+// Mobile opt-in: fail closed for graphics only, leaving domain state untouched.
+function probeGL(gl){
+  if(!gl||gl.isContextLost())throw Error("context-unavailable");
+  let program=null;const shaders=[];
+  try{
+    for(const [kind,src] of [[gl.VERTEX_SHADER,"#version 300 es\nvoid main(){gl_Position=vec4(0.0,0.0,0.0,1.0);}"],[gl.FRAGMENT_SHADER,"#version 300 es\nprecision mediump float;out vec4 color;void main(){color=vec4(1.0);}"]]){
+      const shader=gl.createShader(kind);
+      if(!shader)throw Error("createShader returned null; lost="+gl.isContextLost());
+      shaders.push(shader);gl.shaderSource(shader,src);gl.compileShader(shader);
+      if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error("preflight-compile: "+gl.getShaderInfoLog(shader));
+    }
+    program=gl.createProgram();if(!program)throw Error("createProgram returned null");
+    for(const shader of shaders)gl.attachShader(program,shader);
+    gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS)||gl.isContextLost())throw Error("preflight-link: "+gl.getProgramInfoLog(program));
+    return {version:gl.getParameter(gl.VERSION),shading:gl.getParameter(gl.SHADING_LANGUAGE_VERSION),maxTexture:gl.getParameter(gl.MAX_TEXTURE_SIZE)};
+  }finally{if(program)gl.deleteProgram(program);for(const shader of shaders)gl.deleteShader(shader);}
+}
+export async function mount(host,onPick,onError,assetDir="integration-assets",options={}){
+  const managed=options.managed===true,cleanup=[],owned=new Set();let dead=false,disposed=false,stopProfile=null,frames=0,gl=null;
+  const diagnostic=(stage,detail)=>options.onDiagnostic?.({stage,detail:String(detail).slice(0,1500)});
+  function dispose(){if(disposed)return;disposed=true;dead=true;stopProfile?.("disposed");for(const fn of cleanup.reverse()){try{fn();}catch(e){diagnostic("cleanup",e.message);}}}
+  function fail(stage,e){if(dead)return;dead=true;const msg=String(e?.message||e);diagnostic(stage,msg+"; lost="+(gl?gl.isContextLost():"unknown"));onError(stage+": "+msg);queueMicrotask(dispose);}
+  function own(root){if(!managed)return;root.traverse(o=>{if(o.geometry)owned.add(o.geometry);for(const m of Array.isArray(o.material)?o.material:[o.material])if(m){owned.add(m);for(const v of Object.values(m))if(v?.isTexture)owned.add(v);}});}
+  if(managed)cleanup.push(()=>{for(const resource of owned)resource.dispose();owned.clear();});
+  try{
+  const loader=new GLTFLoader(),models=new Map();
+  const results=await Promise.allSettled(Object.keys(MODELS).map(async id=>{
+    const gltf=await loader.loadAsync(import.meta.env.BASE_URL+assetDir+"/"+(id==="std-research-l1"?"candidate-research-l1-v3":id)+".glb");
+    own(gltf.scene);const b=new T.Box3().setFromObject(gltf.scene),[w,d]=MODELS[id].size;
+    if(b.isEmpty()||Math.abs(b.min.x+w*CELL/2)>1e-4||Math.abs(b.max.x-w*CELL/2)>1e-4||Math.abs(b.min.z+d*CELL/2)>1e-4||Math.abs(b.max.z-d*CELL/2)>1e-4||Math.abs(b.min.y)>1e-4||Math.abs(b.max.y-MODELS[id].bounds[1][1])>1e-4)throw Error("asset bounds/pivot "+id);
+    return [id,gltf.scene];
+  }));
+  const rejected=results.find(x=>x.status==="rejected");if(rejected)throw rejected.reason;
+  for(const item of results)models.set(...item.value);
+  if(options.signal?.aborted)throw Error("renderer-cancelled");
+  let renderer,loss;
+  if(managed){
+    const surface=document.createElement("canvas");
+    loss=e=>{e.preventDefault();fail("context-lost",e.statusMessage||"WebGL context lost");};
+    surface.addEventListener("webglcontextlost",loss);
+    cleanup.push(()=>{surface.removeEventListener("webglcontextlost",loss);surface.remove();});
+    const antialias=options.antialias!==false;
+    gl=surface.getContext("webgl2",{alpha:false,antialias,depth:true,stencil:false,preserveDrawingBuffer:true});
+    if(!gl)throw Error("webgl2-unavailable");
+    cleanup.push(()=>{surface.removeEventListener("webglcontextlost",loss);if(!gl.isContextLost())gl.getExtension("WEBGL_lose_context")?.loseContext();});
+    diagnostic("preflight",JSON.stringify(probeGL(gl)));
+    renderer=new T.WebGLRenderer({canvas:surface,context:gl,antialias,preserveDrawingBuffer:true});
+    renderer.debug.checkShaderErrors=true;
+    renderer.debug.onShaderError=(context,program,vertex,fragment)=>{throw Error("shader-link: "+[context.getProgramInfoLog(program),context.getShaderInfoLog(vertex),context.getShaderInfoLog(fragment)].join(" ").slice(0,1000));};
+    cleanup.push(()=>renderer.dispose());
+  }else renderer=new T.WebGLRenderer({antialias:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,options.maxDpr??1.5));renderer.setClearColor(0x0b1019);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;renderer.outputColorSpace=T.SRGBColorSpace;
+  const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,1000),canvas=renderer.domElement;
+  host.append(canvas);canvas.style.touchAction="none";
+  const controls=new OrbitControls(camera,canvas);controls.enableRotate=true;controls.enableDamping=false;controls.minZoom=.65;controls.maxZoom=2.8;controls.maxPolarAngle=Math.PI/2-.15;
+  scene.add(new T.HemisphereLight(0xc9d8e8,0x77706a,1.15));const sun=new T.DirectionalLight(0xffe8cd,2.8);sun.position.set(25,55,35);scene.add(sun);
+  const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",profiling=false,updating=false;
+  if(managed)cleanup.push(()=>{controls.dispose();disposeBoard();if(outline){outline.geometry.dispose();outline.material.dispose();}group.clear();});
+  const ray=new T.Raycaster(),plane=new T.Plane(new T.Vector3(0,1,0),0),qa=new URLSearchParams(location.search).get("qa")==="1";
+  function instanceId(o){while(o&&o!==group){if(o.userData.building)return o.userData.building;o=o.parent;}return null;}
+  function draw(){
+    if(dead||!state||updating)return;
+    try{if(managed&&gl.isContextLost())throw Error("context-lost before draw");renderer.render(scene,camera);if(managed&&gl.isContextLost())throw Error("context-lost during draw");frames++;
+    if(qa&&!profiling){
+      const point=(x,y,z)=>{const p=new T.Vector3(x,y,z).project(camera);return [(p.x+1)*canvas.clientWidth/2,(1-p.y)*canvas.clientHeight/2];};
+      const points={outside:point(state.width*CELL+2,0,state.depth*2)};
+      for(let x=0;x<state.width;x++)for(let z=0;z<state.depth;z++)points[x+","+z]=point((x+.5)*CELL,0,(z+.5)*CELL);
+      const picks={};for(const obj of group.children){const id=obj.userData.building,b=state.buildings.find(x=>x.id===id);const p=pivot(b),model=models.get(b.model),box=new T.Box3().setFromObject(model);points[id]=point(p.x,p.y+Math.max(.25,box.max.y*.45),p.z);
+        // Project actual mesh bounding centers and verify the ray reaches the instance.
+        // QA-only coordinates; test still sends a real pointer event.
+        obj.traverse(o=>{if(!o.isMesh||picks[id])return;const center=new T.Box3().setFromObject(o).getCenter(new T.Vector3()),xy=point(center.x,center.y,center.z);ray.setFromCamera(new T.Vector2(xy[0]/canvas.clientWidth*2-1,1-xy[1]/canvas.clientHeight*2),camera);if(instanceId(ray.intersectObjects(group.children,true)[0]?.object)===id)picks[id]=xy;});
+      }
+      canvas.dataset.qa=JSON.stringify({points,picks,camera:"orthographic",cameraState:{position:camera.position.toArray(),target:controls.target.toArray(),zoom:camera.zoom,frustum:[camera.left,camera.right,camera.top,camera.bottom,camera.near,camera.far],buffer:[canvas.width,canvas.height],dpr:renderer.getPixelRatio()},transforms:Object.fromEntries(group.children.map(obj=>[obj.userData.building,{position:obj.position.toArray(),rotationY:obj.rotation.y}])),loaded:[...models.keys()],instances:Object.fromEntries(group.children.map(obj=>[obj.userData.building,obj.userData.appearance])),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles});
+    }
+    }catch(e){if(!managed)throw e;fail("draw",e);}
+  }
+  function fit(){if(dead||!state||!host.clientWidth||!host.clientHeight)return;try{const aspect=host.clientWidth/host.clientHeight,w=state.width*CELL,d=state.depth*CELL;
+      camera.updateMatrixWorld(true);let span=0;const points=[];
+      for(const x of [0,w])for(const z of [0,d])points.push(new T.Vector3(x,0,z));
+      for(const b of state.buildings){const p=pivot(b),[fw,fd]=footprint(b.model,b.turn),height=MODELS[b.model].bounds[1][1];for(const x of [-fw*CELL/2,fw*CELL/2])for(const y of [0,height])for(const z of [-fd*CELL/2,fd*CELL/2])points.push(new T.Vector3(p.x+x,p.y+y,p.z+z));}
+      const center=controls.target.clone().applyMatrix4(camera.matrixWorldInverse);
+      for(const p of points){p.applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(p.y-center.y),Math.abs(p.x-center.x)/aspect);}
+      // Local QA comparison uses a fixed conservative board envelope; ordinary camera fitting unchanged.
+      if(qa&&options.fixedComparison===true){span=0;const top=Math.max(...Object.values(MODELS).map(m=>m.bounds[1][1]))+4;for(const x of [0,w])for(const z of [0,d])for(const y of [0,top]){const p=new T.Vector3(x,y,z).applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(p.y-center.y),Math.abs(p.x-center.x)/aspect);}}
+      const h=span*2*1.08;camera.left=-h*aspect/2;camera.right=h*aspect/2;camera.top=h/2;camera.bottom=-h/2;camera.updateProjectionMatrix();renderer.setSize(host.clientWidth,host.clientHeight);draw();}catch(e){if(!managed)throw e;fail("resize",e);}}
+  function disposeBoard(){if(!board)return;scene.remove(board);board.traverse(o=>{o.geometry?.dispose();if(o.material)o.material.dispose();});}
+  function resetCamera(){if(!state||dead)return;const w=state.width*CELL,d=state.depth*CELL,dist=Math.max(w,d)*1.5;controls.target.set(w/2,2,d/2);camera.position.copy(controls.target).add(new T.Vector3(dist*.48,dist*.85,dist));camera.zoom=1;controls.update();fit();}
+  function zoomBy(f){if(dead||!state)return;camera.zoom=Math.max(controls.minZoom,Math.min(controls.maxZoom,camera.zoom*f));camera.updateProjectionMatrix();draw();}
+  function rotateBy(a){if(dead||!state)return;camera.position.sub(controls.target).applyAxisAngle(new T.Vector3(0,1,0),a).add(controls.target);controls.update();draw();}
+  function update(s,selected=null,draft=null,valid=false){
+    if(dead)return;try{updating=managed;state=s;const key=JSON.stringify([s.width,s.depth,s.terrain]);
+    if(key!==sizeKey){
+      sizeKey=key;disposeBoard();board=new T.Group();
+      const w=s.width*CELL,d=s.depth*CELL;
+      const mat=new T.MeshStandardMaterial({color:0x354356,roughness:.95});
+      // One shared geometry/material per terrain height, merged into instanced groups.
+      for(const h of [...new Set(s.terrain.flat().filter(v=>v!==null))]){const cells=[];for(let z=0;z<s.depth;z++)for(let x=0;x<s.width;x++)if(s.terrain[z][x]===h)cells.push([x,z]);if(!cells.length)continue;const tile=new T.InstancedMesh(new T.BoxGeometry(CELL-.045,h*.5+.5,CELL-.045),mat.clone(),cells.length);cells.forEach(([x,z],i)=>tile.setMatrixAt(i,new T.Matrix4().makeTranslation((x+.5)*CELL,h*.25-.25,(z+.5)*CELL)));board.add(tile);}mat.dispose();
+      scene.add(board);
+      resetCamera();
+    }
+    group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;group.add(obj);}
+    if(outline){scene.remove(outline);outline.geometry.dispose();outline.material.dispose();outline=null;}
+    const b=draft||s.buildings.find(x=>x.id===selected);
+    if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);const box=new T.BoxGeometry(w*CELL,.12,d*CELL),edges=new T.EdgesGeometry(box);box.dispose();outline=new T.LineSegments(edges,new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,p.y+.1,p.z);scene.add(outline);}
+    updating=false;draw();
+    }catch(e){updating=false;if(!managed)throw e;fail("update",e);}
+  }
+  let start=null;const active=new Set();
+  canvas.addEventListener("pointerdown",e=>{active.add(e.pointerId);start=active.size===1&&e.isPrimary&&e.button===0?[e.pointerId,e.clientX,e.clientY]:null;});
+  canvas.addEventListener("pointermove",e=>{if(start&&Math.hypot(e.clientX-start[1],e.clientY-start[2])>6)start=null;});
+  canvas.addEventListener("pointercancel",e=>{active.delete(e.pointerId);start=null;});
+  canvas.addEventListener("pointerup",e=>{
+    active.delete(e.pointerId);const a=start;start=null;if(dead||profiling||!state||!a||a[0]!==e.pointerId||Math.hypot(e.clientX-a[1],e.clientY-a[2])>6)return;
+    const b=canvas.getBoundingClientRect();ray.setFromCamera(new T.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),camera);
+    const hit=ray.intersectObjects(group.children,true).find(h=>instanceId(h.object)),p=ray.ray.intersectPlane(plane,new T.Vector3());
+    onPick(instanceId(hit?.object),p?worldCell(p.x,p.z,state.width,state.depth):null);
+  });
+  if(!managed)canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();dead=true;stopProfile?.("context-lost");onError("WebGL context lost; reload required");});
+  controls.addEventListener("change",draw);const observer=new ResizeObserver(fit);observer.observe(host);if(managed)cleanup.push(()=>observer.disconnect());
+  function profile(duration=60000){
+    if(dead||profiling||!state||document.hidden)return Promise.reject(Error("profile-unavailable"));
+    profiling=true;controls.enabled=false;
+    const start=performance.now(),origin=camera.position.clone(),target=controls.target.clone(),offset=origin.clone().sub(target),axis=new T.Vector3(0,1,0),frames=[],cpu=[];
+    let last=null,raf=0,finished=false;
+    return new Promise((resolve,reject)=>{
+      function finish(error){
+        if(finished)return;finished=true;cancelAnimationFrame(raf);document.removeEventListener("visibilitychange",visibility);
+        profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);if(!dead){controls.update();draw();}
+        if(error){reject(Error(error));return;}
+        const p=(xs,q)=>{const a=[...xs].sort((a,b)=>a-b);return a.length?+a[Math.ceil(a.length*q)-1].toFixed(2):null;};
+        resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,dpr:renderer.getPixelRatio(),buffer:[canvas.width,canvas.height],models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
+      }
+      function visibility(){if(document.hidden)finish("page-hidden");}
+      stopProfile=finish;document.addEventListener("visibilitychange",visibility);
+      function tick(t){
+        if(finished)return;if(last!==null)frames.push(t-last);last=t;
+        camera.position.copy(offset).applyAxisAngle(axis,(t-start)/5000).add(target);camera.lookAt(target);
+        const before=performance.now();draw();cpu.push(performance.now()-before);
+        if(t-start>=duration)finish();else raf=requestAnimationFrame(tick);
+      }
+      raf=requestAnimationFrame(tick);
+    });
+  }
+  return {update,resetCamera,zoomBy,rotateBy,dispose,health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
+  }catch(e){if(managed){diagnostic("startup",e.message+"; lost="+(gl?gl.isContextLost():"unknown"));dispose();}throw e;}
+}
