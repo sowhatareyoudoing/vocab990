@@ -38,7 +38,9 @@ export function proposeRecovery(r,a){
  const g0=x.wall-c.last.wall,g1=y.wall-c.last.wall;
  if(g0<0||g1<0)return stop("recovery-backward");
  if(g1>POLICY.autoGapMs)return stop("recovery-gap-limit");
- if(g0+POLICY.toleranceMs<fault.tick-c.last.tick)return stop("recovery-known-elapsed");
+ // The guard retains the old domain's high-water tick while a fault is latched.
+ const knownElapsed=Math.max(fault.tick,c.high??fault.tick)-c.last.tick;
+ if(g0+POLICY.toleranceMs<knownElapsed)return stop("recovery-known-elapsed");
  if(fault.direction==="forward"&&(x.wall>=fault.wall||y.wall>=fault.wall))return stop("recovery-forward-not-corrected");
  if(fault.direction==="backward"&&(x.wall<=fault.wall||y.wall<=fault.wall))return stop("recovery-backward-not-corrected");
  // Do not reset the local clock or adjust old timestamps. Apply exactly the

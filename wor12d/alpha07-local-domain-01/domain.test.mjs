@@ -35,6 +35,17 @@ test("versioned safety record, recovery reservation, original evidence and backu
  const restored=await r.restore(await r.backup(s));assert.deepEqual(restored.journal,s.journal);assert.deepEqual(restored.snapshot,s.snapshot);assert.notEqual(restored.slotId,s.slotId);
  assert.throws(()=>r.validate({...s,safety:{...s.safety,mode:"local-safety-test-v1"}}),/safety-identity/);
 });
+test("recovery respects continuous elapsed evidence after the initial wall fault",()=>{
+ let s=a.clockAction(a.fresh(P),"open",R(0),{seq:0,confirm:true}).record;
+ for(const observation of [R(1000,"A",T+30*D),R(3600000,"A",T+30*D+3600000)]) {
+   s=a.clockAction(s,"observe",observation,{seq:s.journal.length}).record;
+ }
+ s=a.clockAction(s,"open",R(0,"B",T+20000),{seq:s.journal.length}).record;
+ const request=a.recoveryRequest(s,"0000000000000001",R(0,"C",T+20000),R(10000,"C",T+30000),true);
+ const result=a.recover(s,request);
+ assert.equal(result.reason,"recovery-known-elapsed");
+ assert.deepEqual(result.record.snapshot,s.snapshot);
+});
 test("PR82 sampler remains unverified and sticky loss prevents recovery admission",()=>{
  let m=0,w=T;const host=makeSampler({wall:()=>w,mono:()=>m,newDomain:()=>"device-"+"1".repeat(32),visible:()=>true});
  const first=host.read();m=10000;w+=10000;host.invalidate("lifecycle-loss");const second=host.read();assert.equal(second.continuous,false);assert.equal(host.status().utcVerified,false);

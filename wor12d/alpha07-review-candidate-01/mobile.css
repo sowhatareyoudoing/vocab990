@@ -1,0 +1,14 @@
+.mobile-review{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.mobile-review header{border-bottom:1px solid #334356;padding-bottom:12px}
+.mobile-review header p,.mobile-review #world-label{color:var(--muted)}
+.mobile-review #status{font-variant-numeric:tabular-nums}
+.mobile-review #card:empty,.mobile-review #scene:empty{display:none}
+.mobile-review #card h2{font-size:clamp(26px,8vw,38px);letter-spacing:-.035em;overflow-wrap:anywhere}
+.mobile-review #actions{display:flex;flex-wrap:wrap;gap:6px}
+.mobile-review #actions button:first-child{background:var(--accent);color:#101600;font-weight:700}
+.mobile-review #scene{height:clamp(230px,38svh,350px);border-radius:12px}
+.mobile-review details{margin:20px 0;border-top:1px solid #334356;padding-top:10px}
+.mobile-review summary{padding:12px 0;cursor:pointer}
+.mobile-review label{display:block;margin:12px 0}
+.mobile-review input,.mobile-review textarea{display:block;width:100%;max-width:100%;font:inherit}
+.mobile-review textarea{background:#101724;color:var(--ink);border:1px solid #516072;border-radius:8px}

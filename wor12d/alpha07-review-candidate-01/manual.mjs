@@ -1,3 +1,4 @@
+import "./mobile.css";
 import raw from "./pilot-package.json?raw";
 import {openPr80Simulation} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
@@ -5,7 +6,10 @@ import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 const status = document.querySelector("#status");
 const card = document.querySelector("#card");
 const actions = document.querySelector("#actions");
-const key = "reviewer-v1";
+import {encode,decode,maxBytes} from "./manual-backup.mjs";
+import {attachWorld} from "./manual-world.mjs";
+const restored = new URLSearchParams(location.search).get("slot") === "restored";
+const key = restored ? "restored-v1" : "reviewer-v1";
 const epoch = Date.UTC(2026, 0, 1, 3);
 function requestResult(request) {
   return new Promise((resolve, reject) => {
@@ -14,7 +18,14 @@ function requestResult(request) {
   });
 }
 async function start() {
-  if (location.origin !== "http://127.0.0.1:18771") throw Error("시험 주소 확인 필요");
+  const bundled = location.protocol === "capacitor:" && location.hostname === "review.wor12d.invalid" &&
+    window.Capacitor?.getPlatform?.() === "ios" && !!window.webkit?.messageHandlers?.bridge;
+  if (location.origin !== "http://127.0.0.1:18771" && !bundled) throw Error("시험 주소 확인 필요");
+  if (bundled) {
+    document.querySelector("#home").hidden = true;
+    document.querySelector("#clock-tools").hidden = true;
+  }
+  const drawWorld = attachWorld();
   const {core, trial} = await openPr80Simulation(new TextEncoder().encode(raw));
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
   open.onupgradeneeded = () => open.result.createObjectStore("profiles");
@@ -22,8 +33,37 @@ async function start() {
   db.onversionchange = () => { db.close(); hold(Error("다시 열어 주세요")); };
   const read = () => requestResult(db.transaction("profiles").objectStore("profiles").get(key));
   let snapshot = await read();
+  const output = document.querySelector("#backup-message");
+  const transfer = document.querySelector("#backup-text");
+  document.querySelector("#export").onclick = async () => {
+    try {
+      const raw = await encode(core,trial,await read());
+      transfer.value = raw;
+      const url = URL.createObjectURL(new Blob([raw],{type:"application/json"}));
+      const a = document.createElement("a");
+      a.href=url; a.download="wor12d-review-backup.json"; a.click();
+      setTimeout(()=>URL.revokeObjectURL(url),60000);
+      output.textContent="백업 생성 완료 · 파일 또는 아래 텍스트를 보관하세요.";
+    } catch(error) { output.textContent=error.message; }
+  };
+  document.querySelector("#restore").onclick = async () => {
+    try {
+      const file=document.querySelector("#import-file").files[0];
+      if (file && file.size>maxBytes) throw Error("백업 크기 제한");
+      const recovered=await decode(core,trial,file ? await file.text() : transfer.value);
+      const tx=db.transaction("profiles","readwrite");
+      const done=new Promise((resolve,reject)=>{
+        tx.oncomplete=resolve;
+        tx.onabort=()=>reject(Error("복원 슬롯이 이미 있거나 저장에 실패했습니다."));
+      });
+      tx.objectStore("profiles").add(recovered,"restored-v1");
+      await done;
+      location.search="?slot=restored";
+    } catch(error) { output.textContent=error.message; }
+  };
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
   async function save(next) {
+    if (restored) throw Error("조회 전용 슬롯");
     core.validate(next);
     const tx = db.transaction("profiles", "readwrite");
     const store = tx.objectStore("profiles");
@@ -57,7 +97,10 @@ async function start() {
   }
   function paint() {
     card.replaceChildren(); actions.replaceChildren();
+    document.querySelector("#export").disabled = snapshot === undefined;
+    document.querySelector("#restore").disabled = restored;
     if (snapshot === undefined) {
+      if (restored) { status.textContent="복원 슬롯이 비어 있습니다."; return; }
       status.textContent = "새 시험 슬롯";
       button("시험 슬롯 만들기", () => save(core.initial()));
       return;
@@ -68,6 +111,8 @@ async function start() {
     const now = s.pending ? base : base + 3000;
     const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + "/24 · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
+    drawWorld(s);
+    if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
     if (!s.session) {
       button("시험 학습 시작", () => save(stage(s,{id:id(),kind:"start"})));
       return;
