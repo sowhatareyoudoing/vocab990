@@ -11,7 +11,8 @@
     "independentAI": "NOT_RUN",
     "rights": "HOLD",
     "license": "NOT_ESTABLISHED",
-    "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7544468169"
+    "approval": "https://github.com/sowhatareyoudoing/vocab990/issues/9#issuecomment-7544468169",
+    "revisionNote": "Final same-author wording refinement: four Korean example translations improved before independent review; preserve IDs and prior commit. No independent approval inherited."
   },
   "records": [
     {
@@ -293,7 +294,7 @@
       "senseScopeKo": "걷다가 균형을 잃어 휘청거리다",
       "meaningKo": "비틀거리다",
       "exampleEn": "He stumbled over a loose stone.",
-      "exampleKo": "그는 흔들리는 돌에 걸려 비틀거렸다.",
+      "exampleKo": "그는 헐겁게 놓인 돌에 발이 걸려 비틀거렸다.",
       "target": "stumbled",
       "reviewNote": "넘어짐 자체를 필수로 뜻하지 않음",
       "pronunciation": null,
@@ -599,7 +600,7 @@
       "senseScopeKo": "경사가 큰",
       "meaningKo": "가파른",
       "exampleEn": "A steep path climbed toward the village.",
-      "exampleKo": "가파른 길이 마을 쪽으로 올라가고 있었다.",
+      "exampleKo": "마을로 올라가는 길은 가팔랐다.",
       "target": "steep",
       "reviewNote": "경사; 가격의 비유 의미 제외",
       "pronunciation": null,
@@ -635,7 +636,7 @@
       "senseScopeKo": "안이 비어 있는",
       "meaningKo": "속이 빈",
       "exampleEn": "The hollow log made a deep sound when tapped.",
-      "exampleKo": "속이 빈 통나무를 두드리자 낮고 울리는 소리가 났다.",
+      "exampleKo": "속이 빈 통나무를 두드리자 낮은 소리가 났다.",
       "target": "hollow",
       "reviewNote": "물리적 내부 공간",
       "pronunciation": null,
@@ -671,7 +672,7 @@
       "senseScopeKo": "소리를 내지 않고",
       "meaningKo": "소리 없이",
       "exampleEn": "She silently closed the door behind her.",
-      "exampleKo": "그녀는 뒤에 있는 문을 소리 없이 닫았다.",
+      "exampleKo": "그녀는 지나온 문을 소리 없이 닫았다.",
       "target": "silently",
       "reviewNote": "소리의 부재",
       "pronunciation": null,
