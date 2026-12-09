@@ -38,16 +38,16 @@ export function makeGLB(id,surface,materials,footprint,boxes){
  const linear=c=>quantize(c<=.04045?c/12.92:((c+.055)/1.055)**2.4);
  for(const [name,[hex,metallicFactor,roughnessFactor,emission]] of Object.entries(materials)){
   const quads=surface.quads.filter(q=>q.mat===name);if(!quads.length)continue;
-  const pos=[],norm=[],ind=[],uv=[],colors=[];
+  const pos=[],norm=[],ind=[],uv=[],colors=[],tangents=[];
   for(const q of quads){
    const [a,b,c]=q.points,u=b.map((x,i)=>x-a[i]),v=c.map((x,i)=>x-a[i]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],len=Math.hypot(...n),start=pos.length/3;
    if(!(len>0)||start+3>65535)throw Error('face/index');
-   pos.push(...q.points.flat());const nn=n.map(x=>x/len),axis=nn.findIndex(x=>x!==0);for(let i=0;i<4;i++){norm.push(...nn);const p=q.points[i];uv.push(p[(axis+1)%3]/1.25,p[(axis+2)%3]/1.25);const ao=cornerShade(p,nn,occupied,surface.unit);colors.push(ao,ao,ao,255)}ind.push(start,start+1,start+2,start,start+2,start+3);
+   pos.push(...q.points.flat());const nn=n.map(x=>x/len),axis=nn.findIndex(x=>x!==0);for(let i=0;i<4;i++){norm.push(...nn);const tangent=[0,0,0];tangent[(axis+1)%3]=1;tangents.push(...tangent,nn[axis]);const p=q.points[i];uv.push(p[(axis+1)%3]/1.25,p[(axis+2)%3]/1.25);const ao=cornerShade(p,nn,occupied,surface.unit);colors.push(ao,ao,ao,255)}ind.push(start,start+1,start+2,start,start+2,start+3);
   }
   const lo=[0,1,2].map(k=>Math.min(...pos.filter((_,i)=>i%3===k))),hi=[0,1,2].map(k=>Math.max(...pos.filter((_,i)=>i%3===k)));
   const base=[1,3,5].map(i=>linear(parseInt(hex.slice(i,i+2),16)/255)),mi=mats.length;
   mats.push({name,pbrMetallicRoughness:{baseColorFactor:[...base,1],metallicFactor,roughnessFactor,...(textured.has(name)?{baseColorTexture:{index:0}}:{})},...(textured.has(name)?{normalTexture:{index:1,scale:.32}}:{}),emissiveFactor:base.map(c=>quantize(c*emission))});
-  primitives.push({attributes:{POSITION:add(pos,5126,'VEC3',34962,lo,hi),NORMAL:add(norm,5126,'VEC3',34962),COLOR_0:add(colors,5121,'VEC4',34962),...(textured.has(name)?{TEXCOORD_0:add(uv,5126,'VEC2',34962)}:{})},indices:add(ind,5123,'SCALAR',34963),material:mi,mode:4});
+  primitives.push({attributes:{POSITION:add(pos,5126,'VEC3',34962,lo,hi),NORMAL:add(norm,5126,'VEC3',34962),COLOR_0:add(colors,5121,'VEC4',34962),...(textured.has(name)?{TEXCOORD_0:add(uv,5126,'VEC2',34962),TANGENT:add(tangents,5126,'VEC4',34962)}:{})},indices:add(ind,5123,'SCALAR',34963),material:mi,mode:4});
  }
  const images=[];for(const kind of ['color','normal']){align();const tile=png(kind),imageView=views.length;views.push({buffer:0,byteOffset:bin.length,byteLength:tile.length});bin.push(...tile);images.push({bufferView:imageView,mimeType:'image/png',name:'original '+kind+' tile'});}align();const doc={images,samplers:[{magFilter:9729,minFilter:9987,wrapS:10497,wrapT:10497}],textures:[{sampler:0,source:0},{sampler:0,source:1}],asset:{version:'2.0',generator:'WOR12D ALPHA06 research prototype v5'},scene:0,scenes:[{nodes:[0]}],nodes:[{name:id,mesh:0,extras:{appearanceId:'std-'+id+'-l1',type:id,level:1,footprint,gridMetres:4,front:'+Z',pivot:'ground-center',candidateOnly:true,visualCandidate:'alpha07-research-l1-v5'}}],meshes:[{name:id,primitives}],materials:mats,accessors,bufferViews:views,buffers:[{byteLength:bin.length}]};
  const json=JSON.stringify(doc),jl=Math.ceil(json.length/4)*4;
