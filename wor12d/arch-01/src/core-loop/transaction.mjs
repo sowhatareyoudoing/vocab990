@@ -141,3 +141,15 @@ export function createSyntheticAlpha05Core(rows){
  const contentPin="alpha05-synthetic-content-v1:"+JSON.stringify([...rows].sort((a,b)=>a.cardId.localeCompare(b.cardId)).map(r=>fields.map(k=>r[k])));
  return makeCore(map,contentPin);
 }
+
+/** Isolated QA actor. Only the exact, non-activated PR80 bytes can supply a catalog. */
+export async function openPr80Simulation(bytes) {
+  const {openTrial, ADMISSION, PROFILE} = await import("../../../lexicon/alpha07-lex-support/trial-bridge.mjs");
+  const trial = await openTrial(bytes, {
+    admission: ADMISSION, profile: PROFILE, mode: "internal-non-user-test",
+    userRecords: false, externalHosting: false
+  });
+  const descriptors = trial.bindings().map(({lexemeId, senseId, cardId, promptKind, contentRevision}) =>
+    ({lexemeId, senseId, cardId, promptKind, contentRevision}));
+  return {trial, core: makeCore(buildCatalog(descriptors), PROFILE + ":" + trial.packageSha256)};
+}
