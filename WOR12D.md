@@ -19,4 +19,4 @@ Node.js 22.16.0에서 wor12d/arch-01에 npm ci --ignore-scripts --no-audit --no-
 시각·복구는 node --test wor12d/alpha07-local-domain-01/domain.test.mjs, 수동 학습은 앱 디렉터리에서 node --test manual.browser.test.mjs로 확인한다. Edge를 선택하려면 WOR12D_BROWSER_CHANNEL 환경 변수를 msedge로 지정한다.
 
 ## iPhone 후보
-iOS ZIP의 ios/App/App.xcodeproj를 macOS의 Xcode에서 열어 개인 서명 및 실기기 실행을 검토한다. ZIP 안의 상대 경로와 node_modules 폴더를 함께 유지한다. 전용 앱 ID com.gongbuowl.wor12d.mobilereview와 로컬 번들 원점 capacitor://review.wor12d.invalid를 사용한다. 서버 URL, 서비스 워커, 외부 호스팅은 구성하지 않는다. 오프라인 리소스는 앱에 포함된다. 실제 WebKit의 보안 API·IndexedDB·WebGL·파일 공유와 오프라인 재실행은 서명된 실기기에서 확인해야 한다. 실제 사용자 기록, 운영 배포, 콘텐츠 권리 확정은 보류 상태다.
+iOS ZIP의 ios/App/App.xcodeproj를 macOS의 Xcode에서 열어 개인 서명 및 실기기 실행을 검토한다. 첫 네이티브 빌드에서 Xcode가 고정된 Capacitor Swift 패키지 8.6.3을 가져온다. 전용 앱 ID com.gongbuowl.wor12d.mobilereview와 로컬 번들 원점 capacitor://review.wor12d.invalid를 사용한다. 서버 URL, 서비스 워커, 외부 호스팅은 구성하지 않는다. 오프라인 리소스는 앱에 포함된다. 실제 WebKit의 보안 API·IndexedDB·WebGL·파일 공유와 오프라인 재실행은 서명된 실기기에서 확인해야 한다. 실제 사용자 기록, 운영 배포, 콘텐츠 권리 확정은 보류 상태다.

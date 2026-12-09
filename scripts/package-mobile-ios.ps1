@@ -26,10 +26,7 @@ try {
   node node_modules/@capacitor/cli/bin/capacitor add ios --packagemanager SPM
   if (!(Test-Path ios/App/App.xcodeproj/project.pbxproj)) { throw 'Xcode project missing' }
   Copy-Item "$package/COMMIT.txt","$root/WOR12D.md" .
-  # Preserve local Swift package sources referenced by the generated project.
   $stage = New-Item -ItemType Directory candidate
   Copy-Item ios,capacitor.config.json,COMMIT.txt,WOR12D.md $stage -Recurse
-  $deps = New-Item -ItemType Directory "$stage/node_modules/@capacitor" -Force
-  Copy-Item node_modules/@capacitor/ios $deps -Recurse
   Compress-Archive "$stage/*" $zip
 } finally { Pop-Location }
