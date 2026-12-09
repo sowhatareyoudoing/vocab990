@@ -1,0 +1,24 @@
+name: WOR12D ALPHA07 local domain
+on:
+  push:
+    branches: [feature/wor12d-alpha07-local-domain-01]
+permissions:
+  contents: read
+jobs:
+  domain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - run: node --test wor12d/alpha07-local-domain-01/domain.test.mjs
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - run: node ../arch-01/node_modules/vite/bin/vite.js build
+        working-directory: wor12d/alpha07-local-domain-01
+      - run: npx --no-install playwright install --with-deps chromium webkit
+        working-directory: wor12d/arch-01
+      - run: node --test domain.browser.test.mjs
+        working-directory: wor12d/alpha07-local-domain-01
