@@ -1,0 +1,37 @@
+name: WOR12D ALPHA07 lexical support
+on:
+  push:
+    branches: [feature/wor12d-alpha07-lex-support]
+    paths: ['wor12d/lexicon/alpha07-lex-support/**','.github/workflows/wor12d-alpha07-lex-support.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Verify new content and isolated bridge
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 31ef6c6563be2b7298d4454601081d5c1897c554
+          export LEGACY_CATALOG="$RUNNER_TEMP/alpha07-legacy.json"
+          export DRAFT_OUTPUT="$RUNNER_TEMP/alpha07-drafts.json"
+          git show 31ef6c6563be2b7298d4454601081d5c1897c554:workstreams/04-vocab/catalog500.json > "$LEGACY_CATALOG"
+          node wor12d/lexicon/alpha07-lex-support/produce.cjs
+          node --test wor12d/lexicon/alpha07-lex-support/support.test.cjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: alpha07-draft-review-${{ matrix.os }}
+          path: ${{ runner.temp }}/alpha07-drafts.json
+          retention-days: 14

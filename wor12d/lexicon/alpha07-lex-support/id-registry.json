@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "namespace": "a10700000000",
+  "status": "PERMANENT_RESERVED_INTERNAL",
+  "activation": false,
+  "records": [
+    {
+      "key": "blanket.noun.selected-01",
+      "lexemeId": "lex_a107000000000001",
+      "senseId": "sen_a107000000000001",
+      "headword": "blanket",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "pebble.noun.selected-01",
+      "lexemeId": "lex_a107000000000002",
+      "senseId": "sen_a107000000000002",
+      "headword": "pebble",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "meadow.noun.selected-01",
+      "lexemeId": "lex_a107000000000003",
+      "senseId": "sen_a107000000000003",
+      "headword": "meadow",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "puddle.noun.selected-01",
+      "lexemeId": "lex_a107000000000004",
+      "senseId": "sen_a107000000000004",
+      "headword": "puddle",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "orchard.noun.selected-01",
+      "lexemeId": "lex_a107000000000005",
+      "senseId": "sen_a107000000000005",
+      "headword": "orchard",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "suitcase.noun.selected-01",
+      "lexemeId": "lex_a107000000000006",
+      "senseId": "sen_a107000000000006",
+      "headword": "suitcase",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "cushion.noun.selected-01",
+      "lexemeId": "lex_a107000000000007",
+      "senseId": "sen_a107000000000007",
+      "headword": "cushion",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "drawer.noun.selected-01",
+      "lexemeId": "lex_a107000000000008",
+      "senseId": "sen_a107000000000008",
+      "headword": "drawer",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "chimney.noun.selected-01",
+      "lexemeId": "lex_a107000000000009",
+      "senseId": "sen_a107000000000009",
+      "headword": "chimney",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "ankle.noun.selected-01",
+      "lexemeId": "lex_a10700000000000a",
+      "senseId": "sen_a10700000000000a",
+      "headword": "ankle",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "wrist.noun.selected-01",
+      "lexemeId": "lex_a10700000000000b",
+      "senseId": "sen_a10700000000000b",
+      "headword": "wrist",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "lantern.noun.selected-01",
+      "lexemeId": "lex_a10700000000000c",
+      "senseId": "sen_a10700000000000c",
+      "headword": "lantern",
+      "pos": "noun",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "rinse.verb.selected-01",
+      "lexemeId": "lex_a10700000000000d",
+      "senseId": "sen_a10700000000000d",
+      "headword": "rinse",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "kneel.verb.selected-01",
+      "lexemeId": "lex_a10700000000000e",
+      "senseId": "sen_a10700000000000e",
+      "headword": "kneel",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "crawl.verb.selected-01",
+      "lexemeId": "lex_a10700000000000f",
+      "senseId": "sen_a10700000000000f",
+      "headword": "crawl",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "stumble.verb.selected-01",
+      "lexemeId": "lex_a107000000000010",
+      "senseId": "sen_a107000000000010",
+      "headword": "stumble",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "stroll.verb.selected-01",
+      "lexemeId": "lex_a107000000000011",
+      "senseId": "sen_a107000000000011",
+      "headword": "stroll",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "shiver.verb.selected-01",
+      "lexemeId": "lex_a107000000000012",
+      "senseId": "sen_a107000000000012",
+      "headword": "shiver",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "yawn.verb.selected-01",
+      "lexemeId": "lex_a107000000000013",
+      "senseId": "sen_a107000000000013",
+      "headword": "yawn",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "blink.verb.selected-01",
+      "lexemeId": "lex_a107000000000014",
+      "senseId": "sen_a107000000000014",
+      "headword": "blink",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "nod.verb.selected-01",
+      "lexemeId": "lex_a107000000000015",
+      "senseId": "sen_a107000000000015",
+      "headword": "nod",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "peel.verb.selected-01",
+      "lexemeId": "lex_a107000000000016",
+      "senseId": "sen_a107000000000016",
+      "headword": "peel",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "chew.verb.selected-01",
+      "lexemeId": "lex_a107000000000017",
+      "senseId": "sen_a107000000000017",
+      "headword": "chew",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "wipe.verb.selected-01",
+      "lexemeId": "lex_a107000000000018",
+      "senseId": "sen_a107000000000018",
+      "headword": "wipe",
+      "pos": "verb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "dusty.adjective.selected-01",
+      "lexemeId": "lex_a107000000000019",
+      "senseId": "sen_a107000000000019",
+      "headword": "dusty",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "damp.adjective.selected-01",
+      "lexemeId": "lex_a10700000000001a",
+      "senseId": "sen_a10700000000001a",
+      "headword": "damp",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "chilly.adjective.selected-01",
+      "lexemeId": "lex_a10700000000001b",
+      "senseId": "sen_a10700000000001b",
+      "headword": "chilly",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "muddy.adjective.selected-01",
+      "lexemeId": "lex_a10700000000001c",
+      "senseId": "sen_a10700000000001c",
+      "headword": "muddy",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "slippery.adjective.selected-01",
+      "lexemeId": "lex_a10700000000001d",
+      "senseId": "sen_a10700000000001d",
+      "headword": "slippery",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "smooth.adjective.selected-01",
+      "lexemeId": "lex_a10700000000001e",
+      "senseId": "sen_a10700000000001e",
+      "headword": "smooth",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "rough.adjective.selected-01",
+      "lexemeId": "lex_a10700000000001f",
+      "senseId": "sen_a10700000000001f",
+      "headword": "rough",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "shallow.adjective.selected-01",
+      "lexemeId": "lex_a107000000000020",
+      "senseId": "sen_a107000000000020",
+      "headword": "shallow",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "steep.adjective.selected-01",
+      "lexemeId": "lex_a107000000000021",
+      "senseId": "sen_a107000000000021",
+      "headword": "steep",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "loose.adjective.selected-01",
+      "lexemeId": "lex_a107000000000022",
+      "senseId": "sen_a107000000000022",
+      "headword": "loose",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "hollow.adjective.selected-01",
+      "lexemeId": "lex_a107000000000023",
+      "senseId": "sen_a107000000000023",
+      "headword": "hollow",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "cozy.adjective.selected-01",
+      "lexemeId": "lex_a107000000000024",
+      "senseId": "sen_a107000000000024",
+      "headword": "cozy",
+      "pos": "adjective",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "silently.adverb.selected-01",
+      "lexemeId": "lex_a107000000000025",
+      "senseId": "sen_a107000000000025",
+      "headword": "silently",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "aloud.adverb.selected-01",
+      "lexemeId": "lex_a107000000000026",
+      "senseId": "sen_a107000000000026",
+      "headword": "aloud",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "deliberately.adverb.selected-01",
+      "lexemeId": "lex_a107000000000027",
+      "senseId": "sen_a107000000000027",
+      "headword": "deliberately",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "briefly.adverb.selected-01",
+      "lexemeId": "lex_a107000000000028",
+      "senseId": "sen_a107000000000028",
+      "headword": "briefly",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "steadily.adverb.selected-01",
+      "lexemeId": "lex_a107000000000029",
+      "senseId": "sen_a107000000000029",
+      "headword": "steadily",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "suddenly.adverb.selected-01",
+      "lexemeId": "lex_a10700000000002a",
+      "senseId": "sen_a10700000000002a",
+      "headword": "suddenly",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "accidentally.adverb.selected-01",
+      "lexemeId": "lex_a10700000000002b",
+      "senseId": "sen_a10700000000002b",
+      "headword": "accidentally",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "willingly.adverb.selected-01",
+      "lexemeId": "lex_a10700000000002c",
+      "senseId": "sen_a10700000000002c",
+      "headword": "willingly",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "indoors.adverb.selected-01",
+      "lexemeId": "lex_a10700000000002d",
+      "senseId": "sen_a10700000000002d",
+      "headword": "indoors",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "outdoors.adverb.selected-01",
+      "lexemeId": "lex_a10700000000002e",
+      "senseId": "sen_a10700000000002e",
+      "headword": "outdoors",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "upstairs.adverb.selected-01",
+      "lexemeId": "lex_a10700000000002f",
+      "senseId": "sen_a10700000000002f",
+      "headword": "upstairs",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    },
+    {
+      "key": "beforehand.adverb.selected-01",
+      "lexemeId": "lex_a107000000000030",
+      "senseId": "sen_a107000000000030",
+      "headword": "beforehand",
+      "pos": "adverb",
+      "status": "PERMANENT_RESERVED_INTERNAL",
+      "activation": false
+    }
+  ]
+}
