@@ -1,0 +1,52 @@
+name: ALPHA07 world controls review
+on:
+  push:
+    branches: [feature/wor12d-alpha07-world-controls-01]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22.16.0'
+      - name: Reproduce exact PR81 V3
+        run: |
+          git cat-file -e c5e13290c025097d68c01f1aff37ba4757b3cd16^{commit} || git fetch origin c5e13290c025097d68c01f1aff37ba4757b3cd16
+          mkdir -p /tmp/v3-source
+          git archive c5e13290c025097d68c01f1aff37ba4757b3cd16 wor12d/design | tar -x -C /tmp/v3-source
+          node /tmp/v3-source/wor12d/design/alpha06-voxel-prototype/refine-build-v3.mjs
+          echo "daa4cb23bcb2d3fcd965e704aa29cc04df022b153b3ddfae709bcf606bf5af2e  /tmp/v3-source/wor12d/design/alpha06-voxel-prototype/out/refine-v3/research-l1-v3.glb" | sha256sum -c -
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: wor12d/arch-01
+      - name: Build review
+        working-directory: wor12d/alpha07-review-candidate-01/
+        run: |
+          node ../arch-01/node_modules/vite/bin/vite.js build
+          cp /tmp/v3-source/wor12d/design/alpha06-voxel-prototype/out/refine-v3/research-l1-v3.glb dist/models/candidate-research-l1-v3.glb
+          cp /tmp/v3-source/wor12d/design/alpha06-voxel-prototype/out/refine-v3/source-v3.json dist/V3-source.json
+          mkdir -p package
+          cp -r dist package/
+          cp server.mjs README.md WORLD-CONTROLS.md package/
+          git rev-parse HEAD > package/COMMIT.txt
+          (cd package && find . -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/world-sums && cp /tmp/world-sums SHA256SUMS.txt)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: alpha07-world-controls-local-review
+          path: wor12d/alpha07-review-candidate-01/package/
+      - run: npx --no-install playwright install --with-deps chromium
+        working-directory: wor12d/arch-01
+      - run: node --test world-controls.browser.test.mjs
+        working-directory: wor12d/alpha07-review-candidate-01/
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: alpha07-world-controls-evidence
+          path: wor12d/alpha07-review-candidate-01/world-controls-evidence/
+          if-no-files-found: warn
