@@ -12,3 +12,6 @@ ZIP을 풀고 START-WOR12D.cmd를 실행한다. 브라우저에서 http://127.0.
 - PR85의 개인 시각·복구·세계 저장 코드는 alpha07-local-domain-01에 별도 유지한다. 대상 검증은 node --test wor12d/alpha07-local-domain-01/domain.test.mjs 이다. 실제 시계 신뢰, 학습자 기록, 언어·권리 최종 검수, iPhone 검증은 보류 상태다.
 - manual.html에서 수동 시험 슬롯을 생성한다. PR86의 공개 후 자기평가를 고정된 가상 시각에서 처리하고 FSRS·보상·건설을 같은 전용 IndexedDB 슬롯에 저장한다. 매 변경 전후 재생 검증과 트랜잭션 내 이전 기록 비교를 수행한다. 다음 과제는 이 프로필의 독립 백업·별도 슬롯 복원 및 실제 iPhone 검증이다.
 
+
+## 검증 재현
+패키지를 푼 디렉터리에서 server.mjs를 직접 실행할 수 있다. 수동 슬롯의 회귀 시험은 앱 소스 디렉터리에서 빌드 후 node --test manual.browser.test.mjs 를 실행한다. Windows의 설치된 Edge는 PowerShell에서 $env:WOR12D_BROWSER_CHANNEL='msedge' 로 선택한다. 검증은 임시 브라우저 프로필을 사용한다.
