@@ -16,11 +16,19 @@ import {deviceStore,validateDevice,packDevice,unpackDevice,committedReservation}
 const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(location.search).get("clock")==="device";
 const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
 const requestedDeck=new URLSearchParams(location.search).get("deck");
-const deck=localSupplement&&!timed&&["supplement","daily"].includes(requestedDeck)?requestedDeck:null;
-const restoreKey=deck?deck+"-restored-v1":timed?"device-restored-1":"restored-v1";
-const key=restored?restoreKey:deck?deck+"-v1":timed?"device-qa-1":"reviewer-v1";
-const deckQuery=deck?"?deck="+deck:timed?"?clock=device":"?";
-const restoredQuery=deckQuery+(deckQuery==="?"?"":"&")+"slot=restored";
+const deck=localSupplement&&
+  (requestedDeck==="beta"||!timed&&["supplement","daily"].includes(requestedDeck))?requestedDeck:null;
+const keyPrefix=deck?(timed?"beta-device":deck):null;
+const restoreKey=keyPrefix?keyPrefix+"-restored-v1":timed?"device-restored-1":"restored-v1";
+const key=restored?restoreKey:keyPrefix?keyPrefix+"-v1":timed?"device-qa-1":"reviewer-v1";
+function slotQuery({clock=timed,restore=false,catalog=deck}={}){
+  const params=new URLSearchParams();
+  if(catalog)params.set("deck",catalog);
+  if(clock)params.set("clock","device");
+  if(restore)params.set("slot","restored");
+  return "?"+params;
+}
+const restoredQuery=slotQuery({restore:true});
 const epoch = Date.UTC(2026, 0, 1, 3);
 function requestResult(request) {
   return new Promise((resolve, reject) => {
@@ -41,7 +49,8 @@ async function start() {
   }
   const {draw:drawWorld,showPanel,lock}=attachWorld(hold);
   lockWorld=lock;
-  const {core, trial} = deck ? await openLocalSupplement(deck) : await openPr80Simulation(new TextEncoder().encode(raw),hosted);
+  const bytes=new TextEncoder().encode(raw);
+  const {core, trial} = deck ? await openLocalSupplement(deck,bytes) : await openPr80Simulation(bytes,hosted);
   const total=trial.bindings().length;
   document.querySelector("#learned").max=total;
   const firstAction=document.querySelector("#dashboard-start");
@@ -53,14 +62,18 @@ async function start() {
     catch(error){hold(error);}
   };
   if(localSupplement&&!timed){
-    const nav=document.createElement("div");nav.className="catalog-links";
+    const nav=document.querySelector("#catalog-switch");
+    nav.hidden=false;
+    if(deck!=="beta"){
+      const full=document.createElement("a");
+      full.href="?deck=beta";full.textContent="전체 어휘 72개";nav.append(full);
+    }
     for(const [name,title] of [[null,"기본 24"],["supplement","일상 8"],["daily","생활 16"]]){
       if(name===deck)continue;
       const link=document.createElement("a");link.href=name?"?deck="+name:"?";link.textContent=title;nav.append(link);
     }
-    document.querySelector("#dashboard").append(nav);
     if(deck)document.querySelector("header p").textContent="내부 검토 · "+total+"개 어휘";
-    for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:deckQuery;
+    for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:slotQuery();
   }
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
   open.onupgradeneeded = () => open.result.createObjectStore("profiles");
@@ -73,12 +86,12 @@ async function start() {
   let snapshot=timed?initial?.snapshot:initial;
   if(deviceReview){
     const link=document.createElement("a");
-    link.href=timed?"?":"?clock=device";
+    link.href=slotQuery({clock:!timed,catalog:deck==="beta"?"beta":null});
     link.textContent=timed?"가상 시각 슬롯 열기":"기기 시각 슬롯 열기";
     document.querySelector("main").append(link);
     if(timed){
-      document.querySelector("header p").textContent="기기 시각 · 시험용";
-      for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?"?clock=device&slot=restored":"?clock=device";
+      document.querySelector("header p").textContent=deck==="beta"?"72개 어휘 · 기기 시각":"기기 시각 · 시험용";
+      for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:slotQuery();
     }
   }
   const output = document.querySelector("#backup-message");

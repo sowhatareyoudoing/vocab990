@@ -160,21 +160,25 @@ export function createSyntheticAlpha05Core(rows){
 }
 
 /** Isolated QA actor. Only the exact, non-activated PR80 bytes can supply a catalog. */
+function coreForTrial(trial) {
+  const descriptors=trial.bindings().map(({lexemeId,senseId,cardId,promptKind,contentRevision})=>
+    ({lexemeId,senseId,cardId,promptKind,contentRevision}));
+  return {trial,core:makeCore(buildCatalog(descriptors),trial.profile+":"+trial.packageSha256)};
+}
 export async function openPr80Simulation(bytes, externalHosting=false) {
   const {openTrial, ADMISSION, PROFILE} = await import("../../../lexicon/alpha07-lex-support/trial-bridge.mjs");
   const trial = await openTrial(bytes, {
     admission: ADMISSION, profile: PROFILE, mode: "internal-non-user-test",
     userRecords: false, externalHosting
   });
-  const descriptors = trial.bindings().map(({lexemeId, senseId, cardId, promptKind, contentRevision}) =>
-    ({lexemeId, senseId, cardId, promptKind, contentRevision}));
-  return {trial, core: makeCore(buildCatalog(descriptors), PROFILE + ":" + trial.packageSha256)};
+  return coreForTrial(trial);
 }
 
-export async function openLocalSupplement(name) {
+export async function openLocalSupplement(name,pilotBytes) {
   if(import.meta.env?.MODE!=="device-review" || import.meta.env.VITE_DEVICE_REVIEW_ORIGIN ||
       location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
-  const {openSupplement}=await import("../../../alpha07-review-candidate-01/supplement.mjs");
-  const trial=await openSupplement(name);
-  return {trial,core:makeCore(buildCatalog(trial.bindings()),trial.profile+":"+trial.packageSha256)};
+  const {openLocalCatalog}=await import("../../../alpha07-review-candidate-01/supplement.mjs");
+  const base=name==="beta"?(await openPr80Simulation(pilotBytes)).trial:null;
+  const trial=await openLocalCatalog(name,base);
+  return coreForTrial(trial);
 }

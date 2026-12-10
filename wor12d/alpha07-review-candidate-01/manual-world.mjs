@@ -74,7 +74,9 @@ export function attachWorld(onError) {
     try{
       const {mount}=await import("./renderer.mjs");
       renderer=await mount(host,select,fallback,"models",{managed:true,maxDpr:1.5,antialias:true,manualColony:true});
-      if(new URLSearchParams(location.search).get("qa")==="1")host.runProfile=duration=>renderer.profile(duration);
+      if(new URLSearchParams(location.search).get("qa")==="1"){
+        host.runProfile=(duration,adaptive=false)=>renderer.profile(duration,undefined,adaptive);
+      }
       button.hidden=true;camera.hidden=false;tourButton.hidden=false;paint();
     }catch{fallback()}
     finally{host.classList.remove("loading")}

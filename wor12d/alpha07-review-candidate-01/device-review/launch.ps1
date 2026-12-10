@@ -11,4 +11,6 @@ if(!(Ready)){
  for($i=0;$i -lt 50;$i++){if(Ready){break};if($p.HasExited){break};Start-Sleep -Milliseconds 200}
  if(!(Ready)){throw 'WOR12D review origin is unavailable.'}
 }
-if($env:WOR12D_CHECK_ONLY -ne '1'){Start-Process $url}
+$entry=$url+'manual.html?deck=beta'
+if($env:WOR12D_CHECK_ONLY -ne '1'){Start-Process $entry}
+Write-Output $entry

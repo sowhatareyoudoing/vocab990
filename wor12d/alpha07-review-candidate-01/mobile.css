@@ -67,3 +67,7 @@
 #history-days span{align-self:end;width:68%;height:var(--height);min-height:2px;border-radius:3px;background:#6d97bf}
 #history-days li:last-child span{background:#ccff00}
 #history-days small{color:#aec4e0;font-size:.66rem}
+#catalog-switch{position:static;background:transparent;padding:0;border:0;justify-content:flex-start}
+#catalog-switch[hidden]{display:none}
+#catalog-switch a{color:#c7d9ef}
+#catalog-switch a[href="?deck=beta"]{background:#233656;border-color:#6483a9;color:#ecf5ff}

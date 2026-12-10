@@ -70,7 +70,8 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     renderer.debug.onShaderError=(context,program,vertex,fragment)=>{throw Error("shader-link: "+[context.getProgramInfoLog(program),context.getShaderInfoLog(vertex),context.getShaderInfoLog(fragment)].join(" ").slice(0,1000));};
     cleanup.push(()=>renderer.dispose());
   }else renderer=new T.WebGLRenderer({antialias:true});
-  renderer.setPixelRatio(Math.min(devicePixelRatio||1,options.maxDpr??1.5));renderer.setClearColor(options.manualColony?0x060b19:0x0b1019);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;renderer.outputColorSpace=T.SRGBColorSpace;
+  const detailRatio=Math.min(devicePixelRatio||1,options.maxDpr??1.5);
+  renderer.setPixelRatio(detailRatio);renderer.setClearColor(options.manualColony?0x060b19:0x0b1019);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;renderer.outputColorSpace=T.SRGBColorSpace;
   const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,1000),canvas=renderer.domElement;
   host.append(canvas);canvas.style.touchAction="none";
   const controls=new OrbitControls(camera,canvas);controls.enableRotate=true;controls.enableDamping=false;controls.minZoom=.65;controls.maxZoom=2.8;controls.maxPolarAngle=Math.PI/2-.15;
@@ -191,8 +192,23 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     onPick(instanceId(hit?.object),p?worldCell(p.x,p.z,state.width,state.depth):null);
   });
   if(!managed)canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();dead=true;stopProfile?.("context-lost");onError("WebGL context lost; reload required");});
-  controls.addEventListener("change",draw);const observer=new ResizeObserver(fit);observer.observe(host);if(managed)cleanup.push(()=>observer.disconnect());
-  function profile(duration=60000,radiansPerMs=1/5000){
+  let paintFrame=0;
+  function scheduleDraw(){
+    if(!paintFrame)paintFrame=requestAnimationFrame(()=>{paintFrame=0;draw();});
+  }
+  function scaleDetails(ratio){
+    if(renderer.getPixelRatio()!==ratio)renderer.setPixelRatio(ratio);
+  }
+  if(options.manualColony){
+    controls.addEventListener("change",scheduleDraw);
+    if(matchMedia("(pointer: coarse)").matches){
+      controls.addEventListener("start",()=>scaleDetails(detailRatio*.75));
+      controls.addEventListener("end",()=>{scaleDetails(detailRatio);scheduleDraw();});
+    }
+    cleanup.push(()=>cancelAnimationFrame(paintFrame));
+  }else controls.addEventListener("change",draw);
+  const observer=new ResizeObserver(fit);observer.observe(host);if(managed)cleanup.push(()=>observer.disconnect());
+  function profile(duration=60000,radiansPerMs=1/5000,adaptive=false){
     if(dead||profiling||!state||document.hidden)return Promise.reject(Error("profile-unavailable"));
     profiling=true;controls.enabled=false;
     const start=performance.now(),origin=camera.position.clone(),target=controls.target.clone(),offset=origin.clone().sub(target),axis=new T.Vector3(0,1,0),frames=[],cpu=[];
@@ -200,15 +216,20 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     return new Promise((resolve,reject)=>{
       function finish(error){
         if(finished)return;finished=true;cancelAnimationFrame(raf);document.removeEventListener("visibilitychange",visibility);
-        profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);if(!dead){controls.update();draw();}
+        const renderRatio=renderer.getPixelRatio(),renderBuffer=[canvas.width,canvas.height];
+        profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);
+        if(!dead){scaleDetails(detailRatio);controls.update();draw();}
         if(error){reject(Error(error));return;}
         const p=(xs,q)=>{const a=[...xs].sort((a,b)=>a-b);return a.length?+a[Math.ceil(a.length*q)-1].toFixed(2):null;};
-        resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,dpr:renderer.getPixelRatio(),buffer:[canvas.width,canvas.height],models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
+        resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,dpr:renderRatio,buffer:renderBuffer,models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
       }
       function visibility(){if(document.hidden)finish("page-hidden");}
       stopProfile=finish;document.addEventListener("visibilitychange",visibility);
       function tick(t){
-        if(finished)return;if(last!==null)frames.push(t-last);last=t;
+        if(finished)return;
+        if(last!==null)frames.push(t-last);
+        if(adaptive&&frames.length>=3&&frames.slice(-3).every(ms=>ms>42))scaleDetails(detailRatio*.75);
+        last=t;
         camera.position.copy(offset).applyAxisAngle(axis,(t-start)*radiansPerMs).add(target);camera.lookAt(target);
         const before=performance.now();draw();cpu.push(performance.now()-before);
         if(t-start>=duration)finish();else raf=requestAnimationFrame(tick);
@@ -221,7 +242,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       rotateBy(Math.PI/6);
       return Promise.resolve();
     }
-    return profile(2700,Math.PI/8100);
+    return profile(2700,Math.PI/8100,true);
   }
   return {update,resetCamera,zoomBy,rotateBy,focusFacility,profile,tour,
     stopTour:()=>stopProfile?.("tour-skipped"),dispose,

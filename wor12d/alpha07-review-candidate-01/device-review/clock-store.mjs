@@ -1,6 +1,7 @@
 import {makeSampler} from "../native-host.mjs";
 import {freshClock,stepClock,localBoundary,POLICY} from "../../alpha05-local-clock-01/clock.mjs";
 const profile="device-qa-1";
+const maxEntries=512;
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function requireState(value,reason){if(!value)throw Error(reason)}
 const uuid=id=>typeof id==="string"&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
@@ -12,7 +13,7 @@ export function committedReservation(record){
     last.commands.length>0 && g.baseRevision+last.commands.length===record.snapshot.revision;
 }
 export function validateDevice(core,record){
-  requireState(record?.profile===profile && Array.isArray(record.entries) && record.entries.length<=512,"기기 기록 형식");
+  requireState(record?.profile===profile && Array.isArray(record.entries) && record.entries.length<=maxEntries,"기기 기록 형식");
   let clock=freshClock(),entryIndex=0,commandIndex=0,acceptedAtMs=null,commandCount=0;
   for(const entry of record.entries){
     requireState(Array.isArray(entry.commands)&&entry.commands.length<=2&&entry.commands.length>0,"명령 수");
@@ -76,6 +77,9 @@ export function deviceStore(db,core,key){
     }
     const clock=validateDevice(core,previous);
     requireState(previous.guard===null && equal(current,previous.snapshot),"미확정 저장 또는 다른 창의 변경");
+    const required=commands.some(command=>command.kind==="prepare")?2:1;
+    requireState(previous.entries.length+required<=maxEntries,
+      "이 시험 슬롯의 용량에 도달했습니다. 저장한 기록은 백업할 수 있습니다.");
     requireState(visible(),"앱으로 돌아온 뒤 다시 시도해 주세요.");
     if(sampler.status().reason==="lifecycle"){
       // The previous execution domain remains retired. Only its last durable

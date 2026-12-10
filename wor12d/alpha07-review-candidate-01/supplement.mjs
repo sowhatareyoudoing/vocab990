@@ -1,17 +1,22 @@
 import first from "./supplement-8.json?raw";
 import daily from "./daily-16.json?raw";
+import remaining from "./beta-24.json?raw";
 
 const catalogs={
   supplement:{raw:first,size:8,profile:"product03-supplement-8-local-v1",pin:"4e0aaaae6c7590e2311dba011ce7b97a32ec92195ba25adc543ef0f8d74e8525"},
-  daily:{raw:daily,size:16,profile:"beta-daily-16-local-v1",pin:"1ad37015bb7a7ac62fdf598cdebe2ef3ea88f3b82a766c9ddbf037d2f9484969"}
+  daily:{raw:daily,size:16,profile:"beta-daily-16-local-v1",pin:"1ad37015bb7a7ac62fdf598cdebe2ef3ea88f3b82a766c9ddbf037d2f9484969"},
+  remaining:{raw:remaining,size:24,profile:"beta-additions-24-local-v1",pin:"0f1bda94d6d42de3535f0bd919eae636c54de591c5a6d5d736713df7937d1580"}
 };
-export async function openSupplement(name){
+async function sha(raw){
+  const bytes=new TextEncoder().encode(raw);
+  return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),
+    byte=>byte.toString(16).padStart(2,"0")).join("");
+}
+async function openSupplement(name){
   if(location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
   if(!Object.hasOwn(catalogs,name))throw Error("supplement-catalog");
   const {raw,pin,profile,size}=catalogs[name];
-  const bytes=new TextEncoder().encode(raw);
-  const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),
-    byte=>byte.toString(16).padStart(2,"0")).join("");
+  const hash=await sha(raw);
   if(hash!==pin)throw Error("supplement-pin");
   const rows=JSON.parse(raw), cards=new Map();
   if(rows.length!==size)throw Error("supplement-count");
@@ -50,4 +55,31 @@ export async function openSupplement(name){
       };
     }
   };
+}
+
+async function openBeta(base){
+  const parts=[base,...await Promise.all(["supplement","daily","remaining"].map(openSupplement))];
+  const cards=new Map(),heads=new Set(),senses=new Set();
+  for(const part of parts){
+    for(const binding of part.bindings()){
+      const head=part.begin(binding.cardId).view().cue.headword.toLowerCase();
+      if(cards.has(binding.cardId)||heads.has(head)||senses.has(binding.senseId))throw Error("beta-catalog-collision");
+      cards.set(binding.cardId,{part,binding});
+      heads.add(head);senses.add(binding.senseId);
+    }
+  }
+  if(cards.size!==72)throw Error("beta-catalog-count");
+  return {
+    profile:"beta-general-72-local-v1",
+    packageSha256:await sha(parts.map(part=>part.packageSha256).join(":")),
+    bindings:()=>Array.from(cards.values(),({binding})=>({...binding})),
+    begin(id){
+      const entry=cards.get(id);
+      if(!entry)throw Error("beta-card");
+      return entry.part.begin(id);
+    }
+  };
+}
+export async function openLocalCatalog(name,base){
+  return name==="beta"?openBeta(base):openSupplement(name);
 }
