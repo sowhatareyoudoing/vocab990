@@ -2,7 +2,7 @@ import * as T from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
 import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 import {CELL,MODELS,pivot,worldCell,footprint} from "../pwa-preview-integrated-01/projection.mjs";
-import {colonyFacility,lunarRim} from "./colony-art.mjs";
+import {colonyFacility,lunarRim,supportsColonyFacility} from "./colony-art.mjs";
 // Adapted from pinned ARCH06C managed renderer; no edits to original.
 // Mobile opt-in: fail closed for graphics only, leaving domain state untouched.
 function probeGL(gl){
@@ -30,9 +30,8 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   if(managed)cleanup.push(()=>{for(const resource of owned)resource.dispose();owned.clear();});
   try{
   const loader=new GLTFLoader(),models=new Map();
-  const results=await Promise.allSettled(Object.keys(MODELS).map(async id=>{
-    const custom=options.manualColony?colonyFacility(MODELS[id]):null;
-    if(custom){own(custom);return [id,custom];}
+  const procedural=id=>options.manualColony&&supportsColonyFacility(MODELS[id]);
+  const results=await Promise.allSettled(Object.keys(MODELS).filter(id=>!procedural(id)).map(async id=>{
     const gltf=await loader.loadAsync(import.meta.env.BASE_URL+assetDir+"/"+(id==="std-research-l1"?"candidate-research-l1-v3":id)+".glb");
     own(gltf.scene);const b=new T.Box3().setFromObject(gltf.scene),[w,d]=MODELS[id].size;
     if(b.isEmpty()||Math.abs(b.min.x+w*CELL/2)>1e-4||Math.abs(b.max.x-w*CELL/2)>1e-4||Math.abs(b.min.z+d*CELL/2)>1e-4||Math.abs(b.max.z-d*CELL/2)>1e-4||Math.abs(b.min.y)>1e-4||Math.abs(b.max.y-MODELS[id].bounds[1][1])>1e-4)throw Error("asset bounds/pivot "+id);
@@ -40,6 +39,19 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   }));
   const rejected=results.find(x=>x.status==="rejected");if(rejected)throw rejected.reason;
   for(const item of results)models.set(...item.value);
+  function getModel(id){
+    if(!models.has(id)&&procedural(id)){
+      const model=colonyFacility(MODELS[id]);
+      own(model);
+      const bounds=new T.Box3().setFromObject(model),[x,y,z]=MODELS[id].bounds[1];
+      const epsilon=.001;
+      if(bounds.isEmpty()||bounds.min.x < -x-epsilon||bounds.max.x>x+epsilon||
+          bounds.min.z < -z-epsilon||bounds.max.z>z+epsilon||
+          bounds.min.y < -epsilon||bounds.max.y>y+epsilon)throw Error("voxel envelope "+id);
+      models.set(id,model);
+    }
+    return models.get(id);
+  }
   if(options.signal?.aborted)throw Error("renderer-cancelled");
   let renderer,loss;
   if(managed){
@@ -48,11 +60,12 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     surface.addEventListener("webglcontextlost",loss);
     cleanup.push(()=>{surface.removeEventListener("webglcontextlost",loss);surface.remove();});
     const antialias=options.antialias!==false;
-    gl=surface.getContext("webgl2",{alpha:false,antialias,depth:true,stencil:false,preserveDrawingBuffer:true});
+    const preserveDrawingBuffer=!options.manualColony;
+    gl=surface.getContext("webgl2",{alpha:false,antialias,depth:true,stencil:false,preserveDrawingBuffer});
     if(!gl)throw Error("webgl2-unavailable");
     cleanup.push(()=>{surface.removeEventListener("webglcontextlost",loss);if(!gl.isContextLost())gl.getExtension("WEBGL_lose_context")?.loseContext();});
     diagnostic("preflight",JSON.stringify(probeGL(gl)));
-    renderer=new T.WebGLRenderer({canvas:surface,context:gl,antialias,preserveDrawingBuffer:true});
+    renderer=new T.WebGLRenderer({canvas:surface,context:gl,antialias,preserveDrawingBuffer});
     renderer.debug.checkShaderErrors=true;
     renderer.debug.onShaderError=(context,program,vertex,fragment)=>{throw Error("shader-link: "+[context.getProgramInfoLog(program),context.getShaderInfoLog(vertex),context.getShaderInfoLog(fragment)].join(" ").slice(0,1000));};
     cleanup.push(()=>renderer.dispose());
@@ -105,7 +118,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       const point=(x,y,z)=>{const p=new T.Vector3(x,y,z).project(camera);return [(p.x+1)*canvas.clientWidth/2,(1-p.y)*canvas.clientHeight/2];};
       const points={outside:point(state.width*CELL+2,0,state.depth*2)};
       for(let x=0;x<state.width;x++)for(let z=0;z<state.depth;z++)points[x+","+z]=point((x+.5)*CELL,0,(z+.5)*CELL);
-      const picks={};for(const obj of group.children){const id=obj.userData.building,b=state.buildings.find(x=>x.id===id);const p=pivot(b),model=models.get(b.model),box=new T.Box3().setFromObject(model);points[id]=point(p.x,p.y+Math.max(.25,box.max.y*.45),p.z);
+      const picks={};for(const obj of group.children){const id=obj.userData.building,b=state.buildings.find(x=>x.id===id);const p=pivot(b),model=getModel(b.model),box=new T.Box3().setFromObject(model);points[id]=point(p.x,p.y+Math.max(.25,box.max.y*.45),p.z);
         // Project actual mesh bounding centers and verify the ray reaches the instance.
         // QA-only coordinates; test still sends a real pointer event.
         obj.traverse(o=>{if(!o.isMesh||picks[id])return;const center=new T.Box3().setFromObject(o).getCenter(new T.Vector3()),xy=point(center.x,center.y,center.z);ray.setFromCamera(new T.Vector2(xy[0]/canvas.clientWidth*2-1,1-xy[1]/canvas.clientHeight*2),camera);if(instanceId(ray.intersectObjects(group.children,true)[0]?.object)===id)picks[id]=xy;});
@@ -155,7 +168,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     const layout=JSON.stringify(s.buildings.map(b=>[b.id,b.model,b.pivot,b.turn]));
     if(layout!==buildingsKey){
       buildingsKey=layout;group.clear();
-      for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;
+      for(const b of s.buildings){const obj=getModel(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;
       if(options.manualColony)obj.traverse(mesh=>{if(mesh.isMesh){mesh.castShadow=true;mesh.receiveShadow=true;}});
       group.add(obj);
       }

@@ -56,7 +56,10 @@ export function attachWorld(onError) {
       if(renderer)control(actions,"시설 확대",()=>renderer.focusFacility(selected));
       if(renderer)control(actions,"회전 미리보기",()=>{try{preview.rotate(view,selected);paint()}catch{label.textContent="이 위치에서는 현재 방향만 사용할 수 있습니다."}});
       const upgrade=upgradeOption(view,selected,50000);
-      if(upgrade.cost!==null)control(actions,"Lv."+(building.level+1)+" 업그레이드 · "+upgrade.cost+" Credits",()=>change({kind:"upgrade",instanceId:selected}),!perform||busy||!upgrade.enabled);
+      if(upgrade.cost!==null){
+        if(renderer)control(actions,"증설 미리보기",()=>{preview.upgrade(view,selected);paint()});
+        control(actions,"Lv."+(building.level+1)+" 업그레이드 · "+upgrade.cost+" Credits",()=>change({kind:"upgrade",instanceId:selected}),!perform||busy||!upgrade.enabled);
+      }
     }
     if(preview.get())control(actions,"미리보기 닫기",()=>{preview.clear();paint()});
   }

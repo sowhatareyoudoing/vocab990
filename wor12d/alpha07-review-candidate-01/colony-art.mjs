@@ -39,10 +39,14 @@ function voxelGroup(describe){
   return group;
 }
 
+export function supportsColonyFacility({type}){
+  return ["command","research","power","bio","data","hangar"].includes(type);
+}
+
 export function colonyFacility(spec){
   const {type,level,bounds}=spec;
-  if(level===1 && ["power","bio","data","hangar"].includes(type))return fieldFacility(type,bounds);
-  if(!((type==="research" && level<=2)||(type==="command" && level===1)))return null;
+  if(["power","bio","data","hangar"].includes(type))return fieldFacility(type,level,bounds);
+  if(!supportsColonyFacility(spec))return null;
   const [x,y,z]=bounds[1];
   const research=type==="research";
   return voxelGroup((box)=>{
@@ -73,13 +77,14 @@ export function colonyFacility(spec){
       b("carbon",-.065,.91,-.50,.59,.055,.21,.028);
       b("glass",-.065,.96,-.50,.30,.04,.16,.022);
       b("glass",-.11,.55,.31,.75,.135,.055,.022);
-      const panels=level===2?3:1;
+      const panels=2*level-1;
       for(let i=0;i<panels;i++){
-        const c=-.58+i*.43;
+        const c=-.58+i*(level===3?.30:.43);
         b("carbon",-.78,.66,c,.17,.13,.31,.023);
         b("glass",-.82,.775,c,.25,.07,.33,.02);
         b("alloy",-.82,.844,c,.019,.015,.33);
       }
+      if(level===3)b("glass",.58,.56,-.07,.33,.20,.76,.05);
       b("glass",.50,.28,.85,.26,.15,.055,.02);
     }else{
       b("carbon",.13,.78,-.41,.45,.075,.43,.035);
@@ -88,11 +93,16 @@ export function colonyFacility(spec){
       b("carbon",.13,.30,.79,.35,.28,.18,.035);
       b("beacon",.13,.41,.899,.22,.045,.031,.012);
       b("glass",.05,.682,-.055,.32,.055,.37,.024);
+      if(level>=2)b("glass",-.26,.78,.11,.50,.13,.30,.035);
+      if(level===3){
+        b("alloy",-.65,.58,-.39,.16,.34,.16,.035);
+        b("beacon",-.65,.92,-.39,.16,.075,.16,.025);
+      }
     }
   });
 }
 
-function fieldFacility(type,bounds){
+function fieldFacility(type,level,bounds){
   const [x,y,z]=bounds[1];
   return voxelGroup(box=>{
     const b=(mat,a,h,c,w,t,d,r=0)=>box(mat,a*x,h*y,c*z,w*x,t*y,d*z,r);
@@ -109,6 +119,8 @@ function fieldFacility(type,bounds){
       b("carbon",0,.59,-.02,.43,.13,.63,.04);
       b("beacon",0,.72,-.02,.15,.20,.29,.025);
       b("alloy",0,.92,-.02,.22,.08,.37,.025);
+      if(level>=2)b("glass",0,.48,.66,.51,.25,.24,.035);
+      if(level===3)b("solar",0,.79,-.65,.39,.17,.32,.035);
     }else if(type==="bio"){
       // Terraced growing beds under architectural ribs.
       b("carbon",0,.20,-.07,1.54,.12,1.56);
@@ -122,6 +134,8 @@ function fieldFacility(type,bounds){
         b("alloy",0,.82,c,1.59,.07,.10,.035);
       }
       b("glass",0,.88,-.04,1.49,.12,.76,.055);
+      if(level>=2)b("glass",0,.73,-.68,1.32,.09,.23,.035);
+      if(level===3)b("foliage",0,.61,.56,1.17,.15,.36,.04);
     }else if(type==="data"){
       // Rack modules and exposed cooling fins.
       for(const a of [-.47,.47]){
@@ -131,6 +145,8 @@ function fieldFacility(type,bounds){
         for(let i=0;i<5;i++)b("alloy",a-.25+i*.12,.90,-.22,.054,.10,.97);
       }
       b("beacon",0,.25,.72,.11,.075,.31);
+      if(level>=2)b("glass",0,.61,-.65,.23,.19,.29,.035);
+      if(level===3)b("alloy",0,.85,-.45,.28,.13,.49,.025);
     }else{
       // A wide bay, recessed door and marked service apron.
       b("carbon",0,.20,-.31,1.65,.61,1.03,.09);
@@ -142,6 +158,8 @@ function fieldFacility(type,bounds){
         b("warning",a,.20,.67,.093,.02,.53);
       }
       b("alloy",0,.98,-.43,.88,.02,.51,.01);
+      if(level>=2)b("glass",-.51,.84,.17,.42,.11,.13,.025);
+      if(level===3)b("warning",.50,.89,-.24,.52,.08,.51,.025);
     }
   });
 }
