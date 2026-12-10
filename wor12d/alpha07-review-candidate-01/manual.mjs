@@ -12,7 +12,7 @@ let lockWorld=()=>{};
 import {encode,decode,maxBytes} from "./manual-backup.mjs";
 import {attachWorld} from "./manual-world.mjs";
 const restored = new URLSearchParams(location.search).get("slot") === "restored";
-import {deviceStore,validateDevice,packDevice,unpackDevice} from "./device-review/clock-store.mjs";
+import {deviceStore,validateDevice,packDevice,unpackDevice,committedReservation} from "./device-review/clock-store.mjs";
 const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(location.search).get("clock")==="device";
 const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
 const supplement=localSupplement && !timed && new URLSearchParams(location.search).get("deck")==="supplement";
@@ -59,7 +59,7 @@ async function start() {
   db.onversionchange = () => { db.close(); hold(Error("다시 열어 주세요")); };
   const read = () => requestResult(db.transaction("profiles").objectStore("profiles").get(key));
   const device=timed?deviceStore(db,core,key):null;
-  const initial=await read();
+  let initial=await read();
   if(timed && initial!==undefined)validateDevice(core,initial);
   let snapshot=timed?initial?.snapshot:initial;
   if(deviceReview){
@@ -173,7 +173,8 @@ async function start() {
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + " / "+total+" · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
     const locked = restored || (timed && initial?.guard);
-    paintDashboard(s,core.previewPlan(s,now),now,{total,timed,locked});
+    const displayedTime=locked?base:now;
+    paintDashboard(s,core.previewPlan(s,displayedTime),displayedTime,{total,timed,locked});
     document.querySelector("#tab-world").disabled=false;
     const place = intent => {
       const cmd = id();
@@ -186,7 +187,20 @@ async function start() {
     };
     drawWorld(s,!locked&&!s.pending?place:null);
     if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
-    if(timed && initial?.guard){status.textContent+=" · 미확정 기록 · 조회 전용";return;}
+    if(timed && initial?.guard){
+      status.textContent+=" · 미확정 기록 · 조회 전용";
+      if(committedReservation(initial)){
+        planText.textContent="기록이 저장되었습니다. 확인을 마치면 이어서 학습할 수 있습니다.";
+        button("저장 결과 확인",async()=>{
+          initial=await device.reconcile(initial);
+          if(initial.snapshot.revision!==snapshot.revision)throw Error("저장된 기록이 바뀌었습니다.");
+          paint();
+        });
+      } else {
+        planText.textContent="저장 여부를 확인할 수 없습니다. 백업에서 원래 기록을 확인할 수 있습니다.";
+      }
+      return;
+    }
     if(timed && s.pending && core.pendingIssue(s,now)){
       button("만료된 시도 취소",()=>save(stage(s,{id:id(),kind:"cancel"})));return;
     }

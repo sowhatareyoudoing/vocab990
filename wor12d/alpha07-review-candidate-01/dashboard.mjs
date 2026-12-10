@@ -6,8 +6,8 @@ const day=value=>Math.floor((value+9*3600000)/DAY);
 export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
   const due=plan.reviewCardIds.length+(plan.dueBacklog??0),fresh=plan.newCardIds.length;
   const learned=Object.keys(snapshot.states).length;
-  get("due").textContent=due;
-  get("new").textContent=fresh;
+  get("due").textContent=locked?"—":due;
+  get("new").textContent=locked?"—":fresh;
   get("learned").textContent=learned+" / "+total;
   get("summary").textContent=locked?"저장한 학습 기록을 볼 수 있습니다.":
     snapshot.pending?"이어서 회상할 단어가 있습니다.":
@@ -30,7 +30,11 @@ export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
     const amount=document.createElement("strong");amount.textContent=count+"개";
     li.append(label,amount);return li;
   });
-  if(!rows.length){const li=document.createElement("li");li.textContent="예정된 복습이 없습니다.";rows.push(li);}
+  if(locked||!rows.length){
+    const li=document.createElement("li");
+    li.textContent=locked?"읽기 전용 기록의 복습 일정은 표시하지 않습니다.":"예정된 복습이 없습니다.";
+    rows.splice(0,rows.length,li);
+  }
   get("schedule").replaceChildren(...rows);
   get("world").textContent="기지 · 시설 "+snapshot.world.buildings.length+"개 · 건설 자원 "+snapshot.world.credits+" Credits";
 }

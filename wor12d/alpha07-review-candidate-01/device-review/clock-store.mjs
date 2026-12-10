@@ -3,20 +3,38 @@ import {freshClock,stepClock,localBoundary} from "../../alpha05-local-clock-01/c
 const profile="device-qa-1";
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function requireState(value,reason){if(!value)throw Error(reason)}
+const uuid=id=>typeof id==="string"&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
+export function committedReservation(record){
+  const g=record?.guard;
+  const last=record?.entries?.at(-1);
+  return g?.phase==="staged" && uuid(g.id) && Number.isSafeInteger(g.baseRevision) &&
+    g.baseRevision>=0 && last?.reservation===g.id &&
+    last.commands.length>0 && g.baseRevision+last.commands.length===record.snapshot.revision;
+}
 export function validateDevice(core,record){
   requireState(record?.profile===profile && Array.isArray(record.entries) && record.entries.length<=512,"기기 기록 형식");
-  let state=core.initial(), clock=freshClock();
+  let clock=freshClock(),entryIndex=0,commandIndex=0,acceptedAtMs=null,commandCount=0;
   for(const entry of record.entries){
-    const result=stepClock(clock,entry.action);
-    requireState(result.status==="ready" && !localBoundary(state,result),"시각 증거 불일치");
-    requireState(entry.commands.length<=2 && entry.commands.length>0,"명령 수");
-    for(const command of entry.commands){
-      if(command.kind==="recall") requireState(command.event.occurredAtMs===result.localMs,"회상 시각");
-      state=core.stage(state,command,state.revision,result.localMs).snapshot;
-    }
-    clock=result.clock;
+    requireState(Array.isArray(entry.commands)&&entry.commands.length<=2&&entry.commands.length>0,"명령 수");
+    commandCount+=entry.commands.length;
   }
-  requireState(equal(state,record.snapshot),"원장 불일치");
+  requireState(commandCount===record.snapshot?.revision,"원장 명령 수 불일치");
+  core.validate(record.snapshot,(prefix,row)=>{
+    const entry=record.entries[entryIndex],command=entry.commands[commandIndex];
+    if(commandIndex===0){
+      const result=stepClock(clock,entry.action);
+      requireState(result.status==="ready"&&!localBoundary(prefix,result),"시각 증거 불일치");
+      acceptedAtMs=result.localMs;
+      clock=result.clock;
+    }
+    requireState(equal(command,row.command)&&row.acceptedAtMs===acceptedAtMs,"원장 명령 불일치");
+    if(command.kind==="recall")requireState(command.event.occurredAtMs===acceptedAtMs,"회상 시각");
+    if(++commandIndex===entry.commands.length){entryIndex++;commandIndex=0;}
+  });
+  const guard=record.guard;
+  requireState(guard===null||uuid(guard)||
+    (guard?.phase==="reserved"&&uuid(guard.id)&&guard.baseRevision===record.snapshot.revision)||
+    committedReservation(record),"저장 예약 증거 불일치");
   return clock;
 }
 export function deviceStore(db,core,key){
@@ -30,7 +48,7 @@ export function deviceStore(db,core,key){
     const r=db.transaction("profiles").objectStore("profiles").get(key);
     r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);
   });
-  async function swap(previous,next){
+  async function swap(previous,next,beforeWrite=()=>true){
     const tx=db.transaction("profiles","readwrite");
     const store=tx.objectStore("profiles");
     const complete=new Promise((resolve,reject)=>{
@@ -39,7 +57,7 @@ export function deviceStore(db,core,key){
     });
     const check=store.get(key);
     check.onsuccess=()=>{
-      if(!equal(previous,check.result)){tx.abort();return}
+      if(!equal(previous,check.result)||!beforeWrite()){tx.abort();return}
       if(previous===undefined)store.add(next,key);else store.put(next,key);
     };
     await complete;
@@ -58,7 +76,8 @@ export function deviceStore(db,core,key){
     requireState(sampler.status().continuous,"시각 세션 종료 · 다시 열어 주세요");
     const opening=clock.epoch?.domain!==sampler.status().domain;
     if(opening && !confirm("내부 시험에 이 기기의 시각을 사용합니다. 날짜와 시각이 정확합니까?"))throw Error("기기 시각 확인 보류");
-    const reserved={...previous,guard:crypto.randomUUID()};
+    const guard={id:crypto.randomUUID(),phase:"reserved",baseRevision:current.revision};
+    const reserved={...previous,guard};
     await swap(previous,reserved);
     const action={kind:opening?"open":"observe",sample:sampler.read(),confirm:opening};
     const result=stepClock(clock,action);
@@ -75,15 +94,24 @@ export function deviceStore(db,core,key){
         state=core.stage(state,command,state.revision,result.localMs).snapshot;
       }
     } catch(error){await swap(reserved,previous);throw error}
-    const staged={...reserved,snapshot:state,entries:[...previous.entries,{action,commands}]};
+    const staged={...reserved,guard:{...guard,phase:"staged"},snapshot:state,
+      entries:[...previous.entries,{action,commands,reservation:guard.id}]};
     validateDevice(core,staged);
     requireState(sampler.status().continuous,"시각 연속성 손실");
     await swap(reserved,staged);
     requireState(sampler.status().continuous,"저장 후 재확인 필요");
-    await swap(staged,{...staged,guard:null});
+    await swap(staged,{...staged,guard:null},()=>sampler.status().continuous);
     return state;
   }
-  return {read,commit};
+  async function reconcile(expected){
+    const previous=await read();
+    validateDevice(core,previous);
+    requireState(equal(previous,expected)&&committedReservation(previous),"확인 가능한 저장 증거가 없습니다.");
+    const confirmed={...previous,guard:null};
+    await swap(previous,confirmed);
+    return confirmed;
+  }
+  return {read,commit,reconcile};
 }
 export async function packDevice(core,record){
   validateDevice(core,record);

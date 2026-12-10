@@ -101,15 +101,24 @@ function apply(n,c,now,replay=null){
  }
  n.commands.push({command:clone(c),acceptedAtMs:now});n.lastCommandAtMs=now;n.revision++;return n;
 }
-function validate(s){
+function validate(s,beforeCommand){
  ok(s&&s.schema===4&&eq(s.pin,pin)&&Number.isSafeInteger(s.revision)&&Array.isArray(s.commands)&&s.commands.length===s.revision&&s.revision<=MAX_COMMANDS,"snapshot-invalid-or-pin");
  const n=initial(),ids=new Set(),events=new Set(),worldEntries=[];
+ const world=validateWorld(s.world);
+ let paidRows=0;
  for(const x of s.commands){ok(exact(x,["command","acceptedAtMs"]),"journal-shape");const c=x.command;shape(c);ok(!ids.has(c.id),"command-id-conflict");ids.add(c.id);
   if(c.kind==="recall"){ok(!events.has(c.event.eventId),"event-id-conflict");events.add(c.event.eventId);}
+  if(beforeCommand){
+   while(paidRows<world.ledger.length&&world.ledger[paidRows].revision<=worldEntries.length)paidRows++;
+   beforeCommand({
+    revision:n.revision,lastCommandAtMs:n.lastCommandAtMs,session:n.session,pending:n.pending,states:n.states,
+    world:{ledger:world.ledger.slice(0,paidRows),journal:worldEntries}
+   },x);
+  }
   apply(n,c,x.acceptedAtMs,worldEntries);
  }
  // One full WORLD replay. Its own authoritative ledger, balances, geometry and receipt IDs are checked.
- n.world=validateWorld(s.world);ok(eq(n.world.journal,worldEntries),"world-journal-mismatch");
+ n.world=world;ok(eq(n.world.journal,worldEntries),"world-journal-mismatch");
  ok(eq(s,n),"snapshot-projection-mismatch");return s;
 }
 function stage(s,c,expected,now){
