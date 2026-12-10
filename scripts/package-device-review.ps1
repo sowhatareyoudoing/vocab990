@@ -14,7 +14,12 @@ try{
  node ../arch-01/node_modules/vite/bin/vite.js build --mode device-review --config device-review/vite.mjs
  node device-review/package.mjs "$win/dist/models/candidate-research-l1-v3.glb"
  Copy-Item device-dist "$stage/app" -Recurse
- Copy-Item device-review/access-worker.mjs,device-review/wrangler.toml.example,"$root/WOR12D.md" $stage
+ Copy-Item device-review/access-worker.mjs,"$root/WOR12D.md" $stage
+ $config=Get-Content device-review/wrangler.toml.example -Raw
+ if($PrivateOrigin){
+   $config=$config.Replace('https://device-review.invalid',$PrivateOrigin)
+ }
+ [IO.File]::WriteAllText("$stage/wrangler.toml.example",$config)
  if(!$PrivateOrigin){
    Copy-Item device-review/server.mjs,device-review/START.cmd,device-review/launch.ps1 $stage
    Copy-Item "$win/runtime" "$stage/runtime" -Recurse

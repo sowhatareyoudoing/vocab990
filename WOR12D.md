@@ -29,3 +29,6 @@ PWA는 동일한 manual.html을 별도 Vite 모드로 빌드한다. Windows 후�
     pwsh -File scripts/package-device-review.ps1 -WindowsPackage ../MOBILE-REVIEW-01-final -Destination ../device.zip
 
 독립 HTTPS 후보는 -PrivateOrigin https://device-review.invalid 로 예약 원점을 지정해 생성했다. 실제 승인 후 별도 도메인으로 다시 빌드해야 한다. Cloudflare Access에서 별도 애플리케이션과 허용 계정을 지정하고 모든 경로에 인증을 적용한다. Worker 설정은 wrangler.toml.example의 REVIEW_ORIGIN과 동일해야 한다. ACCESS_ISSUER, ACCESS_AUD, REVIEW_EMAIL, ACCESS_JWKS는 비공개 배포 설정에서 제공한다. 서명키 교체 시 JWKS 갱신이 필요하다. 외부 공개·사용 권한 및 배포 승인 전 REVIEW_APPROVED는 no로 유지한다. 미인증 경로, 기본 workers.dev 주소와 미리보기 URL은 닫아 둔다. HTTPS 후보는 시작 시 재인증을 요구한다. 연결이 끊긴 상태에서 새로 시작하려면 인증 만료와 접근 철회를 반영하는 별도 오프라인 권한 설계가 필요하다. 기존 호스트·실사용 기록과 분리한다. iPhone Safari 홈 화면 설치와 실제 기기 재시작은 배포 이후 검증 대상이다.
+
+### DEVICE-REVIEW-GATE
+계정의 Workers 서브도메인으로 확인한 후보는 wor12d-device-review-internal.yoosj07.workers.dev다. 이 원점으로 빌드한 후보의 설정 예제는 앱 원점과 일치한다. PR80 어휘 24개와 기존 3D 자산의 소유자 전용 외부 호스팅 권한 확인이 남아 있다. Wrangler 로그인은 확인했으며 Zero Trust 조직 조회는 403을 반환했다. 대시보드에서 이 계정의 무료 Access 이용 가능 여부와 별도 Worker 정책을 확인한 뒤에만 게이트를 연다.
