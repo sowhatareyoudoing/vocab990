@@ -1,0 +1,65 @@
+const DAY=86400000;
+const KOREA_OFFSET=9*3600000;
+const time=new Intl.DateTimeFormat("ko",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"});
+const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"short",timeZone:"Asia/Seoul"});
+const parts={noun:"명사",verb:"동사",adjective:"형용사",adverb:"부사"};
+
+function whenDue(due,now,timed){
+  if(due<=now)return "복습 대기";
+  const days=Math.floor((due+KOREA_OFFSET)/DAY)-Math.floor((now+KOREA_OFFSET)/DAY);
+  if(!days)return (timed?"오늘 ":"시험일 ")+time.format(due);
+  if(!timed)return days+"일 뒤";
+  return date.format(due)+" "+time.format(due);
+}
+
+export function attachWordJournal(trial){
+  const panel=document.querySelector("#word-journal");
+  const input=document.querySelector("#word-filter"), list=document.querySelector("#word-list");
+  const count=document.querySelector("#word-count");
+  let rows=[],now=0,timed=false,readOnly=false;
+  const content=new Map();
+  const element=(tag,value)=>{
+    const node=document.createElement(tag);node.textContent=value;return node;
+  };
+  function getCard(id){
+    if(!content.has(id)){
+      const question=trial.begin(id);
+      const {cue}=question.view();
+      const {reveal}=question.reveal();
+      content.set(id,{cue,reveal});
+    }
+    return content.get(id);
+  }
+  function filter(){
+    if(!panel.open||panel.hidden)return;
+    const query=input.value.trim().toLocaleLowerCase("ko");
+    const matching=rows.filter(({cardId})=>{
+      const {cue,reveal}=getCard(cardId);
+      return !query||[cue.headword,reveal.displayGlossKo].some(value=>value.toLocaleLowerCase("ko").includes(query));
+    });
+    count.textContent=matching.length?"단어 "+matching.length+"개":"검색 결과가 없습니다.";
+    list.replaceChildren(...matching.map(state=>{
+      const {cue,reveal}=getCard(state.cardId);
+      const li=document.createElement("li"), entry=document.createElement("details");
+      const heading=document.createElement("summary");
+      const word=element("strong",cue.headword),due=element("small",readOnly?"저장된 단어":whenDue(state.due,now,timed));
+      heading.append(word,due);
+      const first=element("p",(parts[cue.pos]??cue.pos)+" · "+reveal.displayGlossKo);
+      const example=element("p",cue.contextEn);
+      const translation=element("small",reveal.exampleKo);
+      const history=element("p","자기평가 · "+(state.lastGrade==="good"?"기억함":"다시 학습")+" · 회상 "+state.reps+"회");
+      history.className="word-history";
+      entry.append(heading,first,example,translation,history);li.append(entry);
+      return li;
+    }));
+  }
+  input.addEventListener("input",filter);
+  panel.addEventListener("toggle",filter);
+  return (snapshot,at,deviceTime,locked)=>{
+    rows=Object.values(snapshot.states).sort((a,b)=>a.due-b.due||a.cardId.localeCompare(b.cardId));
+    now=at;timed=deviceTime;readOnly=locked;
+    panel.hidden=Boolean(snapshot.pending)||rows.length===0;
+    if(panel.hidden){panel.open=false;list.replaceChildren();return;}
+    filter();
+  };
+}

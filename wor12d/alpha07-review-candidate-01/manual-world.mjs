@@ -182,5 +182,14 @@ export function attachWorld(onError) {
     view.revision=snapshot.revision;
     get("product-nav").hidden=false;paint();
   }
-  return {draw,showPanel,lock(){perform=null;if(view)paint();}};
+  function defaultResearchPlot(){return view&&(sitesFor(0)[0]??sitesFor(1)[0]);}
+  function canBuildResearch(){return Boolean(perform&&!busy&&view.credits>=10&&defaultResearchPlot());}
+  function explore(){
+    showPanel("world");
+    if(canBuildResearch()){
+      placeDraft(defaultResearchPlot());
+      planner.scrollIntoView({block:"center",behavior:"instant"});
+    }
+  }
+  return {draw,showPanel,canBuildResearch,explore,lock(){perform=null;if(view)paint();}};
 }

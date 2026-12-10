@@ -10,7 +10,7 @@ $stage=New-Item -Type Directory -Path (Join-Path ([IO.Path]::GetTempPath()) ([gu
 $before=$env:VITE_DEVICE_REVIEW_ORIGIN
 Push-Location "$root/wor12d/alpha07-review-candidate-01"
 try{
- $env:VITE_DEVICE_REVIEW_ORIGIN=$PrivateOrigin
+ $env:VITE_DEVICE_REVIEW_ORIGIN=if($PrivateOrigin){$PrivateOrigin}else{$null}
  node ../arch-01/node_modules/vite/bin/vite.js build --mode device-review --config device-review/vite.mjs
  node device-review/package.mjs "$win/dist/models/candidate-research-l1-v3.glb"
  Copy-Item device-dist "$stage/app" -Recurse

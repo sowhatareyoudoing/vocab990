@@ -2,6 +2,7 @@ import "./mobile.css";
 import "./device-review/device.css";
 import raw from "./pilot-package.json?raw";
 import {paintDashboard,paintCompletion} from "./dashboard.mjs";
+import {attachWordJournal} from "./word-journal.mjs";
 import {openPr80Simulation,openLocalSupplement} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 
@@ -47,10 +48,13 @@ async function start() {
     document.querySelector("#home").hidden = true;
     document.querySelector("#clock-tools").hidden = true;
   }
-  const {draw:drawWorld,showPanel,lock}=attachWorld(hold);
+  const {draw:drawWorld,showPanel,canBuildResearch,explore,lock}=attachWorld(hold);
   lockWorld=lock;
+  const completionWorld=document.querySelector("#completion-world");
+  completionWorld.onclick=explore;
   const bytes=new TextEncoder().encode(raw);
   const {core, trial} = deck ? await openLocalSupplement(deck,bytes) : await openPr80Simulation(bytes,hosted);
+  const drawWordJournal=attachWordJournal(trial);
   const total=trial.bindings().length;
   document.querySelector("#learned").max=total;
   const firstAction=document.querySelector("#dashboard-start");
@@ -219,6 +223,7 @@ async function start() {
     const locked = restored || (timed && initial?.guard);
     const displayedTime=locked?base:now;
     paintDashboard(s,core.previewPlan(s,displayedTime),displayedTime,{total,timed,locked});
+    drawWordJournal(s,displayedTime,timed,locked);
     document.querySelector("#tab-world").disabled=false;
     const place = intent => {
       const cmd = id();
@@ -305,6 +310,7 @@ async function start() {
     } else {
       const upcoming=Object.values(s.states).map(state=>state.due).filter(due=>due>now).sort((a,b)=>a-b)[0];
       paintCompletion(s);
+      completionWorld.textContent=canBuildResearch()?"연구소 배치하기":"기지 보기";
       planText.textContent="이번 학습 완료"+(timed&&upcoming?" · 다음 복습 "+new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"}).format(upcoming):"");
       if(timed) button("학습 마치기",()=>save(stage(s,{id:id(),kind:"end"})));
       else button("다음 시험일", () => {

@@ -20,7 +20,8 @@ function paintHistory(snapshot,now){
     seen.add(event.cardId);
   }
   const max=Math.max(1,...counts);
-  document.querySelector("#history-summary").textContent="학습 "+sessions.size+"회 · 복습 자기평가에서 기억함 "+recalled+"/"+reviews+"회";
+  const reviewSummary=reviews?"복습 자기평가에서 기억함 "+recalled+"/"+reviews+"회":"아직 복습 기록이 없습니다.";
+  document.querySelector("#history-summary").textContent="학습 "+sessions.size+"회 · "+reviewSummary;
   document.querySelector("#history-days").replaceChildren(...counts.map((count,index)=>{
     const li=document.createElement("li");
     const label=index===6?"오늘":(6-index)+"일 전";

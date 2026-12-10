@@ -85,3 +85,14 @@
 #build-confirm{display:flex;gap:6px;margin:6px 0 12px}
 #build-confirm button{font-size:.8rem;margin:0;padding:6px 9px}
 #build-confirm .primary{flex:1}
+#word-journal{margin:16px 0 0;padding:0;border-top:1px solid #344663}
+#word-journal label{font-size:.8rem}
+#word-filter{color:#e6eefc;background:#0f1929;border:1px solid #465d7a;border-radius:8px;min-height:44px;padding:8px;margin:6px 0 0}
+#word-count{font-size:.76rem;color:#b4c9e4}
+#word-list{list-style:none;margin:0;padding:0}
+#word-list details{border-top:1px solid #2d3e55;margin:0;padding:0}
+#word-list summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;gap:8px}
+#word-list summary small{font-size:.73rem;color:#aac8e4}
+#word-list p{margin:4px 0}
+#word-list .word-history{font-size:.76rem;color:#acbe98;margin:9px 0 12px}
+#completion-world{width:100%;margin:12px 0 0;border-color:#647b3a;color:#dfff91}

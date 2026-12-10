@@ -23,6 +23,13 @@
     <p id="history-summary"></p>
     <ol id="history-days" aria-label="일별 회상 횟수"></ol>
   </section>
+  <details id="word-journal" hidden>
+    <summary>학습한 단어</summary>
+    <label for="word-filter">표제어 또는 뜻으로 찾기</label>
+    <input id="word-filter" type="search" autocomplete="off" spellcheck="false">
+    <p id="word-count" role="status"></p>
+    <ul id="word-list"></ul>
+  </details>
   <p id="dashboard-world"></p>
 </section>
 <section id="study" aria-label="학습" hidden>
@@ -30,6 +37,7 @@
   <section id="completion" hidden aria-label="학습 결과">
     <h2>학습 결과</h2><p id="completion-recall"></p>
     <p id="completion-assessment"></p><p id="completion-credit"></p>
+    <button id="completion-world">기지 보기</button>
   </section>
   <section id="card" aria-label="학습 카드"></section><div id="actions"></div>
 </section>
