@@ -1,0 +1,100 @@
+import {makeSampler} from "../native-host.mjs";
+import {freshClock,stepClock,localBoundary} from "../../alpha05-local-clock-01/clock.mjs";
+const profile="device-qa-1";
+const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function requireState(value,reason){if(!value)throw Error(reason)}
+export function validateDevice(core,record){
+  requireState(record?.profile===profile && Array.isArray(record.entries) && record.entries.length<=512,"기기 기록 형식");
+  let state=core.initial(), clock=freshClock();
+  for(const entry of record.entries){
+    const result=stepClock(clock,entry.action);
+    requireState(result.status==="ready" && !localBoundary(state,result),"시각 증거 불일치");
+    requireState(entry.commands.length<=2 && entry.commands.length>0,"명령 수");
+    for(const command of entry.commands){
+      if(command.kind==="recall") requireState(command.event.occurredAtMs===result.localMs,"회상 시각");
+      state=core.stage(state,command,state.revision,result.localMs).snapshot;
+    }
+    clock=result.clock;
+  }
+  requireState(equal(state,record.snapshot),"원장 불일치");
+  return clock;
+}
+export function deviceStore(db,core,key){
+  const sampler=makeSampler({wall:()=>Date.now(),mono:()=>performance.now(),newDomain:()=>"device-"+crypto.randomUUID().replaceAll("-",""),visible:()=>document.visibilityState==="visible"});
+  const retire=()=>sampler.invalidate("lifecycle");
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)retire()});
+  window.addEventListener("pagehide",retire);
+  document.addEventListener("freeze",retire);
+  window.addEventListener("pageshow",e=>{if(e.persisted)retire()});
+  const read=()=>new Promise((resolve,reject)=>{
+    const r=db.transaction("profiles").objectStore("profiles").get(key);
+    r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);
+  });
+  async function swap(previous,next){
+    const tx=db.transaction("profiles","readwrite");
+    const store=tx.objectStore("profiles");
+    const complete=new Promise((resolve,reject)=>{
+      tx.oncomplete=resolve;
+      tx.onabort=()=>reject(Error("저장 충돌 · 다시 열어 주세요"));
+    });
+    const check=store.get(key);
+    check.onsuccess=()=>{
+      if(!equal(previous,check.result)){tx.abort();return}
+      if(previous===undefined)store.add(next,key);else store.put(next,key);
+    };
+    await complete;
+    requireState(equal(await read(),next),"저장 결과 확인 필요");
+  }
+  async function commit(current,commands){
+    const previous=await read();
+    if(previous===undefined) {
+      requireState(!current && !commands.length,"기록 누락");
+      const record={profile,entries:[],guard:null,snapshot:core.initial()};
+      await swap(undefined,record);
+      return record.snapshot;
+    }
+    const clock=validateDevice(core,previous);
+    requireState(previous.guard===null && equal(current,previous.snapshot),"미확정 저장 또는 다른 창의 변경");
+    requireState(sampler.status().continuous,"시각 세션 종료 · 다시 열어 주세요");
+    const opening=clock.epoch?.domain!==sampler.status().domain;
+    if(opening && !confirm("내부 시험에 이 기기의 시각을 사용합니다. 날짜와 시각이 정확합니까?"))throw Error("기기 시각 확인 보류");
+    const reserved={...previous,guard:crypto.randomUUID()};
+    await swap(previous,reserved);
+    const action={kind:opening?"open":"observe",sample:sampler.read(),confirm:opening};
+    const result=stepClock(clock,action);
+    requireState(result.status==="ready",result.reason);
+    const boundary=localBoundary(current,result);
+    if(boundary){
+      await swap(reserved,previous);
+      throw Error("복습 경계 재확인 필요 · 다시 열어 주세요");
+    }
+    let state=current;
+    try {
+      for(const command of commands){
+        if(command.kind==="recall")command.event.occurredAtMs=result.localMs;
+        state=core.stage(state,command,state.revision,result.localMs).snapshot;
+      }
+    } catch(error){await swap(reserved,previous);throw error}
+    const staged={...reserved,snapshot:state,entries:[...previous.entries,{action,commands}]};
+    validateDevice(core,staged);
+    requireState(sampler.status().continuous,"시각 연속성 손실");
+    await swap(reserved,staged);
+    requireState(sampler.status().continuous,"저장 후 재확인 필요");
+    await swap(staged,{...staged,guard:null});
+    return state;
+  }
+  return {read,commit};
+}
+export async function packDevice(core,record){
+  validateDevice(core,record);
+  const bytes=new TextEncoder().encode(JSON.stringify(record));
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("");
+  return JSON.stringify({record,digest});
+}
+export async function unpackDevice(core,raw){
+  if(raw.length>8388608)throw Error("백업 크기 제한");
+  const {record,digest}=JSON.parse(raw);
+  const checked=JSON.parse(await packDevice(core,record));
+  requireState(checked.digest===digest,"기기 백업 검증 실패");
+  return record;
+}

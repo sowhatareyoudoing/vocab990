@@ -9,7 +9,10 @@ const actions = document.querySelector("#actions");
 import {encode,decode,maxBytes} from "./manual-backup.mjs";
 import {attachWorld} from "./manual-world.mjs";
 const restored = new URLSearchParams(location.search).get("slot") === "restored";
-const key = restored ? "restored-v1" : "reviewer-v1";
+import {deviceStore,validateDevice,packDevice,unpackDevice} from "./device-review/clock-store.mjs";
+const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(location.search).get("clock")==="device";
+const restoreKey=timed?"device-restored-1":"restored-v1";
+const key = timed ? (restored?restoreKey:"device-qa-1") : restored ? "restored-v1" : "reviewer-v1";
 const epoch = Date.UTC(2026, 0, 1, 3);
 function requestResult(request) {
   return new Promise((resolve, reject) => {
@@ -33,12 +36,25 @@ async function start() {
   const db = await requestResult(open);
   db.onversionchange = () => { db.close(); hold(Error("다시 열어 주세요")); };
   const read = () => requestResult(db.transaction("profiles").objectStore("profiles").get(key));
-  let snapshot = await read();
+  const device=timed?deviceStore(db,core,key):null;
+  const initial=await read();
+  if(timed && initial!==undefined)validateDevice(core,initial);
+  let snapshot=timed?initial?.snapshot:initial;
+  if(deviceReview){
+    const link=document.createElement("a");
+    link.href=timed?"?":"?clock=device";
+    link.textContent=timed?"가상 시각 슬롯 열기":"기기 시각 슬롯 열기";
+    document.querySelector("main").append(link);
+    if(timed){
+      document.querySelector("header p").textContent="기기 시각 · 시험용";
+      for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?"?clock=device&slot=restored":"?clock=device";
+    }
+  }
   const output = document.querySelector("#backup-message");
   const transfer = document.querySelector("#backup-text");
   document.querySelector("#export").onclick = async () => {
     try {
-      const raw = await encode(core,trial,await read());
+      const raw = timed?await packDevice(core,await read()):await encode(core,trial,await read());
       transfer.value = raw;
       const url = URL.createObjectURL(new Blob([raw],{type:"application/json"}));
       const a = document.createElement("a");
@@ -51,21 +67,27 @@ async function start() {
     try {
       const file=document.querySelector("#import-file").files[0];
       if (file && file.size>maxBytes) throw Error("백업 크기 제한");
-      const recovered=await decode(core,trial,file ? await file.text() : transfer.value);
+      const raw=file ? await file.text() : transfer.value;
+      const recovered=timed?await unpackDevice(core,raw):await decode(core,trial,raw);
       const tx=db.transaction("profiles","readwrite");
       const done=new Promise((resolve,reject)=>{
         tx.oncomplete=resolve;
         tx.onabort=()=>reject(Error("복원 슬롯이 이미 있거나 저장에 실패했습니다."));
       });
-      tx.objectStore("profiles").add(recovered,"restored-v1");
+      tx.objectStore("profiles").add(recovered,restoreKey);
       await done;
-      location.search="?slot=restored";
+      location.search=timed?"?clock=device&slot=restored":"?slot=restored";
     } catch(error) { output.textContent=error.message; }
   };
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
   async function save(next) {
     if (restored) throw Error("조회 전용 슬롯");
     core.validate(next);
+    if(timed){
+      snapshot=await device.commit(snapshot,next.commands.slice(snapshot?.revision??0).map(row=>structuredClone(row.command)));
+      paint();
+      return;
+    }
     const tx = db.transaction("profiles", "readwrite");
     const store = tx.objectStore("profiles");
     const done = new Promise((resolve,reject) => {
@@ -109,12 +131,16 @@ async function start() {
     core.validate(snapshot);
     const s = snapshot;
     const base = s.lastCommandAtMs ?? epoch;
-    const now = s.pending ? base : base + 3000;
+    const now = timed ? Math.max(s.lastCommandAtMs??0,Date.now()) : s.pending ? base : base + 3000;
     const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + "/24 · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
     drawWorld(s);
     if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
+    if(timed && initial?.guard){status.textContent+=" · 미확정 기록 · 조회 전용";return;}
+    if(timed && s.pending && core.pendingIssue(s,now)){
+      button("만료된 시도 취소",()=>save(stage(s,{id:id(),kind:"cancel"})));return;
+    }
     if (!s.session) {
       button("시험 학습 시작", () => save(stage(s,{id:id(),kind:"start"})));
       return;
@@ -154,7 +180,8 @@ async function start() {
         });
       }
     } else {
-      button("다음 시험일", () => {
+      if(timed) button("복습 일정 다시 확인",()=>location.reload());
+      else button("다음 시험일", () => {
         const ended = stage(s,{id:id(),kind:"end"});
         return save(stage(ended,{id:id(),kind:"start"},now+86400000));
       });
