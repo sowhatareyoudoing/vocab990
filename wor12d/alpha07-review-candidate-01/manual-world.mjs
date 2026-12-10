@@ -9,6 +9,8 @@ export function attachWorld(onError) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
   const facilities=get("facilities"), actions=get("facility-actions"), camera=get("world-camera");
+  const studyTab=get("tab-study"),worldTab=get("tab-world");
+  const result=get("world-result"),colony=get("colony"),study=get("study");
   const preview=createPreview();
   let renderer, view, selected, perform, worldRevision, busy=false;
   function control(parent,text,handler,disabled=false){
@@ -18,7 +20,10 @@ export function attachWorld(onError) {
   async function change(intent){
     busy=true;
     paint();
-    try{await perform(intent);preview.clear();}
+    try{
+      await perform(intent);preview.clear();
+      result.textContent=intent.kind==="build"?"연구소 건설 완료":"시설 업그레이드 완료";
+    }
     catch(error){perform=null;onError(error);}
     finally{busy=false;paint();}
   }
@@ -47,6 +52,7 @@ export function attachWorld(onError) {
       control(actions,credits>=10?"연구소 건설 · 10 Credits":"연구소 건설까지 "+(10-credits)+" Credits",()=>change({kind:"build"}),!perform||busy||credits<10);
     }
     if(building){
+      if(renderer)control(actions,"시설 확대",()=>renderer.focusFacility(selected));
       if(renderer)control(actions,"회전 미리보기",()=>{try{preview.rotate(view,selected);paint()}catch{label.textContent="이 위치에서는 현재 방향만 사용할 수 있습니다."}});
       const upgrade=upgradeOption(view,selected,50000);
       if(upgrade.cost!==null)control(actions,"Lv."+(building.level+1)+" 업그레이드 · "+upgrade.cost+" Credits",()=>change({kind:"upgrade",instanceId:selected}),!perform||busy||!upgrade.enabled);
@@ -70,6 +76,13 @@ export function attachWorld(onError) {
   get("world-left").onclick=()=>renderer?.rotateBy(-Math.PI/4);
   get("world-right").onclick=()=>renderer?.rotateBy(Math.PI/4);
   get("world-reset").onclick=()=>renderer?.resetCamera();
+  function showWorld(show){
+    study.hidden=show;colony.hidden=!show;
+    studyTab.setAttribute("aria-pressed",String(!show));worldTab.setAttribute("aria-pressed",String(show));
+    window.scrollTo({top:0,behavior:"instant"});
+  }
+  studyTab.onclick=()=>showWorld(false);
+  worldTab.onclick=()=>showWorld(true);
   function draw(snapshot,command){
     perform=command;
     if(worldRevision!==snapshot.world.revision){
@@ -81,7 +94,7 @@ export function attachWorld(onError) {
       }};
     }
     view.revision=snapshot.revision;
-    get("colony").hidden=false;paint();
+    get("product-nav").hidden=false;paint();
   }
   return {draw,lock(){perform=null;if(view)paint();}};
 }

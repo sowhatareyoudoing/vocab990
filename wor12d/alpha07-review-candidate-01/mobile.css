@@ -23,3 +23,17 @@
 #facility-actions button:disabled{opacity:.65}
 #world-camera[hidden],#scene[hidden]{display:none}
 #scene.loading{display:block;background:#060b19}
+#product-nav{position:sticky;top:env(safe-area-inset-top,0);padding:5px;display:grid;grid-template-columns:1fr 1fr;gap:5px;border:1px solid #293c58;border-radius:13px;background:#101a2c;z-index:3;margin:12px 0}
+#product-nav[hidden],#study[hidden],#colony[hidden]{display:none}
+#product-nav button{margin:0;border-color:transparent;background:transparent;font-size:.9rem;color:#a7bbd7}
+#product-nav button[aria-pressed="true"]{background:#253852;color:#ecf5ff;border-color:#3d5878;font-weight:700}
+#study{padding:0;margin:14px 0;border:0;background:transparent}
+#study-plan{padding-left:2px}
+#colony .colony-heading{align-items:baseline;gap:10px;flex-wrap:wrap}
+#colony .colony-heading h2,#colony .colony-heading p{margin:0 0 10px}
+#colony .colony-heading p{font-size:.77rem}
+#colony #scene{height:clamp(270px,42svh,420px);border:1px solid #314463}
+#world-camera{justify-content:center}
+#world-result{font-size:.83rem;color:#dbff8a}
+#world-result:empty{display:none}
+#scene{scroll-margin-top:64px}

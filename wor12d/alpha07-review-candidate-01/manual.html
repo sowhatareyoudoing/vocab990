@@ -1,11 +1,19 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>WOR12D · 어휘 탐사</title><link rel="stylesheet" href="./review.css"></head><body>
-<main class="mobile-review"><header><a id="home" href="index.html">홈</a><h1>어휘 탐사</h1><p>내부 시험 · 가상 학습 시각</p></header>
-<p id="status" role="status"></p><p id="study-plan"></p>
-<section id="card" aria-label="학습 카드"></section><div id="actions"></div>
+<main class="mobile-review"><header><a id="home" href="index.html">홈</a><h1>WOR12D</h1><p>내부 시험 · 가상 학습 시각</p></header>
+<progress id="learned" aria-label="학습 어휘" max="24" value="0"></progress>
+<p id="status" role="status"></p>
+<nav id="product-nav" aria-label="학습과 기지" hidden>
+  <button id="tab-study" aria-controls="study" aria-pressed="true">학습</button>
+  <button id="tab-world" aria-controls="colony" aria-pressed="false">기지 탐사</button>
+</nav>
+<section id="study" aria-label="학습">
+  <p id="study-plan"></p>
+  <section id="card" aria-label="학습 카드"></section><div id="actions"></div>
+</section>
 <section id="colony" hidden>
-  <div class="colony-heading"><h2>나의 기지</h2><a href="#status">학습으로</a></div>
-  <p id="world-label"></p><button id="show-world">3D 기지 열기</button><div id="scene"></div>
+  <div class="colony-heading"><h2>나의 기지</h2><p id="world-label"></p></div>
+  <button id="show-world">3D 기지 열기</button><div id="scene"></div>
   <div id="world-camera" hidden aria-label="기지 시점">
     <button id="world-left" aria-label="왼쪽으로 회전">↶</button>
     <button id="world-reset">시점 초기화</button>
@@ -13,6 +21,7 @@
   </div>
   <div id="facilities" aria-label="기지 시설"></div>
   <div id="facility-actions"></div>
+  <p id="world-result" role="status"></p>
 </section>
 <details><summary>백업과 복원</summary><p>검증한 백업은 별도 조회 슬롯에서 열립니다.</p>
 <button id="export" disabled>백업 내보내기</button><label>백업 파일<input type="file" id="import-file" accept=".json,application/json"></label>

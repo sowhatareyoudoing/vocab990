@@ -2,6 +2,7 @@ import * as T from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
 import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 import {CELL,MODELS,pivot,worldCell,footprint} from "../pwa-preview-integrated-01/projection.mjs";
+import {colonyFacility,lunarRim} from "./colony-art.mjs";
 // Adapted from pinned ARCH06C managed renderer; no edits to original.
 // Mobile opt-in: fail closed for graphics only, leaving domain state untouched.
 function probeGL(gl){
@@ -30,6 +31,8 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   try{
   const loader=new GLTFLoader(),models=new Map();
   const results=await Promise.allSettled(Object.keys(MODELS).map(async id=>{
+    const custom=options.manualColony?colonyFacility(MODELS[id]):null;
+    if(custom){own(custom);return [id,custom];}
     const gltf=await loader.loadAsync(import.meta.env.BASE_URL+assetDir+"/"+(id==="std-research-l1"?"candidate-research-l1-v3":id)+".glb");
     own(gltf.scene);const b=new T.Box3().setFromObject(gltf.scene),[w,d]=MODELS[id].size;
     if(b.isEmpty()||Math.abs(b.min.x+w*CELL/2)>1e-4||Math.abs(b.max.x-w*CELL/2)>1e-4||Math.abs(b.min.z+d*CELL/2)>1e-4||Math.abs(b.max.z-d*CELL/2)>1e-4||Math.abs(b.min.y)>1e-4||Math.abs(b.max.y-MODELS[id].bounds[1][1])>1e-4)throw Error("asset bounds/pivot "+id);
@@ -60,6 +63,16 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   const controls=new OrbitControls(camera,canvas);controls.enableRotate=true;controls.enableDamping=false;controls.minZoom=.65;controls.maxZoom=2.8;controls.maxPolarAngle=Math.PI/2-.15;
   scene.add(new T.HemisphereLight(0xc9d8e8,0x77706a,1.15));const sun=new T.DirectionalLight(0xffe8cd,2.8);sun.position.set(25,55,35);scene.add(sun);
   if(options.manualColony){
+    renderer.shadowMap.enabled=true;
+    renderer.shadowMap.type=T.PCFShadowMap;
+    renderer.shadowMap.autoUpdate=false;
+    sun.castShadow=true;
+    sun.shadow.mapSize.set(1024,1024);
+    Object.assign(sun.shadow.camera,{left:-17,right:17,top:17,bottom:-17,near:8,far:105});
+    sun.shadow.normalBias=.025;
+    sun.shadow.bias=-.00015;
+    sun.shadow.intensity=.68;
+    cleanup.push(()=>sun.shadow.dispose());
     const rim=new T.DirectionalLight(0x8ab2ff,2.1);
     rim.position.set(-14,12,-20);
     scene.add(rim);
@@ -109,10 +122,18 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       for(const p of points){p.applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(p.y-center.y),Math.abs(p.x-center.x)/aspect);}
       // Local QA comparison uses a fixed conservative board envelope; ordinary camera fitting unchanged.
       if(qa&&options.fixedComparison===true){span=0;const top=Math.max(...Object.values(MODELS).map(m=>m.bounds[1][1]))+4;for(const x of [0,w])for(const z of [0,d])for(const y of [0,top]){const p=new T.Vector3(x,y,z).applyMatrix4(camera.matrixWorldInverse);span=Math.max(span,Math.abs(p.y-center.y),Math.abs(p.x-center.x)/aspect);}}
-      const h=span*2*1.08;camera.left=-h*aspect/2;camera.right=h*aspect/2;camera.top=h/2;camera.bottom=-h/2;camera.updateProjectionMatrix();renderer.setSize(host.clientWidth,host.clientHeight);draw();}catch(e){if(!managed)throw e;fail("resize",e);}}
+      const h=span*2*(options.manualColony?1.19:1.08);camera.left=-h*aspect/2;camera.right=h*aspect/2;camera.top=h/2;camera.bottom=-h/2;camera.updateProjectionMatrix();renderer.setSize(host.clientWidth,host.clientHeight);draw();}catch(e){if(!managed)throw e;fail("resize",e);}}
   function disposeBoard(){if(!board)return;scene.remove(board);board.traverse(o=>{o.geometry?.dispose();if(o.material)o.material.dispose();});}
   function resetCamera(){if(!state||dead)return;const w=state.width*CELL,d=state.depth*CELL,dist=Math.max(w,d)*1.5;controls.target.set(w/2,2,d/2);camera.position.copy(controls.target).add(new T.Vector3(dist*.48,dist*.85,dist));camera.zoom=1;controls.update();fit();}
   function zoomBy(f){if(dead||!state)return;camera.zoom=Math.max(controls.minZoom,Math.min(controls.maxZoom,camera.zoom*f));camera.updateProjectionMatrix();draw();}
+  function focusFacility(id){
+    const building=state?.buildings.find(b=>b.id===id);
+    if(dead||!building)return;
+    const p=pivot(building),offset=camera.position.clone().sub(controls.target);
+    controls.target.set(p.x,p.y+MODELS[building.model].bounds[1][1]*.43,p.z);
+    camera.position.copy(controls.target).add(offset);
+    camera.zoom=2.05;camera.updateProjectionMatrix();controls.update();draw();
+  }
   function rotateBy(a){if(dead||!state)return;camera.position.sub(controls.target).applyAxisAngle(new T.Vector3(0,1,0),a).add(controls.target);controls.update();draw();}
   function update(s,selected=null,draft=null,valid=false){
     if(dead)return;try{updating=managed;state=s;const key=JSON.stringify([s.width,s.depth,s.terrain]);
@@ -123,9 +144,19 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       // One shared geometry/material per terrain height, merged into instanced groups.
       for(const h of [...new Set(s.terrain.flat().filter(v=>v!==null))]){const cells=[];for(let z=0;z<s.depth;z++)for(let x=0;x<s.width;x++)if(s.terrain[z][x]===h)cells.push([x,z]);if(!cells.length)continue;const tile=new T.InstancedMesh(new T.BoxGeometry(CELL-.045,h*.5+.5,CELL-.045),mat.clone(),cells.length);cells.forEach(([x,z],i)=>tile.setMatrixAt(i,new T.Matrix4().makeTranslation((x+.5)*CELL,h*.25-.25,(z+.5)*CELL)));board.add(tile);}mat.dispose();
       scene.add(board);
+      if(options.manualColony){
+        board.add(lunarRim(w,d,CELL));
+        board.traverse(mesh=>{if(mesh.isMesh)mesh.receiveShadow=true;});
+        sun.target.position.set(w/2,0,d/2);
+        scene.add(sun.target);
+      }
       resetCamera();
     }
-    group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;group.add(obj);}
+    group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;
+      if(options.manualColony)obj.traverse(mesh=>{if(mesh.isMesh){mesh.castShadow=true;mesh.receiveShadow=true;}});
+      group.add(obj);
+    }
+    if(options.manualColony)renderer.shadowMap.needsUpdate=true;
     if(outline){scene.remove(outline);outline.geometry.dispose();outline.material.dispose();outline=null;}
     const b=draft||s.buildings.find(x=>x.id===selected);
     if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);const box=new T.BoxGeometry(w*CELL,.12,d*CELL),edges=new T.EdgesGeometry(box);box.dispose();outline=new T.LineSegments(edges,new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,p.y+.1,p.z);scene.add(outline);}
@@ -168,6 +199,6 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       raf=requestAnimationFrame(tick);
     });
   }
-  return {update,resetCamera,zoomBy,rotateBy,dispose,health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
+  return {update,resetCamera,zoomBy,rotateBy,focusFacility,dispose,health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
   }catch(e){if(managed){diagnostic("startup",e.message+"; lost="+(gl?gl.isContextLost():"unknown"));dispose();}throw e;}
 }

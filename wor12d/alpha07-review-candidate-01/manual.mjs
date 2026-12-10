@@ -1,4 +1,5 @@
 import "./mobile.css";
+import "./device-review/device.css";
 import raw from "./pilot-package.json?raw";
 import {openPr80Simulation} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
