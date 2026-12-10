@@ -143,11 +143,11 @@ export function createSyntheticAlpha05Core(rows){
 }
 
 /** Isolated QA actor. Only the exact, non-activated PR80 bytes can supply a catalog. */
-export async function openPr80Simulation(bytes) {
+export async function openPr80Simulation(bytes, externalHosting=false) {
   const {openTrial, ADMISSION, PROFILE} = await import("../../../lexicon/alpha07-lex-support/trial-bridge.mjs");
   const trial = await openTrial(bytes, {
     admission: ADMISSION, profile: PROFILE, mode: "internal-non-user-test",
-    userRecords: false, externalHosting: false
+    userRecords: false, externalHosting
   });
   const descriptors = trial.bindings().map(({lexemeId, senseId, cardId, promptKind, contentRevision}) =>
     ({lexemeId, senseId, cardId, promptKind, contentRevision}));

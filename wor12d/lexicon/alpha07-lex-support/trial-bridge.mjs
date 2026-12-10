@@ -9,7 +9,13 @@ const sha=async bytes=>Array.from(new Uint8Array(await globalThis.crypto.subtle.
 const encode=v=>new TextEncoder().encode(canon(v));
 const copy=v=>structuredClone(v);
 export async function openTrial(bytes,admission){
- ok(admission&&admission.mode==='internal-non-user-test'&&admission.profile===PROFILE&&admission.admission===ADMISSION&&admission.userRecords===false&&admission.externalHosting===false,'trial-admission-HOLD');
+ ok(admission&&admission.mode==='internal-non-user-test'&&admission.profile===PROFILE&&admission.admission===ADMISSION&&admission.userRecords===false,'trial-admission-HOLD');
+ if(admission.externalHosting!==false){
+  ok(admission.externalHosting===true && import.meta.env?.MODE==="device-review" &&
+    location.protocol==="https:" && location.origin===import.meta.env.VITE_DEVICE_REVIEW_ORIGIN,"origin-HOLD");
+  const response=await fetch("/__review",{cache:"no-store",redirect:"error",credentials:"same-origin"});
+  ok(response.status===204 && response.headers.get("X-Review-Profile")===PROFILE,"private-access-HOLD");
+ }
  ok(bytes instanceof Uint8Array&&bytes.byteLength===168498,'package-size');
  const snapshot=Uint8Array.from(bytes);
  ok(await sha(snapshot)===PACKAGE_SHA256,'package-digest');

@@ -20,3 +20,12 @@ Node.js 22.16.0에서 wor12d/arch-01에 npm ci --ignore-scripts --no-audit --no-
 
 ## iPhone 후보
 iOS ZIP의 ios/App/App.xcodeproj를 macOS의 Xcode에서 열어 개인 서명 및 실기기 실행을 검토한다. 첫 네이티브 빌드에서 Xcode가 고정된 Capacitor Swift 패키지 8.6.3을 가져온다. 전용 앱 ID com.gongbuowl.wor12d.mobilereview와 로컬 번들 원점 capacitor://review.wor12d.invalid를 사용한다. 서버 URL, 서비스 워커, 외부 호스팅은 구성하지 않는다. 오프라인 리소스는 앱에 포함된다. 실제 WebKit의 보안 API·IndexedDB·WebGL·파일 공유와 오프라인 재실행은 서명된 실기기에서 확인해야 한다. 실제 사용자 기록, 운영 배포, 콘텐츠 권리 확정은 보류 상태다.
+
+## MOBILE-DEVICE-01
+PWA는 동일한 manual.html을 별도 Vite 모드로 빌드한다. Windows 후보는 START.cmd로 127.0.0.1:18772에 실행한다. 기존 18771과 저장소가 분리된다. 첫 실행에서 오프라인 준비 완료를 확인한다. 기기 시각 슬롯은 시험 응답 전용이다. 각 쓰기에 예약, 기기 벽시각·단조 시각 표본, 원장 재생, 읽기 확인을 적용한다. 불확실한 예약은 쓰기를 차단하며 복원은 조회 전용이다. 기기 시각은 인증 UTC가 아니다. 세션당 회상 한도와 별개로 기기 시험 슬롯은 최대 512개 작업 묶음이다.
+서비스 워커는 설치 시 파일별 SHA-256을 확인하고 새 버전이 대기하면 모든 앱 창을 닫은 뒤 교체한다. 오프라인 손상 파일은 차단하고 연결 시 다시 검증한다. 캐시 교체는 IndexedDB를 삭제하지 않는다.
+기존 Windows 패키지를 푼 폴더를 사용해 아래 명령으로 재현한다.
+
+    pwsh -File scripts/package-device-review.ps1 -WindowsPackage ../MOBILE-REVIEW-01-final -Destination ../device.zip
+
+독립 HTTPS 후보는 -PrivateOrigin https://device-review.invalid 로 예약 원점을 지정해 생성했다. 실제 승인 후 별도 도메인으로 다시 빌드해야 한다. Cloudflare Access에서 별도 애플리케이션과 허용 계정을 지정하고 모든 경로에 인증을 적용한다. Worker 설정은 wrangler.toml.example의 REVIEW_ORIGIN과 동일해야 한다. ACCESS_ISSUER, ACCESS_AUD, REVIEW_EMAIL, ACCESS_JWKS는 비공개 배포 설정에서 제공한다. 서명키 교체 시 JWKS 갱신이 필요하다. 외부 공개·사용 권한 및 배포 승인 전 REVIEW_APPROVED는 no로 유지한다. 미인증 경로, 기본 workers.dev 주소와 미리보기 URL은 닫아 둔다. HTTPS 후보는 시작 시 재인증을 요구한다. 연결이 끊긴 상태에서 새로 시작하려면 인증 만료와 접근 철회를 반영하는 별도 오프라인 권한 설계가 필요하다. 기존 호스트·실사용 기록과 분리한다. iPhone Safari 홈 화면 설치와 실제 기기 재시작은 배포 이후 검증 대상이다.

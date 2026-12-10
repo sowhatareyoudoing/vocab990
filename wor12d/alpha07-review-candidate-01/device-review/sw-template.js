@@ -22,6 +22,12 @@ self.addEventListener("fetch",event=>{
   const path=url.pathname==="/"?"/manual.html":url.pathname;
   if(!Object.hasOwn(table,path)) return;
   event.respondWith((async()=>{
+    if(location.protocol==="https:" && event.request.mode==="navigate"){
+      try{
+        const auth=await fetch("/__review",{cache:"no-store",redirect:"error"});
+        if(auth.status!==204)return new Response("Private access required",{status:403});
+      }catch{return new Response("Reconnect to confirm private access",{status:503})}
+    }
     const cache=await caches.open(name);
     try {return await checked(await cache.match(path),path)} catch {
       try {const response=await checked(await fetch(path,{cache:"no-store",redirect:"error"}),path);await cache.put(path,response.clone());return response}

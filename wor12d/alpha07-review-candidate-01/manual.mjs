@@ -23,14 +23,16 @@ function requestResult(request) {
 async function start() {
   const bundled = location.protocol === "capacitor:" && location.hostname === "review.wor12d.invalid" &&
     window.Capacitor?.getPlatform?.() === "ios" && !!window.webkit?.messageHandlers?.bridge;
-  const deviceReview = import.meta.env.MODE === "device-review" && location.origin === "http://127.0.0.1:18772";
+  const hosted = import.meta.env.MODE === "device-review" && location.protocol === "https:" &&
+    location.origin === import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
+  const deviceReview = import.meta.env.MODE === "device-review" && (location.origin === "http://127.0.0.1:18772" || hosted);
   if (location.origin !== "http://127.0.0.1:18771" && !bundled && !deviceReview) throw Error("시험 주소 확인 필요");
   if (bundled || deviceReview) {
     document.querySelector("#home").hidden = true;
     document.querySelector("#clock-tools").hidden = true;
   }
   const drawWorld = attachWorld();
-  const {core, trial} = await openPr80Simulation(new TextEncoder().encode(raw));
+  const {core, trial} = await openPr80Simulation(new TextEncoder().encode(raw),hosted);
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
   open.onupgradeneeded = () => open.result.createObjectStore("profiles");
   const db = await requestResult(open);

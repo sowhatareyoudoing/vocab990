@@ -32,6 +32,7 @@ export default {
     if(!["GET","HEAD"].includes(request.method) || !await authorize(request,env))return denied;
     if(env.REVIEW_APPROVED!=="yes")return denied;
     const url=new URL(request.url);
+    if(url.pathname==="/__review")return new Response(null,{status:204,headers:{"X-Review-Profile":"alpha07-pr80-internal-trial-v1","Cache-Control":"no-store"}});
     if(url.pathname==="/")url.pathname="/manual.html";
     const response=await env.ASSETS.fetch(new Request(url,{method:request.method}));
     const headers=new Headers(response.headers);
