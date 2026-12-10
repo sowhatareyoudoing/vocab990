@@ -157,6 +157,18 @@ async function start() {
     actions.append(b);
   }
   const planText = document.querySelector("#study-plan");
+  const deviceNow=s=>Math.max(s.lastCommandAtMs??0,Date.now());
+  let paused=false;
+  if(timed&&!restored){
+    document.addEventListener("visibilitychange",()=>{
+      if(document.hidden){paused=true;return;}
+      if(!paused)return;
+      paused=false;
+      // Keep the revealed answer until its actual pending attempt expires.
+      if(!saving&&!firstAction.disabled&&snapshot&&!initial?.guard&&
+          (!snapshot.pending||core.pendingIssue(snapshot,deviceNow(snapshot))))paint();
+    });
+  }
   function paint() {
     launchStudy=null;
     planText.textContent = "";
@@ -187,7 +199,7 @@ async function start() {
     core.validate(snapshot);
     const s = snapshot;
     const base = s.lastCommandAtMs ?? epoch;
-    const now = timed ? Math.max(s.lastCommandAtMs??0,Date.now()) : s.pending ? base : base + 3000;
+    const now = timed ? deviceNow(s) : s.pending ? base : base + 3000;
     const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + " / "+total+" · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
@@ -247,9 +259,11 @@ async function start() {
       card.append(heading,context,hint);
       if (!s.pending) {
         button("회상 시도", () => {
+          const at=timed?deviceNow(s):now;
+          if(timed&&core.plan(s,at).next!==cardId){paint();return;}
           let next = s;
-          if (!s.exposed.includes(cardId)) next = stage(next,{id:id(),kind:"expose",cardId});
-          return save(stage(next,{id:id(),kind:"prepare",cardId,unaided:true}));
+          if (!s.exposed.includes(cardId)) next = stage(next,{id:id(),kind:"expose",cardId},at);
+          return save(stage(next,{id:id(),kind:"prepare",cardId,unaided:true},at));
         });
       } else {
         button("정답 공개", () => {
@@ -263,12 +277,14 @@ async function start() {
           actions.replaceChildren();
           for (const [grade,label] of [["again","다시 학습"],["good","기억함"]]) {
             button(label, () => {
+              const at=timed?deviceNow(s):now;
+              if(timed&&core.pendingIssue(s,at)){paint();return;}
               const response = lesson.selfReport(grade);
               const cmd = id();
               return save(stage(s,{id:cmd,kind:"recall",attemptId:s.pending.id,event:{
                 eventId:"evt_"+cmd.slice(4),cardId:response.cardId,contentRevision:response.contentRevision,
-                occurredAtMs:now,grade:response.grade
-              }}));
+                occurredAtMs:at,grade:response.grade
+              }},at));
             });
           }
         });

@@ -1,5 +1,5 @@
 import {makeSampler} from "../native-host.mjs";
-import {freshClock,stepClock,localBoundary} from "../../alpha05-local-clock-01/clock.mjs";
+import {freshClock,stepClock,localBoundary,POLICY} from "../../alpha05-local-clock-01/clock.mjs";
 const profile="device-qa-1";
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function requireState(value,reason){if(!value)throw Error(reason)}
@@ -38,7 +38,10 @@ export function validateDevice(core,record){
   return clock;
 }
 export function deviceStore(db,core,key){
-  const sampler=makeSampler({wall:()=>Date.now(),mono:()=>performance.now(),newDomain:()=>"device-"+crypto.randomUUID().replaceAll("-",""),visible:()=>document.visibilityState==="visible"});
+  const visible=()=>document.visibilityState==="visible";
+  const newSampler=()=>makeSampler({wall:()=>Date.now(),mono:()=>performance.now(),
+    newDomain:()=>"device-"+crypto.randomUUID().replaceAll("-",""),visible});
+  let sampler=newSampler(),retiredDomain=null;
   const retire=()=>sampler.invalidate("lifecycle");
   document.addEventListener("visibilitychange",()=>{if(document.hidden)retire()});
   window.addEventListener("pagehide",retire);
@@ -73,13 +76,36 @@ export function deviceStore(db,core,key){
     }
     const clock=validateDevice(core,previous);
     requireState(previous.guard===null && equal(current,previous.snapshot),"미확정 저장 또는 다른 창의 변경");
-    requireState(sampler.status().continuous,"시각 세션 종료 · 다시 열어 주세요");
-    const opening=clock.epoch?.domain!==sampler.status().domain;
-    if(opening && !confirm("내부 시험에 이 기기의 시각을 사용합니다. 날짜와 시각이 정확합니까?"))throw Error("기기 시각 확인 보류");
+    requireState(visible(),"앱으로 돌아온 뒤 다시 시도해 주세요.");
+    if(sampler.status().reason==="lifecycle"){
+      // The previous execution domain remains retired. Only its last durable
+      // wall/monotonic pair may support a short handoff in this document.
+      const retired=sampler.status().domain;
+      if(clock.last?.domain===retired)retiredDomain=retired;
+      sampler.dispose();
+      sampler=newSampler();
+    }
+    const live=sampler, domain=live.status().domain;
+    requireState(live.status().continuous,"시각 세션 종료 · 다시 열어 주세요");
+    const opening=clock.epoch?.domain!==domain;
+    const shortHandoff=reading=>{
+      if(!reading||!clock.last||clock.last.domain!==retiredDomain)return false;
+      const elapsed=reading.after-clock.last.tick,wallGap=reading.wall-clock.last.wall;
+      return elapsed>=0&&elapsed<=300000&&wallGap>=0&&wallGap<=300000&&
+        Math.abs(elapsed-wallGap)<=POLICY.toleranceMs;
+    };
+    const confirmed=opening&&!shortHandoff({after:Math.floor(performance.now()),wall:Date.now()});
+    if(confirmed&&!confirm("내부 시험에 이 기기의 시각을 사용합니다. 날짜와 시각이 정확합니까?"))throw Error("기기 시각 확인 보류");
     const guard={id:crypto.randomUUID(),phase:"reserved",baseRevision:current.revision};
     const reserved={...previous,guard};
-    await swap(previous,reserved);
-    const action={kind:opening?"open":"observe",sample:sampler.read(),confirm:opening};
+    await swap(previous,reserved,()=>live.status().continuous&&visible());
+    const reading=live.read();
+    if(live.status().reason==="lifecycle"||(opening&&!confirmed&&!shortHandoff(reading))){
+      // No command was submitted. CAS restores exactly the prior journal.
+      await swap(reserved,previous);
+      throw Error("기기 시각을 다시 확인해야 합니다. 앱을 다시 열어 주세요.");
+    }
+    const action={kind:opening?"open":"observe",sample:reading,confirm:confirmed};
     const result=stepClock(clock,action);
     requireState(result.status==="ready",result.reason);
     const boundary=localBoundary(current,result);
@@ -97,10 +123,11 @@ export function deviceStore(db,core,key){
     const staged={...reserved,guard:{...guard,phase:"staged"},snapshot:state,
       entries:[...previous.entries,{action,commands,reservation:guard.id}]};
     validateDevice(core,staged);
-    requireState(sampler.status().continuous,"시각 연속성 손실");
-    await swap(reserved,staged);
-    requireState(sampler.status().continuous,"저장 후 재확인 필요");
-    await swap(staged,{...staged,guard:null},()=>sampler.status().continuous);
+    requireState(live.status().continuous,"시각 연속성 손실");
+    await swap(reserved,staged,()=>live.status().continuous&&visible());
+    requireState(live.status().continuous,"저장 후 재확인 필요");
+    await swap(staged,{...staged,guard:null},()=>live.status().continuous&&visible());
+    retiredDomain=null;
     return state;
   }
   async function reconcile(expected){
