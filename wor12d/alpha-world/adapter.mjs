@@ -44,3 +44,10 @@ export function checkNew(world,p){
  else fail(p.kind==='upgrade'&&world.buildings.some(b=>b.instanceId===p.instanceId&&b.level<3),'alpha-upgrade-cap');
  return true;
 }
+
+export function validateTrialLayout(world){
+ fail(world?.schema===2&&world.policy===POLICY&&world.width===8&&world.depth===7,'unsupported-alpha-world');
+ fail(world.buildings.filter(b=>b.typeId==='research').length<=2,'alpha-build-cap');
+ const buildings=world.buildings.map(b=>({id:b.instanceId,type:b.typeId,x:b.x,z:b.z,turn:b.turn}));
+ for(const building of buildings)placement(building,{width:world.width,depth:world.depth,buildings});
+}

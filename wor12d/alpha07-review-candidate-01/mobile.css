@@ -71,3 +71,17 @@
 #catalog-switch[hidden]{display:none}
 #catalog-switch a{color:#c7d9ef}
 #catalog-switch a[href="?deck=beta"]{background:#233656;border-color:#6483a9;color:#ecf5ff}
+#build-plan{margin:14px 0 0;padding:12px;border-radius:14px;background:#111e32}
+#build-plan[hidden]{display:none}
+#build-plan h3{margin:0;font-size:.95rem}
+#build-plan p{font-size:.8rem;color:#bbd1ed}
+#build-map{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:3px}
+#build-map button{margin:0;padding:0;min-height:36px;border-radius:5px;background:#172338;border-color:#263c57}
+#build-map button:disabled{opacity:1}
+#build-map button.plot-free{background:#203b4c;border-color:#4a7583;color:#bfefee}
+#build-map button.plot-occupied{background:#2d3c52}
+#build-map button.plot-blocked{background:#0d1422}
+#build-map button.plot-selected{background:#324b22;border-color:#b3e65c;color:#dbff9b}
+#build-confirm{display:flex;gap:6px;margin:6px 0 12px}
+#build-confirm button{font-size:.8rem;margin:0;padding:6px 9px}
+#build-confirm .primary{flex:1}

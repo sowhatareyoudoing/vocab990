@@ -109,6 +109,11 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     }
   }
   const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",buildingsKey="",profiling=false,updating=false;
+  let ghost=null;
+  const hologram=options.manualColony?new T.MeshBasicMaterial({
+    color:0x8bdce7,transparent:true,opacity:.37,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1
+  }):null;
+  if(hologram)cleanup.push(()=>hologram.dispose());
   if(managed)cleanup.push(()=>{controls.dispose();disposeBoard();if(outline){outline.geometry.dispose();outline.material.dispose();}group.clear();});
   const ray=new T.Raycaster(),plane=new T.Plane(new T.Vector3(0,1,0),0),qa=new URLSearchParams(location.search).get("qa")==="1";
   function instanceId(o){while(o&&o!==group){if(o.userData.building)return o.userData.building;o=o.parent;}return null;}
@@ -176,6 +181,16 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       if(options.manualColony)renderer.shadowMap.needsUpdate=true;
     }
     if(outline){scene.remove(outline);outline.geometry.dispose();outline.material.dispose();outline=null;}
+    if(ghost){scene.remove(ghost);ghost=null;}
+    if(hologram&&draft&&valid){
+      ghost=getModel(draft.model).clone(true);
+      const p=pivot(draft);
+      ghost.position.set(p.x,p.y+.03,p.z);ghost.rotation.y=p.angle;
+      ghost.traverse(mesh=>{
+        if(mesh.isMesh){mesh.material=hologram;mesh.castShadow=false;mesh.receiveShadow=false;}
+      });
+      scene.add(ghost);
+    }
     const b=draft||s.buildings.find(x=>x.id===selected);
     if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);const box=new T.BoxGeometry(w*CELL,.12,d*CELL),edges=new T.EdgesGeometry(box);box.dispose();outline=new T.LineSegments(edges,new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,p.y+.1,p.z);scene.add(outline);}
     updating=false;draw();

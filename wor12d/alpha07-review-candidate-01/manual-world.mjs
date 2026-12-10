@@ -1,9 +1,9 @@
 import {project} from "../alpha-world/adapter.mjs";
 import assets from "../alpha-world/assets.json" with {type:"json"};
-import {TERRAIN} from "../world-04/catalog.mjs";
+import {TERRAIN,footprint} from "../world-04/catalog.mjs";
 import {NAMES} from "../pwa-preview-integrated-01/projection.mjs";
 import {upgradeOption} from "../alpha02-world-01/upgrade.mjs";
-import {createPreview,fixedBuildPreview} from "./world-preview.mjs";
+import {createPreview,researchSites} from "./world-preview.mjs";
 
 export function attachWorld(onError) {
   const get=id=>document.getElementById(id);
@@ -11,19 +11,24 @@ export function attachWorld(onError) {
   const tourButton=get("world-tour");
   const facilities=get("facilities"), actions=get("facility-actions"), camera=get("world-camera");
   const result=get("world-result"),colony=get("colony");
+  const planner=get("build-plan"), map=get("build-map"), summary=get("build-summary"), confirm=get("build-confirm");
   const tabs=[["home","dashboard"],["study","study"],["world","colony"]];
   const preview=createPreview();
   let renderer, view, selected, perform, worldRevision, busy=false, touring=false;
+  let availablePlots,plotRevision;
   function control(parent,text,handler,disabled=false){
     const el=document.createElement("button");
     el.textContent=text;el.disabled=disabled;el.onclick=handler;parent.append(el);return el;
   }
   async function change(intent){
+    if(busy||!perform)return;
     busy=true;
     paint();
     try{
-      await perform(intent);preview.clear();
-      result.textContent=intent.kind==="build"?"연구소 건설 완료":"시설 업그레이드 완료";
+      if(await perform(intent)){
+        preview.clear();
+        result.textContent=intent.kind==="build"?"연구소 건설 완료":"시설 업그레이드 완료";
+      }
     }
     catch(error){perform=null;onError(error);}
     finally{busy=false;paint();}
@@ -31,9 +36,62 @@ export function attachWorld(onError) {
   let drawnWorld;
   let drawnSelection;
   let drawnDraft;
+  function sitesFor(turn){
+    if(plotRevision!==worldRevision){availablePlots=new Map();plotRevision=worldRevision;}
+    if(!availablePlots.has(turn))availablePlots.set(turn,researchSites(view.world,turn));
+    return availablePlots.get(turn);
+  }
+  function placeDraft(site){
+    try{
+      preview.build(view,site);
+      selected=null;
+      paint();
+    }catch(error){
+      summary.textContent="이 부지는 현재 방향으로 배치할 수 없습니다.";
+    }
+  }
+  function paintPlanner(site){
+    planner.hidden=!site;
+    confirm.replaceChildren();
+    if(!site)return;
+    const {width,depth,terrain,buildings}=view.world;
+    const choices=new Set(sitesFor(site.turn).map(({x,z})=>z*width+x));
+    const occupied=new Set();
+    for(const b of buildings){
+      const [w,d]=footprint(b.type,b.turn);
+      for(let z=b.z;z<b.z+d;z++)for(let x=b.x;x<b.x+w;x++)occupied.add(z*width+x);
+    }
+    const [w,d]=footprint("research",site.turn);
+    summary.textContent=(site.z+1)+"행 "+(site.x+1)+"열 · "+site.turn*90+"° · 선택 가능한 부지 "+choices.size+"곳";
+    const credits=view.credits;
+    control(confirm,credits>=10?"연구소 건설 · 10 Credits":"건설까지 "+(10-credits)+" Credits",
+      ()=>change({kind:"build",...site}),!perform||busy||credits<10).className="primary";
+    control(confirm,"배치 닫기",()=>{preview.clear();paint()},busy);
+    map.style.setProperty("--columns",width);
+    const cells=Array.from({length:width*depth},(_,index)=>{
+      const x=index%width,z=Math.floor(index/width);
+      const cell=document.createElement("button");
+      const valid=choices.has(index);
+      const anchor=site.x===x&&site.z===z;
+      const footprintCell=x>=site.x&&x<site.x+w&&z>=site.z&&z<site.z+d;
+      cell.className=footprintCell?"plot-selected":occupied.has(index)?"plot-occupied":terrain[z][x]===null?"plot-blocked":valid?"plot-free":"";
+      cell.textContent=anchor?"◆":valid?"·":"";
+      cell.disabled=!valid||busy;
+      cell.setAttribute("aria-label",(z+1)+"행 "+(x+1)+"열");
+      cell.setAttribute("aria-pressed",String(anchor));
+      cell.onclick=()=>{
+        placeDraft({x,z,turn:site.turn});
+        map.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+      };
+      return cell;
+    });
+    map.replaceChildren(...cells);
+  }
   function paint(){
     const {world,credits}=view;
     const visual=preview.view(view,selected,true);
+    const site=preview.get()?.kind==="build"?preview.get().site:null;
+    paintPlanner(site);
     if(renderer&&(drawnWorld!==world || drawnSelection!==selected || drawnDraft!==preview.get())){
       renderer.update(visual.world,selected,visual.draft,Boolean(visual.draft));
       drawnWorld=world;drawnSelection=selected;drawnDraft=preview.get();
@@ -46,12 +104,8 @@ export function attachWorld(onError) {
       pick.dataset.model=b.model;pick.setAttribute("aria-pressed",String(selected===b.id));
     }
     actions.replaceChildren();
-    let canPlace=false;
-    try{fixedBuildPreview(world);canPlace=true}catch{}
-    if(canPlace){
-      if(renderer)control(actions,"연구소 배치 미리보기",()=>{preview.build(view,selected);paint()});
-      control(actions,credits>=10?"연구소 건설 · 10 Credits":"연구소 건설까지 "+(10-credits)+" Credits",()=>change({kind:"build"}),!perform||busy||credits<10);
-    }
+    const defaultPlot=sitesFor(0)[0]??sitesFor(1)[0];
+    if(defaultPlot&&!site)control(actions,"연구소 부지 선택",()=>placeDraft(defaultPlot),busy);
     if(building){
       if(renderer)control(actions,"시설 확대",()=>renderer.focusFacility(selected));
       if(renderer)control(actions,"회전 미리보기",()=>{try{preview.rotate(view,selected);paint()}catch{label.textContent="이 위치에서는 현재 방향만 사용할 수 있습니다."}});
@@ -61,7 +115,7 @@ export function attachWorld(onError) {
         control(actions,"Lv."+(building.level+1)+" 업그레이드 · "+upgrade.cost+" Credits",()=>change({kind:"upgrade",instanceId:selected}),!perform||busy||!upgrade.enabled);
       }
     }
-    if(preview.get())control(actions,"미리보기 닫기",()=>{preview.clear();paint()});
+    if(preview.get()&&!site)control(actions,"미리보기 닫기",()=>{preview.clear();paint()});
   }
   function select(id){selected=id;preview.clear();paint()}
   function fallback(){
@@ -73,13 +127,21 @@ export function attachWorld(onError) {
     button.disabled=true;host.hidden=false;host.classList.add("loading");
     try{
       const {mount}=await import("./renderer.mjs");
-      renderer=await mount(host,select,fallback,"models",{managed:true,maxDpr:1.5,antialias:true,manualColony:true});
+      renderer=await mount(host,(id,cell)=>{
+        const draft=preview.get();
+        if(draft?.kind==="build"&&cell)placeDraft({...cell,turn:draft.site.turn});
+        else select(id);
+      },fallback,"models",{managed:true,maxDpr:1.5,antialias:true,manualColony:true});
       if(new URLSearchParams(location.search).get("qa")==="1"){
         host.runProfile=(duration,adaptive=false)=>renderer.profile(duration,undefined,adaptive);
       }
       button.hidden=true;camera.hidden=false;tourButton.hidden=false;paint();
     }catch{fallback()}
     finally{host.classList.remove("loading")}
+  };
+  get("build-rotate").onclick=()=>{
+    const site=preview.get()?.site;
+    if(site&&!busy)placeDraft({...site,turn:(site.turn+1)%4});
   };
   get("world-left").onclick=()=>renderer?.rotateBy(-Math.PI/4);
   get("world-right").onclick=()=>renderer?.rotateBy(Math.PI/4);

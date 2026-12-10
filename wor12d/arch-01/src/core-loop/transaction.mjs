@@ -2,6 +2,7 @@ import {stageBudgetedRecall,planGuarded,dayIndex,GUARD_VERSION} from "../../../l
 import {POLICY,estimatedRetention,planSession} from "../../../learning/engine.mjs";
 import {initial as initialWorld,stageReward,stageCommand,validateSnapshot as validateWorld,POLICY as WORLD_POLICY} from "../../../world-01/engine.mjs";
 import {catalog as fixtureCatalog,FIXTURES} from "./content.mjs";
+import {checkNew,validateTrialLayout} from "../../../alpha-world/adapter.mjs";
 export const OFFSET=540,ATTEMPT_TTL=300000,MAX_COMMANDS=50000;
 const DAY=86400000,MAX=8640000000000000;
 const ok=(p,m)=>{if(!p)throw Error(m);};
@@ -12,7 +13,7 @@ function eq(a,b){if(Object.is(a,b))return true;if(!a||!b||typeof a!=="object"||t
 const clone=structuredClone;
 export const dayLabel=t=>new Date(dayIndex(t,OFFSET)*DAY).toISOString().slice(0,10);
 import {buildCatalog} from "../../../core/domain.mjs";
-function makeCore(activeCatalog,catalogPin){
+function makeCore(activeCatalog,catalogPin,trialLayout=false){
 const pin=Object.freeze({learn:"ea705c4587622bc591b5a39dea6d17ccc51fde3e",world:"7cb9e9352de32ba88c3711d02f11cfcc8dbe72e2",model:POLICY.model,policy:POLICY.id,guard:GUARD_VERSION,worldPolicy:WORLD_POLICY,catalog:catalogPin,offsetMinutes:OFFSET,attemptTtlMs:ATTEMPT_TTL});
 const catalog=new Map(activeCatalog);
 const initial=()=>({schema:4,pin:{...pin},revision:0,lastCommandAtMs:null,lastCommittedAtMs:null,lastAcceptedAtMs:null,commands:[],events:[],states:{},audits:[],day:null,exposed:[],session:null,pending:null,world:initialWorld()});
@@ -76,7 +77,13 @@ function apply(n,c,now,replay=null){
  };
  if(c.kind==="world"){
   ok(c.expectedWorldRevision===(replay?replay.length:n.world.revision),"world-revision-conflict");
+  if(trialLayout){
+   const p=c.payload;
+   ok(p.kind==="upgrade"||(p.kind==="build"&&p.typeId==="research"),"unsupported-trial-world-command");
+   if(!replay)checkNew(n.world,p);
+  }
   worldStep("command",c.payload);
+  if(trialLayout&&!replay)validateTrialLayout(n.world);
  }else if(c.kind==="start"){
   ok(!n.session,"session-active");n.session={id:"ses_"+c.id.slice(4),startedAtMs:now,attempts:0,closed:false};
  }else{
@@ -105,6 +112,7 @@ function validate(s,beforeCommand){
  ok(s&&s.schema===4&&eq(s.pin,pin)&&Number.isSafeInteger(s.revision)&&Array.isArray(s.commands)&&s.commands.length===s.revision&&s.revision<=MAX_COMMANDS,"snapshot-invalid-or-pin");
  const n=initial(),ids=new Set(),events=new Set(),worldEntries=[];
  const world=validateWorld(s.world);
+ if(trialLayout)validateTrialLayout(world);
  let paidRows=0;
  for(const x of s.commands){ok(exact(x,["command","acceptedAtMs"]),"journal-shape");const c=x.command;shape(c);ok(!ids.has(c.id),"command-id-conflict");ids.add(c.id);
   if(c.kind==="recall"){ok(!events.has(c.event.eventId),"event-id-conflict");events.add(c.event.eventId);}
@@ -163,7 +171,7 @@ export function createSyntheticAlpha05Core(rows){
 function coreForTrial(trial) {
   const descriptors=trial.bindings().map(({lexemeId,senseId,cardId,promptKind,contentRevision})=>
     ({lexemeId,senseId,cardId,promptKind,contentRevision}));
-  return {trial,core:makeCore(buildCatalog(descriptors),trial.profile+":"+trial.packageSha256)};
+  return {trial,core:makeCore(buildCatalog(descriptors),trial.profile+":"+trial.packageSha256,true)};
 }
 export async function openPr80Simulation(bytes, externalHosting=false) {
   const {openTrial, ADMISSION, PROFILE} = await import("../../../lexicon/alpha07-lex-support/trial-bridge.mjs");

@@ -126,10 +126,10 @@ async function start() {
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
   let saving=false;
   async function save(next) {
-    if(saving)return;
+    if(saving)return false;
     saving=true;
-    for(const control of document.querySelectorAll("#actions button, #facility-actions button"))control.disabled=true;
-    try{await persist(next);}
+    for(const control of document.querySelectorAll("#actions button, #facility-actions button, #build-confirm button"))control.disabled=true;
+    try{await persist(next);return true;}
     finally{saving=false;}
   }
   async function persist(next) {
@@ -223,7 +223,7 @@ async function start() {
     const place = intent => {
       const cmd = id();
       const order = intent.kind==="build"
-        ? {kind:"build",instanceId:"bld_"+cmd.slice(4),typeId:"research",x:0,z:0,turn:0}
+        ? {kind:"build",instanceId:"bld_"+cmd.slice(4),typeId:"research",x:intent.x,z:intent.z,turn:intent.turn}
         : intent;
       const command=payload(order,cmd);
       checkNew(s.world,command);
