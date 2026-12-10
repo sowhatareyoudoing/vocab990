@@ -20,8 +20,9 @@ function requestResult(request) {
 async function start() {
   const bundled = location.protocol === "capacitor:" && location.hostname === "review.wor12d.invalid" &&
     window.Capacitor?.getPlatform?.() === "ios" && !!window.webkit?.messageHandlers?.bridge;
-  if (location.origin !== "http://127.0.0.1:18771" && !bundled) throw Error("시험 주소 확인 필요");
-  if (bundled) {
+  const deviceReview = import.meta.env.MODE === "device-review" && location.origin === "http://127.0.0.1:18772";
+  if (location.origin !== "http://127.0.0.1:18771" && !bundled && !deviceReview) throw Error("시험 주소 확인 필요");
+  if (bundled || deviceReview) {
     document.querySelector("#home").hidden = true;
     document.querySelector("#clock-tools").hidden = true;
   }
@@ -111,6 +112,7 @@ async function start() {
     const now = s.pending ? base : base + 3000;
     const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + "/24 · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
+    document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
     drawWorld(s);
     if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
     if (!s.session) {
@@ -122,8 +124,12 @@ async function start() {
       const lesson = trial.begin(cardId);
       const {cue,instructionKo} = lesson.view();
       const heading = document.createElement("h2"); heading.textContent = cue.headword;
-      const context = document.createElement("p"); context.textContent = cue.contextEn;
-      card.append(heading,context,document.createTextNode(instructionKo));
+      const context = document.createElement("p");
+      const target = document.createElement("mark");
+      target.textContent = cue.contextEn.slice(cue.target.start,cue.target.end);
+      context.append(cue.contextEn.slice(0,cue.target.start),target,cue.contextEn.slice(cue.target.end));
+      const hint = document.createElement("small"); hint.textContent = instructionKo;
+      card.append(heading,context,hint);
       if (!s.pending) {
         button("회상 시도", () => {
           let next = s;
@@ -134,7 +140,7 @@ async function start() {
         button("정답 공개", () => {
           const {reveal} = lesson.reveal();
           const gloss = document.createElement("p"); gloss.textContent = reveal.displayGlossKo + " · " + reveal.exampleKo;
-          card.append(gloss); actions.replaceChildren();
+          hint.remove(); gloss.className="answer-text"; card.append(gloss); actions.replaceChildren();
           for (const [grade,label] of [["again","다시 학습"],["good","기억함"]]) {
             button(label, () => {
               const response = lesson.selfReport(grade);
