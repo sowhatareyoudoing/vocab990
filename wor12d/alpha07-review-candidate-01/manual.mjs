@@ -111,22 +111,33 @@ async function start() {
       output.textContent="백업 생성 완료 · 파일 또는 아래 텍스트를 보관하세요.";
     } catch(error) { output.textContent=error.message; }
   };
-  document.querySelector("#restore").onclick = async () => {
+  async function restoreBackup(asPrimary){
+    const restoreButton=document.querySelector(asPrimary?"#restore-empty":"#restore");
+    restoreButton.disabled=true;
     try {
+      if(asPrimary&&(restored||snapshot!==undefined))throw Error("빈 학습 슬롯에서만 이어서 학습할 수 있습니다.");
       const file=document.querySelector("#import-file").files[0];
       if (file && file.size>maxBytes) throw Error("백업 크기 제한");
       const raw=file ? await file.text() : transfer.value;
       const recovered=timed?await unpackDevice(core,raw):await decode(core,trial,raw);
+      if(asPrimary&&timed&&recovered.guard!==null)throw Error("미확정 기기 시각 백업은 조회 슬롯에서만 열 수 있습니다.");
+      const destination=asPrimary?key:restoreKey;
       const tx=db.transaction("profiles","readwrite");
       const done=new Promise((resolve,reject)=>{
         tx.oncomplete=resolve;
-        tx.onabort=()=>reject(Error("복원 슬롯이 이미 있거나 저장에 실패했습니다."));
+        tx.onabort=()=>reject(Error("대상 슬롯에 기록이 있거나 저장에 실패했습니다."));
       });
-      tx.objectStore("profiles").add(recovered,restoreKey);
+      tx.objectStore("profiles").add(recovered,destination);
       await done;
-      location.search=restoredQuery;
-    } catch(error) { output.textContent=error.message; }
-  };
+      if(asPrimary)location.reload();
+      else location.search=restoredQuery;
+    } catch(error){
+      output.textContent=error.message;
+      restoreButton.disabled=asPrimary?(restored||snapshot!==undefined):restored;
+    }
+  }
+  document.querySelector("#restore").onclick=()=>restoreBackup(false);
+  document.querySelector("#restore-empty").onclick=()=>restoreBackup(true);
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
   let saving=false;
   async function save(next) {
@@ -193,6 +204,7 @@ async function start() {
     card.replaceChildren(); actions.replaceChildren();
     document.querySelector("#export").disabled = snapshot === undefined;
     document.querySelector("#restore").disabled = restored;
+    document.querySelector("#restore-empty").disabled = restored || snapshot!==undefined;
     if (snapshot === undefined) {
       const blank=core.initial();
       const now=timed?Date.now():epoch;
