@@ -179,7 +179,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   });
   if(!managed)canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();dead=true;stopProfile?.("context-lost");onError("WebGL context lost; reload required");});
   controls.addEventListener("change",draw);const observer=new ResizeObserver(fit);observer.observe(host);if(managed)cleanup.push(()=>observer.disconnect());
-  function profile(duration=60000){
+  function profile(duration=60000,radiansPerMs=1/5000){
     if(dead||profiling||!state||document.hidden)return Promise.reject(Error("profile-unavailable"));
     profiling=true;controls.enabled=false;
     const start=performance.now(),origin=camera.position.clone(),target=controls.target.clone(),offset=origin.clone().sub(target),axis=new T.Vector3(0,1,0),frames=[],cpu=[];
@@ -196,13 +196,22 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       stopProfile=finish;document.addEventListener("visibilitychange",visibility);
       function tick(t){
         if(finished)return;if(last!==null)frames.push(t-last);last=t;
-        camera.position.copy(offset).applyAxisAngle(axis,(t-start)/5000).add(target);camera.lookAt(target);
+        camera.position.copy(offset).applyAxisAngle(axis,(t-start)*radiansPerMs).add(target);camera.lookAt(target);
         const before=performance.now();draw();cpu.push(performance.now()-before);
         if(t-start>=duration)finish();else raf=requestAnimationFrame(tick);
       }
       raf=requestAnimationFrame(tick);
     });
   }
-  return {update,resetCamera,zoomBy,rotateBy,focusFacility,profile,dispose,health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
+  function tour(){
+    if(matchMedia("(prefers-reduced-motion: reduce)").matches){
+      rotateBy(Math.PI/6);
+      return Promise.resolve();
+    }
+    return profile(2700,Math.PI/8100);
+  }
+  return {update,resetCamera,zoomBy,rotateBy,focusFacility,profile,tour,
+    stopTour:()=>stopProfile?.("tour-skipped"),dispose,
+    health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
   }catch(e){if(managed){diagnostic("startup",e.message+"; lost="+(gl?gl.isContextLost():"unknown"));dispose();}throw e;}
 }

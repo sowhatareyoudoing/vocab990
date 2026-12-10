@@ -3,6 +3,34 @@ const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"sh
 const get=id=>document.getElementById("dashboard-"+id);
 const day=value=>Math.floor((value+9*3600000)/DAY);
 
+function paintHistory(snapshot,now){
+  const panel=document.querySelector("#study-history");
+  panel.hidden=snapshot.events.length===0;
+  if(panel.hidden)return;
+  const today=day(now),first=today-6,counts=Array(7).fill(0);
+  const seen=new Set();
+  let sessions=new Set(),reviews=0,recalled=0;
+  for(const [index,event] of snapshot.events.entries()){
+    const offset=day(event.occurredAtMs)-first;
+    if(offset>=0&&offset<7){
+      counts[offset]++;
+      sessions.add(snapshot.audits[index].sessionId);
+      if(seen.has(event.cardId)){reviews++;if(event.grade==="good")recalled++;}
+    }
+    seen.add(event.cardId);
+  }
+  const max=Math.max(1,...counts);
+  document.querySelector("#history-summary").textContent="학습 "+sessions.size+"회 · 복습 자기평가에서 기억함 "+recalled+"/"+reviews+"회";
+  document.querySelector("#history-days").replaceChildren(...counts.map((count,index)=>{
+    const li=document.createElement("li");
+    const label=index===6?"오늘":(6-index)+"일 전";
+    li.setAttribute("aria-label",label+" 회상 "+count+"회");
+    const bar=document.createElement("span");bar.style.setProperty("--height",100*count/max+"%");
+    const caption=document.createElement("small");caption.textContent=index===6?"오늘":"−"+(6-index);
+    li.append(bar,caption);return li;
+  }));
+}
+
 export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
   const due=plan.reviewCardIds.length+(plan.dueBacklog??0),fresh=plan.newCardIds.length;
   const learned=Object.keys(snapshot.states).length;
@@ -36,6 +64,7 @@ export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
     rows.splice(0,rows.length,li);
   }
   get("schedule").replaceChildren(...rows);
+  paintHistory(snapshot,now);
   get("world").textContent="기지 · 시설 "+snapshot.world.buildings.length+"개 · 건설 자원 "+snapshot.world.credits+" Credits";
 }
 

@@ -171,10 +171,10 @@ export async function openPr80Simulation(bytes, externalHosting=false) {
   return {trial, core: makeCore(buildCatalog(descriptors), PROFILE + ":" + trial.packageSha256)};
 }
 
-export async function openLocalSupplement() {
+export async function openLocalSupplement(name) {
   if(import.meta.env?.MODE!=="device-review" || import.meta.env.VITE_DEVICE_REVIEW_ORIGIN ||
       location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
   const {openSupplement}=await import("../../../alpha07-review-candidate-01/supplement.mjs");
-  const trial=await openSupplement();
+  const trial=await openSupplement(name);
   return {trial,core:makeCore(buildCatalog(trial.bindings()),trial.profile+":"+trial.packageSha256)};
 }

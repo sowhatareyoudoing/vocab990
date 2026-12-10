@@ -1,12 +1,20 @@
-import raw from "./supplement-8.json?raw";
+import first from "./supplement-8.json?raw";
+import daily from "./daily-16.json?raw";
 
-export async function openSupplement(){
+const catalogs={
+  supplement:{raw:first,size:8,profile:"product03-supplement-8-local-v1",pin:"4e0aaaae6c7590e2311dba011ce7b97a32ec92195ba25adc543ef0f8d74e8525"},
+  daily:{raw:daily,size:16,profile:"beta-daily-16-local-v1",pin:"1ad37015bb7a7ac62fdf598cdebe2ef3ea88f3b82a766c9ddbf037d2f9484969"}
+};
+export async function openSupplement(name){
   if(location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
+  if(!Object.hasOwn(catalogs,name))throw Error("supplement-catalog");
+  const {raw,pin,profile,size}=catalogs[name];
   const bytes=new TextEncoder().encode(raw);
   const hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),
     byte=>byte.toString(16).padStart(2,"0")).join("");
-  if(hash!=="4e0aaaae6c7590e2311dba011ce7b97a32ec92195ba25adc543ef0f8d74e8525")throw Error("supplement-pin");
+  if(hash!==pin)throw Error("supplement-pin");
   const rows=JSON.parse(raw), cards=new Map();
+  if(rows.length!==size)throw Error("supplement-count");
   for(const row of rows){
     const start=row.exampleEn.indexOf(row.target);
     if(start<0||start!==row.exampleEn.lastIndexOf(row.target))throw Error("supplement-target");
@@ -17,7 +25,7 @@ export async function openSupplement(){
     cards.set(binding.cardId,{row,binding,target:{start,end:start+row.target.length}});
   }
   return {
-    profile:"product03-supplement-8-local-v1",packageSha256:hash,
+    profile,packageSha256:hash,
     bindings:()=>Array.from(cards.values(),x=>({...x.binding})),
     begin(cardId){
       const entry=cards.get(cardId);

@@ -1,0 +1,178 @@
+[
+  {
+    "headword": "puddle",
+    "pos": "noun",
+    "senseScopeKo": "바닥에 고인 작은 물웅덩이",
+    "meaningKo": "물웅덩이",
+    "exampleEn": "The child jumped over a puddle near the gate.",
+    "exampleKo": "아이는 대문 근처의 물웅덩이를 뛰어넘었다.",
+    "target": "puddle",
+    "lexemeId": "lex_a107000000000004",
+    "senseId": "sen_a107000000000004"
+  },
+  {
+    "headword": "orchard",
+    "pos": "noun",
+    "senseScopeKo": "과일나무를 재배하는 땅",
+    "meaningKo": "과수원",
+    "exampleEn": "We picked apples in a small orchard.",
+    "exampleKo": "우리는 작은 과수원에서 사과를 땄다.",
+    "target": "orchard",
+    "lexemeId": "lex_a107000000000005",
+    "senseId": "sen_a107000000000005"
+  },
+  {
+    "headword": "drawer",
+    "pos": "noun",
+    "senseScopeKo": "가구에서 잡아당겨 여는 수납 공간",
+    "meaningKo": "서랍",
+    "exampleEn": "The spare keys were in the top drawer.",
+    "exampleKo": "여분의 열쇠는 맨 위 서랍에 있었다.",
+    "target": "drawer",
+    "lexemeId": "lex_a107000000000008",
+    "senseId": "sen_a107000000000008"
+  },
+  {
+    "headword": "wrist",
+    "pos": "noun",
+    "senseScopeKo": "손과 팔이 이어지는 관절 부위",
+    "meaningKo": "손목",
+    "exampleEn": "She wore a thin bracelet around her wrist.",
+    "exampleKo": "그녀는 손목에 얇은 팔찌를 찼다.",
+    "target": "wrist",
+    "lexemeId": "lex_a10700000000000b",
+    "senseId": "sen_a10700000000000b"
+  },
+  {
+    "headword": "kneel",
+    "pos": "verb",
+    "senseScopeKo": "무릎을 바닥에 대고 몸을 낮추다",
+    "meaningKo": "무릎을 꿇다",
+    "exampleEn": "She knelt beside the flower bed to pull out weeds.",
+    "exampleKo": "그녀는 화단 옆에 무릎을 꿇고 잡초를 뽑았다.",
+    "target": "knelt",
+    "lexemeId": "lex_a10700000000000e",
+    "senseId": "sen_a10700000000000e"
+  },
+  {
+    "headword": "stumble",
+    "pos": "verb",
+    "senseScopeKo": "걷다가 균형을 잃어 휘청거리다",
+    "meaningKo": "비틀거리다",
+    "exampleEn": "He stumbled over a loose stone.",
+    "exampleKo": "그는 바닥에서 움직이는 돌에 발이 걸려 휘청거렸다.",
+    "target": "stumbled",
+    "lexemeId": "lex_a107000000000010",
+    "senseId": "sen_a107000000000010"
+  },
+  {
+    "headword": "peel",
+    "pos": "verb",
+    "senseScopeKo": "겉껍질을 벗기다",
+    "meaningKo": "껍질을 벗기다",
+    "exampleEn": "Peel the orange before cutting it into pieces.",
+    "exampleKo": "오렌지를 자르기 전에 껍질을 벗기세요.",
+    "target": "Peel",
+    "lexemeId": "lex_a107000000000016",
+    "senseId": "sen_a107000000000016"
+  },
+  {
+    "headword": "wipe",
+    "pos": "verb",
+    "senseScopeKo": "천 등으로 표면을 문질러 닦다",
+    "meaningKo": "닦다",
+    "exampleEn": "Wipe the table with a clean cloth.",
+    "exampleKo": "깨끗한 천으로 탁자를 닦으세요.",
+    "target": "Wipe",
+    "lexemeId": "lex_a107000000000018",
+    "senseId": "sen_a107000000000018"
+  },
+  {
+    "headword": "damp",
+    "pos": "adjective",
+    "senseScopeKo": "약간 젖어 있는",
+    "meaningKo": "축축한",
+    "exampleEn": "The towel was still damp in the morning.",
+    "exampleKo": "아침에도 수건은 여전히 축축했다.",
+    "target": "damp",
+    "lexemeId": "lex_a10700000000001a",
+    "senseId": "sen_a10700000000001a"
+  },
+  {
+    "headword": "slippery",
+    "pos": "adjective",
+    "senseScopeKo": "표면에서 발이나 물체가 쉽게 미끄러지는",
+    "meaningKo": "미끄러운",
+    "exampleEn": "The wet tiles were slippery.",
+    "exampleKo": "젖은 타일은 미끄러웠다.",
+    "target": "slippery",
+    "lexemeId": "lex_a10700000000001d",
+    "senseId": "sen_a10700000000001d"
+  },
+  {
+    "headword": "steep",
+    "pos": "adjective",
+    "senseScopeKo": "경사가 큰",
+    "meaningKo": "가파른",
+    "exampleEn": "A steep path climbed toward the village.",
+    "exampleKo": "마을 쪽으로 가파른 길이 이어졌다.",
+    "target": "steep",
+    "lexemeId": "lex_a107000000000021",
+    "senseId": "sen_a107000000000021"
+  },
+  {
+    "headword": "cozy",
+    "pos": "adjective",
+    "senseScopeKo": "편안하고 아늑하게 느껴지는",
+    "meaningKo": "아늑한",
+    "exampleEn": "We spent the evening in a cozy room.",
+    "exampleKo": "우리는 아늑한 방에서 저녁 시간을 보냈다.",
+    "target": "cozy",
+    "lexemeId": "lex_a107000000000024",
+    "senseId": "sen_a107000000000024"
+  },
+  {
+    "headword": "briefly",
+    "pos": "adverb",
+    "senseScopeKo": "짧은 시간 동안",
+    "meaningKo": "잠깐",
+    "exampleEn": "We stopped briefly to check the map.",
+    "exampleKo": "우리는 지도를 확인하려고 잠깐 멈췄다.",
+    "target": "briefly",
+    "lexemeId": "lex_a107000000000028",
+    "senseId": "sen_a107000000000028"
+  },
+  {
+    "headword": "steadily",
+    "pos": "adverb",
+    "senseScopeKo": "갑작스러운 변화 없이 일정하게",
+    "meaningKo": "꾸준히",
+    "exampleEn": "The water level rose steadily throughout the night.",
+    "exampleKo": "밤새 수위가 꾸준히 올라갔다.",
+    "target": "steadily",
+    "lexemeId": "lex_a107000000000029",
+    "senseId": "sen_a107000000000029"
+  },
+  {
+    "headword": "accidentally",
+    "pos": "adverb",
+    "senseScopeKo": "의도하지 않게",
+    "meaningKo": "실수로",
+    "exampleEn": "I accidentally dropped the spoon on the floor.",
+    "exampleKo": "나는 실수로 숟가락을 바닥에 떨어뜨렸다.",
+    "target": "accidentally",
+    "lexemeId": "lex_a10700000000002b",
+    "senseId": "sen_a10700000000002b"
+  },
+  {
+    "headword": "beforehand",
+    "pos": "adverb",
+    "senseScopeKo": "어떤 일이 일어나기 전에 미리",
+    "meaningKo": "미리",
+    "exampleEn": "We bought the tickets beforehand to avoid the long line.",
+    "exampleKo": "우리는 긴 줄을 피하려고 미리 표를 샀다.",
+    "target": "beforehand",
+    "lexemeId": "lex_a107000000000030",
+    "senseId": "sen_a107000000000030"
+  }
+]

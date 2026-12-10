@@ -8,11 +8,12 @@ import {createPreview,fixedBuildPreview} from "./world-preview.mjs";
 export function attachWorld(onError) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
+  const tourButton=get("world-tour");
   const facilities=get("facilities"), actions=get("facility-actions"), camera=get("world-camera");
   const result=get("world-result"),colony=get("colony");
   const tabs=[["home","dashboard"],["study","study"],["world","colony"]];
   const preview=createPreview();
-  let renderer, view, selected, perform, worldRevision, busy=false;
+  let renderer, view, selected, perform, worldRevision, busy=false, touring=false;
   function control(parent,text,handler,disabled=false){
     const el=document.createElement("button");
     el.textContent=text;el.disabled=disabled;el.onclick=handler;parent.append(el);return el;
@@ -61,7 +62,8 @@ export function attachWorld(onError) {
   }
   function select(id){selected=id;preview.clear();paint()}
   function fallback(){
-    renderer=null;drawnWorld=null;host.hidden=true;camera.hidden=true;button.hidden=false;button.disabled=false;
+    renderer=null;drawnWorld=null;host.hidden=true;camera.hidden=true;tourButton.hidden=true;
+    button.hidden=false;button.disabled=false;
     label.textContent="3D 표시가 중단되었습니다. 시설 목록에서 계속 탐색할 수 있습니다.";
   }
   button.onclick=async()=>{
@@ -70,7 +72,7 @@ export function attachWorld(onError) {
       const {mount}=await import("./renderer.mjs");
       renderer=await mount(host,select,fallback,"models",{managed:true,maxDpr:1.5,antialias:true,manualColony:true});
       if(new URLSearchParams(location.search).get("qa")==="1")host.runProfile=duration=>renderer.profile(duration);
-      button.hidden=true;camera.hidden=false;paint();
+      button.hidden=true;camera.hidden=false;tourButton.hidden=false;paint();
     }catch{fallback()}
     finally{host.classList.remove("loading")}
   };
@@ -79,7 +81,19 @@ export function attachWorld(onError) {
   get("world-reset").onclick=()=>renderer?.resetCamera();
   get("world-zoom-in").onclick=()=>renderer?.zoomBy(1.2);
   get("world-zoom-out").onclick=()=>renderer?.zoomBy(1/1.2);
+  tourButton.onclick=async()=>{
+    if(touring){renderer?.stopTour();return;}
+    if(!renderer)return;
+    touring=true;tourButton.textContent="둘러보기 건너뛰기";
+    for(const control of camera.querySelectorAll("button"))control.disabled=true;
+    try{await renderer.tour();}catch{/* The view returns to the saved camera after skip or backgrounding. */}
+    finally{
+      touring=false;tourButton.textContent="기지 둘러보기";
+      for(const control of camera.querySelectorAll("button"))control.disabled=false;
+    }
+  };
   function showPanel(panel){
+    if(panel!=="world"&&touring)renderer?.stopTour();
     for(const [name,id] of tabs){
       const current=name===panel;
       get(id).hidden=!current;

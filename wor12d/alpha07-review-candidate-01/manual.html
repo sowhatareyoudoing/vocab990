@@ -17,6 +17,11 @@
   </dl>
   <button id="dashboard-start" class="primary">학습 열기</button>
   <h3>복습 일정</h3><ul id="dashboard-schedule"></ul>
+  <section id="study-history" hidden>
+    <h3>최근 7일 학습</h3>
+    <p id="history-summary"></p>
+    <ol id="history-days" aria-label="일별 회상 횟수"></ol>
+  </section>
   <p id="dashboard-world"></p>
 </section>
 <section id="study" aria-label="학습" hidden>
@@ -37,6 +42,7 @@
     <button id="world-zoom-in" aria-label="확대">+</button>
     <button id="world-zoom-out" aria-label="축소">−</button>
   </div>
+  <button id="world-tour" hidden>기지 둘러보기</button>
   <div id="facilities" aria-label="기지 시설"></div>
   <div id="facility-actions"></div>
   <p id="world-result" role="status"></p>

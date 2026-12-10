@@ -15,9 +15,12 @@ const restored = new URLSearchParams(location.search).get("slot") === "restored"
 import {deviceStore,validateDevice,packDevice,unpackDevice,committedReservation} from "./device-review/clock-store.mjs";
 const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(location.search).get("clock")==="device";
 const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
-const supplement=localSupplement && !timed && new URLSearchParams(location.search).get("deck")==="supplement";
-const restoreKey=supplement?"supplement-restored-v1":timed?"device-restored-1":"restored-v1";
-const key = timed ? (restored?restoreKey:"device-qa-1") : restored ? restoreKey : supplement?"supplement-v1":"reviewer-v1";
+const requestedDeck=new URLSearchParams(location.search).get("deck");
+const deck=localSupplement&&!timed&&["supplement","daily"].includes(requestedDeck)?requestedDeck:null;
+const restoreKey=deck?deck+"-restored-v1":timed?"device-restored-1":"restored-v1";
+const key=restored?restoreKey:deck?deck+"-v1":timed?"device-qa-1":"reviewer-v1";
+const deckQuery=deck?"?deck="+deck:timed?"?clock=device":"?";
+const restoredQuery=deckQuery+(deckQuery==="?"?"":"&")+"slot=restored";
 const epoch = Date.UTC(2026, 0, 1, 3);
 function requestResult(request) {
   return new Promise((resolve, reject) => {
@@ -38,20 +41,26 @@ async function start() {
   }
   const {draw:drawWorld,showPanel,lock}=attachWorld(hold);
   lockWorld=lock;
-  const {core, trial} = supplement ? await openLocalSupplement() : await openPr80Simulation(new TextEncoder().encode(raw),hosted);
+  const {core, trial} = deck ? await openLocalSupplement(deck) : await openPr80Simulation(new TextEncoder().encode(raw),hosted);
   const total=trial.bindings().length;
   document.querySelector("#learned").max=total;
   const firstAction=document.querySelector("#dashboard-start");
-  firstAction.onclick=()=>showPanel("study");
-  if(localSupplement && !timed){
-    const link=document.createElement("a");
-    link.href=supplement?"?":"?deck=supplement";
-    link.textContent=supplement?"기본 어휘 24개":"추가 어휘 8개 · 내부 검토";
-    document.querySelector("#dashboard").append(link);
-    if(supplement){
-      document.querySelector("header p").textContent="내부 검토 · 추가 어휘 8개";
-      for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?"?deck=supplement&slot=restored":"?deck=supplement";
+  let launchStudy;
+  firstAction.onclick=async()=>{
+    firstAction.disabled=true;
+    showPanel("study");
+    try{await launchStudy?.();firstAction.disabled=false;}
+    catch(error){hold(error);}
+  };
+  if(localSupplement&&!timed){
+    const nav=document.createElement("div");nav.className="catalog-links";
+    for(const [name,title] of [[null,"기본 24"],["supplement","일상 8"],["daily","생활 16"]]){
+      if(name===deck)continue;
+      const link=document.createElement("a");link.href=name?"?deck="+name:"?";link.textContent=title;nav.append(link);
     }
+    document.querySelector("#dashboard").append(nav);
+    if(deck)document.querySelector("header p").textContent="내부 검토 · "+total+"개 어휘";
+    for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:deckQuery;
   }
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
   open.onupgradeneeded = () => open.result.createObjectStore("profiles");
@@ -98,7 +107,7 @@ async function start() {
       });
       tx.objectStore("profiles").add(recovered,restoreKey);
       await done;
-      location.search=timed?"?clock=device&slot=restored":supplement?"?deck=supplement&slot=restored":"?slot=restored";
+      location.search=restoredQuery;
     } catch(error) { output.textContent=error.message; }
   };
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
@@ -149,6 +158,7 @@ async function start() {
   }
   const planText = document.querySelector("#study-plan");
   function paint() {
+    launchStudy=null;
     planText.textContent = "";
     document.querySelector("#completion").hidden=true;
     card.replaceChildren(); actions.replaceChildren();
@@ -163,6 +173,15 @@ async function start() {
       if (restored) { status.textContent="복원 슬롯이 비어 있습니다."; return; }
       status.textContent = "새 시험 슬롯";
       button("시험 슬롯 만들기", () => save(core.initial()));
+      firstAction.textContent="오늘의 학습 시작";
+      launchStudy=async()=>{
+        if(timed){
+          await save(blank);
+          await launchStudy?.();
+        }else{
+          await save(core.stage(blank,{id:id(),kind:"start"},0,epoch+3000).snapshot);
+        }
+      };
       return;
     }
     core.validate(snapshot);
@@ -205,7 +224,9 @@ async function start() {
       button("만료된 시도 취소",()=>save(stage(s,{id:id(),kind:"cancel"})));return;
     }
     if (!s.session) {
-      button("시험 학습 시작", () => save(stage(s,{id:id(),kind:"start"})));
+      launchStudy=()=>save(stage(s,{id:id(),kind:"start"}));
+      firstAction.textContent="오늘의 학습 시작";
+      button("시험 학습 시작",launchStudy);
       return;
     }
     const plan = core.plan(s,now);
@@ -267,6 +288,7 @@ async function start() {
 }
 function hold(error) {
   actions.replaceChildren();
+  document.querySelector("#dashboard-start").disabled=true;
   lockWorld();
   status.textContent = "시험 보류 · " + error.message;
 }
