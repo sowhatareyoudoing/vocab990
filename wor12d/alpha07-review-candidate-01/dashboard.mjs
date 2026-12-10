@@ -1,0 +1,47 @@
+const DAY=86400000;
+const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"short",timeZone:"Asia/Seoul"});
+const get=id=>document.getElementById("dashboard-"+id);
+const day=value=>Math.floor((value+9*3600000)/DAY);
+
+export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
+  const due=plan.reviewCardIds.length+(plan.dueBacklog??0),fresh=plan.newCardIds.length;
+  const learned=Object.keys(snapshot.states).length;
+  get("due").textContent=due;
+  get("new").textContent=fresh;
+  get("learned").textContent=learned+" / "+total;
+  get("summary").textContent=locked?"저장한 학습 기록을 볼 수 있습니다.":
+    snapshot.pending?"이어서 회상할 단어가 있습니다.":
+    due?"복습할 단어부터 학습합니다.":
+    fresh?"오늘 배울 새 단어가 있습니다.":"지금 예정된 학습을 마쳤습니다.";
+  get("start").textContent=locked?"학습 기록 보기":
+    snapshot.session?(snapshot.pending||due||fresh?"학습 이어서 하기":"완료 화면 보기"):"학습 열기";
+  const dates=new Map();
+  const today=day(now);
+  for(const {due} of Object.values(snapshot.states)){
+    const index=day(due);
+    if(index<today || due<=now)continue;
+    dates.set(index,(dates.get(index)||0)+1);
+  }
+  const entries=[...dates].sort((a,b)=>a[0]-b[0]).slice(0,3);
+  const rows=entries.map(([index,count])=>{
+    const li=document.createElement("li");
+    const when=index===today?"오늘 중":index===today+1?"다음 학습일":timed?date.format(new Date(index*DAY)):(index-today)+"일 뒤";
+    const label=document.createElement("span");label.textContent=when;
+    const amount=document.createElement("strong");amount.textContent=count+"개";
+    li.append(label,amount);return li;
+  });
+  if(!rows.length){const li=document.createElement("li");li.textContent="예정된 복습이 없습니다.";rows.push(li);}
+  get("schedule").replaceChildren(...rows);
+  get("world").textContent="기지 · 시설 "+snapshot.world.buildings.length+"개 · 건설 자원 "+snapshot.world.credits+" Credits";
+}
+
+export function paintCompletion(snapshot){
+  const attempts=snapshot.events.filter((event,index)=>snapshot.audits[index].sessionId===snapshot.session.id);
+  const eventIds=new Set(attempts.map(event=>event.eventId));
+  const earned=snapshot.world.ledger.reduce((total,row)=>total+(row.kind==="reward"&&eventIds.has(row.sourceId)?row.delta:0),0);
+  const good=attempts.filter(event=>event.grade==="good").length;
+  document.querySelector("#completion-recall").textContent="회상 "+attempts.length+"회";
+  document.querySelector("#completion-assessment").textContent="기억함 "+good+"회 · 다시 학습 "+(attempts.length-good)+"회";
+  document.querySelector("#completion-credit").textContent="기지 건설 자원 +"+earned+" Credits";
+  document.querySelector("#completion").hidden=false;
+}

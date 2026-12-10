@@ -4,11 +4,27 @@
 <progress id="learned" aria-label="학습 어휘" max="24" value="0"></progress>
 <p id="status" role="status"></p>
 <nav id="product-nav" aria-label="학습과 기지" hidden>
-  <button id="tab-study" aria-controls="study" aria-pressed="true">학습</button>
+  <button id="tab-home" aria-controls="dashboard" aria-pressed="true">홈</button>
+  <button id="tab-study" aria-controls="study" aria-pressed="false">학습</button>
   <button id="tab-world" aria-controls="colony" aria-pressed="false">기지 탐사</button>
 </nav>
-<section id="study" aria-label="학습">
+<section id="dashboard">
+  <header><div><h2>오늘의 학습</h2><p id="dashboard-summary"></p></div></header>
+  <dl id="dashboard-stats">
+    <div><dt>복습 대기</dt><dd id="dashboard-due">0</dd></div>
+    <div><dt>새 단어</dt><dd id="dashboard-new">0</dd></div>
+    <div><dt>학습한 단어</dt><dd id="dashboard-learned">0</dd></div>
+  </dl>
+  <button id="dashboard-start" class="primary">학습 열기</button>
+  <h3>복습 일정</h3><ul id="dashboard-schedule"></ul>
+  <p id="dashboard-world"></p>
+</section>
+<section id="study" aria-label="학습" hidden>
   <p id="study-plan"></p>
+  <section id="completion" hidden aria-label="학습 결과">
+    <h2>학습 결과</h2><p id="completion-recall"></p>
+    <p id="completion-assessment"></p><p id="completion-credit"></p>
+  </section>
   <section id="card" aria-label="학습 카드"></section><div id="actions"></div>
 </section>
 <section id="colony" hidden>
@@ -18,6 +34,8 @@
     <button id="world-left" aria-label="왼쪽으로 회전">↶</button>
     <button id="world-reset">시점 초기화</button>
     <button id="world-right" aria-label="오른쪽으로 회전">↷</button>
+    <button id="world-zoom-in" aria-label="확대">+</button>
+    <button id="world-zoom-out" aria-label="축소">−</button>
   </div>
   <div id="facilities" aria-label="기지 시설"></div>
   <div id="facility-actions"></div>

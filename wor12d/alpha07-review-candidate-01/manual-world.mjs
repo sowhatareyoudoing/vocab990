@@ -9,8 +9,8 @@ export function attachWorld(onError) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
   const facilities=get("facilities"), actions=get("facility-actions"), camera=get("world-camera");
-  const studyTab=get("tab-study"),worldTab=get("tab-world");
-  const result=get("world-result"),colony=get("colony"),study=get("study");
+  const result=get("world-result"),colony=get("colony");
+  const tabs=[["home","dashboard"],["study","study"],["world","colony"]];
   const preview=createPreview();
   let renderer, view, selected, perform, worldRevision, busy=false;
   function control(parent,text,handler,disabled=false){
@@ -69,6 +69,7 @@ export function attachWorld(onError) {
     try{
       const {mount}=await import("./renderer.mjs");
       renderer=await mount(host,select,fallback,"models",{managed:true,maxDpr:1.5,antialias:true,manualColony:true});
+      if(new URLSearchParams(location.search).get("qa")==="1")host.runProfile=duration=>renderer.profile(duration);
       button.hidden=true;camera.hidden=false;paint();
     }catch{fallback()}
     finally{host.classList.remove("loading")}
@@ -76,13 +77,17 @@ export function attachWorld(onError) {
   get("world-left").onclick=()=>renderer?.rotateBy(-Math.PI/4);
   get("world-right").onclick=()=>renderer?.rotateBy(Math.PI/4);
   get("world-reset").onclick=()=>renderer?.resetCamera();
-  function showWorld(show){
-    study.hidden=show;colony.hidden=!show;
-    studyTab.setAttribute("aria-pressed",String(!show));worldTab.setAttribute("aria-pressed",String(show));
+  get("world-zoom-in").onclick=()=>renderer?.zoomBy(1.2);
+  get("world-zoom-out").onclick=()=>renderer?.zoomBy(1/1.2);
+  function showPanel(panel){
+    for(const [name,id] of tabs){
+      const current=name===panel;
+      get(id).hidden=!current;
+      get("tab-"+name).setAttribute("aria-pressed",String(current));
+    }
     window.scrollTo({top:0,behavior:"instant"});
   }
-  studyTab.onclick=()=>showWorld(false);
-  worldTab.onclick=()=>showWorld(true);
+  for(const [name] of tabs)get("tab-"+name).onclick=()=>showPanel(name);
   function draw(snapshot,command){
     perform=command;
     if(worldRevision!==snapshot.world.revision){
@@ -96,5 +101,5 @@ export function attachWorld(onError) {
     view.revision=snapshot.revision;
     get("product-nav").hidden=false;paint();
   }
-  return {draw,lock(){perform=null;if(view)paint();}};
+  return {draw,showPanel,lock(){perform=null;if(view)paint();}};
 }

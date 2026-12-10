@@ -9,12 +9,22 @@ const palette={
   glass:{color:0x336e88,emissive:0x144861,emissiveIntensity:.57,metalness:.35,roughness:.19},
   beacon:{color:0xffc079,emissive:0xfca34a,emissiveIntensity:.75,roughness:.46},
   rock:{color:0x263246,metalness:.02,roughness:.95},
-  gravel:{color:0x43536b,metalness:.04,roughness:.88}
+  gravel:{color:0x43536b,metalness:.04,roughness:.88},
+  solar:{color:0x24478d,metalness:.48,roughness:.24},
+  foliage:{color:0x407a51,roughness:.88},
+  warning:{color:0xb07831,roughness:.62}
 };
 function voxelGroup(describe){
   const pieces=new Map();
   describe((material,x,y,z,w,h,d,radius=0)=>{
-    const geometry=radius?new RoundedBoxGeometry(w,h,d,1,radius):new T.BoxGeometry(w,h,d).toNonIndexed();
+    const bevel=radius && Math.min(w,h,d)>=.35;
+    let geometry;
+    if(bevel)geometry=new RoundedBoxGeometry(w,h,d,1,radius);
+    else{
+      const block=new T.BoxGeometry(w,h,d);
+      geometry=block.toNonIndexed();
+      block.dispose();
+    }
     geometry.translate(x,y+h/2,z);
     const batch=pieces.get(material)??[];
     batch.push(geometry);pieces.set(material,batch);
@@ -31,6 +41,7 @@ function voxelGroup(describe){
 
 export function colonyFacility(spec){
   const {type,level,bounds}=spec;
+  if(level===1 && ["power","bio","data","hangar"].includes(type))return fieldFacility(type,bounds);
   if(!((type==="research" && level<=2)||(type==="command" && level===1)))return null;
   const [x,y,z]=bounds[1];
   const research=type==="research";
@@ -77,6 +88,60 @@ export function colonyFacility(spec){
       b("carbon",.13,.30,.79,.35,.28,.18,.035);
       b("beacon",.13,.41,.899,.22,.045,.031,.012);
       b("glass",.05,.682,-.055,.32,.055,.37,.024);
+    }
+  });
+}
+
+function fieldFacility(type,bounds){
+  const [x,y,z]=bounds[1];
+  return voxelGroup(box=>{
+    const b=(mat,a,h,c,w,t,d,r=0)=>box(mat,a*x,h*y,c*z,w*x,t*y,d*z,r);
+    b("carbon",0,0,0,2,.13,2,.07);
+    b("alloy",0,.13,0,1.9,.07,1.9,.06);
+    if(type==="power"){
+      // Solar table and open gap around the transformer.
+      for(const a of [-.64,.64]){
+        b("carbon",a,.20,-.11,.12,.38,1.02);
+        b("alloy",a,.56,-.10,.52,.09,1.46,.035);
+        for(let i=0;i<5;i++)b("solar",a,.65,-.66+i*.28,.47,.065,.247);
+      }
+      b("porcelain",0,.20,.10,.42,.39,.86,.045);
+      b("carbon",0,.59,-.02,.43,.13,.63,.04);
+      b("beacon",0,.72,-.02,.15,.20,.29,.025);
+      b("alloy",0,.92,-.02,.22,.08,.37,.025);
+    }else if(type==="bio"){
+      // Terraced growing beds under architectural ribs.
+      b("carbon",0,.20,-.07,1.54,.12,1.56);
+      for(const a of [-.49,0,.49]){
+        b("foliage",a,.32,-.07,.34,.22,1.37,.04);
+        for(let i=0;i<4;i++)b("foliage",a+(i%2?.04:-.04),.54,-.58+i*.34,.27,.12,.25,.045);
+      }
+      for(const c of [-.70,.06,.70]){
+        b("porcelain",-.75,.22,c,.09,.62,.09,.023);
+        b("porcelain",.75,.22,c,.09,.62,.09,.023);
+        b("alloy",0,.82,c,1.59,.07,.10,.035);
+      }
+      b("glass",0,.88,-.04,1.49,.12,.76,.055);
+    }else if(type==="data"){
+      // Rack modules and exposed cooling fins.
+      for(const a of [-.47,.47]){
+        b("carbon",a,.20,-.11,.69,.57,1.45,.06);
+        b("porcelain",a,.77,-.11,.70,.13,1.49,.055);
+        for(let i=0;i<4;i++)b("glass",a-.24+i*.16,.35,.64,.096,.33,.06);
+        for(let i=0;i<5;i++)b("alloy",a-.25+i*.12,.90,-.22,.054,.10,.97);
+      }
+      b("beacon",0,.25,.72,.11,.075,.31);
+    }else{
+      // A wide bay, recessed door and marked service apron.
+      b("carbon",0,.20,-.31,1.65,.61,1.03,.09);
+      b("porcelain",0,.78,-.28,1.73,.20,1.15,.12);
+      b("carbon",0,.29,.269,1.23,.42,.054,.02);
+      for(let i=0;i<4;i++)b("alloy",0,.33+i*.087,.31,1.18,.036,.075);
+      for(const a of [-.75,.75]){
+        b("beacon",a,.52,.33,.066,.08,.062);
+        b("warning",a,.20,.67,.093,.02,.53);
+      }
+      b("alloy",0,.98,-.43,.88,.02,.51,.01);
     }
   });
 }

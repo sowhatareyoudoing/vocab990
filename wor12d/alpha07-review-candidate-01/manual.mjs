@@ -1,7 +1,8 @@
 import "./mobile.css";
 import "./device-review/device.css";
 import raw from "./pilot-package.json?raw";
-import {openPr80Simulation} from "../arch-01/src/core-loop/transaction.mjs";
+import {paintDashboard,paintCompletion} from "./dashboard.mjs";
+import {openPr80Simulation,openLocalSupplement} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 
 const status = document.querySelector("#status");
@@ -13,8 +14,10 @@ import {attachWorld} from "./manual-world.mjs";
 const restored = new URLSearchParams(location.search).get("slot") === "restored";
 import {deviceStore,validateDevice,packDevice,unpackDevice} from "./device-review/clock-store.mjs";
 const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(location.search).get("clock")==="device";
-const restoreKey=timed?"device-restored-1":"restored-v1";
-const key = timed ? (restored?restoreKey:"device-qa-1") : restored ? "restored-v1" : "reviewer-v1";
+const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
+const supplement=localSupplement && !timed && new URLSearchParams(location.search).get("deck")==="supplement";
+const restoreKey=supplement?"supplement-restored-v1":timed?"device-restored-1":"restored-v1";
+const key = timed ? (restored?restoreKey:"device-qa-1") : restored ? restoreKey : supplement?"supplement-v1":"reviewer-v1";
 const epoch = Date.UTC(2026, 0, 1, 3);
 function requestResult(request) {
   return new Promise((resolve, reject) => {
@@ -33,9 +36,23 @@ async function start() {
     document.querySelector("#home").hidden = true;
     document.querySelector("#clock-tools").hidden = true;
   }
-  const {draw:drawWorld,lock}=attachWorld(hold);
+  const {draw:drawWorld,showPanel,lock}=attachWorld(hold);
   lockWorld=lock;
-  const {core, trial} = await openPr80Simulation(new TextEncoder().encode(raw),hosted);
+  const {core, trial} = supplement ? await openLocalSupplement() : await openPr80Simulation(new TextEncoder().encode(raw),hosted);
+  const total=trial.bindings().length;
+  document.querySelector("#learned").max=total;
+  const firstAction=document.querySelector("#dashboard-start");
+  firstAction.onclick=()=>showPanel("study");
+  if(localSupplement && !timed){
+    const link=document.createElement("a");
+    link.href=supplement?"?":"?deck=supplement";
+    link.textContent=supplement?"기본 어휘 24개":"추가 어휘 8개 · 내부 검토";
+    document.querySelector("#dashboard").append(link);
+    if(supplement){
+      document.querySelector("header p").textContent="내부 검토 · 추가 어휘 8개";
+      for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?"?deck=supplement&slot=restored":"?deck=supplement";
+    }
+  }
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
   open.onupgradeneeded = () => open.result.createObjectStore("profiles");
   const db = await requestResult(open);
@@ -81,7 +98,7 @@ async function start() {
       });
       tx.objectStore("profiles").add(recovered,restoreKey);
       await done;
-      location.search=timed?"?clock=device&slot=restored":"?slot=restored";
+      location.search=timed?"?clock=device&slot=restored":supplement?"?deck=supplement&slot=restored":"?slot=restored";
     } catch(error) { output.textContent=error.message; }
   };
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
@@ -133,10 +150,16 @@ async function start() {
   const planText = document.querySelector("#study-plan");
   function paint() {
     planText.textContent = "";
+    document.querySelector("#completion").hidden=true;
     card.replaceChildren(); actions.replaceChildren();
     document.querySelector("#export").disabled = snapshot === undefined;
     document.querySelector("#restore").disabled = restored;
     if (snapshot === undefined) {
+      const blank=core.initial();
+      const now=timed?Date.now():epoch;
+      paintDashboard(blank,core.previewPlan(blank,now),now,{total,timed,locked:restored});
+      document.querySelector("#product-nav").hidden=false;
+      document.querySelector("#tab-world").disabled=true;
       if (restored) { status.textContent="복원 슬롯이 비어 있습니다."; return; }
       status.textContent = "새 시험 슬롯";
       button("시험 슬롯 만들기", () => save(core.initial()));
@@ -147,9 +170,11 @@ async function start() {
     const base = s.lastCommandAtMs ?? epoch;
     const now = timed ? Math.max(s.lastCommandAtMs??0,Date.now()) : s.pending ? base : base + 3000;
     const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
-    status.textContent = "학습 어휘 " + Object.keys(s.states).length + "/24 · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
+    status.textContent = "학습 어휘 " + Object.keys(s.states).length + " / "+total+" · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
     const locked = restored || (timed && initial?.guard);
+    paintDashboard(s,core.previewPlan(s,now),now,{total,timed,locked});
+    document.querySelector("#tab-world").disabled=false;
     const place = intent => {
       const cmd = id();
       const order = intent.kind==="build"
@@ -215,6 +240,7 @@ async function start() {
       }
     } else {
       const upcoming=Object.values(s.states).map(state=>state.due).filter(due=>due>now).sort((a,b)=>a-b)[0];
+      paintCompletion(s);
       planText.textContent="이번 학습 완료"+(timed&&upcoming?" · 다음 복습 "+new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"}).format(upcoming):"");
       if(timed) button("학습 마치기",()=>save(stage(s,{id:id(),kind:"end"})));
       else button("다음 시험일", () => {

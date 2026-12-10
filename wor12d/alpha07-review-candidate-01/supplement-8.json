@@ -1,0 +1,90 @@
+[
+  {
+    "headword": "blanket",
+    "pos": "noun",
+    "senseScopeKo": "몸을 덮어 따뜻하게 하는 천",
+    "meaningKo": "담요",
+    "exampleEn": "She pulled a blanket over her knees.",
+    "exampleKo": "그녀는 담요를 끌어당겨 무릎을 덮었다.",
+    "target": "blanket",
+    "lexemeId": "lex_a107000000000001",
+    "senseId": "sen_a107000000000001"
+  },
+  {
+    "headword": "suitcase",
+    "pos": "noun",
+    "senseScopeKo": "여행할 때 옷이나 짐을 넣는 가방",
+    "meaningKo": "여행 가방",
+    "exampleEn": "He packed two shirts in his suitcase.",
+    "exampleKo": "그는 여행 가방에 셔츠 두 장을 넣었다.",
+    "target": "suitcase",
+    "lexemeId": "lex_a107000000000006",
+    "senseId": "sen_a107000000000006"
+  },
+  {
+    "headword": "rinse",
+    "pos": "verb",
+    "senseScopeKo": "물로 씻어 남은 물질을 제거하다",
+    "meaningKo": "헹구다",
+    "exampleEn": "Rinse the cup with clean water.",
+    "exampleKo": "컵을 깨끗한 물로 헹구세요.",
+    "target": "Rinse",
+    "lexemeId": "lex_a10700000000000d",
+    "senseId": "sen_a10700000000000d"
+  },
+  {
+    "headword": "yawn",
+    "pos": "verb",
+    "senseScopeKo": "입을 크게 벌리고 하품하다",
+    "meaningKo": "하품하다",
+    "exampleEn": "He yawned while waiting for the late bus.",
+    "exampleKo": "그는 늦게 오는 버스를 기다리며 하품했다.",
+    "target": "yawned",
+    "lexemeId": "lex_a107000000000013",
+    "senseId": "sen_a107000000000013"
+  },
+  {
+    "headword": "dusty",
+    "pos": "adjective",
+    "senseScopeKo": "먼지가 묻어 있거나 많은",
+    "meaningKo": "먼지가 쌓인",
+    "exampleEn": "The books on the unused shelf were dusty.",
+    "exampleKo": "쓰지 않는 선반 위의 책들에는 먼지가 쌓여 있었다.",
+    "target": "dusty",
+    "lexemeId": "lex_a107000000000019",
+    "senseId": "sen_a107000000000019"
+  },
+  {
+    "headword": "shallow",
+    "pos": "adjective",
+    "senseScopeKo": "깊이가 크지 않은",
+    "meaningKo": "얕은",
+    "exampleEn": "The children played in the shallow water.",
+    "exampleKo": "아이들은 얕은 물에서 놀았다.",
+    "target": "shallow",
+    "lexemeId": "lex_a107000000000020",
+    "senseId": "sen_a107000000000020"
+  },
+  {
+    "headword": "aloud",
+    "pos": "adverb",
+    "senseScopeKo": "다른 사람이 들을 수 있도록 소리를 내어",
+    "meaningKo": "소리 내어",
+    "exampleEn": "He read the letter aloud to his sister.",
+    "exampleKo": "그는 여동생에게 편지를 소리 내어 읽어 주었다.",
+    "target": "aloud",
+    "lexemeId": "lex_a107000000000026",
+    "senseId": "sen_a107000000000026"
+  },
+  {
+    "headword": "indoors",
+    "pos": "adverb",
+    "senseScopeKo": "건물 안에서 또는 건물 안으로",
+    "meaningKo": "실내에서",
+    "exampleEn": "We stayed indoors during the storm.",
+    "exampleKo": "우리는 폭풍이 부는 동안 실내에 머물렀다.",
+    "target": "indoors",
+    "lexemeId": "lex_a10700000000002d",
+    "senseId": "sen_a10700000000002d"
+  }
+]

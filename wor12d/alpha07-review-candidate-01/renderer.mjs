@@ -94,7 +94,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       cleanup.push(()=>texture.dispose());
     }
   }
-  const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",profiling=false,updating=false;
+  const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",buildingsKey="",profiling=false,updating=false;
   if(managed)cleanup.push(()=>{controls.dispose();disposeBoard();if(outline){outline.geometry.dispose();outline.material.dispose();}group.clear();});
   const ray=new T.Raycaster(),plane=new T.Plane(new T.Vector3(0,1,0),0),qa=new URLSearchParams(location.search).get("qa")==="1";
   function instanceId(o){while(o&&o!==group){if(o.userData.building)return o.userData.building;o=o.parent;}return null;}
@@ -152,11 +152,15 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       }
       resetCamera();
     }
-    group.clear();for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;
+    const layout=JSON.stringify(s.buildings.map(b=>[b.id,b.model,b.pivot,b.turn]));
+    if(layout!==buildingsKey){
+      buildingsKey=layout;group.clear();
+      for(const b of s.buildings){const obj=models.get(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;
       if(options.manualColony)obj.traverse(mesh=>{if(mesh.isMesh){mesh.castShadow=true;mesh.receiveShadow=true;}});
       group.add(obj);
+      }
+      if(options.manualColony)renderer.shadowMap.needsUpdate=true;
     }
-    if(options.manualColony)renderer.shadowMap.needsUpdate=true;
     if(outline){scene.remove(outline);outline.geometry.dispose();outline.material.dispose();outline=null;}
     const b=draft||s.buildings.find(x=>x.id===selected);
     if(b){const [w,d]=footprint(b.model,b.turn),p=pivot(b);const box=new T.BoxGeometry(w*CELL,.12,d*CELL),edges=new T.EdgesGeometry(box);box.dispose();outline=new T.LineSegments(edges,new T.LineBasicMaterial({color:draft?(valid?0x72d6e7:0xff5555):0xf4ac59}));outline.position.set(p.x,p.y+.1,p.z);scene.add(outline);}
@@ -199,6 +203,6 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       raf=requestAnimationFrame(tick);
     });
   }
-  return {update,resetCamera,zoomBy,rotateBy,focusFacility,dispose,health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
+  return {update,resetCamera,zoomBy,rotateBy,focusFacility,profile,dispose,health:()=>({ready:!dead&&!disposed&&(!gl||!gl.isContextLost())&&frames>0,frames,models:models.size})};
   }catch(e){if(managed){diagnostic("startup",e.message+"; lost="+(gl?gl.isContextLost():"unknown"));dispose();}throw e;}
 }

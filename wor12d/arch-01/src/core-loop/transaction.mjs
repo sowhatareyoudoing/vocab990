@@ -1,5 +1,5 @@
 import {stageBudgetedRecall,planGuarded,dayIndex,GUARD_VERSION} from "../../../learning/commit-guard.mjs";
-import {POLICY,estimatedRetention} from "../../../learning/engine.mjs";
+import {POLICY,estimatedRetention,planSession} from "../../../learning/engine.mjs";
 import {initial as initialWorld,stageReward,stageCommand,validateSnapshot as validateWorld,POLICY as WORLD_POLICY} from "../../../world-01/engine.mjs";
 import {catalog as fixtureCatalog,FIXTURES} from "./content.mjs";
 export const OFFSET=540,ATTEMPT_TTL=300000,MAX_COMMANDS=50000;
@@ -29,6 +29,14 @@ function plan(s,now,active=catalog){
  clock(s,now);const today=dayIndex(now,OFFSET),day=s.day?.index===today?s.day:{index:today,attempts:0,newCards:0};
  if(!s.session)return {day,remainingSession:0,next:null,reviewCardIds:[],newCardIds:[]};
  const p=planGuarded(context(s,now,active));return {...p,day,remainingSession:30-s.session.attempts,next:p.reviewCardIds[0]??p.newCardIds[0]??null};
+}
+function previewPlan(s,now){
+ clock(s,now);
+ if(s.session)return plan(s,now);
+ const today=dayIndex(now,OFFSET);
+ const counters=s.day?.index===today?s.day:{attempts:0,newCards:0};
+ return planSession({catalog,states:new Map(Object.entries(s.states)),nowMs:now,
+  attemptsToday:counters.attempts,newToday:counters.newCards});
 }
 function pendingIssue(s,now,active=catalog){
  if(!s.pending)return null;
@@ -113,7 +121,7 @@ function readback(s,c,now){validate(s);return duplicate(s,c,now)?{status:"duplic
 function historicalRetry(s,c,now,active){validate(s);return duplicate(s,c,now,active);}
 function backup(s){validate(s);return JSON.stringify({format:"wor12d-core-loop-synthetic",version:1,snapshot:s});}
 function parseBackup(raw){ok(typeof raw==="string"&&raw.length<=32000000,"backup-size");const b=JSON.parse(raw);ok(exact(b,["format","version","snapshot"])&&b.format==="wor12d-core-loop-synthetic"&&b.version===1,"backup-format");return clone(validate(b.snapshot));}
-return Object.freeze({initial,plan,pendingIssue,validate,stage,readback,historicalRetry,backup,parseBackup});
+return Object.freeze({initial,plan,previewPlan,pendingIssue,validate,stage,readback,historicalRetry,backup,parseBackup});
 
 }
 const legacy=makeCore(fixtureCatalog,"arch03-synthetic-12-v1");
@@ -152,4 +160,12 @@ export async function openPr80Simulation(bytes, externalHosting=false) {
   const descriptors = trial.bindings().map(({lexemeId, senseId, cardId, promptKind, contentRevision}) =>
     ({lexemeId, senseId, cardId, promptKind, contentRevision}));
   return {trial, core: makeCore(buildCatalog(descriptors), PROFILE + ":" + trial.packageSha256)};
+}
+
+export async function openLocalSupplement() {
+  if(import.meta.env?.MODE!=="device-review" || import.meta.env.VITE_DEVICE_REVIEW_ORIGIN ||
+      location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
+  const {openSupplement}=await import("../../../alpha07-review-candidate-01/supplement.mjs");
+  const trial=await openSupplement();
+  return {trial,core:makeCore(buildCatalog(trial.bindings()),trial.profile+":"+trial.packageSha256)};
 }
