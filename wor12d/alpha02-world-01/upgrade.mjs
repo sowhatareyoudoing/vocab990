@@ -13,13 +13,13 @@ export function checkUpgradeIntent(i){
  ok(exact(i,['kind','instanceId'])&&i.kind==='upgrade'&&id(i.instanceId,'bld'),'upgrade-intent');return true;
 }
 // Display only; accepts the acknowledged PR56 view, never a caller-supplied price.
-export function upgradeOption(view,instanceId){
+export function upgradeOption(view,instanceId,commandLimit=LIMIT){
  const b=view.world.buildings.find(b=>b.id===instanceId);
  if(!b)return {enabled:false,reason:'no-selection',cost:null,nextModel:null};
  if(b.level===MAX_LEVEL)return {enabled:false,reason:'max-level',cost:null,nextModel:null};
  ok(int(b.level)&&b.level>=1&&b.level<MAX_LEVEL&&b.model===appearance(b.type,b.level),'invalid-view');
  const [w,d]=footprint(b.type,b.turn),cost=5*w*d*b.level;
- return {enabled:view.revision<LIMIT&&view.credits>=cost,reason:view.revision>=LIMIT?'preview-limit':view.credits<cost?'insufficient-credits':null,cost,nextModel:appearance(b.type,b.level+1)};
+ return {enabled:view.revision<commandLimit&&view.credits>=cost,reason:view.revision>=commandLimit?'preview-limit':view.credits<cost?'insufficient-credits':null,cost,nextModel:appearance(b.type,b.level+1)};
 }
 // The coordinator issues this once using its own ID and verified world revision,
 // and retains the full command, outer envelope, expected aggregate revision and receipt.

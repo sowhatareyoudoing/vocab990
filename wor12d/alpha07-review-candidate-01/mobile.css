@@ -12,3 +12,14 @@
 .mobile-review label{display:block;margin:12px 0}
 .mobile-review input,.mobile-review textarea{display:block;width:100%;max-width:100%;font:inherit}
 .mobile-review textarea{background:#101724;color:var(--ink);border:1px solid #516072;border-radius:8px}
+#study-plan{color:#abc0db;font-size:.82rem}
+#study-plan:empty{display:none}
+.colony-heading{display:flex;align-items:center;justify-content:space-between}
+.colony-heading a{font-size:.8rem}
+#facilities,#facility-actions,#world-camera{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#facilities button{margin:0;font-size:.78rem;padding:6px 9px;background:#101c30;border-color:#354966}
+#facilities button[aria-pressed="true"]{border-color:#ccff00;color:#dfff91}
+#facility-actions button,#world-camera button{margin:0;font-size:.85rem}
+#facility-actions button:disabled{opacity:.65}
+#world-camera[hidden],#scene[hidden]{display:none}
+#scene.loading{display:block;background:#060b19}

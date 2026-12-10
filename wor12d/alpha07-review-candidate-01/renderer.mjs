@@ -54,11 +54,33 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     renderer.debug.onShaderError=(context,program,vertex,fragment)=>{throw Error("shader-link: "+[context.getProgramInfoLog(program),context.getShaderInfoLog(vertex),context.getShaderInfoLog(fragment)].join(" ").slice(0,1000));};
     cleanup.push(()=>renderer.dispose());
   }else renderer=new T.WebGLRenderer({antialias:true});
-  renderer.setPixelRatio(Math.min(devicePixelRatio||1,options.maxDpr??1.5));renderer.setClearColor(0x0b1019);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;renderer.outputColorSpace=T.SRGBColorSpace;
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,options.maxDpr??1.5));renderer.setClearColor(options.manualColony?0x060b19:0x0b1019);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;renderer.outputColorSpace=T.SRGBColorSpace;
   const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,1000),canvas=renderer.domElement;
   host.append(canvas);canvas.style.touchAction="none";
   const controls=new OrbitControls(camera,canvas);controls.enableRotate=true;controls.enableDamping=false;controls.minZoom=.65;controls.maxZoom=2.8;controls.maxPolarAngle=Math.PI/2-.15;
   scene.add(new T.HemisphereLight(0xc9d8e8,0x77706a,1.15));const sun=new T.DirectionalLight(0xffe8cd,2.8);sun.position.set(25,55,35);scene.add(sun);
+  if(options.manualColony){
+    const rim=new T.DirectionalLight(0x8ab2ff,2.1);
+    rim.position.set(-14,12,-20);
+    scene.add(rim);
+    const sky=document.createElement("canvas");
+    sky.width=512;sky.height=512;
+    const ctx=sky.getContext("2d");
+    if(ctx){
+      const night=ctx.createRadialGradient(255,170,0,255,250,360);
+      night.addColorStop(0,"#152345");night.addColorStop(1,"#050916");
+      ctx.fillStyle=night;ctx.fillRect(0,0,512,512);
+      for(let i=0;i<83;i++){
+        const x=(i*173+31)%509,y=(i*i*73+119)%509;
+        ctx.fillStyle=i%9===0?"#94a9cd":"#384d73";
+        ctx.fillRect(x,y,i%9===0?2:1,i%9===0?2:1);
+      }
+      const texture=new T.CanvasTexture(sky);
+      texture.colorSpace=T.SRGBColorSpace;
+      scene.background=texture;
+      cleanup.push(()=>texture.dispose());
+    }
+  }
   const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",profiling=false,updating=false;
   if(managed)cleanup.push(()=>{controls.dispose();disposeBoard();if(outline){outline.geometry.dispose();outline.material.dispose();}group.clear();});
   const ray=new T.Raycaster(),plane=new T.Plane(new T.Vector3(0,1,0),0),qa=new URLSearchParams(location.search).get("qa")==="1";
@@ -97,7 +119,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     if(key!==sizeKey){
       sizeKey=key;disposeBoard();board=new T.Group();
       const w=s.width*CELL,d=s.depth*CELL;
-      const mat=new T.MeshStandardMaterial({color:0x354356,roughness:.95});
+      const mat=new T.MeshStandardMaterial({color:options.manualColony?0x405371:0x354356,roughness:.95});
       // One shared geometry/material per terrain height, merged into instanced groups.
       for(const h of [...new Set(s.terrain.flat().filter(v=>v!==null))]){const cells=[];for(let z=0;z<s.depth;z++)for(let x=0;x<s.width;x++)if(s.terrain[z][x]===h)cells.push([x,z]);if(!cells.length)continue;const tile=new T.InstancedMesh(new T.BoxGeometry(CELL-.045,h*.5+.5,CELL-.045),mat.clone(),cells.length);cells.forEach(([x,z],i)=>tile.setMatrixAt(i,new T.Matrix4().makeTranslation((x+.5)*CELL,h*.25-.25,(z+.5)*CELL)));board.add(tile);}mat.dispose();
       scene.add(board);

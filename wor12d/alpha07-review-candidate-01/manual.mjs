@@ -6,6 +6,7 @@ import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 const status = document.querySelector("#status");
 const card = document.querySelector("#card");
 const actions = document.querySelector("#actions");
+let lockWorld=()=>{};
 import {encode,decode,maxBytes} from "./manual-backup.mjs";
 import {attachWorld} from "./manual-world.mjs";
 const restored = new URLSearchParams(location.search).get("slot") === "restored";
@@ -31,7 +32,8 @@ async function start() {
     document.querySelector("#home").hidden = true;
     document.querySelector("#clock-tools").hidden = true;
   }
-  const drawWorld = attachWorld();
+  const {draw:drawWorld,lock}=attachWorld(hold);
+  lockWorld=lock;
   const {core, trial} = await openPr80Simulation(new TextEncoder().encode(raw),hosted);
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
   open.onupgradeneeded = () => open.result.createObjectStore("profiles");
@@ -82,13 +84,20 @@ async function start() {
     } catch(error) { output.textContent=error.message; }
   };
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
+  let saving=false;
   async function save(next) {
+    if(saving)return;
+    saving=true;
+    for(const control of document.querySelectorAll("#actions button, #facility-actions button"))control.disabled=true;
+    try{await persist(next);}
+    finally{saving=false;}
+  }
+  async function persist(next) {
     if (restored) throw Error("조회 전용 슬롯");
     core.validate(next);
     if(timed){
       snapshot=await device.commit(snapshot,next.commands.slice(snapshot?.revision??0).map(row=>structuredClone(row.command)));
-      paint();
-      return;
+      return paint();
     }
     const tx = db.transaction("profiles", "readwrite");
     const store = tx.objectStore("profiles");
@@ -120,7 +129,9 @@ async function start() {
     };
     actions.append(b);
   }
+  const planText = document.querySelector("#study-plan");
   function paint() {
+    planText.textContent = "";
     card.replaceChildren(); actions.replaceChildren();
     document.querySelector("#export").disabled = snapshot === undefined;
     document.querySelector("#restore").disabled = restored;
@@ -137,7 +148,17 @@ async function start() {
     const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + "/24 · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
-    drawWorld(s);
+    const locked = restored || (timed && initial?.guard);
+    const place = intent => {
+      const cmd = id();
+      const order = intent.kind==="build"
+        ? {kind:"build",instanceId:"bld_"+cmd.slice(4),typeId:"research",x:0,z:0,turn:0}
+        : intent;
+      const command=payload(order,cmd);
+      checkNew(s.world,command);
+      return save(stage(s,aggregateCommand(command,s.world.revision)));
+    };
+    drawWorld(s,!locked&&!s.pending?place:null);
     if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
     if(timed && initial?.guard){status.textContent+=" · 미확정 기록 · 조회 전용";return;}
     if(timed && s.pending && core.pendingIssue(s,now)){
@@ -147,7 +168,12 @@ async function start() {
       button("시험 학습 시작", () => save(stage(s,{id:id(),kind:"start"})));
       return;
     }
-    const cardId = s.pending?.cardId ?? core.plan(s,now).next;
+    const plan = core.plan(s,now);
+    const cardId = s.pending?.cardId ?? plan.next;
+    if(cardId) {
+      const due=plan.reviewCardIds.length, fresh=plan.newCardIds.length;
+      planText.textContent = (s.states[cardId] ? "복습" : "새 단어")+" · 복습 "+due+"개 · 새 단어 "+fresh+"개";
+    }
     if (cardId) {
       const lesson = trial.begin(cardId);
       const {cue,instructionKo} = lesson.view();
@@ -168,7 +194,12 @@ async function start() {
         button("정답 공개", () => {
           const {reveal} = lesson.reveal();
           const gloss = document.createElement("p"); gloss.textContent = reveal.displayGlossKo + " · " + reveal.exampleKo;
-          hint.remove(); gloss.className="answer-text"; card.append(gloss); actions.replaceChildren();
+                    hint.remove(); gloss.className="answer-text"; card.append(gloss);
+          if(reveal.senseScopeKo){
+            const scope=document.createElement("small");
+            scope.textContent=reveal.senseScopeKo;card.append(scope);
+          }
+          actions.replaceChildren();
           for (const [grade,label] of [["again","다시 학습"],["good","기억함"]]) {
             button(label, () => {
               const response = lesson.selfReport(grade);
@@ -182,22 +213,20 @@ async function start() {
         });
       }
     } else {
-      if(timed) button("복습 일정 다시 확인",()=>location.reload());
+      const upcoming=Object.values(s.states).map(state=>state.due).filter(due=>due>now).sort((a,b)=>a-b)[0];
+      planText.textContent="이번 학습 완료"+(timed&&upcoming?" · 다음 복습 "+new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"}).format(upcoming):"");
+      if(timed) button("학습 마치기",()=>save(stage(s,{id:id(),kind:"end"})));
       else button("다음 시험일", () => {
         const ended = stage(s,{id:id(),kind:"end"});
         return save(stage(ended,{id:id(),kind:"start"},now+86400000));
       });
     }
-    if (!s.pending && s.world.credits >= 10 && s.world.buildings.length === 6) {
-      button("연구소 건설 · 10 Credits", () => {
-        const cmd = id();
-        const build = payload({kind:"build",instanceId:"bld_"+cmd.slice(4),typeId:"research",x:0,z:0,turn:0},cmd);
-        checkNew(s.world,build);
-        return save(stage(s,aggregateCommand(build,s.world.revision)));
-      });
-    }
   }
   paint();
 }
-function hold(error) { actions.replaceChildren(); status.textContent = "시험 보류 · " + error.message; }
+function hold(error) {
+  actions.replaceChildren();
+  lockWorld();
+  status.textContent = "시험 보류 · " + error.message;
+}
 start().catch(hold);
