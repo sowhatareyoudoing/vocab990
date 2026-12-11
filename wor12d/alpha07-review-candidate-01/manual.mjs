@@ -4,13 +4,14 @@ import raw from "./pilot-package.json?raw";
 import {paintDashboard,paintCompletion} from "./dashboard.mjs";
 import {attachWordJournal,whenDue} from "./word-journal.mjs";
 import {createPronunciation} from "./pronunciation.mjs";
-import {openPr80Simulation,openLocalSupplement} from "../arch-01/src/core-loop/transaction.mjs";
+import {openPr80Simulation,openLocalSupplement,ATTEMPT_TTL,OFFSET} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 
 const status = document.querySelector("#status");
 const card = document.querySelector("#card");
 const actions = document.querySelector("#actions");
 let lockWorld=()=>{};
+let stopReviewRefresh=()=>{};
 import {encode,decode,maxBytes} from "./manual-backup.mjs";
 import {attachWorld} from "./manual-world.mjs";
 const restored = new URLSearchParams(location.search).get("slot") === "restored";
@@ -145,7 +146,7 @@ async function start() {
   async function save(next) {
     if(saving)return false;
     saving=true;
-    for(const control of document.querySelectorAll("#actions button, #facility-actions button, #build-confirm button"))control.disabled=true;
+    for(const control of document.querySelectorAll("#actions button,#study-finish,#facility-actions button,#build-confirm button"))control.disabled=true;
     try{await persist(next);return true;}
     finally{saving=false;}
   }
@@ -188,19 +189,44 @@ async function start() {
   }
   const planText = document.querySelector("#study-plan");
   const feedback=document.querySelector("#recall-feedback");
+  const finishStudy=document.querySelector("#study-finish");
   const deviceNow=s=>Math.max(s.lastCommandAtMs??0,Date.now());
-  let paused=false;
+  const dayMs=86400000,zoneOffset=OFFSET*60000;
+  let dueTimer,paused=false,reviewHeld=false;
+  stopReviewRefresh=()=>{reviewHeld=true;clearTimeout(dueTimer);};
+  function scheduleReviewRefresh(s,now){
+    clearTimeout(dueTimer);
+    if(document.hidden||reviewHeld)return;
+    let next=(Math.floor((now+zoneOffset)/dayMs)+1)*dayMs-zoneOffset;
+    for(const state of Object.values(s.states))if(state.due>now)next=Math.min(next,state.due);
+    if(s.pending&&s.pending.preparedAtMs+ATTEMPT_TTL>now)next=Math.min(next,s.pending.preparedAtMs+ATTEMPT_TTL);
+    dueTimer=setTimeout(refreshClock,Math.min(dayMs,Math.max(50,next-Date.now()+20)));
+  }
+  function refreshClock(){
+    if(document.hidden||reviewHeld||!snapshot||initial?.guard)return;
+    if(saving||firstAction.disabled){dueTimer=setTimeout(refreshClock,250);return;}
+    try{
+      const now=deviceNow(snapshot);
+      if(!snapshot.pending||core.pendingIssue(snapshot,now))paint();
+      else{
+        paintDashboard(snapshot,core.previewPlan(snapshot,now),now,{total,timed,locked:false});
+        scheduleReviewRefresh(snapshot,now);
+      }
+    }catch(error){hold(error);}
+  }
   if(timed&&!restored){
     document.addEventListener("visibilitychange",()=>{
-      if(document.hidden){paused=true;return;}
+      if(document.hidden){paused=true;clearTimeout(dueTimer);return;}
       if(!paused)return;
       paused=false;
-      // Keep the revealed answer until its actual pending attempt expires.
-      if(!saving&&!firstAction.disabled&&snapshot&&!initial?.guard&&
-          (!snapshot.pending||core.pendingIssue(snapshot,deviceNow(snapshot))))paint();
+      refreshClock();
     });
+    window.addEventListener("pagehide",()=>clearTimeout(dueTimer));
+    window.addEventListener("pageshow",event=>{if(event.persisted)refreshClock();});
   }
   function paint() {
+    clearTimeout(dueTimer);
+    finishStudy.hidden=true;
     audio.stop();
     launchStudy=null;
     planText.textContent = "";
@@ -267,6 +293,7 @@ async function start() {
       }
       return;
     }
+    if(timed)scheduleReviewRefresh(s,now);
     if(timed && s.pending && core.pendingIssue(s,now)){
       button("만료된 시도 취소",()=>save(stage(s,{id:id(),kind:"cancel"})));return;
     }
@@ -278,6 +305,16 @@ async function start() {
     }
     const plan = core.plan(s,now);
     const cardId = s.pending?.cardId ?? plan.next;
+    if(timed&&!s.pending&&cardId){
+      finishStudy.hidden=false;finishStudy.disabled=false;
+      finishStudy.onclick=async()=>{
+        finishStudy.disabled=true;
+        try{
+          if(await save(stage(s,{id:id(),kind:"end"},deviceNow(s))))showPanel("home");
+          else finishStudy.disabled=false;
+        }catch(error){hold(error);}
+      };
+    }
     if(cardId) {
       const due=plan.reviewCardIds.length, fresh=plan.newCardIds.length;
       planText.textContent = (s.states[cardId] ? "복습" : "새 단어")+" · 복습 "+due+"개 · 새 단어 "+fresh+"개";
@@ -344,8 +381,10 @@ async function start() {
 }
 function hold(error) {
   actions.replaceChildren();
+  document.querySelector("#study-finish").hidden=true;
   document.querySelector("#dashboard-start").disabled=true;
   lockWorld();
+  stopReviewRefresh();
   status.textContent = "시험 보류 · " + error.message;
 }
 start().catch(hold);

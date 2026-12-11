@@ -43,6 +43,22 @@ export function supportsColonyFacility({type}){
   return ["command","research","power","bio","data","hangar"].includes(type);
 }
 
+// Every source mesh is authored in the same facility coordinates.
+export function motionGeometry(model){
+  const parts=model.children.map(mesh=>{
+    const geometry=mesh.geometry.clone();
+    const count=geometry.attributes.position.count;
+    const colors=new Float32Array(count*3);
+    const {r,g,b}=mesh.material.color;
+    for(let i=0;i<colors.length;i+=3){colors[i]=r;colors[i+1]=g;colors[i+2]=b;}
+    geometry.setAttribute("color",new T.BufferAttribute(colors,3));
+    return geometry;
+  });
+  const merged=mergeGeometries(parts);
+  for(const geometry of parts)geometry.dispose();
+  return merged;
+}
+
 export function colonyFacility(spec){
   const {type,level,bounds}=spec;
   if(["power","bio","data","hangar"].includes(type))return fieldFacility(type,level,bounds);

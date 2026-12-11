@@ -2,7 +2,7 @@ import * as T from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
 import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 import {CELL,MODELS,pivot,worldCell,footprint} from "../pwa-preview-integrated-01/projection.mjs";
-import {colonyFacility,lunarRim,supportsColonyFacility} from "./colony-art.mjs";
+import {colonyFacility,lunarRim,supportsColonyFacility,motionGeometry} from "./colony-art.mjs";
 // Adapted from pinned ARCH06C managed renderer; no edits to original.
 // Mobile opt-in: fail closed for graphics only, leaving domain state untouched.
 function probeGL(gl){
@@ -109,6 +109,13 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     }
   }
   const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",buildingsKey="",profiling=false,updating=false;
+  const motionGroup=new T.Group(),motionModels=new Map();
+  const motionMaterial=options.manualColony?new T.MeshLambertMaterial({vertexColors:true}):null;
+  let movingDetail=false;
+  if(motionMaterial){
+    motionGroup.visible=false;scene.add(motionGroup);
+    cleanup.push(()=>{motionMaterial.dispose();for(const geometry of motionModels.values())geometry.dispose();});
+  }
   let ghost=null;
   const hologram=options.manualColony?new T.MeshBasicMaterial({
     color:0x8bdce7,transparent:true,opacity:.37,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1
@@ -119,7 +126,12 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   function instanceId(o){while(o&&o!==group){if(o.userData.building)return o.userData.building;o=o.parent;}return null;}
   function draw(){
     if(dead||!state||updating)return;
-    try{if(managed&&gl.isContextLost())throw Error("context-lost before draw");renderer.render(scene,camera);if(managed&&gl.isContextLost())throw Error("context-lost during draw");frames++;
+    try{
+    if(motionMaterial){
+      motionGroup.visible=movingDetail&&!renderer.shadowMap.needsUpdate&&motionGroup.children.length===group.children.length;
+      group.visible=!motionGroup.visible;
+    }
+    if(managed&&gl.isContextLost())throw Error("context-lost before draw");renderer.render(scene,camera);if(managed&&gl.isContextLost())throw Error("context-lost during draw");frames++;
     if(qa&&!profiling){
       const point=(x,y,z)=>{const p=new T.Vector3(x,y,z).project(camera);return [(p.x+1)*canvas.clientWidth/2,(1-p.y)*canvas.clientHeight/2];};
       const points={outside:point(state.width*CELL+2,0,state.depth*2)};
@@ -173,10 +185,16 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     }
     const layout=JSON.stringify(s.buildings.map(b=>[b.id,b.model,b.pivot,b.turn]));
     if(layout!==buildingsKey){
-      buildingsKey=layout;group.clear();
+      buildingsKey=layout;group.clear();motionGroup.clear();
       for(const b of s.buildings){const obj=getModel(b.model).clone(true),p=pivot(b);obj.position.set(p.x,p.y,p.z);obj.rotation.y=p.angle;obj.userData.building=b.id;obj.userData.appearance=b.model;
       if(options.manualColony)obj.traverse(mesh=>{if(mesh.isMesh){mesh.castShadow=true;mesh.receiveShadow=true;}});
       group.add(obj);
+      if(motionMaterial&&procedural(b.model)){
+        if(!motionModels.has(b.model))motionModels.set(b.model,motionGeometry(getModel(b.model)));
+        const mesh=new T.Mesh(motionModels.get(b.model),motionMaterial);
+        mesh.position.copy(obj.position);mesh.rotation.copy(obj.rotation);mesh.receiveShadow=true;
+        motionGroup.add(mesh);
+      }
       }
       if(options.manualColony)renderer.shadowMap.needsUpdate=true;
     }
@@ -212,6 +230,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     if(!paintFrame)paintFrame=requestAnimationFrame(()=>{paintFrame=0;draw();});
   }
   function scaleDetails(ratio){
+    movingDetail=ratio<detailRatio;
     if(renderer.getPixelRatio()!==ratio)renderer.setPixelRatio(ratio);
   }
   if(options.manualColony){
@@ -232,11 +251,12 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       function finish(error){
         if(finished)return;finished=true;cancelAnimationFrame(raf);document.removeEventListener("visibilitychange",visibility);
         const renderRatio=renderer.getPixelRatio(),renderBuffer=[canvas.width,canvas.height];
+        const {calls,triangles}=renderer.info.render;
         profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);
         if(!dead){scaleDetails(detailRatio);controls.update();draw();}
         if(error){reject(Error(error));return;}
         const p=(xs,q)=>{const a=[...xs].sort((a,b)=>a-b);return a.length?+a[Math.ceil(a.length*q)-1].toFixed(2):null;};
-        resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,dpr:renderRatio,buffer:renderBuffer,models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
+        resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:calls,triangles,dpr:renderRatio,buffer:renderBuffer,models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
       }
       function visibility(){if(document.hidden)finish("page-hidden");}
       stopProfile=finish;document.addEventListener("visibilitychange",visibility);

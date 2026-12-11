@@ -104,3 +104,5 @@
 .pronunciation [role="status"]{font-size:.73rem}
 #recall-feedback{font-size:.79rem;color:#cddede;border-left:2px solid #95b94d;padding:2px 8px}
 #recall-feedback:empty{display:none}
+#study-finish{margin:14px 0 0;color:#bcd0ea;border-color:#425574;background:transparent;font-size:.82rem}
+#study-finish[hidden]{display:none}
