@@ -1,10 +1,13 @@
 import {makeSampler} from "../native-host.mjs";
 import {freshClock,stepClock,localBoundary,POLICY} from "../../alpha05-local-clock-01/clock.mjs";
+import {maxBytes} from "../manual-backup.mjs";
 const profile="device-qa-1";
-const maxEntries=512;
+const maxEntries=4096;
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function requireState(value,reason){if(!value)throw Error(reason)}
 const uuid=id=>typeof id==="string"&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
+const fields=(value,keys)=>value&&Object.getPrototypeOf(value)===Object.prototype&&
+  Reflect.ownKeys(value).length===keys.length&&keys.every(key=>Object.hasOwn(value,key));
 export function committedReservation(record){
   const g=record?.guard;
   const last=record?.entries?.at(-1);
@@ -13,18 +16,25 @@ export function committedReservation(record){
     last.commands.length>0 && g.baseRevision+last.commands.length===record.snapshot.revision;
 }
 export function validateDevice(core,record){
-  requireState(record?.profile===profile && Array.isArray(record.entries) && record.entries.length<=maxEntries,"기기 기록 형식");
+  requireState(fields(record,["profile","entries","guard","snapshot"])&&record.profile===profile&&
+    Array.isArray(record.entries)&&record.entries.length<=maxEntries,"기기 기록 형식");
   let clock=freshClock(),entryIndex=0,commandIndex=0,acceptedAtMs=null,commandCount=0;
   for(const entry of record.entries){
+    requireState(fields(entry,["action","commands"])||
+      (fields(entry,["action","commands","reservation"])&&uuid(entry.reservation)),"시각 기록 항목 형식");
+    const action=entry.action;
+    requireState(fields(action,["kind","sample","confirm"])&&["open","observe"].includes(action.kind)&&
+      typeof action.confirm==="boolean"&&(action.kind==="open"||!action.confirm)&&
+      fields(action.sample,["domain","wall","before","after","continuous"]),"시각 표본 형식");
     requireState(Array.isArray(entry.commands)&&entry.commands.length<=2&&entry.commands.length>0,"명령 수");
     commandCount+=entry.commands.length;
   }
   requireState(commandCount===record.snapshot?.revision,"원장 명령 수 불일치");
-  core.validate(record.snapshot,(prefix,row)=>{
+  core.validate(record.snapshot,(prefix,row,paidTimes)=>{
     const entry=record.entries[entryIndex],command=entry.commands[commandIndex];
     if(commandIndex===0){
       const result=stepClock(clock,entry.action);
-      requireState(result.status==="ready"&&!localBoundary(prefix,result),"시각 증거 불일치");
+      requireState(result.status==="ready"&&!localBoundary(prefix,result,paidTimes),"시각 증거 불일치");
       acceptedAtMs=result.localMs;
       clock=result.clock;
     }
@@ -144,16 +154,19 @@ export function deviceStore(db,core,key){
   }
   return {read,commit,reconcile};
 }
+async function digestRecord(record){
+  const bytes=new TextEncoder().encode(JSON.stringify(record));
+  requireState(bytes.length<=maxBytes-96,"백업 크기 제한");
+  return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("");
+}
 export async function packDevice(core,record){
   validateDevice(core,record);
-  const bytes=new TextEncoder().encode(JSON.stringify(record));
-  const digest=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("");
-  return JSON.stringify({record,digest});
+  return JSON.stringify({record,digest:await digestRecord(record)});
 }
 export async function unpackDevice(core,raw){
-  if(raw.length>8388608)throw Error("백업 크기 제한");
+  if(new TextEncoder().encode(raw).length>maxBytes)throw Error("백업 크기 제한");
   const {record,digest}=JSON.parse(raw);
-  const checked=JSON.parse(await packDevice(core,record));
-  requireState(checked.digest===digest,"기기 백업 검증 실패");
+  requireState(await digestRecord(record)===digest,"기기 백업 검증 실패");
+  validateDevice(core,record);
   return record;
 }

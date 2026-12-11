@@ -65,7 +65,7 @@ export function stepClock(c,action){
 // Conservative comparison of local estimates, NOT an uncertainty interval for actual UTC.
 const crosses=(lo,hi,t)=>lo<t&&t<=hi;
 const day=t=>Math.floor((t+540*60000)/DAY);
-export function localBoundary(s,p){
+export function localBoundary(s,p,replayedRewardTimes){
  if(p.status!=="ready")return p.reason;
  const lo=p.lowerLocalMs,hi=p.upperLocalMs;
  if(s.lastCommandAtMs!==null&&lo<s.lastCommandAtMs)return "durable-floor";
@@ -77,8 +77,12 @@ export function localBoundary(s,p){
  }
  if(s.session&&lo<s.session.startedAtMs)return "session-clock";
  if(s.pending&&(lo<s.pending.preparedAtMs||crosses(lo,hi,s.pending.preparedAtMs+300000)))return "attempt-ttl-boundary";
- const paid=new Set(s.world.ledger.filter(x=>x.kind==="reward").map(x=>x.sourceId)),last=new Map();
- for(const j of s.world.journal)if(j.kind==="reward"&&paid.has(j.payload.eventId))last.set(j.payload.cardId,j.payload.occurredAtMs);
+ let last=replayedRewardTimes;
+ if(!last){
+  last=new Map();
+  const paid=new Set(s.world.ledger.filter(x=>x.kind==="reward").map(x=>x.sourceId));
+  for(const j of s.world.journal)if(j.kind==="reward"&&paid.has(j.payload.eventId))last.set(j.payload.cardId,j.payload.occurredAtMs);
+ }
  for(const t of last.values())if(lo<t||crosses(lo,hi,t+DAY))return "reward-window-boundary";
  return null;
 }

@@ -114,14 +114,21 @@ function validate(s,beforeCommand){
  const world=validateWorld(s.world);
  if(trialLayout)validateTrialLayout(world);
  let paidRows=0;
+ const paidTimes=new Map();
  for(const x of s.commands){ok(exact(x,["command","acceptedAtMs"]),"journal-shape");const c=x.command;shape(c);ok(!ids.has(c.id),"command-id-conflict");ids.add(c.id);
   if(c.kind==="recall"){ok(!events.has(c.event.eventId),"event-id-conflict");events.add(c.event.eventId);}
   if(beforeCommand){
-   while(paidRows<world.ledger.length&&world.ledger[paidRows].revision<=worldEntries.length)paidRows++;
+   while(paidRows<world.ledger.length&&world.ledger[paidRows].revision<=worldEntries.length){
+    const ledger=world.ledger[paidRows++];
+    if(ledger.kind==="reward"){
+     const reward=worldEntries[ledger.revision-1];
+     ok(reward?.kind==="reward"&&reward.payload.eventId===ledger.sourceId,"clock-reward-prefix");
+     paidTimes.set(reward.payload.cardId,reward.payload.occurredAtMs);
+    }
+   }
    beforeCommand({
-    revision:n.revision,lastCommandAtMs:n.lastCommandAtMs,session:n.session,pending:n.pending,states:n.states,
-    world:{ledger:world.ledger.slice(0,paidRows),journal:worldEntries}
-   },x);
+    revision:n.revision,lastCommandAtMs:n.lastCommandAtMs,session:n.session,pending:n.pending,states:n.states
+   },x,paidTimes);
   }
   apply(n,c,x.acceptedAtMs,worldEntries);
  }
