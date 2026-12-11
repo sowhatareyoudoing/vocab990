@@ -27,6 +27,7 @@ export function attachWordJournal(trial,audio){
   const reviewFilter=document.querySelector("#word-review-filter");
   const dueOption=reviewFilter.querySelector('[value="due"]');
   const count=document.querySelector("#word-count");
+  const expandedCards=new Set();
   let rows=[],now=0,timed=false,readOnly=false;
   const content=new Map();
   const element=(tag,value)=>{
@@ -43,6 +44,10 @@ export function attachWordJournal(trial,audio){
   }
   function filter(){
     if(!panel.open||panel.hidden)return;
+    for(const entry of list.querySelectorAll("details[data-card]")){
+      if(entry.open)expandedCards.add(entry.dataset.card);
+      else expandedCards.delete(entry.dataset.card);
+    }
     audio.stop();
     const query=input.value.trim().toLocaleLowerCase("ko");
     const mode=reviewFilter.value;
@@ -57,6 +62,8 @@ export function attachWordJournal(trial,audio){
     list.replaceChildren(...matching.map(state=>{
       const {cue,reveal}=getCard(state.cardId);
       const li=document.createElement("li"), entry=document.createElement("details");
+      entry.dataset.card=state.cardId;
+      entry.open=expandedCards.has(state.cardId);
       const heading=document.createElement("summary");
       const word=element("strong",cue.headword),due=element("small",readOnly?"저장된 단어":whenDue(state.due,now,timed));
       word.lang="en";
@@ -89,7 +96,7 @@ export function attachWordJournal(trial,audio){
     dueOption.disabled=Boolean(locked);
     if(locked&&reviewFilter.value==="due")reviewFilter.value="all";
     panel.hidden=Boolean(snapshot.pending)||rows.length===0;
-    if(panel.hidden){panel.open=false;list.replaceChildren();return;}
+    if(panel.hidden){panel.open=false;expandedCards.clear();list.replaceChildren();return;}
     filter();
   };
 }
