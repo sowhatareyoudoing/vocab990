@@ -1,0 +1,19 @@
+{
+  "source": "original-in-repository",
+  "review": "author-reviewed",
+  "admission": "internal-candidate",
+  "entries": [
+    ["detour", "noun", "우회로", "We took a detour around the flooded road.", "우리는 물에 잠긴 도로를 피해 우회로로 갔어요.", "detour"],
+    ["fare", "noun", "교통 요금", "The bus fare includes one transfer.", "버스 요금에는 한 차례 환승이 포함돼요.", "fare"],
+    ["outlet", "noun", "전기 콘센트", "Is there an outlet near your desk?", "책상 근처에 콘센트가 있나요?", "outlet"],
+    ["spare", "adjective", "여분의", "I left a spare key with my sister.", "여동생에게 여분의 열쇠를 맡겼어요.", "spare"],
+    ["drain", "noun", "배수구", "Hair was blocking the shower drain.", "머리카락이 샤워실 배수구를 막고 있었어요.", "drain"],
+    ["stain", "noun", "얼룩", "There is a coffee stain on your sleeve.", "소매에 커피 얼룩이 묻었어요.", "stain"],
+    ["wring", "verb", "짜다", "Wring the towel out over the sink.", "싱크대 위에서 수건의 물기를 짜세요.", "Wring"],
+    ["refill", "verb", "다시 채우다", "You can refill your bottle at the fountain.", "식수대에서 물병에 물을 다시 채울 수 있어요.", "refill"],
+    ["overdue", "adjective", "기한이 지난", "Two library books are overdue.", "도서관 책 두 권의 반납 기한이 지났어요.", "overdue"],
+    ["fragile", "adjective", "깨지기 쉬운", "Wrap the fragile bowl in a towel.", "깨지기 쉬운 그릇을 수건으로 감싸세요.", "fragile"],
+    ["firmly", "adverb", "단단히", "Press firmly on the lid until it clicks.", "딸깍 소리가 날 때까지 뚜껑을 단단히 누르세요.", "firmly"],
+    ["elsewhere", "adverb", "다른 곳에", "The café was full, so we sat elsewhere.", "카페에 자리가 없어서 다른 곳에 앉았어요.", "elsewhere"]
+  ]
+}

@@ -1,4 +1,4 @@
-import {readFile} from "node:fs/promises";
+import {readdir,readFile} from "node:fs/promises";
 import assert from "node:assert/strict";
 
 const load=async path=>JSON.parse(await readFile(new URL(path,import.meta.url),"utf8"));
@@ -10,24 +10,38 @@ const heads=new Set([
   ...pilot.cards.map(card=>card.content.cue.headword),
   ...supplements.flat().map(card=>card.headword)
 ].map(head=>head.normalize("NFKC").toLowerCase()));
-const batch=await load(process.argv[2]??"./general-candidates-01.json");
-assert.equal(batch.source,"original-in-repository");
-assert.equal(batch.review,"author-reviewed");
-assert.equal(batch.admission,"internal-candidate");
-assert.ok(Array.isArray(batch.entries)&&batch.entries.length>0);
 const parts=new Set(["noun","verb","adjective","adverb"]);
-for(const entry of batch.entries){
+function checkEntry(entry){
   assert.ok(Array.isArray(entry)&&entry.length===6);
   assert.ok(entry.every(value=>typeof value==="string"&&value.trim()===value&&value.length>0));
   const [head,pos,meaning,example,translation,target]=entry;
   assert.match(head,/^[a-z]+(?:[- ][a-z]+)*$/);
   assert.ok(parts.has(pos),head+": part of speech");
   assert.ok(!heads.has(head),head+": duplicate headword");
-  heads.add(head);
   assert.match(meaning,/[가-힣]/);
   assert.match(translation,/[가-힣]/);
   assert.match(target,/^[A-Za-z]+(?:[- ][A-Za-z]+)*$/);
   const hits=example.match(new RegExp("\\b"+target+"\\b","g"))??[];
   assert.equal(hits.length,1,head+": target must occur once as a whole expression");
+  heads.add(head);
 }
-console.log(`Checked ${batch.entries.length} internal candidates against ${pilot.cards.length+supplements.flat().length} existing cards`);
+const files=(await readdir(new URL(".",import.meta.url)))
+  .filter(name=>/^general-candidates-\d+\.json$/.test(name)).sort();
+const paths=[...new Set([...files,...process.argv.slice(2)].map(path=>new URL(path,import.meta.url).href))];
+assert.ok(paths.length>0,"no candidate batches");
+let checked=0;
+for(const path of paths){
+  const batch=await load(path);
+  assert.equal(batch.source,"original-in-repository",path);
+  assert.equal(batch.review,"author-reviewed",path);
+  assert.equal(batch.admission,"internal-candidate",path);
+  assert.ok(Array.isArray(batch.entries)&&batch.entries.length>0,path);
+  for(const [index,entry] of batch.entries.entries()){
+    try{checkEntry(entry);checked++;}
+    catch(error){
+      console.error(`${path} [${index+1}]: ${error.message}`);
+      process.exitCode=1;
+    }
+  }
+}
+console.log(`Checked ${checked} internal candidates in ${paths.length} batches against ${pilot.cards.length+supplements.flat().length} existing cards`);
