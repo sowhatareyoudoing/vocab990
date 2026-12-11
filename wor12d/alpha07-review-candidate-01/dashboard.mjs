@@ -3,26 +3,33 @@ const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"sh
 const hour=new Intl.DateTimeFormat("ko",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"});
 const get=id=>document.getElementById("dashboard-"+id);
 const day=value=>Math.floor((value+9*3600000)/DAY);
+const emptyKinds=()=>({new:0,review:0,correction:0});
+const describeKinds=kinds=>"새 단어 "+kinds.new+"회 · 정기 복습 "+kinds.review+"회 · 재시도 "+kinds.correction+"회";
 
 function paintHistory(snapshot,now){
   const panel=document.querySelector("#study-history");
   panel.hidden=snapshot.events.length===0;
   if(panel.hidden)return;
   const today=day(now),first=today-6,counts=Array(7).fill(0);
-  const seen=new Set();
-  let sessions=new Set(),reviews=0,recalled=0;
+  const kinds=emptyKinds(),attempts=new Map(),sessions=new Set();
+  for(const {kind,payload} of snapshot.world.journal){
+    if(kind==="reward")attempts.set(payload.eventId,payload.attemptKind);
+  }
+  let recalled=0;
   for(const [index,event] of snapshot.events.entries()){
     const offset=day(event.occurredAtMs)-first;
     if(offset>=0&&offset<7){
       counts[offset]++;
       sessions.add(snapshot.audits[index].sessionId);
-      if(seen.has(event.cardId)){reviews++;if(event.grade==="good")recalled++;}
+      const kind=attempts.get(event.eventId);
+      kinds[kind]++;
+      if(kind==="review"&&event.grade==="good")recalled++;
     }
-    seen.add(event.cardId);
   }
   const max=Math.max(1,...counts);
-  const reviewSummary=reviews?"복습 자기평가에서 기억함 "+recalled+"/"+reviews+"회":"아직 복습 기록이 없습니다.";
+  const reviewSummary=kinds.review?"정기 복습 자기평가에서 기억함 "+recalled+"/"+kinds.review+"회":"아직 정기 복습 기록이 없습니다.";
   document.querySelector("#history-summary").textContent="학습 "+sessions.size+"회 · "+reviewSummary;
+  document.querySelector("#history-breakdown").textContent=describeKinds(kinds);
   document.querySelector("#history-days").replaceChildren(...counts.map((count,index)=>{
     const li=document.createElement("li");
     const label=index===6?"오늘":(6-index)+"일 전";
@@ -103,11 +110,11 @@ function sessionResult(snapshot,sessionId){
   const eventIds=new Set(attempts.map(event=>event.eventId));
   const earned=snapshot.world.ledger.reduce((total,row)=>total+(row.kind==="reward"&&eventIds.has(row.sourceId)?row.delta:0),0);
   const good=attempts.filter(event=>event.grade==="good").length;
-  const kinds={new:0,review:0,correction:0};
+  const kinds=emptyKinds();
   for(const {kind,payload} of snapshot.world.journal){
     if(kind==="reward"&&eventIds.has(payload.eventId))kinds[payload.attemptKind]++;
   }
-  const breakdown="새 단어 "+kinds.new+"회 · 정기 복습 "+kinds.review+"회 · 재시도 "+kinds.correction+"회";
+  const breakdown=describeKinds(kinds);
   return {count:attempts.length,breakdown,assessment:"기억함 "+good+"회 · 다시 학습 "+(attempts.length-good)+"회",earned};
 }
 
