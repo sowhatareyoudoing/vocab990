@@ -54,11 +54,17 @@
     <button id="world-zoom-out" aria-label="축소">−</button>
   </div>
   <button id="world-tour" hidden>기지 둘러보기</button>
+  <section id="expansion-plan" hidden aria-labelledby="expansion-title">
+    <h3 id="expansion-title">기지 외곽 지형</h3>
+    <p id="expansion-summary"></p>
+    <div id="expansion-map" aria-hidden="true"></div>
+    <div id="expansion-actions"></div>
+  </section>
   <section id="build-plan" hidden aria-label="연구소 배치">
     <div class="colony-heading"><h3>연구소 배치</h3><button id="build-rotate">방향 바꾸기</button></div>
     <p id="build-summary" role="status"></p>
     <div id="build-confirm"></div>
-    <div id="build-map" aria-label="연구소 부지 선택"></div>
+    <div class="build-map-scroll"><div id="build-map" aria-label="연구소 부지 선택"></div></div>
   </section>
   <div id="facilities" aria-label="기지 시설"></div>
   <div id="facility-actions"></div>

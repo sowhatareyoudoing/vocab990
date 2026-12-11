@@ -173,13 +173,33 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       const w=s.width*CELL,d=s.depth*CELL;
       const mat=new T.MeshStandardMaterial({color:options.manualColony?0x405371:0x354356,roughness:.95});
       // One shared geometry/material per terrain height, merged into instanced groups.
-      for(const h of [...new Set(s.terrain.flat().filter(v=>v!==null))]){const cells=[];for(let z=0;z<s.depth;z++)for(let x=0;x<s.width;x++)if(s.terrain[z][x]===h)cells.push([x,z]);if(!cells.length)continue;const tile=new T.InstancedMesh(new T.BoxGeometry(CELL-.045,h*.5+.5,CELL-.045),mat.clone(),cells.length);cells.forEach(([x,z],i)=>tile.setMatrixAt(i,new T.Matrix4().makeTranslation((x+.5)*CELL,h*.25-.25,(z+.5)*CELL)));board.add(tile);}mat.dispose();
+      const expandedColony=options.manualColony&&s.width>8;
+      for(const h of new Set(s.terrain.flat().filter(v=>v!==null))){
+        const cells=[];
+        for(let z=0;z<s.depth;z++)for(let x=0;x<s.width;x++)if(s.terrain[z][x]===h)cells.push([x,z]);
+        const tile=new T.InstancedMesh(new T.BoxGeometry(CELL-.045,h*.5+.5,CELL-.045),mat.clone(),cells.length);
+        if(expandedColony)tile.material.color.set(0xffffff);
+        const transform=new T.Matrix4(),color=new T.Color();
+        cells.forEach(([x,z],i)=>{
+          tile.setMatrixAt(i,transform.makeTranslation((x+.5)*CELL,h*.25-.25,(z+.5)*CELL));
+          if(expandedColony){
+            const ground=x<8&&z<7?0x405371:[0x645760,0x796473,0x927d87][h];
+            tile.setColorAt(i,color.set(ground).multiplyScalar(.91+((x*43+z*31)%7)*.025));
+          }
+        });
+        board.add(tile);
+      }
+      mat.dispose();
       scene.add(board);
       if(options.manualColony){
-        board.add(lunarRim(w,d,CELL));
+        board.add(lunarRim(w,d,CELL,s.width>8?s.terrain:null));
         board.traverse(mesh=>{if(mesh.isMesh)mesh.receiveShadow=true;});
         sun.target.position.set(w/2,0,d/2);
         scene.add(sun.target);
+        const radius=Math.max(w,d)*17/32;
+        Object.assign(sun.shadow.camera,{left:-radius,right:radius,top:radius,bottom:-radius});
+        sun.shadow.camera.updateProjectionMatrix();
+        renderer.shadowMap.needsUpdate=true;
       }
       resetCamera();
     }

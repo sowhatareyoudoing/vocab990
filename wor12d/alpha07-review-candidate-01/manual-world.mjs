@@ -1,17 +1,26 @@
-import {project} from "../alpha-world/adapter.mjs";
+import {expansionCost,EXPANSION,project} from "../alpha-world/adapter.mjs";
 import assets from "../alpha-world/assets.json" with {type:"json"};
 import {TERRAIN,footprint} from "../world-04/catalog.mjs";
 import {NAMES} from "../pwa-preview-integrated-01/projection.mjs";
 import {upgradeOption} from "../alpha02-world-01/upgrade.mjs";
 import {createPreview,researchSites} from "./world-preview.mjs";
 
-export function attachWorld(onError,onPanelChange) {
+export function attachWorld(onError,onPanelChange,allowExpansion=false) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
   const tourButton=get("world-tour");
   const facilities=get("facilities"), actions=get("facility-actions"), camera=get("world-camera");
   const result=get("world-result"),colony=get("colony");
   const planner=get("build-plan"), map=get("build-map"), summary=get("build-summary"), confirm=get("build-confirm");
+  const expansion=get("expansion-plan"), expansionActions=get("expansion-actions"), expansionSummary=get("expansion-summary");
+  if(allowExpansion){
+    const tiles=TERRAIN.flatMap((row,z)=>row.map((height,x)=>{
+      const tile=document.createElement("span");
+      if(height!==null)tile.className=x<8&&z<7?"settled":"rim-"+height;
+      return tile;
+    }));
+    get("expansion-map").append(...tiles);
+  }
   const tabs=[["home","dashboard"],["study","study"],["world","colony"]];
   const preview=createPreview();
   let renderer, view, selected, perform, worldRevision, busy=false, touring=false;
@@ -27,7 +36,7 @@ export function attachWorld(onError,onPanelChange) {
     try{
       if(await perform(intent)){
         preview.clear();
-        result.textContent=intent.kind==="build"?"연구소 건설 완료":"시설 업그레이드 완료";
+        result.textContent={build:"연구소 건설 완료",expand:"12 × 12 외곽 지형 확보",upgrade:"시설 업그레이드 완료"}[intent.kind];
       }
     }
     catch(error){perform=null;onError(error);}
@@ -68,6 +77,7 @@ export function attachWorld(onError,onPanelChange) {
       ()=>change({kind:"build",...site}),!perform||busy||credits<10).className="primary";
     control(confirm,"배치 닫기",()=>{preview.clear();paint()},busy);
     map.style.setProperty("--columns",width);
+    map.classList.toggle("wide-map",width>8);
     const cells=Array.from({length:width*depth},(_,index)=>{
       const x=index%width,z=Math.floor(index/width);
       const cell=document.createElement("button");
@@ -90,20 +100,33 @@ export function attachWorld(onError,onPanelChange) {
   function paint(){
     const {world,credits}=view;
     const visual=preview.view(view,selected,true);
+    const expanding=preview.get()?.kind==="expand";
     const site=preview.get()?.kind==="build"?preview.get().site:null;
     paintPlanner(site);
+    expansion.hidden=!expanding;
+    expansionActions.replaceChildren();
+    if(expanding){
+      const shortfall=Math.max(0,expansionCost-credits);
+      expansionSummary.textContent="8 × 7에서 12 × 12로 확장합니다. 기존 시설은 제자리에 유지됩니다.";
+      control(expansionActions,shortfall?"확장까지 "+shortfall+" Credits":"외곽 지형 확보 · "+expansionCost+" Credits",
+        ()=>change({kind:"expand"}),!perform||busy||shortfall>0).className="primary";
+      control(expansionActions,"지형 미리보기 닫기",()=>{preview.clear();paint();},busy);
+    }
     if(renderer&&(drawnWorld!==world || drawnSelection!==selected || drawnDraft!==preview.get())){
       renderer.update(visual.world,selected,visual.draft,Boolean(visual.draft));
       drawnWorld=world;drawnSelection=selected;drawnDraft=preview.get();
     }
     const building=world.buildings.find(b=>b.id===selected);
-    label.textContent=(preview.get()?visual?.description:null)??(building?NAMES[building.type]+" · Lv."+building.level:world.buildings.length+"개 시설")+" · "+credits+" Credits";
+    label.textContent=(preview.get()?visual?.description:null)??(building?NAMES[building.type]+" · Lv."+building.level:world.width+" × "+world.depth+" · "+world.buildings.length+"개 시설")+" · "+credits+" Credits";
     facilities.replaceChildren();
     for(const b of world.buildings){
       const pick=control(facilities,NAMES[b.type]+" "+b.level,()=>select(b.id));
       pick.dataset.model=b.model;pick.setAttribute("aria-pressed",String(selected===b.id));
     }
     actions.replaceChildren();
+    if(allowExpansion&&world.width<EXPANSION.width&&!expanding&&!site){
+      control(actions,"외곽 지형 살펴보기",()=>{selected=null;preview.expand(view);paint();expansion.scrollIntoView({block:"nearest"});},busy);
+    }
     const defaultPlot=sitesFor(0)[0]??sitesFor(1)[0];
     if(defaultPlot&&!site)control(actions,"연구소 부지 선택",()=>placeDraft(defaultPlot),busy);
     if(building){
@@ -115,7 +138,7 @@ export function attachWorld(onError,onPanelChange) {
         control(actions,"Lv."+(building.level+1)+" 업그레이드 · "+upgrade.cost+" Credits",()=>change({kind:"upgrade",instanceId:selected}),!perform||busy||!upgrade.enabled);
       }
     }
-    if(preview.get()&&!site)control(actions,"미리보기 닫기",()=>{preview.clear();paint()});
+    if(preview.get()&&!site&&!expanding)control(actions,"미리보기 닫기",()=>{preview.clear();paint()});
   }
   function select(id){selected=id;preview.clear();paint()}
   function fallback(){
@@ -173,7 +196,7 @@ export function attachWorld(onError,onPanelChange) {
   function draw(snapshot,command){
     perform=command;
     if(worldRevision!==snapshot.world.revision){
-      const w=project(snapshot.world,assets);
+      const w=project(snapshot.world,assets,allowExpansion);
       worldRevision=snapshot.world.revision;
       view={credits:w.credits,time:{status:"eligible-time"},world:{
         width:w.width,depth:w.depth,terrain:TERRAIN.slice(0,w.depth).map(row=>row.slice(0,w.width)),

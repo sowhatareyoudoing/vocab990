@@ -71,20 +71,29 @@
 #catalog-switch[hidden]{display:none}
 #catalog-switch a{color:#c7d9ef}
 #catalog-switch a[href="?deck=beta"]{background:#233656;border-color:#6483a9;color:#ecf5ff}
-#build-plan{margin:14px 0 0;padding:12px;border-radius:14px;background:#111e32}
-#build-plan[hidden]{display:none}
-#build-plan h3{margin:0;font-size:.95rem}
-#build-plan p{font-size:.8rem;color:#bbd1ed}
+#build-plan,#expansion-plan{margin:14px 0 0;padding:12px;border-radius:14px;background:#111e32}
+#build-plan[hidden],#expansion-plan[hidden]{display:none}
+#build-plan h3,#expansion-plan h3{margin:0;font-size:.95rem}
+#build-plan p,#expansion-plan p{font-size:.8rem;color:#bbd1ed}
+#expansion-map{display:grid;width:min(100%,200px);grid-template-columns:repeat(12,1fr);gap:2px;margin:10px auto 16px}
+#expansion-map span{aspect-ratio:1;border-radius:2px}
+#expansion-map .settled{background:#446182}
+#expansion-map .rim-0{background:#8b6d62}
+#expansion-map .rim-1{background:#a88370}
+#expansion-map .rim-2{background:#bb9c87}
+.build-map-scroll{overflow-x:auto}
 #build-map{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:3px}
+#build-map.wide-map{min-width:calc(var(--columns) * 44px + (var(--columns) - 1) * 3px)}
 #build-map button{margin:0;padding:0;min-height:36px;border-radius:5px;background:#172338;border-color:#263c57}
+#build-map.wide-map button{min-height:44px}
 #build-map button:disabled{opacity:1}
 #build-map button.plot-free{background:#203b4c;border-color:#4a7583;color:#bfefee}
 #build-map button.plot-occupied{background:#2d3c52}
 #build-map button.plot-blocked{background:#0d1422}
 #build-map button.plot-selected{background:#324b22;border-color:#b3e65c;color:#dbff9b}
-#build-confirm{display:flex;gap:6px;margin:6px 0 12px}
-#build-confirm button{font-size:.8rem;margin:0;padding:6px 9px}
-#build-confirm .primary{flex:1}
+#build-confirm,#expansion-actions{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+#build-confirm button,#expansion-actions button{font-size:.8rem;margin:0;padding:6px 9px}
+#build-confirm .primary,#expansion-actions .primary{flex:1}
 #word-journal{margin:16px 0 0;padding:0;border-top:1px solid #344663}
 #word-journal label{font-size:.8rem}
 #word-filter{color:#e6eefc;background:#0f1929;border:1px solid #465d7a;border-radius:8px;min-height:44px;padding:8px;margin:6px 0 0}

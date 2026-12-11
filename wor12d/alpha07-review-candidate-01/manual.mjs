@@ -51,7 +51,8 @@ async function start() {
     document.querySelector("#clock-tools").hidden = true;
   }
   const audio=createPronunciation();
-  const {draw:drawWorld,showPanel,canBuildResearch,explore,lock}=attachWorld(hold,audio.stop);
+  const allowExpansion=deck==="beta";
+  const {draw:drawWorld,showPanel,canBuildResearch,explore,lock}=attachWorld(hold,audio.stop,allowExpansion);
   lockWorld=lock;
   const completionWorld=document.querySelector("#completion-world");
   completionWorld.onclick=explore;
@@ -146,7 +147,7 @@ async function start() {
   async function save(next) {
     if(saving)return false;
     saving=true;
-    for(const control of document.querySelectorAll("#actions button,#study-finish,#facility-actions button,#build-confirm button"))control.disabled=true;
+    for(const control of document.querySelectorAll("#actions button,#study-finish,#facility-actions button,#build-confirm button,#expansion-actions button"))control.disabled=true;
     try{await persist(next);return true;}
     finally{saving=false;}
   }
@@ -274,7 +275,7 @@ async function start() {
         ? {kind:"build",instanceId:"bld_"+cmd.slice(4),typeId:"research",x:intent.x,z:intent.z,turn:intent.turn}
         : intent;
       const command=payload(order,cmd);
-      checkNew(s.world,command);
+      checkNew(s.world,command,allowExpansion);
       return save(stage(s,aggregateCommand(command,s.world.revision)));
     };
     drawWorld(s,!locked&&!s.pending?place:null);

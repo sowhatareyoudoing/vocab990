@@ -180,8 +180,22 @@ function fieldFacility(type,level,bounds){
   });
 }
 
-export function lunarRim(w,d,cell){
+export function lunarRim(w,d,cell,terrain){
   return voxelGroup(box=>{
+    if(terrain){
+      for(let z=0;z<terrain.length;z++){
+        const row=terrain[z];
+        const left=row.findIndex(value=>value!==null);
+        const right=row.findLastIndex(value=>value!==null)+1;
+        if(left<0)continue;
+        const width=(right-left)*cell,cx=(left+right)*cell/2,cz=(z+.5)*cell;
+        box("rock",cx,-1.36,cz,width+.65,1.02,cell+.26,.12);
+        box("gravel",cx,-.63,cz,width+.35,.31,cell+.13,.08);
+        box("rock",left*cell-.35,-.62,cz,.48,.38,.91+(z%4)*.23,.08);
+        box("gravel",right*cell+.27,-.53,cz,.36,.25,.84+(z%3)*.4,.08);
+      }
+      return;
+    }
     // Rock supports hang below the board and never occupy a buildable cell.
     box("rock",w/2,-1.43,d/2,w+.9,1.14,d+.9,.12);
     box("gravel",w/2,-.73,d/2,w+.60,.37,d+.60,.08);
