@@ -1,5 +1,6 @@
 const DAY=86400000;
 const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"short",timeZone:"Asia/Seoul"});
+const hour=new Intl.DateTimeFormat("ko",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"});
 const get=id=>document.getElementById("dashboard-"+id);
 const day=value=>Math.floor((value+9*3600000)/DAY);
 
@@ -33,32 +34,43 @@ function paintHistory(snapshot,now){
 }
 
 export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
-  const due=plan.reviewCardIds.length+(plan.dueBacklog??0),fresh=plan.newCardIds.length;
+  const ready=plan.reviewCardIds.length,waiting=plan.dueBacklog??0;
+  const due=ready+waiting,fresh=plan.newCardIds.length;
   const learned=Object.keys(snapshot.states).length;
   get("due").textContent=locked?"—":due;
   get("new").textContent=locked?"—":fresh;
   get("learned").textContent=learned+" / "+total;
   get("summary").textContent=locked?"저장한 학습 기록을 볼 수 있습니다.":
     snapshot.pending?"이어서 회상할 단어가 있습니다.":
-    due?"복습할 단어부터 학습합니다.":
+    ready?"복습할 단어부터 학습합니다.":
+    waiting?(plan.remainingSession===0?"이번 학습의 회상 한도에 도달했습니다.":"오늘의 복습 한도에 도달했습니다."):
     fresh?"오늘 배울 새 단어가 있습니다.":"지금 예정된 학습을 마쳤습니다.";
   get("start").textContent=locked?"학습 기록 보기":
-    snapshot.session?(snapshot.pending||due||fresh?"학습 이어서 하기":"완료 화면 보기"):"학습 열기";
+    snapshot.session?(snapshot.pending||ready||fresh?"학습 이어서 하기":"완료 화면 보기"):"학습 열기";
   const dates=new Map();
   const today=day(now);
   for(const {due} of Object.values(snapshot.states)){
     const index=day(due);
     if(index<today || due<=now)continue;
-    dates.set(index,(dates.get(index)||0)+1);
+    const entry=dates.get(index)??{count:0,earliest:due};
+    entry.count++;entry.earliest=Math.min(entry.earliest,due);
+    dates.set(index,entry);
   }
   const entries=[...dates].sort((a,b)=>a[0]-b[0]).slice(0,3);
-  const rows=entries.map(([index,count])=>{
+  function scheduleRow(when,count){
     const li=document.createElement("li");
-    const when=index===today?"오늘 중":index===today+1?"다음 학습일":timed?date.format(new Date(index*DAY)):(index-today)+"일 뒤";
     const label=document.createElement("span");label.textContent=when;
     const amount=document.createElement("strong");amount.textContent=count+"개";
-    li.append(label,amount);return li;
+    li.append(label,amount);
+    return li;
+  }
+  const rows=entries.map(([index,{count,earliest}])=>{
+    const when=index===today?(timed?"오늘 "+hour.format(earliest)+"부터":"오늘 중"):
+      index===today+1?(timed?"내일":"다음 학습일"):
+      timed?date.format(index*DAY):(index-today)+"일 뒤";
+    return scheduleRow(when,count);
   });
+  if(due)rows.unshift(scheduleRow("복습 대기",due));
   if(locked||!rows.length){
     const li=document.createElement("li");
     li.textContent=locked?"읽기 전용 기록의 복습 일정은 표시하지 않습니다.":"예정된 복습이 없습니다.";
