@@ -89,8 +89,9 @@ export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
   const lastSession=document.querySelector("#last-session");
   lastSession.hidden=!previousSession||previousSession===snapshot.session?.id;
   if(!lastSession.hidden){
-    const {count,assessment,earned}=sessionResult(snapshot,previousSession);
+    const {count,breakdown,assessment,earned}=sessionResult(snapshot,previousSession);
     document.querySelector("#last-session-assessment").textContent="회상 "+count+"회 · "+assessment;
+    document.querySelector("#last-session-breakdown").textContent=breakdown;
     document.querySelector("#last-session-credit").textContent="기지 건설 자원 +"+earned+" Credits";
   }
   paintHistory(snapshot,now);
@@ -102,13 +103,19 @@ function sessionResult(snapshot,sessionId){
   const eventIds=new Set(attempts.map(event=>event.eventId));
   const earned=snapshot.world.ledger.reduce((total,row)=>total+(row.kind==="reward"&&eventIds.has(row.sourceId)?row.delta:0),0);
   const good=attempts.filter(event=>event.grade==="good").length;
-  return {count:attempts.length,assessment:"기억함 "+good+"회 · 다시 학습 "+(attempts.length-good)+"회",earned};
+  const kinds={new:0,review:0,correction:0};
+  for(const {kind,payload} of snapshot.world.journal){
+    if(kind==="reward"&&eventIds.has(payload.eventId))kinds[payload.attemptKind]++;
+  }
+  const breakdown="새 단어 "+kinds.new+"회 · 정기 복습 "+kinds.review+"회 · 재시도 "+kinds.correction+"회";
+  return {count:attempts.length,breakdown,assessment:"기억함 "+good+"회 · 다시 학습 "+(attempts.length-good)+"회",earned};
 }
 
 export function paintCompletion(snapshot){
-  const {count,assessment,earned}=sessionResult(snapshot,snapshot.session.id);
+  const {count,breakdown,assessment,earned}=sessionResult(snapshot,snapshot.session.id);
   document.querySelector("#completion-recall").textContent="회상 "+count+"회";
   document.querySelector("#completion-assessment").textContent=assessment;
+  document.querySelector("#completion-breakdown").textContent=breakdown;
   document.querySelector("#completion-credit").textContent="기지 건설 자원 +"+earned+" Credits";
   document.querySelector("#completion").hidden=false;
 }
