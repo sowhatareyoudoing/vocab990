@@ -79,13 +79,26 @@ async function start() {
   if(localSupplement&&!timed){
     const nav=document.querySelector("#catalog-switch");
     nav.hidden=false;
-    if(deck!=="beta"){
-      const full=document.createElement("a");
-      full.href="?deck=beta";full.textContent="전체 어휘 72개";nav.append(full);
-    }
-    for(const [name,title] of reviewDecks){
-      if(name===deck)continue;
-      const link=document.createElement("a");link.href=name?"?deck="+name:"?";link.textContent=title;nav.append(link);
+    for(const [label,items] of [
+      ["기존 학습 묶음",[["beta","전체 어휘 72개"],...reviewDecks.slice(0,3)]],
+      ["신규 어휘 검토",reviewDecks.slice(3)]
+    ]){
+      const group=document.createElement("div");
+      group.className="catalog-group";
+      group.setAttribute("role","group");
+      group.setAttribute("aria-label",label);
+      const heading=document.createElement("p");
+      heading.textContent=label;
+      group.append(heading);
+      for(const [name,title] of items){
+        const current=name===deck;
+        const item=document.createElement(current?"span":"a");
+        item.textContent=title;
+        if(current)item.setAttribute("aria-current","page");
+        else item.href=name?"?deck="+name:"?";
+        group.append(item);
+      }
+      nav.append(group);
     }
     if(deck)document.querySelector("header p").textContent=total+"개 어휘 · 가상 시각";
     for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:slotQuery();

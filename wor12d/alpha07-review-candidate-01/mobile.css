@@ -73,8 +73,11 @@
 #last-session h3{margin:0 0 6px}
 #last-session p{margin:5px 0 0;font-size:.8rem;color:#c4d5ed}
 #last-session #last-session-credit{color:#d8eea2}
-.catalog-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.catalog-links a{border:1px solid #456082;border-radius:10px;padding:8px 12px;min-height:40px}
+.catalog-links{display:grid;gap:10px;margin-top:14px}
+.catalog-group{display:flex;flex-wrap:wrap;gap:6px}
+.catalog-group p{width:100%;margin:0;font-size:.75rem;color:#aec4e0}
+.catalog-group a,.catalog-group [aria-current]{display:inline-flex;align-items:center;border:1px solid #456082;border-radius:10px;padding:6px 10px;min-height:44px;font-size:.83rem}
+.catalog-group [aria-current]{background:#233656;border-color:#8ca7cc;color:#ecf5ff;font-weight:650}
 #study-history{margin:18px 0 0;padding:12px 0 0;border:0;border-top:1px solid #2c3e57;border-radius:0;background:none}
 #study-history h3{margin-top:0}
 #history-summary,#history-breakdown{color:#b3c6df;font-size:.81rem}
@@ -86,7 +89,6 @@
 #catalog-switch{position:static;background:transparent;padding:0;border:0;justify-content:flex-start}
 #catalog-switch[hidden]{display:none}
 #catalog-switch a{color:#c7d9ef}
-#catalog-switch a[href="?deck=beta"]{background:#233656;border-color:#6483a9;color:#ecf5ff}
 #build-plan,#expansion-plan{margin:14px 0 0;padding:12px;border-radius:14px;background:#111e32}
 #build-plan[hidden],#expansion-plan[hidden]{display:none}
 #build-plan h3,#expansion-plan h3{margin:0;font-size:.95rem}
