@@ -2,7 +2,7 @@ import "./mobile.css";
 import "./device-review/device.css";
 import raw from "./pilot-package.json?raw";
 import {paintDashboard,paintCompletion} from "./dashboard.mjs";
-import {attachWordJournal,whenDue} from "./word-journal.mjs";
+import {attachWordJournal,markedExample,whenDue} from "./word-journal.mjs";
 import {createPronunciation} from "./pronunciation.mjs";
 import {openPr80Simulation,openLocalSupplement,ATTEMPT_TTL,OFFSET} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
@@ -396,11 +396,7 @@ async function start() {
       const {cue,instructionKo} = lesson.view();
       const heading = document.createElement("h2"); heading.textContent = cue.headword;
       heading.lang="en";
-      const context = document.createElement("p");
-      context.lang="en";
-      const target = document.createElement("mark");
-      target.textContent = cue.contextEn.slice(cue.target.start,cue.target.end);
-      context.append(cue.contextEn.slice(0,cue.target.start),target,cue.contextEn.slice(cue.target.end));
+      const context=markedExample(cue);
       const hint = document.createElement("small"); hint.textContent = instructionKo;
       card.append(heading,context,hint,audio.controls(cue.headword,cue.contextEn));
       if (!s.pending) {

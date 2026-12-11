@@ -4,6 +4,15 @@ const time=new Intl.DateTimeFormat("ko",{hour:"numeric",minute:"2-digit",timeZon
 const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"short",timeZone:"Asia/Seoul"});
 const parts={noun:"명사",verb:"동사",adjective:"형용사",adverb:"부사"};
 
+export function markedExample({contextEn,target:{start,end}}){
+  const example=document.createElement("p");
+  example.lang="en";
+  const mark=document.createElement("mark");
+  mark.textContent=contextEn.slice(start,end);
+  example.append(contextEn.slice(0,start),mark,contextEn.slice(end));
+  return example;
+}
+
 export function whenDue(due,now,timed){
   if(due<=now)return "복습 대기";
   const days=Math.floor((due+KOREA_OFFSET)/DAY)-Math.floor((now+KOREA_OFFSET)/DAY);
@@ -50,9 +59,10 @@ export function attachWordJournal(trial,audio){
       const li=document.createElement("li"), entry=document.createElement("details");
       const heading=document.createElement("summary");
       const word=element("strong",cue.headword),due=element("small",readOnly?"저장된 단어":whenDue(state.due,now,timed));
+      word.lang="en";
       heading.append(word,due);
       const first=element("p",(parts[cue.pos]??cue.pos)+" · "+reveal.displayGlossKo);
-      const example=element("p",cue.contextEn);
+      const example=markedExample(cue);
       const translation=element("small",reveal.exampleKo);
       const history=element("p","자기평가 · "+(state.lastGrade==="good"?"기억함":"다시 학습")+" · 회상 "+state.reps+"회");
       history.className="word-history";
