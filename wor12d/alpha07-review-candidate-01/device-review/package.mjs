@@ -4,6 +4,16 @@ import {createHash} from "node:crypto";
 import {fileURLToPath} from "node:url";
 const source=path.dirname(fileURLToPath(import.meta.url)), out=path.resolve(source,"../device-dist");
 const sha=data=>createHash("sha256").update(data).digest("hex");
+if(process.env.VITE_DEVICE_REVIEW_ORIGIN){
+ const pins=JSON.parse(await fs.readFile(path.resolve(source,"../../lexicon/candidate-pins.json"),"utf8"));
+ const markers=Object.entries(pins).flatMap(([file,{pin}])=>[file,pin]);
+ for(const name of await fs.readdir(out,{recursive:true})){
+   if(/(?:^|[\\/])candidate-deck[-.]/.test(name))throw Error("Candidate module in hosted output: "+name);
+   if(!/\.(?:html|m?js|json|map)$/i.test(name))continue;
+   const body=await fs.readFile(path.join(out,name),"utf8");
+   if(markers.some(marker=>body.includes(marker)))throw Error("Candidate data in hosted output: "+name);
+ }
+}
 const v3=await fs.readFile(process.argv[2]);
 if(sha(v3)!=="daa4cb23bcb2d3fcd965e704aa29cc04df022b153b3ddfae709bcf606bf5af2e")throw Error("V3 pin");
 await fs.writeFile(path.join(out,"models/candidate-research-l1-v3.glb"),v3);
