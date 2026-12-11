@@ -1,6 +1,7 @@
 import {readdir,readFile} from "node:fs/promises";
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
+import {candidateIdentity} from "./candidate-identity.mjs";
 
 const load=async path=>JSON.parse(await readFile(new URL(path,import.meta.url),"utf8"));
 const app="../alpha07-review-candidate-01/";
@@ -38,10 +39,29 @@ const files=(await readdir(new URL(".",import.meta.url)))
 const paths=[...new Set([...files,...process.argv.slice(2)].map(path=>new URL(path,import.meta.url).href))];
 assert.ok(paths.length>0,"no candidate batches");
 const pins=await load("./candidate-pins.json");
-for(const [file,pin] of Object.entries(pins)){
+const occupied=new Set();
+for(const {content:{identity:{lexemeId,senseId,provisionalCardId}}} of pilot.cards){
+  for(const id of [lexemeId,senseId,provisionalCardId])occupied.add(id);
+}
+for(const {lexemeId,senseId} of supplements.flat()){
+  for(const id of [lexemeId,senseId,"crd_"+senseId.slice(4)])occupied.add(id);
+}
+const namespaces=new Set();
+for(const [file,{namespace,pin}] of Object.entries(pins)){
   assert.ok(files.includes(file),file+": missing pinned batch");
+  assert.match(namespace,/^[0-9a-f]{4}$/);
+  assert.ok(!namespaces.has(namespace),file+": reused ID namespace");
+  namespaces.add(namespace);
   const bytes=await readFile(new URL(file,import.meta.url));
   assert.equal(createHash("sha256").update(bytes).digest("hex"),pin,file+": pinned batch changed");
+  const {entries}=JSON.parse(bytes.toString("utf8"));
+  assert.equal(entries.length,12,file+": pinned batch size");
+  for(const index of entries.keys()){
+    for(const id of Object.values(candidateIdentity(namespace,index))){
+      assert.ok(!occupied.has(id),file+": existing ID "+id);
+      occupied.add(id);
+    }
+  }
 }
 let checked=0;
 for(const path of paths){

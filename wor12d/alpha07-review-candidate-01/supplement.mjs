@@ -28,7 +28,7 @@ function makeTrial(profile,hash,rows,size){
     const start=row.exampleEn.indexOf(row.target);
     if(start<0||start!==row.exampleEn.lastIndexOf(row.target))throw Error("supplement-target");
     const binding={
-      lexemeId:row.lexemeId,senseId:row.senseId,cardId:"crd_"+row.senseId.slice(4),
+      lexemeId:row.lexemeId,senseId:row.senseId,cardId:row.cardId??"crd_"+row.senseId.slice(4),
       promptKind:"recognition",contentRevision:1
     };
     if(cards.has(binding.cardId))throw Error("supplement-card-collision");
