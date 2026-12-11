@@ -21,6 +21,10 @@ import {deviceStore,validateDevice,packDevice,unpackDevice,committedReservation}
 const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(location.search).get("clock")==="device";
 const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
 const requestedDeck=new URLSearchParams(location.search).get("deck");
+const reviewDecks=[
+  [null,"기본 24"],["supplement","일상 8"],["daily","생활 16"],
+  ["candidates","신규 어휘 검토 24"],["topic-candidates","이동·요리 어휘 검토 24"]
+];
 const deck=localSupplement&&
   (requestedDeck==="beta"||!timed&&["supplement","daily","candidates","topic-candidates"].includes(requestedDeck))?requestedDeck:null;
 const keyPrefix=deck?(timed?"beta-device":deck):null;
@@ -78,7 +82,7 @@ async function start() {
       const full=document.createElement("a");
       full.href="?deck=beta";full.textContent="전체 어휘 72개";nav.append(full);
     }
-    for(const [name,title] of [[null,"기본 24"],["supplement","일상 8"],["daily","생활 16"],["candidates","신규 어휘 검토 24"],["topic-candidates","이동·요리 어휘 검토 24"]]){
+    for(const [name,title] of reviewDecks){
       if(name===deck)continue;
       const link=document.createElement("a");link.href=name?"?deck="+name:"?";link.textContent=title;nav.append(link);
     }
@@ -110,6 +114,9 @@ async function start() {
     }
   }
   const output = document.querySelector("#backup-message");
+  const deckLabel=deck==="beta"?"전체 어휘 72개":reviewDecks.find(([name])=>name===deck)[1];
+  document.querySelector("#backup-context").textContent=
+    [deckLabel,timed?"기기 시각":"가상 시각",restored?"조회 슬롯":"학습 슬롯"].join(" · ");
   const transfer = document.querySelector("#backup-text");
   const importFile = document.querySelector("#import-file");
   let backupInputRevision=0;
