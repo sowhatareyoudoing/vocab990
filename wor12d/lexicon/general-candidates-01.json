@@ -1,0 +1,19 @@
+{
+  "source": "original-in-repository",
+  "review": "author-reviewed",
+  "admission": "internal-candidate",
+  "entries": [
+    ["appointment", "noun", "예약된 만남", "I have a dentist appointment on Friday.", "금요일에 치과 진료 예약이 있어요.", "appointment"],
+    ["refund", "noun", "환불금", "The store gave me a full refund.", "가게에서 전액을 환불해 주었어요.", "refund"],
+    ["receipt", "noun", "영수증", "Keep your receipt in case you need to return the shoes.", "신발을 반품해야 할 수도 있으니 영수증을 보관하세요.", "receipt"],
+    ["aisle", "noun", "통로", "We walked down the aisle between the shelves.", "우리는 선반 사이 통로를 따라 걸었어요.", "aisle"],
+    ["deadline", "noun", "마감 기한", "The deadline for the application is Monday.", "지원서 제출 마감은 월요일입니다.", "deadline"],
+    ["borrow", "verb", "빌리다", "Can I borrow your umbrella until tomorrow?", "내일까지 우산을 빌려도 될까요?", "borrow"],
+    ["unplug", "verb", "플러그를 뽑다", "Please unplug the heater before you leave.", "나가기 전에 난방기 플러그를 뽑아 주세요.", "unplug"],
+    ["postpone", "verb", "연기하다", "We had to postpone the picnic because of the rain.", "비 때문에 소풍을 미뤄야 했어요.", "postpone"],
+    ["portable", "adjective", "휴대할 수 있는", "We brought a portable speaker to the picnic.", "우리는 소풍에 휴대용 스피커를 가져갔어요.", "portable"],
+    ["affordable", "adjective", "가격이 부담스럽지 않은", "We found an affordable hotel near the station.", "역 근처에서 가격이 부담스럽지 않은 호텔을 찾았어요.", "affordable"],
+    ["overnight", "adverb", "하룻밤 동안", "Leave the dough in the fridge overnight.", "반죽을 하룻밤 동안 냉장고에 넣어 두세요.", "overnight"],
+    ["roughly", "adverb", "대략", "The walk takes roughly twenty minutes.", "걸어서 대략 20분 걸려요.", "roughly"]
+  ]
+}

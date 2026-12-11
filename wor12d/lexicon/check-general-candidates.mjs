@@ -1,0 +1,33 @@
+import {readFile} from "node:fs/promises";
+import assert from "node:assert/strict";
+
+const load=async path=>JSON.parse(await readFile(new URL(path,import.meta.url),"utf8"));
+const app="../alpha07-review-candidate-01/";
+const [pilot,...supplements]=await Promise.all(
+  ["pilot-package.json","supplement-8.json","daily-16.json","beta-24.json"].map(name=>load(app+name))
+);
+const heads=new Set([
+  ...pilot.cards.map(card=>card.content.cue.headword),
+  ...supplements.flat().map(card=>card.headword)
+].map(head=>head.normalize("NFKC").toLowerCase()));
+const batch=await load(process.argv[2]??"./general-candidates-01.json");
+assert.equal(batch.source,"original-in-repository");
+assert.equal(batch.review,"author-reviewed");
+assert.equal(batch.admission,"internal-candidate");
+assert.ok(Array.isArray(batch.entries)&&batch.entries.length>0);
+const parts=new Set(["noun","verb","adjective","adverb"]);
+for(const entry of batch.entries){
+  assert.ok(Array.isArray(entry)&&entry.length===6);
+  assert.ok(entry.every(value=>typeof value==="string"&&value.trim()===value&&value.length>0));
+  const [head,pos,meaning,example,translation,target]=entry;
+  assert.match(head,/^[a-z]+(?:[- ][a-z]+)*$/);
+  assert.ok(parts.has(pos),head+": part of speech");
+  assert.ok(!heads.has(head),head+": duplicate headword");
+  heads.add(head);
+  assert.match(meaning,/[가-힣]/);
+  assert.match(translation,/[가-힣]/);
+  assert.match(target,/^[A-Za-z]+(?:[- ][A-Za-z]+)*$/);
+  const hits=example.match(new RegExp("\\b"+target+"\\b","g"))??[];
+  assert.equal(hits.length,1,head+": target must occur once as a whole expression");
+}
+console.log(`Checked ${batch.entries.length} internal candidates against ${pilot.cards.length+supplements.flat().length} existing cards`);
