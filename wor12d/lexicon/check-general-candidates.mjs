@@ -1,5 +1,6 @@
 import {readdir,readFile} from "node:fs/promises";
 import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
 
 const load=async path=>JSON.parse(await readFile(new URL(path,import.meta.url),"utf8"));
 const app="../alpha07-review-candidate-01/";
@@ -29,6 +30,12 @@ const files=(await readdir(new URL(".",import.meta.url)))
   .filter(name=>/^general-candidates-\d+\.json$/.test(name)).sort();
 const paths=[...new Set([...files,...process.argv.slice(2)].map(path=>new URL(path,import.meta.url).href))];
 assert.ok(paths.length>0,"no candidate batches");
+const pins=await load("./candidate-pins.json");
+for(const [file,pin] of Object.entries(pins)){
+  assert.ok(files.includes(file),file+": missing pinned batch");
+  const bytes=await readFile(new URL(file,import.meta.url));
+  assert.equal(createHash("sha256").update(bytes).digest("hex"),pin,file+": pinned batch changed");
+}
 let checked=0;
 for(const path of paths){
   const batch=await load(path);
