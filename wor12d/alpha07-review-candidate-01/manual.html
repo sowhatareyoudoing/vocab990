@@ -84,7 +84,8 @@
     <div class="colony-heading"><h3>연구소 배치</h3><button id="build-rotate">방향 바꾸기</button></div>
     <p id="build-summary" role="status"></p>
     <div id="build-confirm"></div>
-    <div class="build-map-scroll"><div id="build-map" aria-label="연구소 부지 선택"></div></div>
+    <p id="build-legend">◆ 선택한 부지 · · 배치 가능 · ■ 시설 · × 배치 불가</p>
+    <div class="build-map-scroll"><div id="build-map" role="group" aria-label="연구소 부지 선택" aria-describedby="build-legend"></div></div>
   </section>
   <div id="facilities" aria-label="기지 시설"></div>
   <section id="facility-detail" aria-labelledby="facility-title" hidden>

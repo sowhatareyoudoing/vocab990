@@ -94,9 +94,13 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
       const anchor=site.x===x&&site.z===z;
       const footprintCell=x>=site.x&&x<site.x+w&&z>=site.z&&z<site.z+d;
       cell.className=footprintCell?"plot-selected":occupied.has(index)?"plot-occupied":terrain[z][x]===null?"plot-blocked":valid?"plot-free":"";
-      cell.textContent=anchor?"◆":valid?"·":"";
+      const blocked=terrain[z][x]===null;
+      const used=occupied.has(index);
+      cell.textContent=anchor?"◆":footprintCell?"":used?"■":blocked?"×":valid?"·":"";
       cell.disabled=!valid||busy;
       cell.setAttribute("aria-label",(z+1)+"행 "+(x+1)+"열");
+      cell.setAttribute("aria-description",footprintCell?"선택한 배치 영역":used?"시설이 있는 칸":
+        blocked?"지형 없음":valid?"배치 가능":"이 방향으로 배치 불가");
       cell.setAttribute("aria-pressed",String(anchor));
       cell.onclick=()=>{
         placeDraft({x,z,turn:site.turn});
