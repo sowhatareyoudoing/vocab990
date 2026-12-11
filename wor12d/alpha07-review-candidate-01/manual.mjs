@@ -10,6 +10,8 @@ import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 const status = document.querySelector("#status");
 const card = document.querySelector("#card");
 const actions = document.querySelector("#actions");
+const reopen = document.querySelector("#reopen");
+reopen.onclick=()=>location.reload();
 let lockWorld=()=>{};
 let stopReviewRefresh=()=>{};
 import {encode,decode,maxBytes} from "./manual-backup.mjs";
@@ -80,7 +82,7 @@ async function start() {
       if(name===deck)continue;
       const link=document.createElement("a");link.href=name?"?deck="+name:"?";link.textContent=title;nav.append(link);
     }
-    if(deck)document.querySelector("header p").textContent="내부 검토 · "+total+"개 어휘";
+    if(deck)document.querySelector("header p").textContent=total+"개 어휘 · 가상 시각";
     for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:slotQuery();
   }
   const open = indexedDB.open("wor12d-transition-01-manual-qa", 1);
@@ -96,10 +98,12 @@ async function start() {
   }
   let snapshot=timed?initial?.snapshot:initial;
   if(deviceReview){
-    const link=document.createElement("a");
-    link.href=slotQuery({clock:!timed,catalog:deck==="beta"?"beta":null});
-    link.textContent=timed?"가상 시각 슬롯 열기":"기기 시각 슬롯 열기";
-    document.querySelector("main").append(link);
+    if(!deck||deck==="beta"){
+      const link=document.querySelector("#clock-switch");
+      link.href=slotQuery({clock:!timed});
+      link.textContent=timed?"가상 시각으로 시험하기":"기기 시각으로 학습하기";
+      link.hidden=false;
+    }
     if(timed){
       document.querySelector("header p").textContent=deck==="beta"?"72개 어휘 · 기기 시각":"기기 시각 · 시험용";
       for(const a of document.querySelectorAll("details a"))a.href=a.href.includes("slot=restored")?restoredQuery:slotQuery();
@@ -107,26 +111,56 @@ async function start() {
   }
   const output = document.querySelector("#backup-message");
   const transfer = document.querySelector("#backup-text");
+  const importFile = document.querySelector("#import-file");
+  let backupInputRevision=0;
+  function backupInputChanged(){backupInputRevision++;output.textContent="";}
+  importFile.onchange=()=>{if(importFile.files.length)transfer.value="";backupInputChanged();};
+  transfer.oninput=()=>{importFile.value="";backupInputChanged();};
   document.querySelector("#export").onclick = async () => {
     try {
       const raw = timed?await packDevice(core,await read()):await encode(core,trial,await read());
+      importFile.value="";
       transfer.value = raw;
+      backupInputChanged();
       const url = URL.createObjectURL(new Blob([raw],{type:"application/json"}));
       const a = document.createElement("a");
-      a.href=url; a.download="wor12d-review-backup.json"; a.click();
+      const stamp=new Date().toISOString().replace(/\.\d+Z$/,"Z").replaceAll(":","-");
+      a.href=url;
+      a.download=["wor12d",deck??"basic",timed?"device":"virtual",stamp].join("-")+".json";
+      a.click();
       setTimeout(()=>URL.revokeObjectURL(url),60000);
       output.textContent="백업 생성 완료 · 파일 또는 아래 텍스트를 보관하세요.";
     } catch(error) { output.textContent=error.message; }
   };
+  async function readBackup(){
+    const file=importFile.files[0];
+    if(file&&file.size>maxBytes)throw Error("백업 크기 제한");
+    const raw=file?await file.text():transfer.value;
+    if(!raw.trim())throw Error("백업 파일을 선택하거나 백업 텍스트를 붙여 넣어 주세요.");
+    return timed?unpackDevice(core,raw):decode(core,trial,raw);
+  }
+  const inspectBackup=document.querySelector("#inspect-backup");
+  inspectBackup.onclick=async()=>{
+    inspectBackup.disabled=true;
+    const revision=backupInputRevision;
+    try{
+      const value=await readBackup();
+      if(revision!==backupInputRevision)return;
+      const copy=timed?value.snapshot:value;
+      const locked=timed&&value.guard!==null;
+      output.textContent=(locked?"조회 전용 백업 확인 · ":"백업 확인 · ")+
+        "학습 어휘 "+Object.keys(copy.states).length+"개 · 회상 "+copy.events.length+"회 · 시설 "+copy.world.buildings.length+"개";
+    }catch(error){if(revision===backupInputRevision)output.textContent=error.message;}
+    finally{inspectBackup.disabled=false;}
+  };
   async function restoreBackup(asPrimary){
     const restoreButton=document.querySelector(asPrimary?"#restore-empty":"#restore");
     restoreButton.disabled=true;
+    const revision=backupInputRevision;
     try {
       if(asPrimary&&(restored||snapshot!==undefined))throw Error("빈 학습 슬롯에서만 이어서 학습할 수 있습니다.");
-      const file=document.querySelector("#import-file").files[0];
-      if (file && file.size>maxBytes) throw Error("백업 크기 제한");
-      const raw=file ? await file.text() : transfer.value;
-      const recovered=timed?await unpackDevice(core,raw):await decode(core,trial,raw);
+      const recovered=await readBackup();
+      if(revision!==backupInputRevision)throw Error("선택한 백업이 바뀌었습니다. 다시 복원해 주세요.");
       if(asPrimary&&timed&&recovered.guard!==null)throw Error("미확정 기기 시각 백업은 조회 슬롯에서만 열 수 있습니다.");
       const destination=asPrimary?key:restoreKey;
       const tx=db.transaction("profiles","readwrite");
@@ -236,6 +270,7 @@ async function start() {
   }
   function paint() {
     clearTimeout(dueTimer);
+    firstAction.hidden=false;
     finishStudy.hidden=true;
     audio.stop();
     launchStudy=null;
@@ -251,8 +286,9 @@ async function start() {
       const now=timed?Date.now():epoch;
       paintDashboard(blank,core.previewPlan(blank,now),now,{total,timed,locked:restored});
       document.querySelector("#product-nav").hidden=false;
-      document.querySelector("#tab-world").disabled=true;
+      document.querySelector("#tab-world").disabled=restored;
       if (restored) { status.textContent="복원 슬롯이 비어 있습니다."; return; }
+      drawWorld(blank,null);
       status.textContent = "새 시험 슬롯";
       button("시험 슬롯 만들기", () => save(undefined));
       firstAction.textContent="오늘의 학습 시작";
@@ -273,7 +309,8 @@ async function start() {
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
     const locked = restored || (timed && initial?.guard);
     const displayedTime=locked?base:now;
-    paintDashboard(s,core.previewPlan(s,displayedTime),displayedTime,{total,timed,locked});
+    const dashboardPlan=core.previewPlan(s,displayedTime);
+    paintDashboard(s,dashboardPlan,displayedTime,{total,timed,locked});
     drawWordJournal(s,displayedTime,timed,locked);
     document.querySelector("#tab-world").disabled=false;
     const place = intent => {
@@ -314,6 +351,11 @@ async function start() {
       button("만료된 시도 취소",()=>submit({id:id(),kind:"cancel"}));return;
     }
     if (!s.session) {
+      if(timed&&!dashboardPlan.reviewCardIds.length&&!dashboardPlan.newCardIds.length){
+        firstAction.hidden=true;
+        planText.textContent=document.querySelector("#dashboard-summary").textContent;
+        return;
+      }
       launchStudy=()=>submit({id:id(),kind:"start"});
       firstAction.textContent="오늘의 학습 시작";
       button("시험 학습 시작",launchStudy);
@@ -323,7 +365,10 @@ async function start() {
     const cardId = s.pending?.cardId ?? plan.next;
     const completeStudy=async()=>{
       const saved=await submit({id:id(),kind:"end"},deviceNow(s));
-      if(saved)showPanel("home");
+      if(saved){
+        showPanel("home");
+        document.querySelector("#dashboard-title").focus({preventScroll:true});
+      }
       return saved;
     };
     if(timed&&!s.pending&&cardId){
@@ -406,6 +451,7 @@ function hold(error) {
   document.querySelector("#dashboard-start").disabled=true;
   lockWorld();
   stopReviewRefresh();
+  reopen.hidden=false;
   status.textContent = "시험 보류 · " + error.message;
 }
 start().catch(hold);

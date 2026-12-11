@@ -3,13 +3,14 @@
 <main class="mobile-review"><header><a id="home" href="index.html">홈</a><h1>WOR12D</h1><p>내부 시험 · 가상 학습 시각</p></header>
 <progress id="learned" aria-label="학습 어휘" max="24" value="0"></progress>
 <p id="status" role="status"></p>
+<button id="reopen" hidden>기록 다시 열기</button>
 <nav id="product-nav" aria-label="학습과 기지" hidden>
   <button id="tab-home" aria-controls="dashboard" aria-pressed="true">홈</button>
   <button id="tab-study" aria-controls="study" aria-pressed="false">학습</button>
   <button id="tab-world" aria-controls="colony" aria-pressed="false">기지 탐사</button>
 </nav>
 <section id="dashboard">
-  <header><div><h2>오늘의 학습</h2><p id="dashboard-summary"></p></div></header>
+  <header><div><h2 id="dashboard-title" tabindex="-1">오늘의 학습</h2><p id="dashboard-summary"></p></div></header>
   <dl id="dashboard-stats">
     <div><dt>복습 대기</dt><dd id="dashboard-due">0</dd></div>
     <div><dt>새 단어</dt><dd id="dashboard-new">0</dd></div>
@@ -17,6 +18,7 @@
   </dl>
   <button id="dashboard-start" class="primary">학습 열기</button>
   <nav id="catalog-switch" class="catalog-links" aria-label="학습 묶음" hidden></nav>
+  <a id="clock-switch" hidden></a>
   <h3>복습 일정</h3><ul id="dashboard-schedule"></ul>
   <section id="last-session" aria-labelledby="last-session-title" hidden>
     <h3 id="last-session-title">마지막 학습 결과</h3>
@@ -77,7 +79,8 @@
 </section>
 <details><summary>백업과 복원</summary><p>백업은 별도 조회 슬롯에서 열 수 있습니다. 학습 슬롯이 비어 있으면 백업에서 이어서 학습할 수 있습니다.</p>
 <button id="export" disabled>백업 내보내기</button><label>백업 파일<input type="file" id="import-file" accept=".json,application/json"></label>
-<label>백업 텍스트<textarea id="backup-text" rows="2"></textarea></label><button id="restore">별도 슬롯에 복원</button>
+<label>백업 텍스트<textarea id="backup-text" rows="2"></textarea></label><button id="inspect-backup">백업 내용 확인</button>
+<button id="restore">별도 슬롯에 복원</button>
 <button id="restore-empty" disabled>빈 학습 슬롯에 복원</button>
 <p id="backup-message" role="status"></p><a href="?">원본 슬롯</a> · <a href="?slot=restored">복원 슬롯</a></details></main>
 <aside id="clock-tools"><a href="native.html">기기 시각 시험</a> · <a href="local.html">시각 복구 시험</a><p>두 시험은 독립된 합성 슬롯을 사용합니다.</p></aside>

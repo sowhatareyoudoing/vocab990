@@ -52,6 +52,7 @@
 #dashboard-schedule li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #2c3e57;font-size:.84rem;color:#c1d1e7}
 #dashboard-world{color:#cddd9b;font-size:.8rem;margin-top:16px}
 #dashboard a{font-size:.83rem}
+#clock-switch{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:#c7d9ef}
 #completion h2{margin-top:0}
 #completion-recall{font-size:1.3rem;font-weight:700}
 #completion-assessment{color:#b8cbe6}
