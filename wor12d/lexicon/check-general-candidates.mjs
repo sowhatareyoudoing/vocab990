@@ -1,4 +1,4 @@
-import {readdir,readFile} from "node:fs/promises";
+import {readdir,readFile,writeFile} from "node:fs/promises";
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
 import {candidateIdentity} from "./candidate-identity.mjs";
@@ -36,7 +36,11 @@ function checkEntry(entry){
 }
 const files=(await readdir(new URL(".",import.meta.url)))
   .filter(name=>/^general-candidates-\d+\.json$/.test(name)).sort();
-const paths=[...new Set([...files,...process.argv.slice(2)].map(path=>new URL(path,import.meta.url).href))];
+const args=process.argv.slice(2);
+const csvFlag=args.find(arg=>arg.startsWith("--review-csv="));
+const extra=args.filter(arg=>arg!==csvFlag);
+assert.ok(extra.every(arg=>!arg.startsWith("--")),"unknown candidate-check option");
+const paths=[...new Set([...files,...extra].map(path=>new URL(path,import.meta.url).href))];
 assert.ok(paths.length>0,"no candidate batches");
 const pins=await load("./candidate-pins.json");
 const occupied=new Set();
@@ -64,6 +68,7 @@ for(const [file,{namespace,pin}] of Object.entries(pins)){
   }
 }
 let checked=0;
+const reviewRows=[];
 for(const path of paths){
   const batch=await load(path);
   assert.equal(batch.source,"original-in-repository",path);
@@ -71,7 +76,18 @@ for(const path of paths){
   assert.equal(batch.admission,"internal-candidate",path);
   assert.ok(Array.isArray(batch.entries)&&batch.entries.length>0,path);
   for(const [index,entry] of batch.entries.entries()){
-    try{checkEntry(entry);checked++;}
+    try{
+      checkEntry(entry);
+      checked++;
+      if(csvFlag){
+        const file=files.find(name=>new URL(name,import.meta.url).href===path);
+        const batchPin=pins[file];
+        if(batchPin){
+          const {senseId}=candidateIdentity(batchPin.namespace,index);
+          reviewRows.push([file,index+1,senseId,batchPin.pin,...entry,"",""]);
+        }
+      }
+    }
     catch(error){
       console.error(`${path} [${index+1}]: ${error.message}`);
       process.exitCode=1;
@@ -79,3 +95,16 @@ for(const path of paths){
   }
 }
 console.log(`Checked ${checked} internal candidates in ${paths.length} batches against ${pilot.cards.length+supplements.flat().length} existing cards`);
+if(csvFlag&&!process.exitCode){
+  const filename=csvFlag.slice("--review-csv=".length);
+  assert.ok(filename,"review CSV path required");
+  const header=["Batch","Row","Sense ID","Batch SHA-256","Headword","Part of speech","Korean gloss",
+    "English example","Korean translation","Highlighted expression","Independent review decision","Review notes"];
+  const field=value=>{
+    const text=String(value);
+    return '"'+(/^[=+@\-\t\r\n]/.test(text)?"'":"")+text.replaceAll('"','""')+'"';
+  };
+  const csv=[header,...reviewRows].map(row=>row.map(field).join(",")).join("\r\n");
+  await writeFile(filename,"\uFEFF"+csv+"\r\n",{encoding:"utf8",flag:"wx"});
+  console.log(`Exported ${reviewRows.length} pinned candidates for independent review`);
+}
