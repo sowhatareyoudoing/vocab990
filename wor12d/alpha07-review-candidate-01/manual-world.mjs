@@ -201,6 +201,9 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     if(building){
       get("facility-title").textContent=NAMES[building.type]+" · Lv."+building.level;
       get("facility-description").textContent=facilityDescriptions[building.type]??"";
+      const [columns,rows]=footprint(building.type,building.turn);
+      get("facility-location").textContent=
+        (building.z+1)+"행 "+(building.x+1)+"열 · 가로 "+columns+"칸, 세로 "+rows+"칸 · "+building.turn*90+"°";
       if(renderer)control(actions,"시설 확대",()=>renderer.focusFacility(selected));
       if(renderer)control(actions,"회전 미리보기",()=>{try{preview.rotate(view,selected);paint()}catch{label.textContent="이 위치에서는 현재 방향만 사용할 수 있습니다."}});
       const upgrade=upgradeOption(view,selected,50000);
