@@ -34,6 +34,12 @@
     <summary>학습한 단어</summary>
     <label for="word-filter">표제어 또는 뜻으로 찾기</label>
     <input id="word-filter" type="search" autocomplete="off" spellcheck="false">
+    <label for="word-review-filter">복습 상태</label>
+    <select id="word-review-filter">
+      <option value="all">전체</option>
+      <option value="due">복습 대기</option>
+      <option value="again">최근 평가가 다시 학습</option>
+    </select>
     <p id="word-count" role="status"></p>
     <ul id="word-list"></ul>
   </details>

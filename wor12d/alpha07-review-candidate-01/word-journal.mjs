@@ -15,6 +15,8 @@ export function whenDue(due,now,timed){
 export function attachWordJournal(trial,audio){
   const panel=document.querySelector("#word-journal");
   const input=document.querySelector("#word-filter"), list=document.querySelector("#word-list");
+  const reviewFilter=document.querySelector("#word-review-filter");
+  const dueOption=reviewFilter.querySelector('[value="due"]');
   const count=document.querySelector("#word-count");
   let rows=[],now=0,timed=false,readOnly=false;
   const content=new Map();
@@ -34,11 +36,15 @@ export function attachWordJournal(trial,audio){
     if(!panel.open||panel.hidden)return;
     audio.stop();
     const query=input.value.trim().toLocaleLowerCase("ko");
-    const matching=rows.filter(({cardId})=>{
+    const mode=reviewFilter.value;
+    const matching=rows.filter(({cardId,due,lastGrade})=>{
+      if(mode==="due"&&(readOnly||due>now))return false;
+      if(mode==="again"&&lastGrade!=="again")return false;
       const {cue,reveal}=getCard(cardId);
       return !query||[cue.headword,reveal.displayGlossKo].some(value=>value.toLocaleLowerCase("ko").includes(query));
     });
-    count.textContent=matching.length?"단어 "+matching.length+"개":"검색 결과가 없습니다.";
+    count.textContent=matching.length?"단어 "+matching.length+"개":
+      query?"검색 결과가 없습니다.":mode==="due"?"복습 대기 단어가 없습니다.":"다시 학습으로 평가한 단어가 없습니다.";
     list.replaceChildren(...matching.map(state=>{
       const {cue,reveal}=getCard(state.cardId);
       const li=document.createElement("li"), entry=document.createElement("details");
@@ -57,10 +63,13 @@ export function attachWordJournal(trial,audio){
     }));
   }
   input.addEventListener("input",filter);
+  reviewFilter.addEventListener("change",filter);
   panel.addEventListener("toggle",()=>{if(panel.open)filter();else audio.stop();});
   return (snapshot,at,deviceTime,locked)=>{
     rows=Object.values(snapshot.states).sort((a,b)=>a.due-b.due||a.cardId.localeCompare(b.cardId));
     now=at;timed=deviceTime;readOnly=locked;
+    dueOption.disabled=Boolean(locked);
+    if(locked&&reviewFilter.value==="due")reviewFilter.value="all";
     panel.hidden=Boolean(snapshot.pending)||rows.length===0;
     if(panel.hidden){panel.open=false;list.replaceChildren();return;}
     filter();
