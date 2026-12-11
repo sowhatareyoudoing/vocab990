@@ -12,6 +12,7 @@ const heads=new Set([
   ...supplements.flat().map(card=>card.headword)
 ].map(head=>head.normalize("NFKC").toLowerCase()));
 const parts=new Set(["noun","verb","adjective","adverb"]);
+const exampleKeys=new Set();
 function checkEntry(entry){
   assert.ok(Array.isArray(entry)&&entry.length===6);
   assert.ok(entry.every(value=>typeof value==="string"&&value.trim()===value&&value.length>0));
@@ -22,8 +23,14 @@ function checkEntry(entry){
   assert.match(meaning,/[가-힣]/);
   assert.match(translation,/[가-힣]/);
   assert.match(target,/^[A-Za-z]+(?:[- ][A-Za-z]+)*$/);
-  const hits=example.match(new RegExp("\\b"+target+"\\b","g"))??[];
+  assert.equal(target.toLowerCase(),head,head+": target must match the headword in these batches");
+  const pattern=new RegExp("(?<![\\p{L}\\p{N}-])"+target+"(?![\\p{L}\\p{N}-])","giu");
+  const hits=[...example.matchAll(pattern)];
   assert.equal(hits.length,1,head+": target must occur once as a whole expression");
+  assert.equal(hits[0][0],target,head+": target capitalization must match the displayed example");
+  const exampleKey=example.normalize("NFKC").toLowerCase().replace(/\s+/g," ");
+  assert.ok(!exampleKeys.has(exampleKey),head+": duplicate English example");
+  exampleKeys.add(exampleKey);
   heads.add(head);
 }
 const files=(await readdir(new URL(".",import.meta.url)))
