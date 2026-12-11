@@ -15,6 +15,7 @@ export function createPronunciation(){
   };
   function refresh(){
     const available=Boolean(Utterance&&voice());
+    if(!available)stop();
     for(const panel of document.querySelectorAll(".pronunciation"))panel.hidden=!available;
   }
   api?.addEventListener("voiceschanged",refresh);
@@ -28,7 +29,6 @@ export function createPronunciation(){
     message.setAttribute("role","status");
     function reset(){
       for(const button of buttons){
-        button.textContent=button.dataset.label;
         button.setAttribute("aria-pressed","false");
       }
       message.textContent="";
@@ -42,11 +42,15 @@ export function createPronunciation(){
       utterance.voice=local;utterance.lang=local.lang;utterance.rate=.85;
       const token={button,reset,utterance};
       active=token;
-      button.textContent="멈추기";button.setAttribute("aria-pressed","true");
+      button.setAttribute("aria-pressed","true");
+      message.textContent="음성 준비 중";
       const complete=error=>{
         if(active!==token)return;
         active=null;reset();
         if(error)message.textContent="영어 음성을 재생할 수 없습니다.";
+      };
+      utterance.onstart=()=>{
+        if(active===token)message.textContent="음성 재생 중 · 같은 버튼을 누르면 멈춥니다.";
       };
       utterance.onend=()=>complete(false);utterance.onerror=()=>complete(true);
       try{api.speak(utterance);}
@@ -55,7 +59,7 @@ export function createPronunciation(){
     for(const [label,text] of [["단어 듣기",headword],["문장 듣기",sentence]]){
       if(!text)continue;
       const button=document.createElement("button");
-      button.type="button";button.textContent=label;button.dataset.label=label;
+      button.type="button";button.textContent=label;
       button.setAttribute("aria-pressed","false");button.onclick=()=>play(button,text);
       buttons.push(button);panel.append(button);
     }

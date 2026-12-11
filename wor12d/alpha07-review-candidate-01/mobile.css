@@ -126,6 +126,7 @@
 .mobile-review .pronunciation button{min-height:44px;font-size:.76rem;padding:6px 9px;margin:0}
 #card .pronunciation button{background:#e6ecf3;border-color:#becbdd;color:#203851}
 #card .pronunciation button[aria-pressed="true"]{background:#263d60;border-color:#263d60;color:#fff}
+#word-list .pronunciation button[aria-pressed="true"]{background:#263d60;border-color:#9bb6d2;color:#fff}
 .pronunciation [role="status"]{font-size:.73rem}
 #recall-feedback{font-size:.79rem;color:#cddede;border-left:2px solid #95b94d;padding:2px 8px}
 #recall-feedback:empty{display:none}
