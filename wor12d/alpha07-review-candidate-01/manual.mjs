@@ -23,10 +23,11 @@ const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env
 const requestedDeck=new URLSearchParams(location.search).get("deck");
 const reviewDecks=[
   [null,"기본 24"],["supplement","일상 8"],["daily","생활 16"],
-  ["candidates","신규 어휘 검토 24"],["topic-candidates","이동·요리 어휘 검토 24"]
+  ["candidates","신규 어휘 검토 24"],["topic-candidates","이동·요리 어휘 검토 24"],
+  ["work-candidates","의사소통·업무 어휘 검토 24"]
 ];
 const deck=localSupplement&&
-  (requestedDeck==="beta"||!timed&&["supplement","daily","candidates","topic-candidates"].includes(requestedDeck))?requestedDeck:null;
+  (requestedDeck==="beta"||!timed&&reviewDecks.some(([name])=>name===requestedDeck))?requestedDeck:null;
 const keyPrefix=deck?(timed?"beta-device":deck):null;
 const restoreKey=keyPrefix?keyPrefix+"-restored-v1":timed?"device-restored-1":"restored-v1";
 const key=restored?restoreKey:keyPrefix?keyPrefix+"-v1":timed?"device-qa-1":"reviewer-v1";

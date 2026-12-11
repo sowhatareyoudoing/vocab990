@@ -86,11 +86,10 @@ async function openBeta(base){
   };
 }
 export async function openLocalCatalog(name,base){
-  if((name==="candidates"||name==="topic-candidates")&&import.meta.env.MODE==="device-review"&&!import.meta.env.VITE_DEVICE_REVIEW_ORIGIN){
+  if(["candidates","topic-candidates","work-candidates"].includes(name)&&import.meta.env.MODE==="device-review"&&!import.meta.env.VITE_DEVICE_REVIEW_ORIGIN){
     if(location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
     const {candidateRows}=await import("./candidate-deck.mjs");
-    const {rows,hash}=await candidateRows(name,sha);
-    const profile=name==="topic-candidates"?"topic-candidates-24-local-v1":"general-candidates-24-local-v1";
+    const {profile,rows,hash}=await candidateRows(name,sha);
     return makeTrial(profile,hash,rows,24);
   }
   return name==="beta"?openBeta(base):openSupplement(name);
