@@ -135,12 +135,17 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     });
     map.replaceChildren(...cells);
   }
-  let mappedWorld;
-  function paintOverview(){
+  let mappedWorld,mappedDraft;
+  function paintOverview(visual){
     if(!overview.open||!view)return;
-    const world=view.world;
-    if(mappedWorld!==world){
-      mappedWorld=world;
+    const {world,draft,description}=visual;
+    const previewState=preview.get();
+    const caption=get("colony-map-preview");
+    caption.hidden=!previewState;
+    caption.textContent=previewState?description:"";
+    if(mappedWorld!==view.world||mappedDraft!==previewState){
+      mappedWorld=view.world;
+      mappedDraft=previewState;
       colonyMap.style.setProperty("--columns",world.width);
       colonyMap.replaceChildren();
       for(const [z,row] of world.terrain.entries()){
@@ -148,6 +153,7 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
           if(height===null)continue;
           const tile=document.createElement("span");
           tile.className="colony-tile";
+          if(x>=view.world.width||z>=view.world.depth)tile.classList.add("colony-tile-preview");
           tile.style.gridArea=(z+1)+" / "+(x+1);
           tile.style.setProperty("--height",height);
           tile.setAttribute("aria-hidden","true");
@@ -162,14 +168,22 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
         pick.setAttribute("aria-label",NAMES[b.type]+" · "+(b.z+1)+"행 "+(b.x+1)+"열");
         pick.style.gridArea=(b.z+1)+" / "+(b.x+1)+" / span "+depth+" / span "+width;
       }
+      if(draft){
+        const [width,depth]=footprint(draft.type,draft.turn);
+        const marker=document.createElement("span");
+        marker.className="colony-build-preview";
+        marker.textContent="배치 예정";
+        marker.style.gridArea=(draft.z+1)+" / "+(draft.x+1)+" / span "+depth+" / span "+width;
+        colonyMap.append(marker);
+      }
     }
     for(const pick of colonyMap.querySelectorAll("button"))pick.setAttribute("aria-pressed",String(pick.dataset.id===selected));
   }
-  overview.addEventListener("toggle",paintOverview);
+  overview.addEventListener("toggle",()=>{if(view)paintOverview(preview.view(view,selected,true));});
   function paint(){
     const {world,credits}=view;
-    paintOverview();
     const visual=preview.view(view,selected,true);
+    paintOverview(visual);
     const expanding=preview.get()?.kind==="expand";
     const site=preview.get()?.kind==="build"?preview.get().site:null;
     paintPlanner(site);

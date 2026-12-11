@@ -30,6 +30,9 @@
 #colony-overview{margin:8px 0;border:0;padding:0}
 #colony-map{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));grid-auto-rows:minmax(22px,1fr);gap:2px}
 #colony-map .colony-tile{background:rgb(58 78 106 / calc(.48 + var(--height) * .2));border-radius:2px}
+#colony-map .colony-tile-preview{background:rgb(129 91 76 / calc(.55 + var(--height) * .16))}
+#colony-map .colony-build-preview{display:grid;place-items:center;z-index:1;text-align:center;font-size:.63rem;border:1px dashed #a5dce8;border-radius:5px;background:#173842;color:#d7f8ff}
+#colony-map-preview{font-size:.8rem;color:#a5dce8}
 #colony-map button{z-index:1;margin:0;min-width:0;min-height:24px;padding:2px;font-size:.66rem;line-height:1.2;border-radius:5px;overflow:hidden}
 #colony-map button[aria-pressed="true"]{background:#324b22;color:#e5ffa8;border-color:#b3e65c}
 #growth-objective-list{list-style:none;padding:0;margin:0}
