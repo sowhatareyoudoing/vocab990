@@ -2,6 +2,27 @@ import * as T from "three";
 import {mergeGeometries} from "three/addons/utils/BufferGeometryUtils.js";
 import {RoundedBoxGeometry} from "three/addons/geometries/RoundedBoxGeometry.js";
 
+export function terrainTexture(){
+  const canvas=document.createElement("canvas");
+  canvas.width=canvas.height=64;
+  const ctx=canvas.getContext("2d");
+  if(!ctx)return null;
+  ctx.fillStyle="#e4e4e4";
+  ctx.fillRect(0,0,64,64);
+  for(let i=0;i<88;i++){
+    const x=(i*37+Math.floor(i/7)*13)%64;
+    const y=(i*19+Math.floor(i/11)*7)%64;
+    ctx.fillStyle=i%7===0?"#c1c1c1":i%3===0?"#efefef":"#dadada";
+    ctx.fillRect(x,y,1+i%3,1+(i%13===0?1:0));
+  }
+  ctx.fillStyle="#d3d3d3";
+  ctx.fillRect(0,62,64,2);
+  ctx.fillRect(62,0,2,64);
+  const texture=new T.CanvasTexture(canvas);
+  texture.colorSpace=T.SRGBColorSpace;
+  return texture;
+}
+
 const palette={
   alloy:{color:0xb4bdc6,metalness:.53,roughness:.42},
   porcelain:{color:0xe9dec4,metalness:.21,roughness:.38},

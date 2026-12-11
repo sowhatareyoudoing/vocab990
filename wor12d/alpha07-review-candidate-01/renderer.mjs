@@ -2,7 +2,7 @@ import * as T from "three";
 import {OrbitControls} from "three/addons/controls/OrbitControls.js";
 import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 import {CELL,MODELS,pivot,worldCell,footprint} from "../pwa-preview-integrated-01/projection.mjs";
-import {colonyFacility,lunarRim,supportsColonyFacility,motionGeometry} from "./colony-art.mjs";
+import {colonyFacility,lunarRim,supportsColonyFacility,motionGeometry,terrainTexture} from "./colony-art.mjs";
 // Adapted from pinned ARCH06C managed renderer; no edits to original.
 // Mobile opt-in: fail closed for graphics only, leaving domain state untouched.
 function probeGL(gl){
@@ -109,6 +109,8 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     }
   }
   const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",buildingsKey="",profiling=false,updating=false;
+  const groundTexture=options.manualColony?terrainTexture():null;
+  if(groundTexture)cleanup.push(()=>groundTexture.dispose());
   const motionGroup=new T.Group(),motionModels=new Map();
   const motionMaterial=options.manualColony?new T.MeshLambertMaterial({vertexColors:true}):null;
   // Keep the moving buffer at or below CSS resolution on high-density displays.
@@ -177,7 +179,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     if(key!==sizeKey){
       sizeKey=key;disposeBoard();board=new T.Group();
       const w=s.width*CELL,d=s.depth*CELL;
-      const mat=new T.MeshStandardMaterial({color:options.manualColony?0x405371:0x354356,roughness:.95});
+      const mat=new T.MeshStandardMaterial({color:options.manualColony?0x4a5e7d:0x354356,roughness:.95,map:groundTexture});
       // One shared geometry/material per terrain height, merged into instanced groups.
       const expandedColony=options.manualColony&&s.width>8;
       for(const h of new Set(s.terrain.flat().filter(v=>v!==null))){
