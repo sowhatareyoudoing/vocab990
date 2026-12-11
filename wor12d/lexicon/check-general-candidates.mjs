@@ -39,7 +39,9 @@ const files=(await readdir(new URL(".",import.meta.url)))
 const args=process.argv.slice(2);
 const csvFlag=args.find(arg=>arg.startsWith("--review-csv="));
 const reviewFlag=args.find(arg=>arg.startsWith("--check-review-csv="));
-const extra=args.filter(arg=>arg!==csvFlag&&arg!==reviewFlag);
+const carryFlag=args.find(arg=>arg.startsWith("--carry-review-csv="));
+assert.ok(!carryFlag||csvFlag&&!reviewFlag,"--carry-review-csv requires --review-csv without --check-review-csv");
+const extra=args.filter(arg=>arg!==csvFlag&&arg!==reviewFlag&&arg!==carryFlag);
 assert.ok(extra.every(arg=>!arg.startsWith("--")),"unknown candidate-check option");
 const paths=[...new Set([...files,...extra].map(path=>new URL(path,import.meta.url).href))];
 assert.ok(paths.length>0,"no candidate batches");
@@ -102,14 +104,6 @@ function spreadsheetText(value){
   const text=String(value);
   return /^[=+@\-\t\r\n]/.test(text)?"'"+text:text;
 }
-if(csvFlag&&!process.exitCode){
-  const filename=csvFlag.slice("--review-csv=".length);
-  assert.ok(filename,"review CSV path required");
-  const field=value=>'"'+spreadsheetText(value).replaceAll('"','""')+'"';
-  const csv=[header,...reviewRows].map(row=>row.map(field).join(",")).join("\r\n");
-  await writeFile(filename,"\uFEFF"+csv+"\r\n",{encoding:"utf8",flag:"wx"});
-  console.log(`Exported ${reviewRows.length} pinned candidates for independent review`);
-}
 function parseReviewCsv(text){
   const source=text.replace(/^\uFEFF/,"");
   const field=/(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r\n|\n|$)/y;
@@ -128,8 +122,8 @@ function parseReviewCsv(text){
   }
   return rows;
 }
-if(reviewFlag&&!process.exitCode){
-  const filename=reviewFlag.slice("--check-review-csv=".length);
+if((reviewFlag||carryFlag)&&!process.exitCode){
+  const filename=(reviewFlag??carryFlag).slice((reviewFlag?"--check-review-csv=":"--carry-review-csv=").length);
   assert.ok(filename,"review CSV path required");
   const [columns,...rows]=parseReviewCsv(await readFile(filename,"utf8"));
   assert.deepEqual(columns,header,"wrong review columns");
@@ -139,13 +133,23 @@ if(reviewFlag&&!process.exitCode){
     const [,,senseId]=row;
     assert.ok(expected.has(senseId),senseId+": unknown or duplicate review row");
     assert.equal(row.length,header.length,senseId+": wrong column count");
-    assert.deepEqual(row.slice(0,-2),expected.get(senseId).slice(0,-2).map(spreadsheetText),senseId+": source fields changed");
+    const pinned=expected.get(senseId);
+    assert.deepEqual(row.slice(0,-2),pinned.slice(0,-2).map(spreadsheetText),senseId+": source fields changed");
     expected.delete(senseId);
     const decision=row.at(-2).trim()||"pending";
     assert.ok(["","accept","revise","reject"].includes(row.at(-2).trim()),senseId+": invalid decision");
     if(decision==="revise"||decision==="reject")assert.ok(row.at(-1).trim(),senseId+": review note required");
+    if(carryFlag)pinned.splice(-2,2,row.at(-2).trim(),row.at(-1));
     counts[decision]++;
   }
-  assert.equal(expected.size,0,"review rows are missing");
+  if(!carryFlag)assert.equal(expected.size,0,"review rows are missing");
   console.log("Review sheet matches pinned sources: "+JSON.stringify(counts));
+}
+if(csvFlag&&!process.exitCode){
+  const filename=csvFlag.slice("--review-csv=".length);
+  assert.ok(filename,"review CSV path required");
+  const field=value=>'"'+spreadsheetText(value).replaceAll('"','""')+'"';
+  const csv=[header,...reviewRows].map(row=>row.map(field).join(",")).join("\r\n");
+  await writeFile(filename,"\uFEFF"+csv+"\r\n",{encoding:"utf8",flag:"wx"});
+  console.log(`Exported ${reviewRows.length} pinned candidates for independent review`);
 }

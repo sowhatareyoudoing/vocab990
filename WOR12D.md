@@ -96,3 +96,4 @@ Windows 실행기는 같은 패키지의 실행을 재사용한다. 이전 검�
 
 `node wor12d/lexicon/check-general-candidates.mjs --review-csv=../WOR12D-review.csv`로 고정된 후보의 영어 예문, 한국어 번역, 강조 표현, 의미 ID와 배치 해시를 내보낸다. 독립 검수 판정과 메모는 빈칸으로 시작한다.
 작성한 시트는 `--check-review-csv=../WOR12D-review.csv`로 대조한다. 판정은 빈칸, `accept`, `revise`, `reject`를 사용하며 수정·반려에는 메모가 필요하다. 대조 결과는 판정 수를 집계하고 원문 또는 앱에는 쓰지 않는다.
+후보를 추가한 뒤에는 `--carry-review-csv=이전.csv --review-csv=새로운.csv`를 사용한다. 의미 ID와 원문이 모두 일치하는 행의 판정과 메모를 옮기며 추가 후보는 미판정으로 둔다. 출력 경로는 새 파일이어야 한다.
