@@ -5,6 +5,15 @@ import {NAMES} from "../pwa-preview-integrated-01/projection.mjs";
 import {upgradeOption} from "../alpha02-world-01/upgrade.mjs";
 import {createPreview,researchSites} from "./world-preview.mjs";
 
+const facilityDescriptions={
+  command:"기지 운영과 탐사 계획을 조율하는 사령부입니다.",
+  research:"수집한 표본을 분석하는 연구 시설입니다.",
+  power:"태양광 패널이 기지의 설비에 전력을 공급합니다.",
+  bio:"밀폐된 온실에서 식물을 기르는 시설입니다.",
+  data:"탐사 관측 자료와 기지 기록을 보관하는 시설입니다.",
+  hangar:"탐사 차량을 보관하고 정비하는 시설입니다."
+};
+
 export function attachWorld(onError,onPanelChange,allowExpansion=false) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
@@ -120,7 +129,10 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     label.textContent=(preview.get()?visual?.description:null)??(building?NAMES[building.type]+" · Lv."+building.level:world.width+" × "+world.depth+" · "+world.buildings.length+"개 시설")+" · "+credits+" Credits";
     facilities.replaceChildren();
     for(const b of world.buildings){
-      const pick=control(facilities,NAMES[b.type]+" "+b.level,()=>select(b.id));
+      const pick=control(facilities,NAMES[b.type]+" "+b.level,()=>{
+        select(b.id);
+        facilities.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+      });
       pick.dataset.model=b.model;pick.setAttribute("aria-pressed",String(selected===b.id));
     }
     actions.replaceChildren();
@@ -129,10 +141,16 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     }
     const defaultPlot=sitesFor(0)[0]??sitesFor(1)[0];
     if(defaultPlot&&!site)control(actions,"연구소 부지 선택",()=>placeDraft(defaultPlot),busy);
+    get("facility-detail").hidden=!building;
     if(building){
+      get("facility-title").textContent=NAMES[building.type]+" · Lv."+building.level;
+      get("facility-description").textContent=facilityDescriptions[building.type]??"";
       if(renderer)control(actions,"시설 확대",()=>renderer.focusFacility(selected));
       if(renderer)control(actions,"회전 미리보기",()=>{try{preview.rotate(view,selected);paint()}catch{label.textContent="이 위치에서는 현재 방향만 사용할 수 있습니다."}});
       const upgrade=upgradeOption(view,selected,50000);
+      const shortfall=upgrade.cost===null?0:Math.max(0,upgrade.cost-credits);
+      get("facility-growth").textContent=upgrade.cost===null?"최고 단계에 도달했습니다.":
+        "다음 단계 · "+upgrade.cost+" Credits"+(shortfall?" · "+shortfall+" Credits 부족":"");
       if(upgrade.cost!==null){
         if(renderer)control(actions,"증설 미리보기",()=>{preview.upgrade(view,selected);paint()});
         control(actions,"Lv."+(building.level+1)+" 업그레이드 · "+upgrade.cost+" Credits",()=>change({kind:"upgrade",instanceId:selected}),!perform||busy||!upgrade.enabled);

@@ -24,6 +24,9 @@
 #facilities button[aria-pressed="true"]{border-color:#ccff00;color:#dfff91}
 #facility-actions button,#world-camera button{margin:0;font-size:.85rem}
 #facility-actions button:disabled{opacity:.65}
+#facility-detail{margin-block:12px 0;padding:12px;background:#111e32;border-color:#354966}
+#facility-detail h3{margin:0 0 4px;font-size:.96rem}
+#facility-detail p{margin:4px 0;font-size:.83rem;color:#c4d6ee}
 #world-camera[hidden],#scene[hidden]{display:none}
 #scene.loading{display:block;background:#060b19}
 #product-nav{position:sticky;top:env(safe-area-inset-top,0);padding:5px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;border:1px solid #293c58;border-radius:13px;background:#101a2c;z-index:3;margin:12px 0}
