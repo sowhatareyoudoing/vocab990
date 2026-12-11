@@ -13,6 +13,9 @@ const facilityDescriptions={
   data:"탐사 관측 자료와 기지 기록을 보관하는 시설입니다.",
   hangar:"탐사 차량을 보관하고 정비하는 시설입니다."
 };
+const plotDirections={
+  ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]
+};
 
 export function attachWorld(onError,onPanelChange,allowExpansion=false) {
   const get=id=>document.getElementById(id);
@@ -98,6 +101,7 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
       const used=occupied.has(index);
       cell.textContent=anchor?"◆":footprintCell?"":used?"■":blocked?"×":valid?"·":"";
       cell.disabled=!valid||busy;
+      cell.tabIndex=anchor?0:-1;
       cell.setAttribute("aria-label",(z+1)+"행 "+(x+1)+"열");
       cell.setAttribute("aria-description",footprintCell?"선택한 배치 영역":used?"시설이 있는 칸":
         blocked?"지형 없음":valid?"배치 가능":"이 방향으로 배치 불가");
@@ -105,6 +109,20 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
       cell.onclick=()=>{
         placeDraft({x,z,turn:site.turn});
         map.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+      };
+      cell.onkeydown=event=>{
+        const direction=plotDirections[event.key];
+        if(!Array.isArray(direction)||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+        event.preventDefault();
+        const [dx,dz]=direction;
+        for(let nx=x+dx,nz=z+dz;nx>=0&&nx<width&&nz>=0&&nz<depth;nx+=dx,nz+=dz){
+          const next=map.children[nz*width+nx];
+          if(next.disabled)continue;
+          map.querySelector('[tabindex="0"]').tabIndex=-1;
+          next.tabIndex=0;
+          next.focus();
+          break;
+        }
       };
       return cell;
     });
