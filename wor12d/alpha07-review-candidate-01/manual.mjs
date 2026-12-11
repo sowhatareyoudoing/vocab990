@@ -90,7 +90,10 @@ async function start() {
   const read = () => requestResult(db.transaction("profiles").objectStore("profiles").get(key));
   const device=timed?deviceStore(db,core,key):null;
   let initial=await read();
-  if(timed && initial!==undefined)validateDevice(core,initial);
+  if(initial!==undefined){
+    if(timed)validateDevice(core,initial);
+    else core.validate(initial);
+  }
   let snapshot=timed?initial?.snapshot:initial;
   if(deviceReview){
     const link=document.createElement("a");
@@ -144,20 +147,27 @@ async function start() {
   document.querySelector("#restore-empty").onclick=()=>restoreBackup(true);
   const id = () => "cmd_" + crypto.randomUUID().replaceAll("-", "").slice(0,16);
   let saving=false;
-  async function save(next) {
-    if(saving)return false;
+  async function save(expected,orders=[]) {
+    if(restored)throw Error("조회 전용 슬롯");
+    if(saving||snapshot!==expected)return false;
     saving=true;
     for(const control of document.querySelectorAll("#actions button,#study-finish,#facility-actions button,#build-confirm button,#expansion-actions button"))control.disabled=true;
-    try{await persist(next);return true;}
+    try{
+      if(timed){
+        // The durable clock samples the accepted time and stages these commands.
+        snapshot=await device.commit(expected,orders.map(({command})=>command));
+      }else{
+        let next=expected??core.initial();
+        for(const {command,time} of orders)next=core.stage(next,command,next.revision,time).snapshot;
+        await persistVirtual(next);
+      }
+      paint();
+      return true;
+    }
     finally{saving=false;}
   }
-  async function persist(next) {
-    if (restored) throw Error("조회 전용 슬롯");
+  async function persistVirtual(next) {
     core.validate(next);
-    if(timed){
-      snapshot=await device.commit(snapshot,next.commands.slice(snapshot?.revision??0).map(row=>structuredClone(row.command)));
-      return paint();
-    }
     const tx = db.transaction("profiles", "readwrite");
     const store = tx.objectStore("profiles");
     const done = new Promise((resolve,reject) => {
@@ -178,7 +188,6 @@ async function start() {
     snapshot = await read();
     core.validate(snapshot);
     if (JSON.stringify(snapshot) !== JSON.stringify(next)) throw Error("저장 확인 필요 · 다시 열어 주세요");
-    paint();
   }
   function button(label, action) {
     const b = document.createElement("button"); b.textContent = label;
@@ -245,23 +254,21 @@ async function start() {
       document.querySelector("#tab-world").disabled=true;
       if (restored) { status.textContent="복원 슬롯이 비어 있습니다."; return; }
       status.textContent = "새 시험 슬롯";
-      button("시험 슬롯 만들기", () => save(core.initial()));
+      button("시험 슬롯 만들기", () => save(undefined));
       firstAction.textContent="오늘의 학습 시작";
       launchStudy=async()=>{
         if(timed){
-          await save(blank);
-          await launchStudy?.();
+          if(await save(undefined))await launchStudy?.();
         }else{
-          await save(core.stage(blank,{id:id(),kind:"start"},0,epoch+3000).snapshot);
+          await save(undefined,[{command:{id:id(),kind:"start"},time:epoch+3000}]);
         }
       };
       return;
     }
-    core.validate(snapshot);
     const s = snapshot;
     const base = s.lastCommandAtMs ?? epoch;
     const now = timed ? deviceNow(s) : s.pending ? base : base + 3000;
-    const stage = (state, command, time=now) => core.stage(state, command, state.revision, time).snapshot;
+    const submit = (command,time=now) => save(s,[{command,time}]);
     status.textContent = "학습 어휘 " + Object.keys(s.states).length + " / "+total+" · 회상 " + s.events.length + "회 · 건물 " + s.world.buildings.length + "개 · " + s.world.credits + " Credits";
     document.querySelector("#learned")?.setAttribute("value",String(Object.keys(s.states).length));
     const locked = restored || (timed && initial?.guard);
@@ -276,7 +283,7 @@ async function start() {
         : intent;
       const command=payload(order,cmd);
       checkNew(s.world,command,allowExpansion);
-      return save(stage(s,aggregateCommand(command,s.world.revision)));
+      return submit(aggregateCommand(command,s.world.revision));
     };
     drawWorld(s,!locked&&!s.pending?place:null);
     if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
@@ -296,10 +303,10 @@ async function start() {
     }
     if(timed)scheduleReviewRefresh(s,now);
     if(timed && s.pending && core.pendingIssue(s,now)){
-      button("만료된 시도 취소",()=>save(stage(s,{id:id(),kind:"cancel"})));return;
+      button("만료된 시도 취소",()=>submit({id:id(),kind:"cancel"}));return;
     }
     if (!s.session) {
-      launchStudy=()=>save(stage(s,{id:id(),kind:"start"}));
+      launchStudy=()=>submit({id:id(),kind:"start"});
       firstAction.textContent="오늘의 학습 시작";
       button("시험 학습 시작",launchStudy);
       return;
@@ -311,7 +318,7 @@ async function start() {
       finishStudy.onclick=async()=>{
         finishStudy.disabled=true;
         try{
-          if(await save(stage(s,{id:id(),kind:"end"},deviceNow(s))))showPanel("home");
+          if(await submit({id:id(),kind:"end"},deviceNow(s)))showPanel("home");
           else finishStudy.disabled=false;
         }catch(error){hold(error);}
       };
@@ -334,9 +341,10 @@ async function start() {
         button("회상 시도", () => {
           const at=timed?deviceNow(s):now;
           if(timed&&core.plan(s,at).next!==cardId){paint();return;}
-          let next = s;
-          if (!s.exposed.includes(cardId)) next = stage(next,{id:id(),kind:"expose",cardId},at);
-          return save(stage(next,{id:id(),kind:"prepare",cardId,unaided:true},at));
+          const commands=[];
+          if (!s.exposed.includes(cardId)) commands.push({id:id(),kind:"expose",cardId});
+          commands.push({id:id(),kind:"prepare",cardId,unaided:true});
+          return save(s,commands.map(command=>({command,time:at})));
         });
       } else {
         button("정답 공개", () => {
@@ -354,10 +362,10 @@ async function start() {
               if(timed&&core.pendingIssue(s,at)){paint();return;}
               const response = lesson.selfReport(grade);
               const cmd = id();
-              const saved=await save(stage(s,{id:cmd,kind:"recall",attemptId:s.pending.id,event:{
+              const saved=await submit({id:cmd,kind:"recall",attemptId:s.pending.id,event:{
                 eventId:"evt_"+cmd.slice(4),cardId:response.cardId,contentRevision:response.contentRevision,
                 occurredAtMs:at,grade:response.grade
-              }},at));
+              }},at);
               if(saved){
                 const learned=snapshot.states[response.cardId];
                 feedback.textContent=cue.headword+" · 다음 복습 "+whenDue(learned.due,learned.last,timed);
@@ -371,11 +379,11 @@ async function start() {
       paintCompletion(s);
       completionWorld.textContent=canBuildResearch()?"연구소 배치하기":"기지 보기";
       planText.textContent="이번 학습 완료"+(timed&&upcoming?" · 다음 복습 "+new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"}).format(upcoming):"");
-      if(timed) button("학습 마치기",()=>save(stage(s,{id:id(),kind:"end"})));
-      else button("다음 시험일", () => {
-        const ended = stage(s,{id:id(),kind:"end"});
-        return save(stage(ended,{id:id(),kind:"start"},now+86400000));
-      });
+      if(timed) button("학습 마치기",()=>submit({id:id(),kind:"end"}));
+      else button("다음 시험일", () => save(s,[
+        {command:{id:id(),kind:"end"},time:now},
+        {command:{id:id(),kind:"start"},time:now+86400000}
+      ]));
     }
   }
   paint();
