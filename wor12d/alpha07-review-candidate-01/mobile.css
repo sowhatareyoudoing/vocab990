@@ -14,6 +14,9 @@
 .mobile-review textarea{background:#101724;color:var(--ink);border:1px solid #516072;border-radius:8px}
 #study-plan{color:#abc0db;font-size:.82rem}
 #study-plan:empty{display:none}
+#card .answer-text{margin:16px 0 4px;padding-top:12px;border-top:1px solid #8999af}
+#card .answer-text strong{display:block;font-size:1.12rem;line-height:1.4}
+#card .answer-text p{margin:6px 0}
 .colony-heading{display:flex;align-items:center;justify-content:space-between}
 .colony-heading a{font-size:.8rem}
 #facilities,#facility-actions,#world-camera{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}

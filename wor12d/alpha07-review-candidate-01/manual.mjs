@@ -382,13 +382,15 @@ async function start() {
     }
     if(cardId) {
       const due=plan.reviewCardIds.length, fresh=plan.newCardIds.length;
-      planText.textContent = (s.states[cardId] ? "복습" : "새 단어")+" · 복습 "+due+"개 · 새 단어 "+fresh+"개";
+      planText.textContent = (s.states[cardId] ? "복습" : "새 단어")+" · 복습 "+due+"개 · 새 단어 "+fresh+"개 · 이번 학습 "+s.session.attempts+"회";
     }
     if (cardId) {
       const lesson = trial.begin(cardId);
       const {cue,instructionKo} = lesson.view();
       const heading = document.createElement("h2"); heading.textContent = cue.headword;
+      heading.lang="en";
       const context = document.createElement("p");
+      context.lang="en";
       const target = document.createElement("mark");
       target.textContent = cue.contextEn.slice(cue.target.start,cue.target.end);
       context.append(cue.contextEn.slice(0,cue.target.start),target,cue.contextEn.slice(cue.target.end));
@@ -406,12 +408,20 @@ async function start() {
       } else {
         button("정답 공개", () => {
           const {reveal} = lesson.reveal();
-          const gloss = document.createElement("p"); gloss.textContent = reveal.displayGlossKo + " · " + reveal.exampleKo;
-                    hint.remove(); gloss.className="answer-text"; card.append(gloss);
+          const answer=document.createElement("div");
+          answer.className="answer-text";
+          answer.tabIndex=-1;
+          const gloss=document.createElement("strong");
+          gloss.textContent=reveal.displayGlossKo;
+          const translation=document.createElement("p");
+          translation.textContent=reveal.exampleKo;
+          hint.remove();
+          answer.append(gloss,translation);
           if(reveal.senseScopeKo){
             const scope=document.createElement("small");
-            scope.textContent=reveal.senseScopeKo;card.append(scope);
+            scope.textContent=reveal.senseScopeKo;answer.append(scope);
           }
+          card.append(answer);
           actions.replaceChildren();
           for (const [grade,label] of [["again","다시 학습"],["good","기억함"]]) {
             button(label, async() => {
@@ -429,6 +439,7 @@ async function start() {
               }
             });
           }
+          answer.focus({preventScroll:true});
         });
       }
     } else {
