@@ -64,6 +64,14 @@ export function attachWordJournal(trial,audio){
   }
   input.addEventListener("input",filter);
   reviewFilter.addEventListener("change",filter);
+  document.querySelector("#dashboard-show-due").onclick=()=>{
+    if(panel.hidden||readOnly)return;
+    input.value="";
+    reviewFilter.value="due";
+    if(panel.open)filter();
+    else panel.open=true;
+    reviewFilter.focus();
+  };
   panel.addEventListener("toggle",()=>{if(panel.open)filter();else audio.stop();});
   return (snapshot,at,deviceTime,locked)=>{
     rows=Object.values(snapshot.states).sort((a,b)=>a.due-b.due||a.cardId.localeCompare(b.cardId));

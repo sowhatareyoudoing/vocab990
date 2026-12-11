@@ -84,6 +84,7 @@ export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
     rows.splice(0,rows.length,li);
   }
   get("schedule").replaceChildren(...rows);
+  get("show-due").hidden=locked||Boolean(snapshot.pending)||due===0;
   const previousSession=snapshot.audits.at(-1)?.sessionId;
   const lastSession=document.querySelector("#last-session");
   lastSession.hidden=!previousSession||previousSession===snapshot.session?.id;
