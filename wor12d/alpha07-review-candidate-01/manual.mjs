@@ -289,11 +289,19 @@ async function start() {
     if (restored) { status.textContent="복원 슬롯 · 조회 전용 · "+status.textContent; return; }
     if(timed && initial?.guard){
       status.textContent+=" · 미확정 기록 · 조회 전용";
-      if(committedReservation(initial)){
-        planText.textContent="기록이 저장되었습니다. 확인을 마치면 이어서 학습할 수 있습니다.";
-        button("저장 결과 확인",async()=>{
-          initial=await device.reconcile(initial);
-          if(initial.snapshot.revision!==snapshot.revision)throw Error("저장된 기록이 바뀌었습니다.");
+      const committed=committedReservation(initial);
+      if(committed||device.canDiscardReservation(initial)){
+        planText.textContent=committed?"기록이 저장되었습니다. 확인을 마치면 이어서 학습할 수 있습니다.":
+          "저장이 중단됐습니다. 기존 기록을 확인한 뒤 이어서 학습할 수 있습니다.";
+        button(committed?"저장 결과 확인":"기존 기록 확인하고 계속",async()=>{
+          const resolved=await device.reconcile(initial);
+          if(!resolved){
+            paint();
+            planText.textContent="다른 창에서 아직 저장하고 있습니다. 완료 후 다시 확인해 주세요.";
+            return;
+          }
+          initial=resolved;
+          snapshot=resolved.snapshot;
           paint();
         });
       } else {

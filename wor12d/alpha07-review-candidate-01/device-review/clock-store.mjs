@@ -3,6 +3,7 @@ import {freshClock,stepClock,localBoundary,POLICY} from "../../alpha05-local-clo
 import {maxBytes} from "../manual-backup.mjs";
 const profile="device-qa-1";
 const maxEntries=4096;
+const lockProtocol="web-lock-v1";
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function requireState(value,reason){if(!value)throw Error(reason)}
 const uuid=id=>typeof id==="string"&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id);
@@ -14,6 +15,12 @@ export function committedReservation(record){
   return g?.phase==="staged" && uuid(g.id) && Number.isSafeInteger(g.baseRevision) &&
     g.baseRevision>=0 && last?.reservation===g.id &&
     last.commands.length>0 && g.baseRevision+last.commands.length===record.snapshot.revision;
+}
+function unsubmittedReservation(record){
+  const guard=record?.guard;
+  return fields(guard,["id","phase","baseRevision","protocol"])&&guard.protocol===lockProtocol&&
+    guard.phase==="reserved"&&uuid(guard.id)&&guard.baseRevision===record.snapshot.revision&&
+    !record.entries.some(entry=>entry.reservation===guard.id);
 }
 export function validateDevice(core,record){
   requireState(fields(record,["profile","entries","guard","snapshot"])&&record.profile===profile&&
@@ -49,6 +56,8 @@ export function validateDevice(core,record){
   return clock;
 }
 export function deviceStore(db,core,key){
+  const locks=navigator.locks;
+  const lockName="wor12d-device-write:"+key;
   const visible=()=>document.visibilityState==="visible";
   const newSampler=()=>makeSampler({wall:()=>Date.now(),mono:()=>performance.now(),
     newDomain:()=>"device-"+crypto.randomUUID().replaceAll("-",""),visible});
@@ -78,6 +87,13 @@ export function deviceStore(db,core,key){
     requireState(equal(await read(),next),"저장 결과 확인 필요");
   }
   async function commit(current,commands){
+    if(!locks)return commitRecord(current,commands,false);
+    return locks.request(lockName,{ifAvailable:true},lock=>{
+      requireState(lock,"다른 창에서 기록을 저장하고 있습니다. 다시 열어 주세요.");
+      return commitRecord(current,commands,true);
+    });
+  }
+  async function commitRecord(current,commands,hasLock){
     const previous=await read();
     if(previous===undefined) {
       requireState(!current && !commands.length,"기록 누락");
@@ -111,6 +127,7 @@ export function deviceStore(db,core,key){
     const confirmed=opening&&!shortHandoff({after:Math.floor(performance.now()),wall:Date.now()});
     if(confirmed&&!confirm("내부 시험에 이 기기의 시각을 사용합니다. 날짜와 시각이 정확합니까?"))throw Error("기기 시각 확인 보류");
     const guard={id:crypto.randomUUID(),phase:"reserved",baseRevision:current.revision};
+    if(hasLock)guard.protocol=lockProtocol;
     const reserved={...previous,guard};
     await swap(previous,reserved,()=>live.status().continuous&&visible());
     const reading=live.read();
@@ -119,40 +136,44 @@ export function deviceStore(db,core,key){
       await swap(reserved,previous);
       throw Error("기기 시각을 다시 확인해야 합니다. 앱을 다시 열어 주세요.");
     }
-    const action={kind:opening?"open":"observe",sample:reading,confirm:confirmed};
-    const result=stepClock(clock,action);
-    requireState(result.status==="ready",result.reason);
-    const boundary=localBoundary(current,result);
-    if(boundary){
-      await swap(reserved,previous);
-      throw Error("복습 경계 재확인 필요 · 다시 열어 주세요");
-    }
-    let state=current;
+    let staged;
     try {
+      const action={kind:opening?"open":"observe",sample:reading,confirm:confirmed};
+      const result=stepClock(clock,action);
+      requireState(result.status==="ready",result.reason);
+      requireState(!localBoundary(current,result),"복습 경계 재확인 필요 · 다시 열어 주세요");
+      let state=current;
       for(const command of commands){
         if(command.kind==="recall")command.event.occurredAtMs=result.localMs;
         state=core.stage(state,command,state.revision,result.localMs).snapshot;
       }
+      staged={...reserved,guard:{...guard,phase:"staged"},snapshot:state,
+        entries:[...previous.entries,{action,commands,reservation:guard.id}]};
+      validateDevice(core,staged);
+      requireState(live.status().continuous,"시각 연속성 손실");
     } catch(error){await swap(reserved,previous);throw error}
-    const staged={...reserved,guard:{...guard,phase:"staged"},snapshot:state,
-      entries:[...previous.entries,{action,commands,reservation:guard.id}]};
-    validateDevice(core,staged);
-    requireState(live.status().continuous,"시각 연속성 손실");
+    // From this point a failed readback cannot tell us whether the transaction committed.
     await swap(reserved,staged,()=>live.status().continuous&&visible());
     requireState(live.status().continuous,"저장 후 재확인 필요");
     await swap(staged,{...staged,guard:null},()=>live.status().continuous&&visible());
     retiredDomain=null;
-    return state;
+    return staged.snapshot;
   }
-  async function reconcile(expected){
+  async function reconcileRecord(expected,hasLock){
     const previous=await read();
     validateDevice(core,previous);
-    requireState(equal(previous,expected)&&committedReservation(previous),"확인 가능한 저장 증거가 없습니다.");
+    requireState(equal(previous,expected)&&(committedReservation(previous)||hasLock&&unsubmittedReservation(previous)),
+      "확인 가능한 저장 증거가 없습니다. 앱을 다시 열어 주세요.");
     const confirmed={...previous,guard:null};
     await swap(previous,confirmed);
     return confirmed;
   }
-  return {read,commit,reconcile};
+  function reconcile(expected){
+    if(!locks)return reconcileRecord(expected,false);
+    return locks.request(lockName,{ifAvailable:true},lock=>lock?reconcileRecord(expected,true):null);
+  }
+  const canDiscardReservation=record=>Boolean(locks&&unsubmittedReservation(record));
+  return {read,commit,reconcile,canDiscardReservation};
 }
 async function digestRecord(record){
   const bytes=new TextEncoder().encode(JSON.stringify(record));
