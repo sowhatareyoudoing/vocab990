@@ -123,6 +123,9 @@
 #word-list summary small{font-size:.73rem;color:#aac8e4}
 #word-list p{margin:4px 0}
 #word-list .word-history{font-size:.76rem;color:#acbe98;margin:9px 0 12px}
+#candidate-preview-list{list-style:none;margin:0;padding:0}
+#candidate-preview-list li{padding:12px 0;border-top:1px solid #2d3e55}
+#candidate-preview-list p{margin:4px 0;font-size:.86rem}
 #completion-world{width:100%;margin:12px 0 0;border-color:#647b3a;color:#dfff91}
 .mobile-review .pronunciation{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 0}
 .mobile-review .pronunciation[hidden]{display:none}

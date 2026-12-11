@@ -13,6 +13,30 @@ export function markedExample({contextEn,target:{start,end}}){
   return example;
 }
 
+export function attachCandidatePreview(trial){
+  const panel=document.querySelector("#candidate-preview");
+  const list=document.querySelector("#candidate-preview-list");
+  panel.addEventListener("toggle",()=>{
+    if(!panel.open||panel.hidden||list.children.length)return;
+    for(const {cardId} of trial.bindings()){
+      const lesson=trial.begin(cardId);
+      const {cue}=lesson.view(),{reveal}=lesson.reveal();
+      const item=document.createElement("li"), title=document.createElement("strong");
+      title.lang="en";
+      title.textContent=cue.headword;
+      const meaning=document.createElement("p"),translation=document.createElement("p");
+      meaning.textContent=(parts[cue.pos]??cue.pos)+" · "+reveal.displayGlossKo;
+      translation.textContent=reveal.exampleKo;
+      item.append(title,meaning,markedExample(cue),translation);
+      list.append(item);
+    }
+  });
+  return pending=>{
+    panel.hidden=Boolean(pending);
+    if(pending)panel.open=false;
+  };
+}
+
 export function whenDue(due,now,timed){
   if(due<=now)return "복습 대기";
   const days=Math.floor((due+KOREA_OFFSET)/DAY)-Math.floor((now+KOREA_OFFSET)/DAY);

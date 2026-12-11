@@ -2,7 +2,7 @@ import "./mobile.css";
 import "./device-review/device.css";
 import raw from "./pilot-package.json?raw";
 import {paintDashboard,paintCompletion} from "./dashboard.mjs";
-import {attachWordJournal,markedExample,whenDue} from "./word-journal.mjs";
+import {attachCandidatePreview,attachWordJournal,markedExample,whenDue} from "./word-journal.mjs";
 import {createPronunciation} from "./pronunciation.mjs";
 import {openPr80Simulation,openLocalSupplement,ATTEMPT_TTL,OFFSET} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
@@ -66,6 +66,7 @@ async function start() {
   const bytes=new TextEncoder().encode(raw);
   const {core, trial} = deck ? await openLocalSupplement(deck,bytes) : await openPr80Simulation(bytes,hosted);
   const drawWordJournal=attachWordJournal(trial,audio);
+  const showCandidatePreview=deck?.endsWith("candidates")?attachCandidatePreview(trial):null;
   const total=trial.bindings().length;
   document.querySelector("#learned").max=total;
   const firstAction=document.querySelector("#dashboard-start");
@@ -290,6 +291,7 @@ async function start() {
     window.addEventListener("pageshow",event=>{if(event.persisted)refreshClock();});
   }
   function paint() {
+    showCandidatePreview?.(snapshot?.pending);
     clearTimeout(dueTimer);
     firstAction.hidden=false;
     finishStudy.hidden=true;
