@@ -1,0 +1,19 @@
+{
+  "source": "original-in-repository",
+  "review": "author-reviewed",
+  "admission": "internal-candidate",
+  "entries": [
+    ["agenda", "noun", "회의 안건 목록", "The budget is the first item on the agenda.", "예산이 회의 안건 목록의 첫 번째 항목이에요.", "agenda"],
+    ["draft", "noun", "초안", "I shared the first draft with my team.", "첫 초안을 팀원들과 공유했어요.", "draft"],
+    ["workload", "noun", "업무량", "We hired another assistant because the workload had increased.", "업무량이 늘어서 보조 직원을 한 명 더 채용했어요.", "workload"],
+    ["shift", "noun", "교대 근무 시간", "My shift ends at six this evening.", "오늘 제 근무는 저녁 여섯 시에 끝나요.", "shift"],
+    ["handover", "noun", "인수인계", "We scheduled the handover for Friday morning.", "인수인계를 금요일 아침으로 잡았어요.", "handover"],
+    ["estimate", "noun", "견적", "The plumber sent us an estimate for the repair.", "배관공이 수리 견적을 보내 줬어요.", "estimate"],
+    ["reschedule", "verb", "일정을 다시 잡다", "Can we reschedule the interview for next week?", "면접 일정을 다음 주로 다시 잡을 수 있을까요?", "reschedule"],
+    ["prioritize", "verb", "우선순위를 정하다", "We need to prioritize these tasks before we start.", "시작하기 전에 이 일들의 우선순위를 정해야 해요.", "prioritize"],
+    ["delegate", "verb", "맡기다", "You can delegate the calls to another team member.", "전화 업무를 다른 팀원에게 맡겨도 돼요.", "delegate"],
+    ["tentative", "adjective", "잠정적인", "We agreed on a tentative date for the workshop.", "워크숍 날짜를 잠정적으로 정했어요.", "tentative"],
+    ["urgent", "adjective", "긴급한", "Two urgent requests arrived just before lunch.", "점심시간 직전에 긴급 요청 두 건이 들어왔어요.", "urgent"],
+    ["promptly", "adverb", "지체 없이", "Please report any missing equipment promptly.", "장비가 없어진 것을 발견하면 지체 없이 알려 주세요.", "promptly"]
+  ]
+}

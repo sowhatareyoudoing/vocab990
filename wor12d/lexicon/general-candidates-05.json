@@ -1,0 +1,19 @@
+{
+  "source": "original-in-repository",
+  "review": "author-reviewed",
+  "admission": "internal-candidate",
+  "entries": [
+    ["inquiry", "noun", "문의", "I sent an inquiry about the evening classes.", "저녁 수업에 관해 문의를 보냈어요.", "inquiry"],
+    ["reminder", "noun", "알림", "I set a reminder to call the clinic.", "병원에 전화할 시간을 잊지 않도록 알림을 설정했어요.", "reminder"],
+    ["feedback", "noun", "의견이나 평가", "Could you give me some feedback on my presentation?", "제 발표에 대해 의견을 들려주실 수 있나요?", "feedback"],
+    ["clarify", "verb", "명확히 하다", "Please clarify which documents I need to bring.", "어떤 서류를 가져와야 하는지 정확히 알려 주세요.", "clarify"],
+    ["notify", "verb", "알리다", "Please notify me if the room changes.", "방이 바뀌면 저에게 알려 주세요.", "notify"],
+    ["attach", "verb", "첨부하다", "Remember to attach the photo to your email.", "이메일에 사진을 첨부하는 것을 잊지 마세요.", "attach"],
+    ["acknowledge", "verb", "받았음을 알리다", "Please acknowledge receipt of this message.", "이 메시지를 받았는지 알려 주세요.", "acknowledge"],
+    ["misunderstand", "verb", "잘못 이해하다", "Without the map, visitors may misunderstand the directions.", "지도가 없으면 방문객이 길 안내를 잘못 이해할 수 있어요.", "misunderstand"],
+    ["polite", "adjective", "예의 바른", "The receptionist gave us a polite welcome.", "안내 직원이 우리를 예의 바르게 맞아 주었어요.", "polite"],
+    ["relevant", "adjective", "관련 있는", "Please include only information relevant to the request.", "요청과 관련 있는 정보만 넣어 주세요.", "relevant"],
+    ["explicitly", "adverb", "명시적으로", "The notice explicitly states that pets are allowed.", "안내문에는 반려동물을 데려올 수 있다고 명시돼 있어요.", "explicitly"],
+    ["privately", "adverb", "따로, 다른 사람이 없는 곳에서", "She asked to speak with me privately after the meeting.", "그녀는 회의가 끝난 뒤 나와 따로 이야기하고 싶다고 했어요.", "privately"]
+  ]
+}
