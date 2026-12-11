@@ -71,6 +71,12 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
       summary.textContent="이 부지는 현재 방향으로 배치할 수 없습니다.";
     }
   }
+  function showExpansion(){
+    selected=null;
+    preview.expand(view);
+    paint();
+    expansion.scrollIntoView({block:"nearest"});
+  }
   function paintPlanner(site){
     planner.hidden=!site;
     confirm.replaceChildren();
@@ -150,17 +156,31 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     const building=world.buildings.find(b=>b.id===selected);
     const command=world.buildings.find(b=>b.type==="command");
     const researchCount=world.buildings.filter(b=>b.type==="research").length;
+    const defaultPlot=sitesFor(0)[0]??sitesFor(1)[0];
     const goals=[
-      ["연구소 2기 건설",researchCount+" / 2기"],
-      ["중앙 사령부 Lv.3", "Lv."+command.level+" / 3"]
+      ["연구소 2기 건설",researchCount+" / 2기","부지로 이동",defaultPlot?()=>{
+        placeDraft(defaultPlot);
+        map.querySelector('[tabindex="0"]')?.focus();
+      }:null],
+      ["중앙 사령부 Lv.3", "Lv."+command.level+" / 3","사령부로 이동",()=>{
+        select(command.id);
+        get("facility-title").focus();
+      }]
     ];
-    if(allowExpansion)goals.push(["외곽 지형 확보",world.width===EXPANSION.width?"완료":expansionCost+" Credits"]);
+    if(allowExpansion){
+      const expanded=world.width===EXPANSION.width;
+      goals.push(["외곽 지형 확보",expanded?"완료":expansionCost+" Credits","외곽으로 이동",expanded?null:()=>{
+        showExpansion();
+        get("expansion-title").focus();
+      }]);
+    }
     const goalList=get("growth-objective-list");
-    goalList.replaceChildren(...goals.map(([title,value])=>{
+    goalList.replaceChildren(...goals.map(([title,value,action,activate])=>{
       const item=document.createElement("li");
       const label=document.createElement("span"), progress=document.createElement("strong");
       label.textContent=title;progress.textContent=value;
       item.append(label,progress);
+      if(activate)control(item,action,activate,busy);
       return item;
     }));
     label.textContent=(preview.get()?visual?.description:null)??(building?NAMES[building.type]+" · Lv."+building.level:world.width+" × "+world.depth+" · "+world.buildings.length+"개 시설")+" · "+credits+" Credits";
@@ -174,9 +194,8 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     }
     actions.replaceChildren();
     if(allowExpansion&&world.width<EXPANSION.width&&!expanding&&!site){
-      control(actions,"외곽 지형 살펴보기",()=>{selected=null;preview.expand(view);paint();expansion.scrollIntoView({block:"nearest"});},busy);
+      control(actions,"외곽 지형 살펴보기",showExpansion,busy);
     }
-    const defaultPlot=sitesFor(0)[0]??sitesFor(1)[0];
     if(defaultPlot&&!site)control(actions,"연구소 부지 선택",()=>placeDraft(defaultPlot),busy);
     get("facility-detail").hidden=!building;
     if(building){
