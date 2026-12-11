@@ -20,6 +20,7 @@ const plotDirections={
 export function attachWorld(onError,onPanelChange,allowExpansion=false) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
+  const overview=get("colony-overview"), colonyMap=get("colony-map");
   const tourButton=get("world-tour");
   const facilities=get("facilities"), actions=get("facility-actions"), camera=get("world-camera");
   const result=get("world-result"),colony=get("colony");
@@ -134,8 +135,40 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     });
     map.replaceChildren(...cells);
   }
+  let mappedWorld;
+  function paintOverview(){
+    if(!overview.open||!view)return;
+    const world=view.world;
+    if(mappedWorld!==world){
+      mappedWorld=world;
+      colonyMap.style.setProperty("--columns",world.width);
+      colonyMap.replaceChildren();
+      for(const [z,row] of world.terrain.entries()){
+        for(const [x,height] of row.entries()){
+          if(height===null)continue;
+          const tile=document.createElement("span");
+          tile.className="colony-tile";
+          tile.style.gridArea=(z+1)+" / "+(x+1);
+          tile.style.setProperty("--height",height);
+          tile.setAttribute("aria-hidden","true");
+          colonyMap.append(tile);
+        }
+      }
+      for(const b of world.buildings){
+        const [width,depth]=footprint(b.type,b.turn);
+        const pick=control(colonyMap,NAMES[b.type],()=>select(b.id));
+        pick.dataset.id=b.id;
+        pick.textContent={command:"사령부",data:"데이터",bio:"생태"}[b.type]??NAMES[b.type];
+        pick.setAttribute("aria-label",NAMES[b.type]+" · "+(b.z+1)+"행 "+(b.x+1)+"열");
+        pick.style.gridArea=(b.z+1)+" / "+(b.x+1)+" / span "+depth+" / span "+width;
+      }
+    }
+    for(const pick of colonyMap.querySelectorAll("button"))pick.setAttribute("aria-pressed",String(pick.dataset.id===selected));
+  }
+  overview.addEventListener("toggle",paintOverview);
   function paint(){
     const {world,credits}=view;
+    paintOverview();
     const visual=preview.view(view,selected,true);
     const expanding=preview.get()?.kind==="expand";
     const site=preview.get()?.kind==="build"?preview.get().site:null;
