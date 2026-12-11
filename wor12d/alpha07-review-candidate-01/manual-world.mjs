@@ -126,6 +126,21 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
       drawnWorld=world;drawnSelection=selected;drawnDraft=preview.get();
     }
     const building=world.buildings.find(b=>b.id===selected);
+    const command=world.buildings.find(b=>b.type==="command");
+    const researchCount=world.buildings.filter(b=>b.type==="research").length;
+    const goals=[
+      ["연구소 2기 건설",researchCount+" / 2기"],
+      ["중앙 사령부 Lv.3", "Lv."+command.level+" / 3"]
+    ];
+    if(allowExpansion)goals.push(["외곽 지형 확보",world.width===EXPANSION.width?"완료":expansionCost+" Credits"]);
+    const goalList=get("growth-objective-list");
+    goalList.replaceChildren(...goals.map(([title,value])=>{
+      const item=document.createElement("li");
+      const label=document.createElement("span"), progress=document.createElement("strong");
+      label.textContent=title;progress.textContent=value;
+      item.append(label,progress);
+      return item;
+    }));
     label.textContent=(preview.get()?visual?.description:null)??(building?NAMES[building.type]+" · Lv."+building.level:world.width+" × "+world.depth+" · "+world.buildings.length+"개 시설")+" · "+credits+" Credits";
     facilities.replaceChildren();
     for(const b of world.buildings){
