@@ -114,7 +114,7 @@
 #build-confirm .primary,#expansion-actions .primary{flex:1}
 #word-journal{margin:16px 0 0;padding:0;border-top:1px solid #344663}
 #word-journal label{font-size:.8rem}
-#word-filter{color:#e6eefc;background:#0f1929;border:1px solid #465d7a;border-radius:8px;min-height:44px;padding:8px;margin:6px 0 0}
+#word-filter,#candidate-preview-search{color:#e6eefc;background:#0f1929;border:1px solid #465d7a;border-radius:8px;min-height:44px;padding:8px;margin:6px 0 0}
 #word-review-filter{width:100%;min-height:44px;font:inherit;color:#e6eefc;background:#0f1929;border:1px solid #465d7a;border-radius:8px;padding:8px}
 #word-count{font-size:.76rem;color:#b4c9e4}
 #word-list{list-style:none;margin:0;padding:0}

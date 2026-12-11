@@ -3,6 +3,7 @@ const KOREA_OFFSET=9*3600000;
 const time=new Intl.DateTimeFormat("ko",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"});
 const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"short",timeZone:"Asia/Seoul"});
 const parts={noun:"명사",verb:"동사",adjective:"형용사",adverb:"부사"};
+const searchable=text=>text.normalize("NFKC").trim().toLocaleLowerCase("ko");
 
 export function markedExample({contextEn,target:{start,end}}){
   const example=document.createElement("p");
@@ -16,6 +17,19 @@ export function markedExample({contextEn,target:{start,end}}){
 export function attachCandidatePreview(trial){
   const panel=document.querySelector("#candidate-preview");
   const list=document.querySelector("#candidate-preview-list");
+  const search=document.querySelector("#candidate-preview-search");
+  const status=document.querySelector("#candidate-preview-count");
+  const entries=[];
+  function filter(){
+    const query=searchable(search.value);
+    let count=0;
+    for(const {item,terms} of entries){
+      item.hidden=!terms.some(term=>term.includes(query));
+      if(!item.hidden)count++;
+    }
+    status.textContent=count?"검토 후보 "+count+"개":"검색 결과가 없습니다.";
+  }
+  search.addEventListener("input",filter);
   panel.addEventListener("toggle",()=>{
     if(!panel.open||panel.hidden||list.children.length)return;
     for(const {cardId} of trial.bindings()){
@@ -28,8 +42,10 @@ export function attachCandidatePreview(trial){
       meaning.textContent=(parts[cue.pos]??cue.pos)+" · "+reveal.displayGlossKo;
       translation.textContent=reveal.exampleKo;
       item.append(title,meaning,markedExample(cue),translation);
+      entries.push({item,terms:[cue.headword,reveal.displayGlossKo].map(searchable)});
       list.append(item);
     }
+    filter();
   });
   return pending=>{
     panel.hidden=Boolean(pending);
@@ -73,13 +89,13 @@ export function attachWordJournal(trial,audio){
       else expandedCards.delete(entry.dataset.card);
     }
     audio.stop();
-    const query=input.value.trim().toLocaleLowerCase("ko");
+    const query=searchable(input.value);
     const mode=reviewFilter.value;
     const matching=rows.filter(({cardId,due,lastGrade})=>{
       if(mode==="due"&&(readOnly||due>now))return false;
       if(mode==="again"&&lastGrade!=="again")return false;
       const {cue,reveal}=getCard(cardId);
-      return !query||[cue.headword,reveal.displayGlossKo].some(value=>value.toLocaleLowerCase("ko").includes(query));
+      return !query||[cue.headword,reveal.displayGlossKo].some(value=>searchable(value).includes(query));
     });
     count.textContent=matching.length?"단어 "+matching.length+"개":
       query?"검색 결과가 없습니다.":mode==="due"?"복습 대기 단어가 없습니다.":"다시 학습으로 평가한 단어가 없습니다.";
