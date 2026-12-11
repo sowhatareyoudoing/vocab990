@@ -141,11 +141,22 @@ function stage(s,c,expected,now){
  ok(s.revision===expected,"revision-conflict");ok(s.revision<MAX_COMMANDS,"fixture-limit");
  return {status:"staged",snapshot:apply(clone(s),c,now)};
 }
+function stageDeviceActions(s,commands,now){
+ validate(s);
+ ok(Array.isArray(commands)&&commands.length>=1&&commands.length<=2,"device-command-count");
+ const next=clone(s);
+ for(const command of commands){
+  ok(!duplicate(next,command,now),"duplicate-device-command");
+  ok(next.revision<MAX_COMMANDS,"fixture-limit");
+  apply(next,command,now);
+ }
+ return next;
+}
 function readback(s,c,now){validate(s);return duplicate(s,c,now)?{status:"duplicate",snapshot:s}:null;}
 function historicalRetry(s,c,now,active){validate(s);return duplicate(s,c,now,active);}
 function backup(s){validate(s);return JSON.stringify({format:"wor12d-core-loop-synthetic",version:1,snapshot:s});}
 function parseBackup(raw){ok(typeof raw==="string"&&raw.length<=32000000,"backup-size");const b=JSON.parse(raw);ok(exact(b,["format","version","snapshot"])&&b.format==="wor12d-core-loop-synthetic"&&b.version===1,"backup-format");return clone(validate(b.snapshot));}
-return Object.freeze({initial,plan,previewPlan,pendingIssue,validate,stage,readback,historicalRetry,backup,parseBackup});
+return Object.freeze({initial,plan,previewPlan,pendingIssue,validate,stage,stageDeviceActions,readback,historicalRetry,backup,parseBackup});
 
 }
 const legacy=makeCore(fixtureCatalog,"arch03-synthetic-12-v1");

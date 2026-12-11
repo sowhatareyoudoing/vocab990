@@ -142,11 +142,10 @@ export function deviceStore(db,core,key){
       const result=stepClock(clock,action);
       requireState(result.status==="ready",result.reason);
       requireState(!localBoundary(current,result),"복습 경계 재확인 필요 · 다시 열어 주세요");
-      let state=current;
       for(const command of commands){
         if(command.kind==="recall")command.event.occurredAtMs=result.localMs;
-        state=core.stage(state,command,state.revision,result.localMs).snapshot;
       }
+      const state=core.stageDeviceActions(current,commands,result.localMs);
       staged={...reserved,guard:{...guard,phase:"staged"},snapshot:state,
         entries:[...previous.entries,{action,commands,reservation:guard.id}]};
       validateDevice(core,staged);
