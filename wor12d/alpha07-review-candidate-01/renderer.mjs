@@ -269,10 +269,11 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     cleanup.push(()=>cancelAnimationFrame(paintFrame));
   }else controls.addEventListener("change",draw);
   const observer=new ResizeObserver(fit);observer.observe(host);if(managed)cleanup.push(()=>observer.disconnect());
-  function profile(duration=60000,radiansPerMs=1/5000,adaptive=false){
+  function profile(duration=60000,radiansPerMs=1/5000,adaptive=false,subject=null){
     if(dead||profiling||!state||document.hidden)return Promise.reject(Error("profile-unavailable"));
     profiling=true;controls.enabled=false;
     const start=performance.now(),origin=camera.position.clone(),target=controls.target.clone(),offset=origin.clone().sub(target),axis=new T.Vector3(0,1,0),frames=[],cpu=[];
+    const zoom=camera.zoom,look=target.clone();
     let last=null,raf=0,finished=false;
     return new Promise((resolve,reject)=>{
       function finish(error){
@@ -280,6 +281,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
         const renderRatio=renderer.getPixelRatio(),renderBuffer=[canvas.width,canvas.height];
         const {calls,triangles}=renderer.info.render;
         profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);
+        camera.zoom=zoom;camera.updateProjectionMatrix();
         if(!dead){requestedRatio=detailRatio;controls.update();draw();}
         if(error){reject(Error(error));return;}
         const p=(xs,q)=>{const a=[...xs].sort((a,b)=>a-b);return a.length?+a[Math.ceil(a.length*q)-1].toFixed(2):null;};
@@ -292,19 +294,29 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
         if(last!==null)frames.push(t-last);
         if(adaptive&&frames.length>=3&&frames.slice(-3).every(ms=>ms>42))requestedRatio=motionRatio;
         last=t;
-        camera.position.copy(offset).applyAxisAngle(axis,(t-start)*radiansPerMs).add(target);camera.lookAt(target);
+        const elapsed=Math.max(0,t-start);
+        if(subject){
+          const progress=Math.min(1,elapsed/duration);
+          const approach=Math.sin(Math.PI*progress)**2;
+          look.copy(target).lerp(subject,.7*approach);
+          camera.zoom=zoom+(Math.max(zoom,1.55)-zoom)*approach;
+          camera.updateProjectionMatrix();
+        }
+        camera.position.copy(offset).applyAxisAngle(axis,elapsed*radiansPerMs).add(look);camera.lookAt(look);
         const before=performance.now();draw();cpu.push(performance.now()-before);
         if(t-start>=duration)finish();else raf=requestAnimationFrame(tick);
       }
       raf=requestAnimationFrame(tick);
     });
   }
-  function tour(){
+  function tour(selected){
     if(matchMedia("(prefers-reduced-motion: reduce)").matches){
       rotateBy(Math.PI/6);
       return Promise.resolve();
     }
-    return profile(2700,Math.PI/8100,true);
+    const building=state?.buildings.find(item=>item.id===selected)??state?.buildings.find(item=>item.model.startsWith("std-command-"));
+    const subject=building?new T.Vector3(...building.pivot).add(new T.Vector3(0,MODELS[building.model].bounds[1][1]*.4,0)):null;
+    return profile(3200,Math.PI/9600,true,subject);
   }
   return {update,resetCamera,zoomBy,rotateBy,focusFacility,profile,tour,
     stopTour:()=>stopProfile?.("tour-skipped"),dispose,

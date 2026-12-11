@@ -176,7 +176,7 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
     if(!renderer)return;
     touring=true;tourButton.textContent="둘러보기 건너뛰기";
     for(const control of camera.querySelectorAll("button"))control.disabled=true;
-    try{await renderer.tour();}catch{/* The view returns to the saved camera after skip or backgrounding. */}
+    try{await renderer.tour(selected);}catch{/* The view returns to the saved camera after skip or backgrounding. */}
     finally{
       touring=false;tourButton.textContent="기지 둘러보기";
       for(const control of camera.querySelectorAll("button"))control.disabled=false;
