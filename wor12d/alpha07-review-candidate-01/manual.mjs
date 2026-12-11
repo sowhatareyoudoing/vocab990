@@ -313,13 +313,17 @@ async function start() {
     }
     const plan = core.plan(s,now);
     const cardId = s.pending?.cardId ?? plan.next;
+    const completeStudy=async()=>{
+      const saved=await submit({id:id(),kind:"end"},deviceNow(s));
+      if(saved)showPanel("home");
+      return saved;
+    };
     if(timed&&!s.pending&&cardId){
       finishStudy.hidden=false;finishStudy.disabled=false;
       finishStudy.onclick=async()=>{
         finishStudy.disabled=true;
         try{
-          if(await submit({id:id(),kind:"end"},deviceNow(s)))showPanel("home");
-          else finishStudy.disabled=false;
+          if(!await completeStudy())finishStudy.disabled=false;
         }catch(error){hold(error);}
       };
     }
@@ -379,7 +383,7 @@ async function start() {
       paintCompletion(s);
       completionWorld.textContent=canBuildResearch()?"연구소 배치하기":"기지 보기";
       planText.textContent="이번 학습 완료"+(timed&&upcoming?" · 다음 복습 "+new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"Asia/Seoul"}).format(upcoming):"");
-      if(timed) button("학습 마치기",()=>submit({id:id(),kind:"end"}));
+      if(timed) button("학습 마치기",completeStudy);
       else button("다음 시험일", () => save(s,[
         {command:{id:id(),kind:"end"},time:now},
         {command:{id:id(),kind:"start"},time:now+86400000}
