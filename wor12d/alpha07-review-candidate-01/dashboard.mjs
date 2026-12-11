@@ -56,7 +56,7 @@ export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
     entry.count++;entry.earliest=Math.min(entry.earliest,due);
     dates.set(index,entry);
   }
-  const entries=[...dates].sort((a,b)=>a[0]-b[0]).slice(0,3);
+  const entries=[...dates].sort((a,b)=>a[0]-b[0]);
   function scheduleRow(when,count){
     const li=document.createElement("li");
     const label=document.createElement("span");label.textContent=when;
@@ -64,12 +64,19 @@ export function paintDashboard(snapshot,plan,now,{total,timed,locked}){
     li.append(label,amount);
     return li;
   }
-  const rows=entries.map(([index,{count,earliest}])=>{
+  function upcomingRow([index,{count,earliest}]){
     const when=index===today?(timed?"오늘 "+hour.format(earliest)+"부터":"오늘 중"):
       index===today+1?(timed?"내일":"다음 학습일"):
       timed?date.format(index*DAY):(index-today)+"일 뒤";
     return scheduleRow(when,count);
-  });
+  }
+  const rows=entries.slice(0,3).map(upcomingRow);
+  const later=locked?[]:entries.slice(3);
+  const disclosure=get("later");
+  disclosure.hidden=later.length===0;
+  if(disclosure.hidden)disclosure.open=false;
+  get("later-title").textContent="이후 복습 일정 · "+later.reduce((total,[,{count}])=>total+count,0)+"개";
+  get("later-schedule").replaceChildren(...later.map(upcomingRow));
   if(due)rows.unshift(scheduleRow("복습 대기",due));
   if(locked||!rows.length){
     const li=document.createElement("li");
