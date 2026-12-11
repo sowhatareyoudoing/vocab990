@@ -38,7 +38,8 @@ const files=(await readdir(new URL(".",import.meta.url)))
   .filter(name=>/^general-candidates-\d+\.json$/.test(name)).sort();
 const args=process.argv.slice(2);
 const csvFlag=args.find(arg=>arg.startsWith("--review-csv="));
-const extra=args.filter(arg=>arg!==csvFlag);
+const reviewFlag=args.find(arg=>arg.startsWith("--check-review-csv="));
+const extra=args.filter(arg=>arg!==csvFlag&&arg!==reviewFlag);
 assert.ok(extra.every(arg=>!arg.startsWith("--")),"unknown candidate-check option");
 const paths=[...new Set([...files,...extra].map(path=>new URL(path,import.meta.url).href))];
 assert.ok(paths.length>0,"no candidate batches");
@@ -79,7 +80,7 @@ for(const path of paths){
     try{
       checkEntry(entry);
       checked++;
-      if(csvFlag){
+      if(csvFlag||reviewFlag){
         const file=files.find(name=>new URL(name,import.meta.url).href===path);
         const batchPin=pins[file];
         if(batchPin){
@@ -95,16 +96,56 @@ for(const path of paths){
   }
 }
 console.log(`Checked ${checked} internal candidates in ${paths.length} batches against ${pilot.cards.length+supplements.flat().length} existing cards`);
+const header=["Batch","Row","Sense ID","Batch SHA-256","Headword","Part of speech","Korean gloss",
+    "English example","Korean translation","Highlighted expression","Independent review decision","Review notes"];
+function spreadsheetText(value){
+  const text=String(value);
+  return /^[=+@\-\t\r\n]/.test(text)?"'"+text:text;
+}
 if(csvFlag&&!process.exitCode){
   const filename=csvFlag.slice("--review-csv=".length);
   assert.ok(filename,"review CSV path required");
-  const header=["Batch","Row","Sense ID","Batch SHA-256","Headword","Part of speech","Korean gloss",
-    "English example","Korean translation","Highlighted expression","Independent review decision","Review notes"];
-  const field=value=>{
-    const text=String(value);
-    return '"'+(/^[=+@\-\t\r\n]/.test(text)?"'":"")+text.replaceAll('"','""')+'"';
-  };
+  const field=value=>'"'+spreadsheetText(value).replaceAll('"','""')+'"';
   const csv=[header,...reviewRows].map(row=>row.map(field).join(",")).join("\r\n");
   await writeFile(filename,"\uFEFF"+csv+"\r\n",{encoding:"utf8",flag:"wx"});
   console.log(`Exported ${reviewRows.length} pinned candidates for independent review`);
+}
+function parseReviewCsv(text){
+  const source=text.replace(/^\uFEFF/,"");
+  const field=/(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r\n|\n|$)/y;
+  const rows=[];
+  let row=[];
+  while(field.lastIndex<source.length){
+    const match=field.exec(source);
+    assert.ok(match,"invalid review CSV");
+    row.push(match[1]===undefined?match[2]:match[1].replaceAll('""','"'));
+    if(match[3]===","){
+      if(field.lastIndex===source.length)row.push("");
+      else continue;
+    }
+    rows.push(row);
+    row=[];
+  }
+  return rows;
+}
+if(reviewFlag&&!process.exitCode){
+  const filename=reviewFlag.slice("--check-review-csv=".length);
+  assert.ok(filename,"review CSV path required");
+  const [columns,...rows]=parseReviewCsv(await readFile(filename,"utf8"));
+  assert.deepEqual(columns,header,"wrong review columns");
+  const expected=new Map(reviewRows.map(row=>[row[2],row]));
+  const counts={pending:0,accept:0,revise:0,reject:0};
+  for(const row of rows){
+    const [,,senseId]=row;
+    assert.ok(expected.has(senseId),senseId+": unknown or duplicate review row");
+    assert.equal(row.length,header.length,senseId+": wrong column count");
+    assert.deepEqual(row.slice(0,-2),expected.get(senseId).slice(0,-2).map(spreadsheetText),senseId+": source fields changed");
+    expected.delete(senseId);
+    const decision=row.at(-2).trim()||"pending";
+    assert.ok(["","accept","revise","reject"].includes(row.at(-2).trim()),senseId+": invalid decision");
+    if(decision==="revise"||decision==="reject")assert.ok(row.at(-1).trim(),senseId+": review note required");
+    counts[decision]++;
+  }
+  assert.equal(expected.size,0,"review rows are missing");
+  console.log("Review sheet matches pinned sources: "+JSON.stringify(counts));
 }
