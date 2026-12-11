@@ -4,7 +4,7 @@ const time=new Intl.DateTimeFormat("ko",{hour:"numeric",minute:"2-digit",timeZon
 const date=new Intl.DateTimeFormat("ko",{month:"short",day:"numeric",weekday:"short",timeZone:"Asia/Seoul"});
 const parts={noun:"명사",verb:"동사",adjective:"형용사",adverb:"부사"};
 
-function whenDue(due,now,timed){
+export function whenDue(due,now,timed){
   if(due<=now)return "복습 대기";
   const days=Math.floor((due+KOREA_OFFSET)/DAY)-Math.floor((now+KOREA_OFFSET)/DAY);
   if(!days)return (timed?"오늘 ":"시험일 ")+time.format(due);
@@ -12,7 +12,7 @@ function whenDue(due,now,timed){
   return date.format(due)+" "+time.format(due);
 }
 
-export function attachWordJournal(trial){
+export function attachWordJournal(trial,audio){
   const panel=document.querySelector("#word-journal");
   const input=document.querySelector("#word-filter"), list=document.querySelector("#word-list");
   const count=document.querySelector("#word-count");
@@ -32,6 +32,7 @@ export function attachWordJournal(trial){
   }
   function filter(){
     if(!panel.open||panel.hidden)return;
+    audio.stop();
     const query=input.value.trim().toLocaleLowerCase("ko");
     const matching=rows.filter(({cardId})=>{
       const {cue,reveal}=getCard(cardId);
@@ -49,12 +50,14 @@ export function attachWordJournal(trial){
       const translation=element("small",reveal.exampleKo);
       const history=element("p","자기평가 · "+(state.lastGrade==="good"?"기억함":"다시 학습")+" · 회상 "+state.reps+"회");
       history.className="word-history";
-      entry.append(heading,first,example,translation,history);li.append(entry);
+      entry.append(heading,first,example,translation,audio.controls(cue.headword,cue.contextEn),history);
+      entry.addEventListener("toggle",()=>{if(!entry.open)audio.stop();});
+      li.append(entry);
       return li;
     }));
   }
   input.addEventListener("input",filter);
-  panel.addEventListener("toggle",filter);
+  panel.addEventListener("toggle",()=>{if(panel.open)filter();else audio.stop();});
   return (snapshot,at,deviceTime,locked)=>{
     rows=Object.values(snapshot.states).sort((a,b)=>a.due-b.due||a.cardId.localeCompare(b.cardId));
     now=at;timed=deviceTime;readOnly=locked;

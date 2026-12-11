@@ -5,7 +5,7 @@ import {NAMES} from "../pwa-preview-integrated-01/projection.mjs";
 import {upgradeOption} from "../alpha02-world-01/upgrade.mjs";
 import {createPreview,researchSites} from "./world-preview.mjs";
 
-export function attachWorld(onError) {
+export function attachWorld(onError,onPanelChange) {
   const get=id=>document.getElementById(id);
   const host=get("scene"), label=get("world-label"), button=get("show-world");
   const tourButton=get("world-tour");
@@ -160,6 +160,7 @@ export function attachWorld(onError) {
     }
   };
   function showPanel(panel){
+    onPanelChange?.();
     if(panel!=="world"&&touring)renderer?.stopTour();
     for(const [name,id] of tabs){
       const current=name===panel;

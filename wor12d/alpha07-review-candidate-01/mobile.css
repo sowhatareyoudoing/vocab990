@@ -96,3 +96,11 @@
 #word-list p{margin:4px 0}
 #word-list .word-history{font-size:.76rem;color:#acbe98;margin:9px 0 12px}
 #completion-world{width:100%;margin:12px 0 0;border-color:#647b3a;color:#dfff91}
+.mobile-review .pronunciation{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 0}
+.mobile-review .pronunciation[hidden]{display:none}
+.mobile-review .pronunciation button{min-height:44px;font-size:.76rem;padding:6px 9px;margin:0}
+#card .pronunciation button{background:#e6ecf3;border-color:#becbdd;color:#203851}
+#card .pronunciation button[aria-pressed="true"]{background:#263d60;border-color:#263d60;color:#fff}
+.pronunciation [role="status"]{font-size:.73rem}
+#recall-feedback{font-size:.79rem;color:#cddede;border-left:2px solid #95b94d;padding:2px 8px}
+#recall-feedback:empty{display:none}

@@ -2,7 +2,8 @@ import "./mobile.css";
 import "./device-review/device.css";
 import raw from "./pilot-package.json?raw";
 import {paintDashboard,paintCompletion} from "./dashboard.mjs";
-import {attachWordJournal} from "./word-journal.mjs";
+import {attachWordJournal,whenDue} from "./word-journal.mjs";
+import {createPronunciation} from "./pronunciation.mjs";
 import {openPr80Simulation,openLocalSupplement} from "../arch-01/src/core-loop/transaction.mjs";
 import {aggregateCommand, payload, checkNew} from "../alpha-world/adapter.mjs";
 
@@ -48,13 +49,14 @@ async function start() {
     document.querySelector("#home").hidden = true;
     document.querySelector("#clock-tools").hidden = true;
   }
-  const {draw:drawWorld,showPanel,canBuildResearch,explore,lock}=attachWorld(hold);
+  const audio=createPronunciation();
+  const {draw:drawWorld,showPanel,canBuildResearch,explore,lock}=attachWorld(hold,audio.stop);
   lockWorld=lock;
   const completionWorld=document.querySelector("#completion-world");
   completionWorld.onclick=explore;
   const bytes=new TextEncoder().encode(raw);
   const {core, trial} = deck ? await openLocalSupplement(deck,bytes) : await openPr80Simulation(bytes,hosted);
-  const drawWordJournal=attachWordJournal(trial);
+  const drawWordJournal=attachWordJournal(trial,audio);
   const total=trial.bindings().length;
   document.querySelector("#learned").max=total;
   const firstAction=document.querySelector("#dashboard-start");
@@ -185,6 +187,7 @@ async function start() {
     actions.append(b);
   }
   const planText = document.querySelector("#study-plan");
+  const feedback=document.querySelector("#recall-feedback");
   const deviceNow=s=>Math.max(s.lastCommandAtMs??0,Date.now());
   let paused=false;
   if(timed&&!restored){
@@ -198,8 +201,10 @@ async function start() {
     });
   }
   function paint() {
+    audio.stop();
     launchStudy=null;
     planText.textContent = "";
+    feedback.textContent="";
     document.querySelector("#completion").hidden=true;
     card.replaceChildren(); actions.replaceChildren();
     document.querySelector("#export").disabled = snapshot === undefined;
@@ -286,7 +291,7 @@ async function start() {
       target.textContent = cue.contextEn.slice(cue.target.start,cue.target.end);
       context.append(cue.contextEn.slice(0,cue.target.start),target,cue.contextEn.slice(cue.target.end));
       const hint = document.createElement("small"); hint.textContent = instructionKo;
-      card.append(heading,context,hint);
+      card.append(heading,context,hint,audio.controls(cue.headword,cue.contextEn));
       if (!s.pending) {
         button("회상 시도", () => {
           const at=timed?deviceNow(s):now;
@@ -306,15 +311,19 @@ async function start() {
           }
           actions.replaceChildren();
           for (const [grade,label] of [["again","다시 학습"],["good","기억함"]]) {
-            button(label, () => {
+            button(label, async() => {
               const at=timed?deviceNow(s):now;
               if(timed&&core.pendingIssue(s,at)){paint();return;}
               const response = lesson.selfReport(grade);
               const cmd = id();
-              return save(stage(s,{id:cmd,kind:"recall",attemptId:s.pending.id,event:{
+              const saved=await save(stage(s,{id:cmd,kind:"recall",attemptId:s.pending.id,event:{
                 eventId:"evt_"+cmd.slice(4),cardId:response.cardId,contentRevision:response.contentRevision,
                 occurredAtMs:at,grade:response.grade
               }},at));
+              if(saved){
+                const learned=snapshot.states[response.cardId];
+                feedback.textContent=cue.headword+" · 다음 복습 "+whenDue(learned.due,learned.last,timed);
+              }
             });
           }
         });
