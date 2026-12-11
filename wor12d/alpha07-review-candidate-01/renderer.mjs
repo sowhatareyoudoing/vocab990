@@ -111,7 +111,9 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   const group=new T.Group();scene.add(group);let board=null,outline=null,state=null,sizeKey="",buildingsKey="",profiling=false,updating=false;
   const motionGroup=new T.Group(),motionModels=new Map();
   const motionMaterial=options.manualColony?new T.MeshLambertMaterial({vertexColors:true}):null;
-  let movingDetail=false;
+  // Keep the moving buffer at or below CSS resolution on high-density displays.
+  const motionRatio=Math.min(detailRatio*.75,1);
+  let requestedRatio=detailRatio,paintFrame=0;
   if(motionMaterial){
     motionGroup.visible=false;scene.add(motionGroup);
     cleanup.push(()=>{motionMaterial.dispose();for(const geometry of motionModels.values())geometry.dispose();});
@@ -126,11 +128,15 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
   function instanceId(o){while(o&&o!==group){if(o.userData.building)return o.userData.building;o=o.parent;}return null;}
   function draw(){
     if(dead||!state||updating)return;
+    cancelAnimationFrame(paintFrame);paintFrame=0;
     try{
+    const moving=requestedRatio<detailRatio&&!renderer.shadowMap.needsUpdate;
     if(motionMaterial){
-      motionGroup.visible=movingDetail&&!renderer.shadowMap.needsUpdate&&motionGroup.children.length===group.children.length;
+      motionGroup.visible=moving&&motionGroup.children.length===group.children.length;
       group.visible=!motionGroup.visible;
     }
+    const ratio=moving?requestedRatio:detailRatio;
+    if(renderer.getPixelRatio()!==ratio)renderer.setPixelRatio(ratio);
     if(managed&&gl.isContextLost())throw Error("context-lost before draw");renderer.render(scene,camera);if(managed&&gl.isContextLost())throw Error("context-lost during draw");frames++;
     if(qa&&!profiling){
       const point=(x,y,z)=>{const p=new T.Vector3(x,y,z).project(camera);return [(p.x+1)*canvas.clientWidth/2,(1-p.y)*canvas.clientHeight/2];};
@@ -245,20 +251,21 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
     onPick(instanceId(hit?.object),p?worldCell(p.x,p.z,state.width,state.depth):null);
   });
   if(!managed)canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();dead=true;stopProfile?.("context-lost");onError("WebGL context lost; reload required");});
-  let paintFrame=0;
   function scheduleDraw(){
-    if(!paintFrame)paintFrame=requestAnimationFrame(()=>{paintFrame=0;draw();});
-  }
-  function scaleDetails(ratio){
-    movingDetail=ratio<detailRatio;
-    if(renderer.getPixelRatio()!==ratio)renderer.setPixelRatio(ratio);
+    if(!paintFrame)paintFrame=requestAnimationFrame(draw);
   }
   if(options.manualColony){
-    controls.addEventListener("change",scheduleDraw);
-    if(matchMedia("(pointer: coarse)").matches){
-      controls.addEventListener("start",()=>scaleDetails(detailRatio*.75));
-      controls.addEventListener("end",()=>{scaleDetails(detailRatio);scheduleDraw();});
-    }
+    const coarse=matchMedia("(pointer: coarse)");
+    let touching=false;
+    controls.addEventListener("start",()=>{touching=coarse.matches;});
+    controls.addEventListener("change",()=>{
+      if(touching&&requestedRatio===detailRatio)requestedRatio=motionRatio;
+      scheduleDraw();
+    });
+    controls.addEventListener("end",()=>{
+      touching=false;
+      if(requestedRatio<detailRatio){requestedRatio=detailRatio;scheduleDraw();}
+    });
     cleanup.push(()=>cancelAnimationFrame(paintFrame));
   }else controls.addEventListener("change",draw);
   const observer=new ResizeObserver(fit);observer.observe(host);if(managed)cleanup.push(()=>observer.disconnect());
@@ -273,7 +280,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
         const renderRatio=renderer.getPixelRatio(),renderBuffer=[canvas.width,canvas.height];
         const {calls,triangles}=renderer.info.render;
         profiling=false;stopProfile=null;controls.enabled=true;camera.position.copy(origin);controls.target.copy(target);
-        if(!dead){scaleDetails(detailRatio);controls.update();draw();}
+        if(!dead){requestedRatio=detailRatio;controls.update();draw();}
         if(error){reject(Error(error));return;}
         const p=(xs,q)=>{const a=[...xs].sort((a,b)=>a-b);return a.length?+a[Math.ceil(a.length*q)-1].toFixed(2):null;};
         resolve({durationMs:Math.round(performance.now()-start),frames:frames.length,frameP50Ms:p(frames,.5),frameP95Ms:p(frames,.95),frameMaxMs:p(frames,1),over33ms:frames.filter(x=>x>33.33).length,cpuSubmitP95Ms:p(cpu,.95),drawCalls:calls,triangles,dpr:renderRatio,buffer:renderBuffer,models:models.size,board:[state.width,state.depth],note:"RAF intervals and CPU submission only; not GPU timing"});
@@ -283,7 +290,7 @@ export async function mount(host,onPick,onError,assetDir="integration-assets",op
       function tick(t){
         if(finished)return;
         if(last!==null)frames.push(t-last);
-        if(adaptive&&frames.length>=3&&frames.slice(-3).every(ms=>ms>42))scaleDetails(detailRatio*.75);
+        if(adaptive&&frames.length>=3&&frames.slice(-3).every(ms=>ms>42))requestedRatio=motionRatio;
         last=t;
         camera.position.copy(offset).applyAxisAngle(axis,(t-start)*radiansPerMs).add(target);camera.lookAt(target);
         const before=performance.now();draw();cpu.push(performance.now()-before);
