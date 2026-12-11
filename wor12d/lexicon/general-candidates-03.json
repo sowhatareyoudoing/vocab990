@@ -1,0 +1,19 @@
+{
+  "source": "original-in-repository",
+  "review": "author-reviewed",
+  "admission": "internal-candidate",
+  "entries": [
+    ["platform", "noun", "승강장", "Our train leaves from platform six.", "우리 열차는 6번 승강장에서 출발해요.", "platform"],
+    ["queue", "noun", "대기 줄", "We joined the queue outside the bakery.", "우리는 빵집 밖 대기 줄에 섰어요.", "queue"],
+    ["luggage", "noun", "여행 짐", "You can leave your luggage at the hotel until noon.", "정오까지 호텔에 여행 짐을 맡길 수 있어요.", "luggage"],
+    ["itinerary", "noun", "여행 일정표", "I sent everyone a copy of the itinerary.", "모두에게 여행 일정표 사본을 보냈어요.", "itinerary"],
+    ["vacancy", "noun", "빈 객실", "The inn has one vacancy for tonight.", "그 여관에는 오늘 밤 묵을 빈방이 하나 있어요.", "vacancy"],
+    ["commute", "noun", "통근길", "My commute takes forty minutes by train.", "기차로 통근하는 데 40분 걸려요.", "commute"],
+    ["transfer", "verb", "갈아타다", "You can transfer to the green line at the next station.", "다음 역에서 녹색 노선으로 갈아탈 수 있어요.", "transfer"],
+    ["board", "verb", "탑승하다", "Passengers can board the ferry at eight.", "승객은 여덟 시에 여객선에 탈 수 있어요.", "board"],
+    ["depart", "verb", "출발하다", "The last bus will depart at midnight.", "막차는 자정에 출발합니다.", "depart"],
+    ["congested", "adjective", "교통이 혼잡한", "The bridge gets congested after five.", "다섯 시가 지나면 다리가 교통 체증으로 붐벼요.", "congested"],
+    ["on foot", "adverb", "걸어서", "You can reach the market on foot in ten minutes.", "걸어서 10분이면 시장에 도착할 수 있어요.", "on foot"],
+    ["directly", "adverb", "곧장", "We went directly to the museum after lunch.", "점심을 먹고 곧장 박물관으로 갔어요.", "directly"]
+  ]
+}

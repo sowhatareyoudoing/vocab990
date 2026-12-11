@@ -1,0 +1,19 @@
+{
+  "source": "original-in-repository",
+  "review": "author-reviewed",
+  "admission": "internal-candidate",
+  "entries": [
+    ["stove", "noun", "조리용 레인지", "A pot of soup was bubbling on the stove.", "레인지 위 냄비에서 수프가 보글보글 끓고 있었어요.", "stove"],
+    ["batch", "noun", "한 번에 만든 분량", "I baked a batch of cookies for the neighbors.", "이웃에게 줄 쿠키를 한 판 구웠어요.", "batch"],
+    ["crumb", "noun", "빵 부스러기", "A crumb fell from the toast onto her sleeve.", "토스트 부스러기 하나가 그 사람의 소매에 떨어졌어요.", "crumb"],
+    ["pantry", "noun", "식료품 보관 공간", "We keep dried beans in the pantry.", "우리는 말린 콩을 식료품 보관실에 둬요.", "pantry"],
+    ["portion", "noun", "한 사람 몫", "Set aside a portion of rice for Dad.", "아빠 몫으로 밥을 조금 덜어 두세요.", "portion"],
+    ["ingredient", "noun", "재료", "Butter is the only ingredient we forgot to buy.", "버터만 깜빡하고 사지 않았어요.", "ingredient"],
+    ["thaw", "verb", "해동하다", "Let the berries thaw before you add them to the batter.", "반죽에 넣기 전에 베리를 해동하세요.", "thaw"],
+    ["simmer", "verb", "약한 불에서 은근히 끓이다", "Let the sauce simmer for ten minutes.", "소스를 약한 불에서 10분 동안 은근히 끓이세요.", "simmer"],
+    ["whisk", "verb", "빠르게 휘젓다", "Use a fork to whisk the eggs until the yolks and whites are mixed.", "노른자와 흰자가 섞일 때까지 포크로 달걀을 빠르게 휘저으세요.", "whisk"],
+    ["stale", "adjective", "오래되어 신선하지 않은", "The bread had gone stale overnight.", "빵이 하룻밤 사이에 신선함을 잃었어요.", "stale"],
+    ["ripe", "adjective", "잘 익은", "Choose a ripe peach that yields slightly when pressed.", "눌렀을 때 살짝 들어가는 잘 익은 복숭아를 고르세요.", "ripe"],
+    ["evenly", "adverb", "고르게", "Spread the butter evenly over the toast.", "토스트에 버터를 고르게 펴 바르세요.", "evenly"]
+  ]
+}
