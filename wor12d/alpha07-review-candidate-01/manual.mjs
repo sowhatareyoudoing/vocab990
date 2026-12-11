@@ -22,7 +22,7 @@ const timed=import.meta.env.MODE==="device-review" && new URLSearchParams(locati
 const localSupplement=import.meta.env.MODE==="device-review" && !import.meta.env.VITE_DEVICE_REVIEW_ORIGIN;
 const requestedDeck=new URLSearchParams(location.search).get("deck");
 const deck=localSupplement&&
-  (requestedDeck==="beta"||!timed&&["supplement","daily"].includes(requestedDeck))?requestedDeck:null;
+  (requestedDeck==="beta"||!timed&&["supplement","daily","candidates"].includes(requestedDeck))?requestedDeck:null;
 const keyPrefix=deck?(timed?"beta-device":deck):null;
 const restoreKey=keyPrefix?keyPrefix+"-restored-v1":timed?"device-restored-1":"restored-v1";
 const key=restored?restoreKey:keyPrefix?keyPrefix+"-v1":timed?"device-qa-1":"reviewer-v1";
@@ -78,7 +78,7 @@ async function start() {
       const full=document.createElement("a");
       full.href="?deck=beta";full.textContent="전체 어휘 72개";nav.append(full);
     }
-    for(const [name,title] of [[null,"기본 24"],["supplement","일상 8"],["daily","생활 16"]]){
+    for(const [name,title] of [[null,"기본 24"],["supplement","일상 8"],["daily","생활 16"],["candidates","신규 어휘 검토 24"]]){
       if(name===deck)continue;
       const link=document.createElement("a");link.href=name?"?deck="+name:"?";link.textContent=title;nav.append(link);
     }

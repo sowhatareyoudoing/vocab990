@@ -18,7 +18,11 @@ async function openSupplement(name){
   const {raw,pin,profile,size}=catalogs[name];
   const hash=await sha(raw);
   if(hash!==pin)throw Error("supplement-pin");
-  const rows=JSON.parse(raw), cards=new Map();
+  return makeTrial(profile,hash,JSON.parse(raw),size);
+}
+
+function makeTrial(profile,hash,rows,size){
+  const cards=new Map();
   if(rows.length!==size)throw Error("supplement-count");
   for(const row of rows){
     const start=row.exampleEn.indexOf(row.target);
@@ -27,6 +31,7 @@ async function openSupplement(name){
       lexemeId:row.lexemeId,senseId:row.senseId,cardId:"crd_"+row.senseId.slice(4),
       promptKind:"recognition",contentRevision:1
     };
+    if(cards.has(binding.cardId))throw Error("supplement-card-collision");
     cards.set(binding.cardId,{row,binding,target:{start,end:start+row.target.length}});
   }
   return {
@@ -81,5 +86,11 @@ async function openBeta(base){
   };
 }
 export async function openLocalCatalog(name,base){
+  if(name==="candidates"&&import.meta.env.MODE==="device-review"&&!import.meta.env.VITE_DEVICE_REVIEW_ORIGIN){
+    if(location.origin!=="http://127.0.0.1:18772")throw Error("supplement-local-only");
+    const {candidateRows}=await import("./candidate-deck.mjs");
+    const {rows,hash}=await candidateRows(sha);
+    return makeTrial("general-candidates-24-local-v1",hash,rows,24);
+  }
   return name==="beta"?openBeta(base):openSupplement(name);
 }
