@@ -266,11 +266,19 @@ export function attachWorld(onError,onPanelChange,allowExpansion=false) {
   }
   function select(id){selected=id;preview.clear();paint()}
   function fallback(){
+    const active=document.activeElement;
+    const moveFocus=active===button||active===tourButton||camera.contains(active)||host.contains(active);
     renderer=null;drawnWorld=null;host.hidden=true;camera.hidden=true;tourButton.hidden=true;
     button.hidden=false;button.disabled=false;
-    label.textContent="3D 표시가 중단되었습니다. 시설 목록에서 계속 탐색할 수 있습니다.";
+    const status=get("world-graphics-status");
+    status.textContent="3D 표시를 열 수 없어 2D 배치도를 표시합니다.";
+    status.hidden=false;
+    overview.open=true;
+    paint();
+    if(moveFocus&&!colony.hidden)overview.querySelector("summary").focus();
   }
   button.onclick=async()=>{
+    get("world-graphics-status").hidden=true;
     button.disabled=true;host.hidden=false;host.classList.add("loading");
     try{
       const {mount}=await import("./renderer.mjs");
